@@ -9513,7 +9513,9 @@ const DEFAULT_WEATHER_SUBFILTERS = {
 
   winds: true,
 
-  currents: true
+  currents: true,
+
+  precip: true
 
 };
 
@@ -11966,9 +11968,9 @@ async function prefetchOpenMeteoPointWx(lat, lon, opts) {
 
         "&longitude=" + encodeURIComponent(lo) +
 
-        "&current=wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl,temperature_2m" +
+        "&current=wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl,temperature_2m,precipitation,weather_code,visibility" +
 
-        "&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl,temperature_2m&forecast_days=7" +
+        "&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl,temperature_2m,precipitation,precipitation_probability,weather_code,visibility&forecast_days=7" +
 
         "&wind_speed_unit=kn&timezone=GMT";
 
@@ -11996,9 +11998,27 @@ async function prefetchOpenMeteoPointWx(lat, lon, opts) {
 
             airC: Number.isFinite(Number(c.temperature_2m)) ? Number(c.temperature_2m) : null,
 
+            precipMmH: Number.isFinite(Number(c.precipitation)) ? Number(c.precipitation) : null,
+
+            precipPop: null,
+
+            weatherCode: Number.isFinite(Number(c.weather_code)) ? Number(c.weather_code) : null,
+
+            visibilityM: Number.isFinite(Number(c.visibility)) ? Number(c.visibility) : null,
+
             source: "open-meteo"
 
           };
+
+          try {
+            const hPop = j && j.hourly && Array.isArray(j.hourly.precipitation_probability)
+              ? Number(j.hourly.precipitation_probability[0])
+              : NaN;
+            if (Number.isFinite(hPop)) wind.precipPop = hPop;
+            else if (Number.isFinite(wind.precipMmH) && wind.precipMmH > 0.05) {
+              wind.precipPop = Math.min(98, Math.max(20, 35 + wind.precipMmH * 18));
+            }
+          } catch (ePopSeed) {}
 
         }
 
@@ -12162,6 +12182,10 @@ function getOpenMeteoPointWxAtTau(lat, lon, tauHours) {
   const wvDir = lerpAng(mh.wave_direction, baseM.waveDir);
   const wvPer = lerpS(mh.wave_period, baseM.wavePeriod);
   const sst = lerpS(mh.sea_surface_temperature, baseM.sstC);
+  const precipMmH = lerpS(wh.precipitation, baseW.precipMmH);
+  const precipPop = lerpS(wh.precipitation_probability, baseW.precipPop);
+  const weatherCodeRaw = lerpS(wh.weather_code, baseW.weatherCode);
+  const visibilityM = lerpS(wh.visibility, baseW.visibilityM);
   return {
     at: pack.at,
     key: pack.key,
@@ -12173,6 +12197,10 @@ function getOpenMeteoPointWxAtTau(lat, lon, tauHours) {
       windDir: wDir,
       pressureMb: pMb,
       airC: aC,
+      precipMmH: precipMmH,
+      precipPop: precipPop,
+      weatherCode: Number.isFinite(weatherCodeRaw) ? Math.round(weatherCodeRaw) : baseW.weatherCode,
+      visibilityM: visibilityM,
       speedKn: wKt,
       dirDeg: wDir,
       gustKn: gKt,
@@ -13356,7 +13384,31 @@ function syncNdbcCursorTileVisibility() {
 
 
 
-function renderNdbcCursorChips(wind, wave, pressure, airSst, current) {
+
+function mapWmoWeatherCodeToPrecipType(code) {
+  const c = Number(code);
+  if (!Number.isFinite(c)) return null;
+  const n = Math.round(c);
+  if (n >= 51 && n <= 55) return "Drizzle";
+  if (n >= 56 && n <= 57) return "Freezing Drizzle";
+  if (n >= 61 && n <= 65) return "Rain";
+  if (n >= 66 && n <= 67) return "Freezing Rain";
+  if (n >= 71 && n <= 77) return "Snow";
+  if (n >= 80 && n <= 82) return "Showers";
+  if (n >= 85 && n <= 86) return "Snow Showers";
+  if (n >= 95 && n <= 99) return "Thunderstorm";
+  return null;
+}
+window.mapWmoWeatherCodeToPrecipType = mapWmoWeatherCodeToPrecipType;
+
+function metersToNauticalMiles(m) {
+  const v = Number(m);
+  if (!Number.isFinite(v) || v < 0) return null;
+  return v / 1852;
+}
+window.metersToNauticalMiles = metersToNauticalMiles;
+
+function renderNdbcCursorChips(wind, wave, pressure, airSst, current, precipMm, precipPop, visNm, precipType) {
 
   // Clear SVG glyphs (not emoji) — readable at 12–14px in the WX tile
 
@@ -13370,11 +13422,19 @@ function renderNdbcCursorChips(wind, wave, pressure, airSst, current) {
 
     temp: '<svg class="wx-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.2V6.8a2 2 0 1 1 4 0v6.4a3.2 3.2 0 1 1-4 0z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 15.2v1.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>',
 
-    current: '<svg class="wx-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M13 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 8c1.6 1.2 1.6 2.8 0 4 1.6 1.2 1.6 2.8 0 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/></svg>'
+    current: '<svg class="wx-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M13 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 8c1.6 1.2 1.6 2.8 0 4 1.6 1.2 1.6 2.8 0 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/></svg>',
+
+    precip: '<svg class="wx-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c0 0-5 6.2-5 10.2a5 5 0 0 0 10 0C17 9.2 12 3 12 3z" fill="currentColor" opacity="0.88"/><path d="M12 3c0 0-5 6.2-5 10.2a5 5 0 0 0 10 0C17 9.2 12 3 12 3z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>',
+
+    pop: '<svg class="wx-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17c0 0-2.2-3-2.2-4.8a2.2 2.2 0 1 1 4.4 0C10.2 14 8 17 8 17z" fill="currentColor"/><path d="M16 15c0 0-2-2.6-2-4.2a2 2 0 1 1 4 0C18 12.4 16 15 16 15z" fill="currentColor" opacity="0.7"/></svg>',
+
+    vis: '<svg class="wx-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-5.5 9.5-5.5S21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>',
+
+    ptype: '<svg class="wx-ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 15c0 0-3-3.8-3-6.2a3 3 0 1 1 6 0C10 11.2 7 15 7 15z" fill="currentColor"/><path d="M16 17c0 0-2.4-3-2.4-5a2.4 2.4 0 1 1 4.8 0C18.4 14 16 17 16 17z" fill="currentColor" opacity="0.75"/></svg>'
 
   };
 
-  return (
+  var html =
 
     '<span class="wx-chip" title="Wind"><span class="wx-ico" aria-hidden="true">' + ico.wind + "</span><b>" + wind + "</b></span>" +
 
@@ -13384,20 +13444,31 @@ function renderNdbcCursorChips(wind, wave, pressure, airSst, current) {
 
     '<span class="wx-chip" title="Air / SST"><span class="wx-ico" aria-hidden="true">' + ico.temp + "</span><b>" + airSst + "</b></span>" +
 
-    '<span class="wx-chip" title="Ocean current"><span class="wx-ico" aria-hidden="true">' + ico.current + "</span><b>" + current + "</b></span>"
+    '<span class="wx-chip" title="Ocean current"><span class="wx-ico" aria-hidden="true">' + ico.current + "</span><b>" + current + "</b></span>" +
 
-  );
+    '<span class="wx-chip" title="Precipitation intensity"><span class="wx-ico" aria-hidden="true">' + ico.precip + "</span><b>" + (precipMm != null ? precipMm : "—") + "</b></span>" +
+
+    '<span class="wx-chip" title="Precipitation probability"><span class="wx-ico" aria-hidden="true">' + ico.pop + "</span><b>" + (precipPop != null ? precipPop : "—") + "</b></span>" +
+
+    '<span class="wx-chip" title="Visibility"><span class="wx-ico" aria-hidden="true">' + ico.vis + "</span><b>" + (visNm != null ? visNm : "—") + "</b></span>";
+
+  if (precipType) {
+    html += '<span class="wx-chip" title="Precipitation type"><span class="wx-ico" aria-hidden="true">' + ico.ptype + "</span><b>" + precipType + "</b></span>";
+  }
+
+  return html;
 
 }
 
-function applyNdbcCursorChipsInPlace(body, wind, wave, pressure, airSst, current) {
+function applyNdbcCursorChipsInPlace(body, wind, wave, pressure, airSst, current, precipMm, precipPop, visNm, precipType) {
+  const vals = [wind, wave, pressure, airSst, current, precipMm != null ? precipMm : "—", precipPop != null ? precipPop : "—", visNm != null ? visNm : "—"];
+  if (precipType) vals.push(precipType);
   const chips = body.querySelectorAll(".wx-chip");
-  if (chips.length !== 5) {
-    body.innerHTML = renderNdbcCursorChips(wind, wave, pressure, airSst, current);
+  if (chips.length !== vals.length) {
+    body.innerHTML = renderNdbcCursorChips(wind, wave, pressure, airSst, current, precipMm, precipPop, visNm, precipType || null);
     return body.querySelectorAll(".wx-chip");
   }
-  const vals = [wind, wave, pressure, airSst, current];
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < vals.length; i++) {
     const b = chips[i].querySelector("b");
     if (b && b.textContent !== vals[i]) {
       b.textContent = vals[i];
@@ -33613,7 +33684,9 @@ function syncWeatherModalLayerChecks() {
 
     wxLayerWinds: "winds",
 
-    wxLayerCurrents: "currents"
+    wxLayerCurrents: "currents",
+
+    wxLayerPrecip: "precip"
 
   };
 
@@ -33647,7 +33720,9 @@ function applyWeatherModalLayerChecks() {
 
     winds: !!(document.getElementById("wxLayerWinds") || { checked: true }).checked,
 
-    currents: !!(document.getElementById("wxLayerCurrents") || { checked: true }).checked
+    currents: !!(document.getElementById("wxLayerCurrents") || { checked: true }).checked,
+
+    precip: !!(document.getElementById("wxLayerPrecip") || { checked: true }).checked
 
   };
 
@@ -33735,7 +33810,9 @@ function initWeatherOverlayInfoModal() {
 
     "wxLayerWinds",
 
-    "wxLayerCurrents"
+    "wxLayerCurrents",
+
+    "wxLayerPrecip"
 
   ].forEach((id) => {
 

@@ -26470,10 +26470,10 @@ body.light-theme .ntm-wx-unified {
 }
 #tab-ntm .ntm-wx-unified .ntm-wx-cursor-body {
   gap: 0 !important;
-  width: 388px !important;
+  width: auto !important;
   min-width: 388px !important;
-  max-width: 388px !important;
-  flex: 0 0 388px !important;
+  max-width: none !important;
+  flex: 0 1 auto !important;
 }
 #tab-ntm .ntm-wx-unified .wx-chip {
   font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
@@ -26500,6 +26500,13 @@ body.light-theme .ntm-wx-unified {
 }
 #tab-ntm .ntm-wx-unified .wx-chip:nth-child(5) {
   width: 94px !important; min-width: 94px !important; max-width: 94px !important; flex: 0 0 94px !important;
+}
+#tab-ntm .ntm-wx-unified .wx-chip:nth-child(n+6) {
+  width: auto !important;
+  min-width: 52px !important;
+  max-width: 88px !important;
+  flex: 0 0 auto !important;
+  padding: 0 6px !important;
 }
 @media (max-width: 1100px) {
   .ntm-wx-unified { flex-wrap: wrap; height: auto; max-width: 100%; }
@@ -30600,3 +30607,6 @@ html body .ss-uc-draw-rail .ss-uc-tool-lbl {
 [data-theme="light"] #ntmSidebar .ntm-nv-hdr-icon-btn .ntm-hdr-action-lbl {
   color: #1e293b !important;
 }
+
+
+/* ── v5.283: precip droplet grid + expanded wx cursor chips ── */

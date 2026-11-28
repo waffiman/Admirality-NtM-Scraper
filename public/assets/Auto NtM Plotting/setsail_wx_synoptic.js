@@ -338,6 +338,10 @@
     var currV = currKt * Math.cos(currDir * Math.PI / 180);
     var tempC = Number.isFinite(base.tempC) ? base.tempC : (26.8 - 0.35 * Math.abs(lat));
     var sst = Number.isFinite(base.sst) ? base.sst : clampNum(tempC + 0.6, -1.8, 31.0);
+    var precipPop = Number.isFinite(Number(base.precipPop)) ? Number(base.precipPop) : 0;
+    var precipMmH = Number.isFinite(Number(base.precipMmH)) ? Number(base.precipMmH) : 0;
+    var visibilityNm = Number.isFinite(Number(base.visibilityNm)) ? Number(base.visibilityNm) : 10;
+    var weatherCode = (base.weatherCode != null && Number.isFinite(Number(base.weatherCode))) ? Math.round(Number(base.weatherCode)) : null;
     var isSea = base.isSea !== false;
 
     // 1. Synoptic High / Low Pressure Centers from weather.json (supports pc.coords & pc.value)
@@ -565,6 +569,10 @@
       var tBlend = Math.pow(outerTapering, 0.8);
       sst = sst * (1 - tBlend) + (coreEnvSst - coreCoolWake) * tBlend;
       tempC = tempC * (1 - tBlend) + (coreEnvSst - 0.4 - coreRainAirCool) * tBlend;
+      // (F) Precipitation / visibility boost inside cyclone envelope
+      precipPop = Math.max(precipPop, clampNum(48 + 46 * outerTapering, 0, 99));
+      precipMmH = Math.max(precipMmH, clampNum((1.2 + 0.045 * maxKt) * Math.pow(outerTapering, 0.72), 0, 18));
+      visibilityNm = Math.min(visibilityNm, clampNum(6.5 / (1 + precipMmH * 1.35), 0.2, 8));
       isSea = true;
     }
 
@@ -583,6 +591,10 @@
       currV: isSea ? currV : 0,
       tempC: tempC,
       sst: sst,
+      precipMmH: precipMmH,
+      precipPop: precipPop,
+      visibilityNm: visibilityNm,
+      weatherCode: weatherCode,
       nearestStormNm: nearestStormNm,
       activeStormName: activeStormName,
       source: base.source || "baseline"
@@ -823,6 +835,10 @@
     var windV = hit.windV;
     var pressure = hit.pressure;
     var tempC = hit.tempC;
+    var precipMmH = Number.isFinite(Number(hit.precipMmH)) ? Number(hit.precipMmH) : 0;
+    var precipPop = Number.isFinite(Number(hit.precipPop)) ? Number(hit.precipPop) : 0;
+    var visibilityNm = Number.isFinite(Number(hit.visibilityNm)) ? Number(hit.visibilityNm) : null;
+    var weatherCode = (hit.weatherCode != null && Number.isFinite(Number(hit.weatherCode))) ? Math.round(Number(hit.weatherCode)) : null;
     if (hit.fcSeries && hit.fcSeries.len > 0 && Number.isFinite(hit.fcSeries.t0Ms)) {
       var fIdx = clampNum((targetMs - hit.fcSeries.t0Ms) / 3600000, 0, hit.fcSeries.len - 1);
       var i0 = Math.floor(fIdx);
@@ -835,6 +851,12 @@
       windV = wv.v;
       pressure = lerpHourlyScalar(hit.fcSeries.pressure, i0, i1, frac, hit.pressure);
       tempC = lerpHourlyScalar(hit.fcSeries.tempC, i0, i1, frac, hit.tempC);
+      precipMmH = lerpHourlyScalar(hit.fcSeries.precipMmH, i0, i1, frac, precipMmH);
+      precipPop = lerpHourlyScalar(hit.fcSeries.precipPop, i0, i1, frac, precipPop);
+      var visMTau = lerpHourlyScalar(hit.fcSeries.visibilityM, i0, i1, frac, null);
+      if (visMTau != null && Number.isFinite(visMTau)) visibilityNm = visMTau / 1852;
+      var codeTau = lerpHourlyScalar(hit.fcSeries.weatherCode, i0, i1, frac, weatherCode);
+      if (codeTau != null && Number.isFinite(codeTau)) weatherCode = Math.round(codeTau);
     }
 
     var wave = hit.wave;
@@ -886,6 +908,10 @@
       currV: currV,
       tempC: tempC,
       sst: sst,
+      precipMmH: precipMmH,
+      precipPop: precipPop,
+      visibilityNm: visibilityNm,
+      weatherCode: weatherCode,
       hasFc: hit.hasFc,
       hasMar: hit.hasMar,
       source: hit.source || "open-meteo"
@@ -917,6 +943,14 @@
       var waveEst = hasWave ? Number(cm.waveHs) : clampNum(0.35 + 0.048 * Math.pow(wSpd, 1.10), 0.3, 11.0);
       var curKt = (cc.ok && cc.speedKn != null) ? Number(cc.speedKn) : climC0.currKt;
       var curDir = (cc.ok && cc.dirDeg != null) ? Number(cc.dirDeg) : climC0.currDir;
+      var omPrecipMm = cw.precipMmH != null ? Number(cw.precipMmH) : null;
+      var omPrecipPop = cw.precipPop != null ? Number(cw.precipPop) : null;
+      if (!(omPrecipPop >= 0) && omPrecipMm != null) {
+        omPrecipPop = omPrecipMm <= 0.05 ? 8 : clampNum(35 + omPrecipMm * 18, 20, 98);
+      }
+      var omVisM = cw.visibilityM != null ? Number(cw.visibilityM) : null;
+      var omVisNm = (omVisM != null && Number.isFinite(omVisM)) ? (omVisM / 1852) : null;
+      var omCode = cw.weatherCode != null ? Number(cw.weatherCode) : null;
       return {
         isSea: hasWave ? true : !isDeepLandInterior(lat, wLon),
         wave: waveEst,
@@ -932,6 +966,10 @@
         currV: curKt * Math.cos(curDir * Math.PI / 180),
         tempC: tC,
         sst: sstC,
+        precipMmH: Number.isFinite(omPrecipMm) ? omPrecipMm : 0,
+        precipPop: Number.isFinite(omPrecipPop) ? omPrecipPop : 0,
+        visibilityNm: Number.isFinite(omVisNm) ? omVisNm : null,
+        weatherCode: Number.isFinite(omCode) ? Math.round(omCode) : null,
         source: "om-point"
       };
     }
@@ -973,6 +1011,20 @@
     var tempC = 27.6 - 0.38 * Math.abs(lat) + 1.6 * Math.cos(lonRad - 0.4);
     var sst = clampNum(tempC + 0.7, -1.8, 30.5);
 
+    // Maritime precip/visibility baseline (used when Open-Meteo point cache is cold)
+    var precipPop = clampNum(
+      6
+        + 24 * Math.exp(-Math.pow((Math.abs(lat) - 52) / 14, 2))
+        + Math.max(0, (1013.2 - pressure) * 2.1)
+        + 7 * Math.sin(2 * lonRad + latRad),
+      0, 96
+    );
+    var precipMmH = precipPop < 12
+      ? 0
+      : clampNum((precipPop / 100) * (0.12 + 0.038 * windSpd) * (pressure < 1005 ? 1.55 : 1), 0, 14);
+    var visibilityNm = precipMmH > 0.08
+      ? clampNum(9.5 / (1 + precipMmH * 1.7), 0.25, 10)
+      : clampNum(11.5 - windSpd * 0.04, 4.5, 12);
     return {
       isSea: !isDeepLandInterior(lat, wLon),
       wave: wave,
@@ -988,6 +1040,10 @@
       currV: climCurr.currV,
       tempC: tempC,
       sst: sst,
+      precipMmH: precipMmH,
+      precipPop: precipPop,
+      visibilityNm: visibilityNm,
+      weatherCode: null,
       source: "baseline"
     };
   }
@@ -1309,6 +1365,29 @@
       }
     }
 
+    var precipPop = (Number(n00.precipPop) || 0) * w00 + (Number(n10.precipPop) || 0) * w10
+      + (Number(n01.precipPop) || 0) * w01 + (Number(n11.precipPop) || 0) * w11;
+    var precipMmH = (Number(n00.precipMmH) || 0) * w00 + (Number(n10.precipMmH) || 0) * w10
+      + (Number(n01.precipMmH) || 0) * w01 + (Number(n11.precipMmH) || 0) * w11;
+    var visAcc = 0;
+    var visW = 0;
+    var weatherCode = null;
+    var bestW = -1;
+    var cornersWx = [[n00, w00], [n10, w10], [n01, w01], [n11, w11]];
+    for (var cvi = 0; cvi < 4; cvi++) {
+      var cn = cornersWx[cvi][0];
+      var cwgt = cornersWx[cvi][1];
+      if (cn && Number.isFinite(Number(cn.visibilityNm))) {
+        visAcc += Number(cn.visibilityNm) * cwgt;
+        visW += cwgt;
+      }
+      if (cn && cn.weatherCode != null && Number.isFinite(Number(cn.weatherCode)) && cwgt > bestW) {
+        bestW = cwgt;
+        weatherCode = Math.round(Number(cn.weatherCode));
+      }
+    }
+    var visibilityNm = visW > 0.05 ? (visAcc / visW) : null;
+
     var baseInterp = {
       isSea: isSea,
       seaFrac: seaFrac,
@@ -1325,6 +1404,10 @@
       currV: currKt * Math.cos(currDir * Math.PI / 180),
       tempC: tempC,
       sst: sst,
+      precipMmH: precipMmH,
+      precipPop: precipPop,
+      visibilityNm: visibilityNm,
+      weatherCode: weatherCode,
       source: n00.source
     };
 
@@ -2082,6 +2165,45 @@
     return applyMesoscaleSystemsAtPoint(la, lo, synthesizeBaselineNode(la, lo));
   }
 
+
+  function precipDensityThreshold(pop) {
+    var p = Number(pop);
+    if (!Number.isFinite(p) || p < 12) return 0;
+    if (p < 40) return 28;
+    if (p < 70) return 58;
+    return 90;
+  }
+
+  function precipOpacityFromMmH(mmh) {
+    var r = Number(mmh);
+    if (!Number.isFinite(r) || r <= 0) return 0;
+    if (r < 0.5) return 0.25 + (r / 0.5) * 0.10;
+    if (r < 2.5) return 0.55 + ((r - 0.5) / 2.0) * 0.10;
+    return Math.min(0.95, 0.85 + Math.min(1, (r - 2.5) / 6) * 0.10);
+  }
+
+  function drawRaindrop(ctx, x, y, opacity, scale) {
+    var s = (scale != null && scale > 0) ? scale : 1;
+    var o = clampNum(opacity, 0.15, 0.95);
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(s, s);
+    ctx.beginPath();
+    ctx.moveTo(0, -5.2);
+    ctx.bezierCurveTo(3.2, -1.2, 3.4, 2.2, 0, 4.6);
+    ctx.bezierCurveTo(-3.4, 2.2, -3.2, -1.2, 0, -5.2);
+    ctx.closePath();
+    ctx.shadowColor = "rgba(4, 10, 22, 0.55)";
+    ctx.shadowBlur = 1.6;
+    ctx.fillStyle = "rgba(125, 211, 252, " + o.toFixed(3) + ")";
+    ctx.fill();
+    ctx.shadowBlur = 0;
+    ctx.lineWidth = 0.9;
+    ctx.strokeStyle = "rgba(8, 18, 36, " + Math.min(0.92, o + 0.25).toFixed(3) + ")";
+    ctx.stroke();
+    ctx.restore();
+  }
+
   var EcdisSynopticWeatherLayerV5243 = (typeof L !== "undefined" && L.Layer) ? L.Layer.extend({
     onAdd: function (map) {
       this._map = map;
@@ -2316,8 +2438,8 @@
           var lats = batch.map(function (pt) { return pt.lat.toFixed(3); }).join(",");
           var lons = batch.map(function (pt) { return pt.lon.toFixed(3); }).join(",");
           var fcUrl = "https://api.open-meteo.com/v1/forecast?latitude=" + lats + "&longitude=" + lons
-            + "&current=wind_speed_10m,wind_direction_10m,pressure_msl,temperature_2m"
-            + "&hourly=wind_speed_10m,wind_direction_10m,pressure_msl,temperature_2m&forecast_days=" + fcDays
+            + "&current=wind_speed_10m,wind_direction_10m,pressure_msl,temperature_2m,precipitation,weather_code,visibility"
+            + "&hourly=wind_speed_10m,wind_direction_10m,pressure_msl,temperature_2m,precipitation,precipitation_probability,weather_code,visibility&forecast_days=" + fcDays
             + "&wind_speed_unit=kn&timezone=GMT";
           var marUrl = "https://marine-api.open-meteo.com/v1/marine?latitude=" + lats + "&longitude=" + lons
             + "&current=wave_height,ocean_current_velocity,ocean_current_direction,sea_surface_temperature"
@@ -2338,6 +2460,11 @@
               var windDir = fcCur.wind_direction_10m != null ? Number(fcCur.wind_direction_10m) : prev.windDir;
               var pressure = fcCur.pressure_msl != null ? Number(fcCur.pressure_msl) : prev.pressure;
               var tempC = fcCur.temperature_2m != null ? Number(fcCur.temperature_2m) : prev.tempC;
+              var precipMmH = fcCur.precipitation != null ? Number(fcCur.precipitation) : (prev.precipMmH || 0);
+              var weatherCode = fcCur.weather_code != null ? Number(fcCur.weather_code) : prev.weatherCode;
+              var visibilityM = fcCur.visibility != null ? Number(fcCur.visibility) : null;
+              var visibilityNm = Number.isFinite(visibilityM) ? (visibilityM / 1852) : (prev.visibilityNm != null ? prev.visibilityNm : null);
+              var precipPop = prev.precipPop || 0;
               var safeWindKt = Number.isFinite(windKt) ? windKt : prev.windKt;
               var safeWindDir = Number.isFinite(windDir) ? windDir : prev.windDir;
               var waveEst = (prev.wave != null && Number.isFinite(prev.wave))
@@ -2355,9 +2482,18 @@
                     windKt: fcH.wind_speed_10m || [],
                     windDir: fcH.wind_direction_10m || [],
                     pressure: fcH.pressure_msl || [],
-                    tempC: fcH.temperature_2m || []
+                    tempC: fcH.temperature_2m || [],
+                    precipMmH: fcH.precipitation || [],
+                    precipPop: fcH.precipitation_probability || [],
+                    weatherCode: fcH.weather_code || [],
+                    visibilityM: fcH.visibility || []
                   };
+                  var pop0 = Number(fcH.precipitation_probability && fcH.precipitation_probability[0]);
+                  if (Number.isFinite(pop0)) precipPop = pop0;
+                  else if (Number.isFinite(precipMmH) && precipMmH > 0.05) precipPop = clampNum(35 + precipMmH * 18, 20, 98);
                 }
+              } else if (Number.isFinite(precipMmH) && precipMmH > 0.05 && !(precipPop > 0)) {
+                precipPop = clampNum(35 + precipMmH * 18, 20, 98);
               }
               _nodeCache.set(batch[j].key, {
                 ts: ts,
@@ -2375,6 +2511,10 @@
                 currV: prev.currV,
                 tempC: Number.isFinite(tempC) ? tempC : prev.tempC,
                 sst: prev.sst != null ? prev.sst : (Number.isFinite(tempC) ? tempC : prev.tempC),
+                precipMmH: Number.isFinite(precipMmH) ? precipMmH : 0,
+                precipPop: Number.isFinite(precipPop) ? precipPop : 0,
+                visibilityNm: visibilityNm,
+                weatherCode: Number.isFinite(weatherCode) ? Math.round(weatherCode) : null,
                 fcSeries: fcSeries,
                 marSeries: prev.marSeries || null,
                 hasFc: true,
@@ -2602,6 +2742,48 @@
           // Channel 5: Wave + Temp + Current Micro-Badge (Zoom >= 6, sea only, batched without shadowBlur)
           if (showBadges && val.isSea && val.wave != null && cx >= 32 && cx <= cw - 32 && cy >= 0 && cy <= ch - 24) {
             badgeQueue.push(cx, cy + 16, val.wave, val.tempC, val.currKt);
+          }
+        }
+      }
+
+      // Channel 4b: Precipitation droplet grid — half-cell offset so drops sit between wind/current arrows
+      var showPrecip = wxSub.precip !== false;
+      var precipCount = 0;
+      if (showPrecip && !fastDragMode) {
+        var half = cellPx * 0.5;
+        var dropScale = zoom <= 3 ? 0.72 : (zoom <= 5 ? 0.85 : 0.95);
+        for (var iyP = iyStart; iyP <= iyEnd; iyP++) {
+          var wyP = iyP * cellPx + half;
+          var cyP = wyP - originY;
+          if (cyP < -16 || cyP > ch + 16) continue;
+          var rowLatP = map.unproject(L.point(originX, wyP), zoom).lat;
+          if (Math.abs(rowLatP) > 82) continue;
+          for (var icP = 0; icP < numSymCols; icP++) {
+            var wxP = (ixStart + icP) * cellPx + half;
+            var cxP = wxP - originX;
+            if (cxP < -16 || cxP > cw + 16) continue;
+            var nearStormP = false;
+            for (var sP = 0; sP < stormPts.length; sP++) {
+              if (Math.hypot(cxP - stormPts[sP].x, cyP - stormPts[sP].y) < 26) {
+                nearStormP = true;
+                break;
+              }
+            }
+            if (nearStormP) continue;
+            var colLngP = map.unproject(L.point(wxP, originY), zoom).lng;
+            var valP = sampleGridFieldAtLatLon(grid, rowLatP, colLngP);
+            var popP = valP && valP.precipPop != null ? Number(valP.precipPop) : 0;
+            var dens = precipDensityThreshold(popP);
+            if (dens <= 0) continue;
+            // Stable pseudo-hash keeps density spatially coherent while thinning the grid
+            var h = ((ixStart + icP) * 73856093) ^ (iyP * 19349663) ^ 83492791;
+            var bucket = Math.abs(h) % 100;
+            if (bucket >= dens) continue;
+            var mmP = valP && valP.precipMmH != null ? Number(valP.precipMmH) : 0;
+            var op = precipOpacityFromMmH(mmP);
+            if (op < 0.18) continue;
+            drawRaindrop(ctx, cxP, cyP, op, dropScale);
+            precipCount += 1;
           }
         }
       }
@@ -2864,17 +3046,49 @@
       return d === 0 ? String(Math.round(n)) : n.toFixed(d);
     };
 
-    var windTxt = wKt != null ? (fmt(wKt, 0) + " kn" + (wDir != null ? (" " + fmt(wDir, 0) + "\u00B0") : "")) : "\u2014";
-    var waveTxt = waveHs != null ? (fmt(waveHs, 1) + " m") : "\u2014";
-    var pressureTxt = pressureMb != null ? (fmt(pressureMb, 0) + " mb") : "\u2014 mb";
-    var airSstTxt = (airC != null || sstC != null) ? (fmt(airC, 0) + "\u00B0/" + fmt(sstC, 0) + "\u00B0") : "\u2014\u00B0/\u2014\u00B0";
-    var curTxt = (curKt != null && curKt >= 0.01) ? (fmt(curKt, 1) + " kn " + fmt(curDir, 0) + "\u00B0") : "\u2014";
+        var windTxt = wKt != null ? (fmt(wKt, 0) + " kn" + (wDir != null ? (" " + fmt(wDir, 0) + "°") : "")) : "—";
+    var waveTxt = waveHs != null ? (fmt(waveHs, 1) + " m") : "—";
+    var pressureTxt = pressureMb != null ? (fmt(pressureMb, 0) + " mb") : "— mb";
+    var airSstTxt = (airC != null || sstC != null) ? (fmt(airC, 0) + "°/" + fmt(sstC, 0) + "°") : "—°/—°";
+    var curTxt = (curKt != null && curKt >= 0.01) ? (fmt(curKt, 1) + " kn " + fmt(curDir, 0) + "°") : "—";
+
+    var precipMmH = (!nearStorm && omPack && omPack.wind && omPack.wind.precipMmH != null)
+      ? omPack.wind.precipMmH
+      : (syn && syn.precipMmH != null ? syn.precipMmH : null);
+    var precipPop = (!nearStorm && omPack && omPack.wind && omPack.wind.precipPop != null)
+      ? omPack.wind.precipPop
+      : (syn && syn.precipPop != null ? syn.precipPop : null);
+    var visNm = null;
+    if (!nearStorm && omPack && omPack.wind && omPack.wind.visibilityM != null) {
+      visNm = Number(omPack.wind.visibilityM) / 1852;
+    } else if (syn && syn.visibilityNm != null) {
+      visNm = syn.visibilityNm;
+    }
+    var wmoCode = (!nearStorm && omPack && omPack.wind && omPack.wind.weatherCode != null)
+      ? omPack.wind.weatherCode
+      : (syn && syn.weatherCode != null ? syn.weatherCode : null);
+    var precipType = (typeof window.mapWmoWeatherCodeToPrecipType === "function")
+      ? window.mapWmoWeatherCodeToPrecipType(wmoCode)
+      : null;
+
+    var precipMmTxt = precipMmH != null && Number.isFinite(Number(precipMmH))
+      ? (fmt(Math.max(0, precipMmH), Number(precipMmH) >= 10 ? 0 : 1) + " mm/h")
+      : "—";
+    var precipPopTxt = precipPop != null && Number.isFinite(Number(precipPop))
+      ? (fmt(clampNum(precipPop, 0, 100), 0) + "%")
+      : "—";
+    var visTxt = visNm != null && Number.isFinite(Number(visNm))
+      ? (fmt(Math.max(0, visNm), Number(visNm) >= 10 ? 0 : 1) + " NM")
+      : "—";
 
     tile.classList.add("is-live");
     tile.classList.remove("is-loading-data");
 
     if (typeof window.renderNdbcCursorChips === "function") {
-      body.innerHTML = window.renderNdbcCursorChips(windTxt, waveTxt, pressureTxt, airSstTxt, curTxt);
+      body.innerHTML = window.renderNdbcCursorChips(
+        windTxt, waveTxt, pressureTxt, airSstTxt, curTxt,
+        precipMmTxt, precipPopTxt, visTxt, precipType
+      );
     }
     if (meta) { meta.textContent = ""; meta.title = ""; }
   };
