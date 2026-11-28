@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T15:59:36Z",
-  "generatedAt": "2026-11-28T15:59:36Z",
+  "updatedAt": "2026-11-28T22:27:59Z",
+  "generatedAt": "2026-11-28T22:27:59Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,251 @@
   ],
   "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-B7E9254DF6",
+      "title": "ESL launches IRC2 service linking India with Jeddah and Aqaba",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/esl-launches-irc2-service-linking-india-with-jeddah-and-aqaba/",
+      "publishedAt": "2026-11-28T22:00:15Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "China & East Asia",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "red sea"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2024/06/ESL-reefer-containers-300x203.png",
+      "summary": "ESL will launch its India Red Sea Connector 2 (IRC2) service from Mundra on 20 December 2026. The service will link Mundra and Nhava Sheva directly with Jeddah, Saudi Arabia, and Aqaba, Jordan. Nhava Sheva will also serve as a connection point for Red Sea-bound cargo from the Far East, Southeast Asia and East Africa....",
+      "body": "Services Sticky News ESL launches IRC2 service linking India with Jeddah and Aqaba November 29, 2026 Facebook Twitter WhatsApp Linkedin Email ESL will launch its India Red Sea Connector 2 (IRC2) service from Mundra on 20 December 2026. The service will link Mundra and Nhava Sheva directly with Jeddah, Saudi Arabia, and Aqaba, Jordan. Nhava Sheva will also serve as a connection point for Red Sea-bound cargo from the Far East, Southeast Asia and East Africa. ESL will offer inland and intermodal transport to and from both Indian ports and says Aqaba will provide onward access to Iraq and Gulf markets. IRC2 will complement ESL’s North Red Sea (NRS) service, which links Mundra with Sokhna, Aqaba and Sohar, and its South Red Sea (SRS) service, which links Mundra with Jeddah and Djibouti. TAGS Emirates Shipping Line Facebook Twitter WhatsApp Linkedin Email Previous article CSSC Hong Kong Shipping to acquire two 5,300 TEU containerships Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "The service will link Mundra and Nhava Sheva directly with Jeddah, Saudi Arabia, and Aqaba, Jordan.",
+        "Nhava Sheva will also serve as a connection point for Red Sea-bound cargo from the Far East, Southeast Asia and East Africa.",
+        "ESL will offer inland and intermodal transport to and from both Indian ports and says Aqaba will provide onward access to Iraq and Gulf markets."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-6B09FBD3B7",
+      "title": "CSSC Hong Kong Shipping to acquire two 5,300 TEU containerships",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/cssc-hong-kong-shipping-to-acquire-two-5300-teu-containerships/",
+      "publishedAt": "2026-11-28T20:00:01Z",
+      "category": "Ports & Terminals",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "Singapore & Malacca Strait",
+        "China & East Asia"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "china"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/11/bt4ht-300x226.png",
+      "summary": "CSSC (Hong Kong) Shipping has agreed to take over shipbuilding contracts for two 5,300 TEU containerships through its subsidiary CA Shipping. The vessels are priced at US$61.4 million each, for a combined US$122.8 million. Under the agreements signed on 17 November 2026, CA Shipping will assume the rights and...",
+      "body": "News Top Right CSSC Hong Kong Shipping to acquire two 5,300 TEU containerships November 28, 2026 Facebook Twitter WhatsApp Linkedin Email Containers awaiting discharge at a port terminal, where electronics shipments begin their domestic leg CSSC (Hong Kong) Shipping has agreed to take over shipbuilding contracts for two 5,300 TEU containerships through its subsidiary CA Shipping. The vessels are priced at US$61.4 million each, for a combined US$122.8 million. Under the agreements signed on 17 November 2026, CA Shipping will assume the rights and obligations of the original buyer, ASL Shipping. Guangzhou Wenchong and China Shipbuilding Trading Company (CSTC) are the sellers. The ships are due for delivery by 30 September and 30 November 2028, respectively, subject to the contracts’ provisions on extensions and delays. In the same filing, CSSC Hong Kong Shipping disclosed separate contracts for two 80,000 dwt grain carriers at CNH326 million each. The transactions require approval from independent shareholders, and the agreements are also contingent on the relevant bareboat charters taking effect. TAGS CSSC Hong Kong Shipping Facebook Twitter WhatsApp Linkedin Email Previous article Hong Kong passes tax concessions for shipping and commodity trading Next article ESL launches IRC2 service linking India with Jeddah and Aqaba Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "The vessels are priced at US$61.4 million each, for a combined US$122.8 million.",
+        "Under the agreements signed on 17 November 2026, CA Shipping will assume the rights and obligations of the original buyer, ASL Shipping.",
+        "Guangzhou Wenchong and China Shipbuilding Trading Company (CSTC) are the sellers."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-0DEA86DAA1",
+      "title": "Ukraine’s Attack On Russian Ship Was Not Coordinated With Partners",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/ukraines-attack-on-russian-ship-was-not-coordinated-with-partners/",
+      "publishedAt": "2026-11-28T18:58:11Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "Baltic Sea & Northern Europe",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "summary": "KYIV, Nov 28 (Reuters) – President Volodymyr Zelenskiy said that Ukraine’s operation that sank a Russian warship at a Libyan naval base had been carried out without prior coordination with European allies. Zelenskiy said...",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A screen recording shows the moment of the attack on a Russian cargo ship, off the coast of Benghazi, Libya November 22, 2026, in this screengrab taken from a video. MEDIA OFFICE OF THE EASTERN LIBYAN FORCES [LIBYAN NATIONAL ARMY]/Handout via REUTERS KYIV, Nov 28 (Reuters) – President Volodymyr Zelenskiy said that Ukraine’s operation that sank a Russian warship at a Libyan naval base had been carried out without prior coordination with European allies. Zelenskiy said late on Friday that he confirmed this during a phone call with Italian Prime Minister Giorgia Meloni. “We discussed the issues we are dealing with right now, and it’s important that we understand each other,” Zelenskiy said in a post on X. I spoke today with @GiorgiaMeloni . We discussed the issues we are dealing with right now, and it’s important that we understand each other. I confirmed that the recent operation in Libya was conducted without prior coordination with our European partners. I also stressed our… “I confirmed that the recent operation in Libya was conducted without prior coordination with our European partners.” Meloni has warned Ukraine against allowing the war with Russia, which is in its fifth year after Russia’s full-scale invasion in February 2022, to spill into the Mediterranean Sea. Ukraine said this month that its naval drones had sunk the Russian warship Merkury at a naval base in Benghazi and had also hit a Russian cargo vessel off Libya’s coast, which Kyiv said had been used to transport weapons. Ukraine has said that the operation was directed at Moscow’s military and not at Libya itself. “I also stressed our commitment to making sure our respective authorities share all necessary information and maintain direct, regular, and effective communication,” Zelenskiy said. (Reporting by Olena Harmash; Editing by Alison Williams) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Italy has told Ukraine it was wrong to attack Russian ships in Libyan waters and warned Kyiv not to spread the war to new areas, Foreign Minister Antonio Tajani told Corriere della Sera newspaper on Wednesday. Nov 22 (Reuters) – Libya’s eastern-based government said on Sunday that a preliminary investigation indicated an explosion at the Benghazi naval base in eastern Libya occurred aboard a Russian ship docked at... HELSINKI, Nov 22 (Reuters) – A fire onboard a Russian cargo ship that was struck by drones in the Baltic Sea continued to burn through the night even as efforts were made to... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Join the leading maritime news network A screen recording shows the moment of the attack on a Russian cargo ship, off the coast of Benghazi, Libya November 22, 2026, in this screengrab taken from a video.",
+        "Zelenskiy said late on Friday that he confirmed this during a phone call with Italian Prime Minister Giorgia Meloni."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-80D1ABF95E",
+      "title": "Hong Kong passes tax concessions for shipping and commodity trading",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/hong-kong-passes-tax-concessions-for-shipping-and-commodity-trading/",
+      "publishedAt": "2026-11-28T18:00:15Z",
+      "category": "Ports & Terminals",
+      "region": "China & East Asia",
+      "regions": [
+        "China & East Asia"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        30.6,
+        122.1
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/11/pexels-jimbear-3327505-300x204.jpg",
+      "summary": "Hong Kong’s Legislative Council has passed a bill introducing a half-rate profits tax concession for physical commodity trading and expanding existing tax concessions for shipping-related activities. The amendment ordinance is scheduled to be published in the Government Gazette on 4 December 2026. The concessions...",
+      "body": "Hong Kong’s Legislative Council has passed a bill introducing a half-rate profits tax concession for physical commodity trading and expanding existing tax concessions for shipping-related activities. The amendment ordinance is scheduled to be published in the Government Gazette on 4 December 2026. The concessions will apply to qualifying profits for years of assessment beginning on or after 1 April 2025. The half-rate concession is designed to attract physical commodity traders to Hong Kong. Qualifying traders that incur expenses on specified maritime services must spend a prescribed share of that expenditure with Hong Kong service providers. The bill also adds a 15% concessionary tax rate option under existing shipping-related regimes and makes it available to qualifying physical commodity traders. The government said the option is intended to ease compliance costs for eligible multinational enterprises under the OECD’s BEPS 2.0 framework. The legislation also introduces tax deduction arrangements aligned with international standards. The government said the measures support its strategy to strengthen the port’s competitiveness and grow Hong Kong’s higher-value maritime services. The Inland Revenue Department will issue guidance on the new requirements.",
+      "takeaways": [
+        "Hong Kong’s Legislative Council has passed a bill introducing a half-rate profits tax concession for physical commodity trading and expanding existing tax concessions for shipping-related activities.",
+        "The amendment ordinance is scheduled to be published in the Government Gazette on 4 December 2026.",
+        "The concessions will apply to qualifying profits for years of assessment beginning on or after 1 April 2025."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-2B9B796A84",
+      "title": "MSC to launch Shaheen and restore Clanga as it shortens Shikra",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/msc-to-launch-shaheen-and-restore-clanga-as-it-shortens-shikra/",
+      "publishedAt": "2026-11-28T16:00:28Z",
+      "category": "Ports & Terminals",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "singapore"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://container-news.com/wp-content/uploads/2026/08/msc-ship-at-Port-of-Oakland-300x201.jpg",
+      "summary": "MSC plans to launch its Shaheen service between the Far East and the Indian Subcontinent in December, while reinstating the Clanga service and shortening Shikra, according to DynaLiners. Shaheen will link Shanghai, Ningbo and Shekou with Mundra and Karachi using ships of 4,000–6,000 TEU. Clanga, which was suspended...",
+      "body": "Services Sticky News MSC to launch Shaheen and restore Clanga as it shortens Shikra November 28, 2026 Facebook Twitter WhatsApp Linkedin Email MSC plans to launch its Shaheen service between the Far East and the Indian Subcontinent in December, while reinstating the Clanga service and shortening Shikra, according to DynaLiners. Shaheen will link Shanghai, Ningbo and Shekou with Mundra and Karachi using ships of 4,000–6,000 TEU. Clanga, which was suspended in March, will return with vessels of around 6,600 TEU and call at Khor Fakkan before Mundra. Shikra will drop its Gulf extension and calls at Karachi, Colombo and Shanghai. It will add Hazira and replace its westbound Shekou call with an eastbound call at Yantian. Its deployment will fall to seven vessels, DynaLiners reported. Service Rotation Shaheen Shanghai – Ningbo – Shenzhen (Shekou) – Mundra – Karachi – Shanghai Shikra Dalian – Tianjin – Qingdao – Ningbo – Singapore – Nhava Sheva – Hazira – Mundra – Shenzhen (Yantian) – Dalian Clanga Shanghai – Shenzhen (Shekou) – Singapore – Khor Fakkan – Mundra – Shanghai TAGS Mediterranean Shipping Co. (MSC) Facebook Twitter WhatsApp Linkedin Email Previous article CMA CGM streamlines Baltic feeder and adds Antalya to EGAL Next article Hong Kong passes tax concessions for shipping and commodity trading Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "Shaheen will link Shanghai, Ningbo and Shekou with Mundra and Karachi using ships of 4,000–6,000 TEU.",
+        "Clanga, which was suspended in March, will return with vessels of around 6,600 TEU and call at Khor Fakkan before Mundra.",
+        "Shikra will drop its Gulf extension and calls at Karachi, Colombo and Shanghai."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-985DB8F068",
+      "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+      "publishedAt": "2026-11-28T15:12:48Z",
+      "category": "Weather & Cyclones",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "red sea",
+        "autonomous"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
+      "summary": "Nov 28 (Reuters) – Armed individuals who boarded and took over a cargo ship off Yemen vacated the vessel and its crew are safe, a UK maritime monitoring agency said on Saturday. ...",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A satellite image shows the Belize-flagged and UK-owned cargo ship Rubymar, which was attacked by Yemen's Houthis, according to the U.S. military's Central Command, before it sank, on the Red Sea, March 1, 2024. Maxar Technologies/Handout via REUTERS Nov 28 (Reuters) – Armed individuals who boarded and took over a cargo ship off Yemen vacated the vessel and its crew are safe, a UK maritime monitoring agency said on Saturday. The United Kingdom Maritime Trade Operations agency said the ship was proceeding to its next port of call after the incident. UKMTO WARNING 225-26 UPDATE 001 Click here to view the full product ?? https://t.co/5iMLCc1ZXs #MaritimeSecurity #MarSec pic.twitter.com/kBLvvrd8ws The ship’s master had earlier reported that armed individuals boarded the cargo vessel about 64 nautical miles southwest of the Yemeni coastal town of Balhaf at 0630 GMT and assumed command of it, the British navy-affiliated agency said. There have been repeated attacks on commercial vessels in waters off Yemen in recent years, including strikes by Yemen’s Iran-aligned Houthis onshipping in the Red Sea and Gulf of Aden since the start of the war in Gaza in October 2023. Piracy and armed robbery have also been resurgent in the Gulf of Aden and waters off Somalia. It was not immediately clear who was behind Saturday’s incident. Vessels in the area were advised to proceed with caution and report any suspicious activity, UKMTO said. A European Union naval mission also reported a piracy incident in the area on Saturday, but it was not immediately clear if it was the same. (Reporting by Tala Ramadan, Eman Abouhassira, Enas Alashray, and Duncan Miriri; Editing by Alex Richardson) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! A US-sanctioned oil tanker, Sibu 1, has been freed after being hijacked by Somali pirates in August, the maritime police force in Somalia's semi-autonomous Puntland region said on Friday. The world’s top maritime piracy observer said incidents off the coast of Somalia are on the rise again after a pair of fresh attacks this week — as two major regional conflicts stretch naval forces in the area thin. A tanker was boarded by six armed people who took control of the vessel and diverted it towards Somalia, the United Kingdom Maritime Trade Operations (UKMTO) said on Thursday. Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Join the leading maritime news network A satellite image shows the Belize-flagged and UK-owned cargo ship Rubymar, which was attacked by Yemen's Houthis, according to the U.S.",
+        "military's Central Command, before it sank, on the Red Sea, March 1, 2024."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-30636CF13D",
+      "title": "Argentina’s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/",
+      "publishedAt": "2026-11-28T14:58:06Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait",
+        "US West Coast & Pacific"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) – Argentina’s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback...",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network NASA Visible Earth: Falkland Islands By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) – Argentina’s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback to Buenos Aires’ effort to curtail economic activity around the disputed territory. The International Tribunal for the Law of the Sea rejected by 18 votes to 3 Argentina’s application to provisionally suspend the Sea Lion project north of the Falklands, which are controlled by Britain but claimed by Argentina as the Malvinas. Buenos Aires had also sought to prevent Britain from granting new authorisations for the exploitation of maritime resources around the islands while arbitration proceedings continue. Britain had argued that granting the request would prevent Falkland Islanders from developing their natural resources with “devastating consequences” for the territory’s economy. The Hamburg-based tribunal’s president Maurice Kamga said Saturday’s ruling on Argentina’s request for provisional measures “in no way prejudges” the tribunal’s jurisdiction to deal with the underlying merits of the dispute. Kamga also noted that Britain had told the tribunal that drilling would not commence before March 2027 and extraction would not commence before March 2028. British foreign minister Ed Miliband and Attorney General Ellie Reeves welcomed the decision, saying in a joint statement: “We now call on Argentina to respect the right of the Falkland Islanders to determine their own future and urge Argentina to end its wider economic pressure against the Falkland Islands.” President Javier Milei said in a statement that Argentina respects the decision of the tribunal and “will continue to defend its rights in the framework of international law,” adding: “This decision is not the final word.” MILEI PUSHES SOVEREIGNTY CLAIM The ruling comes amid a renewed push by Milei’s government to advance Argentina’s sovereignty claim over the islands, a longstanding national cause that commands support across the political spectrum. Argentina invaded the archipelago in the South Atlantic in 1982 and fought a 10-week war that ended with Argentina’s surrender to Britain, accelerating the fall of Argentina’s military junta. The largely self-governing British overseas territory has a population of about 3,660, most of whom are of British descent. Frictions between Argentina and Britain have grown in recent months after Milei’s government presented legislation to crack down on companies involved in oil exploration activities off the islands. That came days after US President Donald Trump suggested Washington could reconsider its traditionally neutral stance on the sovereignty dispute. Oil companies Navitas Petroleum NVPTp.TA and Rockhopper Exploration RKH.L, owners of the Sea Lion ?offshore project, previously said they did not expect Argentina’s actions to derail development. Navitas is listed in Tel Aviv, Rockhopper in London. Major US oil services firm Halliburton HAL.L last month said it would not work on the Sea Lion project. Argentina in September filed for arbitration under the United Nations Convention on the Law of the Sea, arguing Britain is violating its obligations by unilaterally authorizing the exploitation of natural resources in areas subject to an unresolved sovereignty dispute. Arbitration proceedings are currently in motion. (Reporting by Sam Tobin in London and Leila Miller in Buenos Aires; Editing by Alexander Smith and Andrew Cawthorne) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! LONDON, Oct 21 (Reuters) – Britain on Wednesday approved the Jackdaw North Sea gas field, ending years of legal and political wrangling as the Labour government seeks to balance its climate goals... By Paul Burkhardt Aug 16, 2026 (Bloomberg) –Shell Plc lost the latest round of a five-year legal fight with environmental activists over a South African oil-exploration campaign that went all the... The U.S. Department of the Interior has proposed targeted changes to federal regulations governing exploratory oil and gas drilling in Alaska’s Arctic offshore, arguing the revisions will reduce unnecessary regulatory... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Buenos Aires had also sought to prevent Britain from granting new authorisations for the exploitation of maritime resources around the islands while arbitration proceedings continue.",
+        "Britain had argued that granting the request would prevent Falkland Islanders from developing their natural resources with “devastating consequences” for the territory’s economy."
+      ],
+      "readingMinutes": 4,
+      "readMinutes": 4
+    },
     {
       "id": "SN-577ED54DEB",
       "title": "CMA CGM streamlines Baltic feeder and adds Antalya to EGAL",
@@ -39,7 +284,7 @@
       "navarea": "III",
       "image": "https://container-news.com/wp-content/uploads/2026/05/CCND-CMA-CGM-2-300x199.jpg",
       "summary": "CMA CGM is set to drop Klaipėda and Antwerp from its weekly BALT1 feeder service, according to DynaLiners. The revised loop will retain calls at Helsinki, Tallinn and Riga, as well as Teesport, Zeebrugge and Rotterdam. Separately, the carrier has added Antalya, Türkiye, to its Egypt Greece Algeria Line (EGAL)....",
-      "body": "Services Top Right CMA CGM streamlines Baltic feeder and adds Antalya to EGAL November 28, 2026 Facebook Twitter WhatsApp Linkedin Email CMA CGM is set to drop Klaipėda and Antwerp from its weekly BALT1 feeder service, according to DynaLiners. The revised loop will retain calls at Helsinki, Tallinn and Riga, as well as Teesport, Zeebrugge and Rotterdam. Separately, the carrier has added Antalya, Türkiye, to its Egypt Greece Algeria Line (EGAL). Antalya follows Annaba and is the last call before the service returns to Alexandria. Service Revised rotation BALT1 Helsinki – Tallinn – Riga – Teesport – Zeebrugge – Rotterdam – Helsinki EGAL Alexandria – Limassol – Piraeus – Thessaloniki – Piraeus – Marsaxlokk – Annaba – Antalya – Alexandria TAGS CMA CGM Facebook Twitter WhatsApp Linkedin Email Previous article Wan Hai drops Hong Kong from Kanto Major service Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "body": "Services Top Right CMA CGM streamlines Baltic feeder and adds Antalya to EGAL November 28, 2026 Facebook Twitter WhatsApp Linkedin Email CMA CGM is set to drop Klaipėda and Antwerp from its weekly BALT1 feeder service, according to DynaLiners. The revised loop will retain calls at Helsinki, Tallinn and Riga, as well as Teesport, Zeebrugge and Rotterdam. Separately, the carrier has added Antalya, Türkiye, to its Egypt Greece Algeria Line (EGAL). Antalya follows Annaba and is the last call before the service returns to Alexandria. Service Revised rotation BALT1 Helsinki – Tallinn – Riga – Teesport – Zeebrugge – Rotterdam – Helsinki EGAL Alexandria – Limassol – Piraeus – Thessaloniki – Piraeus – Marsaxlokk – Annaba – Antalya – Alexandria TAGS CMA CGM Facebook Twitter WhatsApp Linkedin Email Previous article Wan Hai drops Hong Kong from Kanto Major service Next article MSC to launch Shaheen and restore Clanga as it shortens Shikra Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
       "takeaways": [
         "The revised loop will retain calls at Helsinki, Tallinn and Riga, as well as Teesport, Zeebrugge and Rotterdam.",
         "Separately, the carrier has added Antalya, Türkiye, to its Egypt Greece Algeria Line (EGAL).",
@@ -261,74 +506,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-E81BA6222F",
-      "title": "Wan Hai announces order for more than 110,000 containers",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/wan-hai-announces-order-for-more-than-110000-containers/",
-      "publishedAt": "2026-11-28T02:10:23Z",
-      "category": "Ports & Terminals",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia"
-      ],
-      "tags": [
-        "container",
-        "china"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2021/09/Wan-Hai-container-300x225.jpg",
-      "summary": "Wan Hai Lines has announced a programme to build 110,050 shipping containers across four manufacturers. CIMC will build the largest share, with 45,800 units under a US$145 million contract. Manufacturer Containers Contract value CIMC 45,800 US$145 million Dong Fang International Containers 23,050 US$65 million Pan...",
-      "body": "News Top Right Wan Hai announces order for more than 110,000 containers November 28, 2026 Facebook Twitter WhatsApp Linkedin Email Wan Hai Lines has announced a programme to build 110,050 shipping containers across four manufacturers. CIMC will build the largest share, with 45,800 units under a US$145 million contract. Manufacturer Containers Contract value CIMC 45,800 US$145 million Dong Fang International Containers 23,050 US$65 million Pan Ocean Container Supplies 24,200 US$69 million Singamas 17,000 US$47 million Total 110,050 US$326 million TAGS WAN HAI Facebook Twitter WhatsApp Linkedin Email Previous article GT Lines joins CU Lines’ China–Gulf Express as service goes weekly Next article CMA CGM adds feeder link from Mombasa to Afungi Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "CIMC will build the largest share, with 45,800 units under a US$145 million contract.",
-        "Operational Area: China & East Asia.",
-        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-F05A7EE8A7",
-      "title": "GT Lines joins CU Lines’ China–Gulf Express as service goes weekly",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/gt-lines-joins-cu-lines-china-gulf-express-as-service-goes-weekly/",
-      "publishedAt": "2026-11-28T00:20:16Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "China & East Asia"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "china"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://container-news.com/wp-content/uploads/2026/11/images-13-300x168.jpg",
-      "summary": "GT Lines, the container shipping arm of Gulftainer, has joined CU Lines’ China–Gulf Express (CGX), according to DynaLiners. GT Lines will market the service under the KCX5 code. The service is set to move to weekly sailings from one sailing every 23 days. It previously operated with two vessels of 8,600 TEU and...",
-      "body": "Services Top Right GT Lines joins CU Lines’ China–Gulf Express as service goes weekly November 28, 2026 Facebook Twitter WhatsApp Linkedin Email GT Lines, the container shipping arm of Gulftainer, has joined CU Lines’ China–Gulf Express (CGX), according to DynaLiners. GT Lines will market the service under the KCX5 code. The service is set to move to weekly sailings from one sailing every 23 days. It previously operated with two vessels of 8,600 TEU and 10,100 TEU. The revised rotation will drop Duqm, reversing the addition of the Omani port reported earlier in November. TAGS CGX China–Gulf Express CU Lines Duqm Dynaliners GT Lines GULFTAINER KCX5 Facebook Twitter WhatsApp Linkedin Email Previous article ZIM restarts Levant Black Sea Express without Alexandria call Next article Wan Hai announces order for more than 110,000 containers Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "GT Lines will market the service under the KCX5 code.",
-        "The service is set to move to weekly sailings from one sailing every 23 days.",
-        "It previously operated with two vessels of 8,600 TEU and 10,100 TEU."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-DB91BCFDC9",
       "title": "Container fleet correction set for 2028",
       "source": "Seatrade Maritime",
@@ -356,42 +533,6 @@
         "Shipbroker Braemar believes that the fleet correction is coming, but the major influx of capacity will be in 2028, the immediate future is less certain.",
         "Operational Area: Global Maritime.",
         "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-CBB339C177",
-      "title": "ZIM restarts Levant Black Sea Express without Alexandria call",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/zim-restarts-levant-black-sea-express-without-alexandria-call/",
-      "publishedAt": "2026-11-27T22:30:12Z",
-      "category": "Ports & Terminals",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "china"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/11/ZIM-Photo-Credit-Wellington-Luck-300x169.jpg",
-      "summary": "ZIM has resumed its Levant Black Sea Express (LBX), restoring feeder links between Israel and the Black Sea ports of Constanta and Varna. The revised rotation no longer includes Alexandria. According to DynaLiners, the fortnightly service had been suspended after the loss of its vessel off Bulgaria in late October....",
-      "body": "Services Sticky News ZIM restarts Levant Black Sea Express without Alexandria call November 28, 2026 Facebook Twitter WhatsApp Linkedin Email ZIM Vessel Photo Credit: Wellington Luck ZIM has resumed its Levant Black Sea Express (LBX), restoring feeder links between Israel and the Black Sea ports of Constanta and Varna. The revised rotation no longer includes Alexandria. According to DynaLiners, the fortnightly service had been suspended after the loss of its vessel off Bulgaria in late October. The replacement ship can carry 800 TEU, compared with 1,300 TEU for its predecessor. The revised rotation is: Ashdod – Haifa – Constanta – Varna – Ashdod. ZIM said Black Sea-bound cargo already in transit on its network will be discharged at Haifa and transferred to LBX for onward shipment to Constanta or Varna. TAGS Zim Integrated Shipping Services Facebook Twitter WhatsApp Linkedin Email Previous article Global Feeder Shipping restructures Djibouti JSA feeder service Next article GT Lines joins CU Lines’ China–Gulf Express as service goes weekly Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "The revised rotation no longer includes Alexandria.",
-        "According to DynaLiners, the fortnightly service had been suspended after the loss of its vessel off Bulgaria in late October.",
-        "The replacement ship can carry 800 TEU, compared with 1,300 TEU for its predecessor."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -758,39 +899,6 @@
       "readMinutes": 3
     },
     {
-      "id": "SN-4D85708D2C",
-      "title": "Global Feeder Shipping restructures Djibouti JSA feeder service",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/global-feeder-shipping-restructures-djibouti-jsa-feeder-service/",
-      "publishedAt": "2026-11-27T21:00:09Z",
-      "category": "Ports & Terminals",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med"
-      ],
-      "tags": [
-        "container"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/11/images-15-300x163.jpg",
-      "summary": "Global Feeder Shipping is restructuring its Djibouti-based JSA feeder service. The carrier is reinstating Mukalla in Yemen and adding a regular call at Salalah in Oman, while Berbera is understood to be dropped from the rotation. The revised service will run at a ten-day frequency. The new rotation covers Djibouti,...",
-      "body": "Services Top Right Global Feeder Shipping restructures Djibouti JSA feeder service November 27, 2026 Facebook Twitter WhatsApp Linkedin Email Global Feeder Shipping is restructuring its Djibouti-based JSA feeder service. The carrier is reinstating Mukalla in Yemen and adding a regular call at Salalah in Oman, while Berbera is understood to be dropped from the rotation. The revised service will run at a ten-day frequency. The new rotation covers Djibouti, Mukalla and Salalah, before returning to Djibouti. TAGS Global Feeder Shipping (GFS) Facebook Twitter WhatsApp Linkedin Email Previous article Maersk confirms order for twelve 24,000 TEU containerships Next article ZIM restarts Levant Black Sea Express without Alexandria call Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "Services Top Right Global Feeder Shipping restructures Djibouti JSA feeder service November 27, 2026 Facebook Twitter WhatsApp Linkedin Email Global Feeder Shipping is restructuring its Djibouti-based JSA feeder service.",
-        "The carrier is reinstating Mukalla in Yemen and adding a regular call at Salalah in Oman, while Berbera is understood to be dropped from the rotation.",
-        "The revised service will run at a ten-day frequency."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-13CD3128FB",
       "title": "Precious Shipping lines up five-ship buying spree",
       "source": "Splash247",
@@ -850,7 +958,7 @@
         103.82
       ],
       "navarea": "XI",
-      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
       "summary": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
       "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A satellite view shows support vessels in Dacheng Bay, Zhangzhou, Fujian province, China, November 15, 2026. Vantor/Handout via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY. NO RESALES. NO ARCHIVES. MANDATORY CREDIT. DO NOT OBSCURE LOGO. By Yimou Lee and Greg Torode TAIPEI/HONG KONG, Nov 27 (Reuters) – China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed. China views democratically governed Taiwan as its own territory, despite Taipei’s rejection of Beijing’s sovereignty claims, and has never renounced the use of force to bring it under Chinese control. The exercise, in Dacheng Bay in China’s southeastern province of Fujian, was first spotted on November 1, according to satellite images and a report by geospatial data company ingeniSPACE reviewed by Reuters. “The People’s Liberation Army appeared to be rehearsing low-signature methods to provide logistical support to forces that could be involved in a first island chain invasion scenario,” said Jason Wang, the company’s chief operating officer. “Using civilian ships to enable bridging of heavy equipment and materiel from deeper waters creates additional locations they can use along the Taiwan coastline.” A senior security official briefed on the drill in Dacheng Bay, just 280 km (175 miles) from Taiwan’s main island, confirmed it was still in progress on Friday, but made no direct link to local elections set for the next day. VESSELS MANOEUVER AROUND BAY Analysis of the images from November 1 to 16 showed the vessels maneuvered around the bay, forming and dismantling a floating bridge about 800 m (2,600 ft) long, in activity also seen in images from commercial providers Vantor and Planet Labs. Eight civilian vessels participated, made up of four barges, two semi-submersible and two powered, along with four landing craft, as well as smaller support vessels and Chinese navy ships nearby, ingeniSPACE’s analysis and tracking data showed. No purpose-built bridging equipment was observed, suggesting China’s military may be honing its use of existing civilian maritime resources to improvise landing infrastructure in a combat scenario, ingeniSPACE said. The senior security official confirmed the report details. The drill was designed to “practice the swift seizure of small islands” and was “very targeted” at contingencies along the first island chain, the arc of islands stretching from Japan through Taiwan and the Philippines, the official said. It appeared to be part of this year’s “All-Military Strategic Exercise” by the Chinese military, and was routine but held later than in previous years, added the official, who sought anonymity, as the matter is a sensitive one. China’s defense ministry did not respond to a request for comment. Its training was “entirely legitimate and reasonable,” it said on Thursday, when asked about recent PLA drills in the region . Taiwan’s defense ministry said it was aware of Chinese military activity in Dacheng Bay, including the use of civilian vessels in exercises, and was weighing the implications for security in the Taiwan Strait and peace in the region. CHINA SEEN CONTINUOUSLY REFINING DRILLS China appears to be constantly refining coastal drills, said military attaches based in Asia, reflecting the immense task of attempting an amphibious landing across waters as wide as the Taiwan Strait. Rival militaries, including that of Taiwan, are known to scrutinize such efforts, they said. The drills are being held near Dongshan Island, visited by Chinese President Xi Jinping in 2024 and the site of a famous Cold War-era victory for the PLA. Here, in 1953, China’s military fought off an attempted invasion by Republic of China forces, which had fled to Taiwan in 1949 at the end of a civil war with Mao Zedong’s communists. While China ties have not been the focus of campaigning for Taiwan’s weekend local elections, Beijing has repeatedly denounced the ruling party’s candidate for Taipei mayor, whom it calls a “separatist.” JAMMING ACTIVITY SEEN AT DRILL LOCATION Jamming activity was observed in the area where the drill was held, ingeniSPACE’s Wang added, citing a blurry synthetic aperture radar image obtained by the company. Taiwan has previously disclosed Chinese amphibious landing drills in Dacheng Bay in 2023 and 2024 involving roll-on/roll-off freighters. Both took place in September. Reuters documented similar drills off the southern coast of Guangdong in August last year, showing China was rehearsing the use of civilian shipping to supplement any Taiwan operation. The drill showed China’s military was increasingly focused on island-group operations, added the senior security official, but cautioned against overstating its battlefield value. “There is still some distance between innovation and fantasy,” the official said, adding that barges would be “live targets” in wartime. (Reporting by Yimou Lee in Taipei and Greg Torode in Hong Kong; Additional reporting by Ben Blanchard in Taipei and Beijing newsroom; Editing by Clarence Fernandez) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! TAIPEI, Nov 1 (Reuters) – China’s Coast Guard is harassing shipping with its latest patrol off Taiwan’s east coast and trying to exert a fictional jurisdiction, the Taiwanese Coast Guard said, adding it had sent its own ships to keep... China's military said on Tuesday it had sent forces to watch a US warship that \"illegally\" entered waters around a disputed shoal in the South China Sea, while further north in the waterway, Taiwan reported a standoff with a Chinese vessel. Taiwan has upgraded its maritime patrol capacity around the Pratas Islands in the disputed South China Sea, including regularly sending larger ships there, the government said, responding to an increase in Chinese activities. Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
       "takeaways": [
@@ -887,7 +995,7 @@
         42.8
       ],
       "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
       "summary": "Guinea’s giant Simandou iron ore project, which began stepping up production this year, has exported its first cargo to a European customer, according to Kpler.",
       "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A sign bearing the Rio Tinto logo stands outside the Fenix project plant, at the Salar del Hombre Muerto, in Catamarca province, Argentina, October 29, 2026. Picture taken with a mobile phone. REUTERS/Lucila Sigal By Katharine Gemmell Nov 27, 2026 (Bloomberg) –Guinea’s giant Simandou iron ore project, which began stepping up production this year, has exported its first cargo to a European customer, according to Kpler. The shipment is a milestone that marks the first cargo to a country outside China, a major backer of the mine and home to the world’s biggest steel industry. A vessel named Tower Point left the project’s Morebaya port laden with 79,081 tons of Simandou Fines on Nov. 23, bound for Dunkirk in France for arrival in early December, according to the data and analytics firm. European steelmaker ArcelorMittal SA has a plant in Dunkirk. Kpler’s data shows the cargo was shipped by Simfer, a venture between Rio Tinto Group and Aluminum Corp. of China that owns two of Simandou’s four blocks. The consortium that owns the other blocks includes China Baowu Steel Group Corp., the country’s top steel mill, alongside a Singaporean firm. Simandou’s high-grade ore, which is best suited for low-emissions steelmaking, has been primarily earmarked for China. Rio Tinto and ArcelorMittal declined to comment. Simandou has steadily ramped up this year toward an annual capacity target of 120 million tons. Monthly exports from Guinea surpassed 5 million tons for the first time in October, with 22 million tons shipped so far in 2026, according to the Baltic and International Maritime Council, a shipping association. Read More: China’s Mega Mine Threatens to Upend the Iron Ore Market Another shipment is being loaded onto the True Caspian for delivery to Gijon in Spain, where the main steelmaker is also ArcelorMittal, according to Alexis Ellender, senior lead for dry bulk insights at Kpler. ArcelorMittal is the world’s No. 2 steel mill by output after Baowu and operates its own mines across the globe. It produces almost 50 million tons of iron ore a year, covering over 70% of its needs, and relies on third parties for the rest. © 2026 Bloomberg L.P. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! The US announced plans to impose a fresh round of tariffs on goods from China, the European Union and a dozen other economies under President Donald Trump’s push to restore sweeping global import taxes that the Supreme Court found unconstitutional. More liquefied natural gas vessels have diverted toward Europe in recent days, bolstering supplies in a tight market and pressuring prices. South Korea’s first container ship trial along the Northern Sea Route exposed the challenges of Arctic navigation, with crew members describing a near-abandonment decision after drifting ice blocked their path. The operator is now considering selling the vessel after a single round trip, reportedly negotiating a potential sale back to its former owner, HMM. Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
       "takeaways": [
@@ -922,7 +1030,7 @@
         103.82
       ],
       "navarea": "XI",
-      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=900&q=80",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
       "summary": "In the ship repair industry, safety is more than a regulatory requirement or a box to check. It is a fundamental part of successful operations and a responsibility that must be reinforced...",
       "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network In the ship repair industry, safety is more than a regulatory requirement or a box to check. It is a fundamental part of successful operations and a responsibility that must be reinforced throughout every level of an organization. Shipyards are dynamic working environments where employees perform complex tasks involving heavy equipment, welding, fabrication, confined spaces, elevated work areas, and simultaneous operations across multiple vessels. Each project presents unique challenges, and work conditions can change throughout the day. Maintaining a safe working environment requires more than written procedures and compliance programs. It requires visible leadership, consistent accountability, and a commitment shared by every employee. At Alabama Shipyard, employee safety is a core operational priority and an essential part of the company’s approach to workforce management and operational excellence. Safety Starts with Senior Management A strong safety culture begins with ownership at the senior management level. Leadership establishes the expectations, accountability, and organizational support necessary to make safety an integral part of daily operations. Without visible commitment and consistent support from senior management, employees may lack the confidence to raise concerns, challenge unsafe conditions, or exercise Stop Work Authority when necessary. In a shipyard environment, where project requirements, work conditions, and operational priorities can change throughout the day, management must demonstrate that safety takes precedence in every operational decision. This commitment extends beyond establishing policies and procedures. It requires providing the resources necessary to support safe operations, reinforcing expectations through consistent communication, and holding all levels of the organization accountable. Equally important is creating an environment where employees know they have the full support of management when exercising Stop Work Authority. Employees must feel empowered to identify hazards, communicate concerns, and stop work when conditions are unsafe without fear of reprisal or pressure to prioritize production over safety. No schedule, production target, or project requirement should take precedence over employee safety. This expectation must be consistently demonstrated through leadership actions and reinforced throughout the organization. Ultimately, safety cannot be delegated to a single department or individual. It requires ownership from senior leadership, accountability from supervisors, and active participation from the entire workforce. Beyond Compliance: Making Safety Part of Daily Operations Regulatory compliance provides the foundation for workplace safety, but an effective safety program must extend beyond meeting minimum requirements. In ship repair, maintaining safe operations requires continuous planning, communication, and coordination among shipyard personnel, vessel crews, subcontractors, and customers. Pre-job safety meetings, employee training, routine inspections, and job hazard assessments are essential components of identifying and addressing potential risks before work begins. These practices are particularly important when managing simultaneous operations across multiple trades, coordinating hot work and confined-space activities, or adapting to changing vessel and worksite conditions. Effective communication and coordination help ensure that employees understand the hazards associated with their work and the precautions necessary to perform it safely. Safety considerations must remain an active part of project planning and execution, rather than being addressed only when an issue arises. A well-established safety culture benefits more than the workforce. Effective safety practices also support operational consistency, minimize disruptions, strengthen customer confidence, and contribute to the successful execution of complex vessel repair and maintenance projects. Recognizing a Continued Commitment to Safety Alabama Shipyard has established a strong record of safety performance and industry leadership, earning the Shipbuilders Council of America (SCA) Excellence in Safety Award for five consecutive years, most recently in 2026, and recognition as one of AEU’s Safety Award recipients in 2022. These recognitions reflect more than industry achievement; they represent Alabama Shipyard’s ongoing commitment to protecting its workforce and making safety an integral part of every operation. Through leadership commitment, employee accountability, and continuous improvement, Alabama Shipyard strives to maintain a work environment where safety is a shared organizational responsibility. While industry recognition is a significant accomplishment, the true measure of a successful safety program is the consistency with which safety expectations are upheld in daily operations. Senior management must establish clear expectations, demonstrate accountability, and provide the resources necessary to support safe operations. Equally important, employees must have the confidence and support to identify hazards, raise concerns, and exercise Stop Work Authority when necessary. Ultimately, safety is measured not by awards or written policies, but by the decisions made and actions taken every day. It requires visible leadership, active workforce participation, and accountability at every level of the organization. Alabama Shipyard remains committed to fostering a culture where every employee is empowered and expected to take ownership of safety, look out for coworkers, and ensure that everyone returns home safely at the end of each shift. Investing in People and the Future of the Maritime Industry The future of the American maritime industry depends heavily on its ability to attract, develop, and retain a skilled workforce. As demand for domestic ship repair and maintenance continues to evolve, maintaining a qualified and safety-conscious workforce will remain a priority for shipyards throughout the country. Workforce development extends beyond recruiting and hiring. Providing employees with the training, resources, and support necessary to perform their jobs safely and effectively is essential to building a sustainable workforce. Continued training helps employees adapt to evolving technologies, operational requirements, and industry standards, while experienced employees play an important role in transferring knowledge and reinforcing established safety practices. Equally important is creating a workplace where employees feel valued, supported, and confident that their safety is a priority. Organizations that invest in employee development and maintain a strong commitment to workplace safety are better positioned to build an engaged and capable workforce. At Alabama Shipyard, the workforce remains one of the company’s most important assets. Protecting employees, supporting their professional development, and reinforcing a culture of accountability are essential to maintaining the skilled workforce needed to support the maritime industry’s future. A Commitment That Never Stops Operational excellence is not achieved through a single initiative, policy, or industry award. It is built through consistent leadership, accountability, and a shared commitment to maintaining the highest standards of safety. For Alabama Shipyard, protecting its workforce is an ongoing responsibility that extends across every department, project, and level of the organization. It requires senior management to lead by example, supervisors to reinforce expectations, and employees to remain engaged and accountable for their own safety and the safety of those around them. As the American maritime industry continues to grow and evolve, the importance of protecting the people who maintain, repair, and sustain the nation’s fleet remains constant. Because ultimately, successful shipyard operations begin with strong leadership, a committed workforce, and a culture where safety always comes first. About Alabama Shipyard Alabama Shipyard is a full-service ship repair facility located in Mobile, Alabama. Established in 2018, the shipyard operates one of the largest floating dry docks in the Gulf region and offers deepwater access and extensive waterfront infrastructure to support large-scale and complex vessel maintenance, repair, overhaul, and conversion (MROC) projects. To learn more about Alabama Shipyard and its capabilities, visit https://alabamashipyard.com . Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
       "takeaways": [
@@ -1468,7 +1576,7 @@
         56.25
       ],
       "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
       "summary": "Tanker traffic through the Strait of Hormuz has risen this month, according to data from Vortexa, even as attacks on vessels in the contested waterway have increased.",
       "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Vessels in the Strait of Hormuz near the beach of Bandar Abbas, Iran, September 28, 2026. Amirhosein Khorgooi/ISNA/via WANA (West Asia News Agency) via REUTERS By Weilun Soon Nov 26, 2026 (Bloomberg) –Tanker traffic through the Strait of Hormuz has risen this month, according to data from Vortexa , even as attacks on vessels in the contested waterway have increased. The number of ships carrying crude, fuels and liquefied natural gas stayed above 26, on a seven-day moving average basis, this month through Nov. 19, the figures show. That compares with October, when transits were below 25 on at least two-thirds of the days. The Vortexa data also show the amount of very large crude carriers and Suezmaxes crossing the strait has decreased slightly, while the number of smaller vessels has risen. This comes as oil-product tankers, which are smaller than crude carriers, are increasingly being converted to transport oil. The danger of shipping energy through Hormuz has increased in recent weeks. Iran has launched a wave of attacks on tankers, while widening the scope of vessels it says shouldn’t be transiting the waterway to include tugboats . Meanwhile, the cost to shuttle oil through the strait and additional insurance fees have also risen to near war-time highs, a reflection of the risks shipowners are taking to make the passage. The numbers, however, may not capture all of the vessels moving through Hormuz. Signal interference, spoofing and dark transits may affect real-time monitoring of data and the tally may be revised when more information becomes available, Vortexa said. © 2026 Bloomberg L.P. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Four more commercial vessels have been attacked in and around the Strait of Hormuz, bringing the number of reported tanker strikes in the strategic waterway to 10 in a single... Marine insurer The Swedish Club is warning shipowners against non-essential transits of the Strait of Hormuz as escalating attacks on commercial shipping, mounting congestion and persistent navigational interference further deteriorate... The war with Iran has so severely distorted the global oil tanker market that 15-year-old supertankers are now worth considerably more than brand-new vessels, highlighting the extraordinary premium placed on... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
       "takeaways": [
@@ -1503,7 +1611,7 @@
         32.34
       ],
       "navarea": "III",
-      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
       "summary": "At least one crew member aboard a ship carrying diesel has died after the vessel capsized and partially sank off the Spanish island of Ibiza on Thursday, regional authorities said, adding there were no signs of pollution so far.",
       "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A capsized diesel tanker at sea, as seen from helicopter, off the Spanish island of Ibiza November 26, 2026, in this screen grab obtained from a handout video. Spanish Transport Ministry/via Reuters TV/Handout via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY MADRID, Nov 26 (Reuters) – At least one crew member aboard a ship carrying diesel has died after the vessel capsized and partially sank off the Spanish island of Ibiza on Thursday, regional authorities said, adding there were no signs of pollution so far. The Malta-flagged chemical tanker Med Emre was sailing from Algeciras to Barcelona and may have been carrying up to 7,000 metric tons of diesel when it keeled over about 30 nautical miles (56 km) off Ibiza’s northwestern coast, the Balearic Islands’ interior department said. Emergency services said all 17 crew members were rescued, but one died after being taken directly to Ibiza’s Can Misses hospital. Six others were brought to Ibiza airport and taken to two hospitals with light injuries, primarily hypothermia. Of the remaining crew, five were taken to Valencia and five remained in good condition aboard a rescue vessel, they added. Pablo Garriz, the Balearic Islands’ regional head of emergencies, said the crew included Turkish and Indian nationals, but he could not yet confirm the nationality of the deceased. The tanker remained partially submerged with its keel protruding above the surface, Garriz told reporters, despite initial indications that it had sunk completely. “The positive news is that the vessel is not on the seabed but remains semi-submerged at the surface, which allows salvage and containment operations,” he said, adding there was currently no impact on Balearic waters or coastline and no evidence of a significant spill, although small sheens had been observed. Technical experts were assessing the vessel’s stability before deciding on salvage and cargo-recovery operations, he added. Spain’s maritime rescue service sent an aircraft and a vessel specialized in oil-spill response, the Clara Campoamor, to survey the area. Three helicopters took part in the rescue, along with nearby merchant vessels. Spain’s merchant marine authority activated the national maritime pollution contingency plan at level 2, the second-highest. The waters surrounding Ibiza are a habitat for sea turtles, dolphins and the Balearic shearwater, one of Europe’s most threatened seabirds. The area is also home to extensive meadows of Posidonia oceanica seagrass, which plays a vital role in supporting marine biodiversity. Spain’s worst maritime environmental disaster occurred in 2002, when the Bahamas-flagged tanker Prestige sank off the northwestern Galicia region, spilling tens of thousands of tons of heavy fuel oil and fouling hundreds of beaches in Spain and France. The Balearic regional government said it was gathering information on the accident and its possible consequences, including any risk of fuel pollution, before deciding on further measures. (Reporting by David Latona and Emma Pinedo; Additional reporting by Mireia Merino and Miguel Gutiérrez; Editing Peter Graff and Louise Heavens) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Hundreds of Indonesian rescuers including the coast guard and the navy raced on Monday to board a passenger ship that capsized in the Java Sea over the weekend as they searched for 129 people still missing, officials said, with the confirmed death toll at six. Turkish authorities continued searching on Thursday for 10 crew members missing after a cargo ship sank off the coast of Istanbul following a collision with another vessel, state-owned Anadolu Agency reported. July 26 (Reuters) – An international cargo vessel sank off the coast of Ukraine’s Black Sea port of Odesa on Sunday, a week after Ukrainian officials said it had been struck by Russian forces.... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
       "takeaways": [
@@ -1675,7 +1783,7 @@
         4.14
       ],
       "navarea": "I",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
       "summary": "The US announced plans to impose a fresh round of tariffs on goods from China, the European Union and a dozen other economies under President Donald Trump’s push to restore sweeping global import taxes that the Supreme Court found unconstitutional.",
       "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network FILE PHOTO: China's President Xi Jinping and US President Donald Trump visit the Temple of Heaven in Beijing on May 14, 2026. BRENDAN SMIALOWSKI/Pool via REUTERS/File Photo By Alicia Diaz (Bloomberg) –The US announced plans to impose a fresh round of tariffs on goods from China, the European Union and a dozen other economies under President Donald Trump’s push to restore sweeping global import taxes that the Supreme Court found unconstitutional. The rate for imports from China would rise to 20%, in line with the country’s prior agreement with the Trump administration — though that rate could double to 40% if talks between the two countries fall apart, according to a senior US official. The official briefed reporters on condition of anonymity ahead of Wednesday’s announcement. Products from the EU will be taxed at 15% in compliance with the US’s deal with the bloc, though that could also rise to as much as 20%, according to the Office of the US Trade Representative. Tariffs will apply to items from economies the Trump administration accuses of overproduction in some domestic industries and hurting American companies. They are still subject to a public comment process and could change. A final action could come as early as January, the official said. The new levies mark the latest effort by the administration to reinstate an expansive tariff agenda that included country-by-country levies implemented using emergency powers. Those were struck down by high-court justices in February, forcing Trump to invoke other legal authorities to advance his agenda. It’s a politically risky move. Democrats swept to a landslide victory in the midterm elections earlier this month thanks in part to voter anger over the cost of living and disapproval of the president’s handling of the economy. China and the EU could also retaliate, though initial signals from them were muted. Chinese Foreign Ministry spokesman Guo Jiakun told a briefing earlier Wednesday that the prospect of new US tariffs on its exports was “political maneuvering” and said the two nations should work together to maintain their trade truce. The announcement appears to comply with the 2025 trade agreement between the US and EU, which capped tariffs at 15% on most of the bloc’s exports. As a result, the move likely won’t antagonize transatlantic relations for now. European Commission spokesman Olof Gill said “we strongly reject the premise that Europe is a source of structural overcapacity” and added the bloc expects new levies to abide by the tariff agreement. US Trade Representative Jamieson Greer said the new duties were designed to preserve existing deals while addressing overcapacity concerns. “A lot of these deals we made actually solve a lot of the problems we see in excess capacity or can go toward it,” Greer said Wednesday on CNBC. “We’ve talked to our trading partners about this. They know what we’re proposing. I think a lot of this is baked in.” Imports from Japan, South Korea, Switzerland — all prominent US trading partners — would be hit with a 15% rate. The number could go up to 25% for Korea and 20% for the other two, USTR said. Indian products would face a 17% charge if a trade pact with Washington is finalized, though that could increase to 25%. Several smaller nations in Asia were also hit. Similar expected measures aimed at Mexico and Norway were not included but remain under consideration, the official said. Greer said on CNBC the US has “had some very good conversations with Mexico” on the issue. The tariffs follow a probe that began in March into alleged excess manufacturing capacity, utilizing Section 301 of the Trade Act of 1974, a process seen as more resistant to legal challenges than Trump’s prior tariff wall. The tariff rates aren’t expected to surpass already agreed-upon levels in trade agreements with each economy. The move will test the tolerance of economic partners, who have largely held back from retaliating, opting instead to negotiate deals with the US to minimize their tariffs. That dynamic could be on display next month, when Trump meets again with his Chinese counterpart, Xi Jinping, on the sidelines of the Group of 20 summit. Their trade truce is set to expire in January unless the two powers agree to extend it. “If we were to go beyond the 20% or something like that, they would view that as breaking our deal,” Greer said, The trade ambassador said Washington and Beijing are also “proposing to implement” tariff reductions under its new board of trade on around $30 billion of non-sensitive exports. Greer signaled that the new levy will not stack on top of existing duties of 10% or 12.5% under a separate investigation into negligent enforcement of forced-labor laws. “Those are not really additive,” he said on CNBC. For products eligible to be hit by both sets of duties, only the higher rate would apply, the official said earlier. The official added that there would be goods exempted from the tariffs, including oil and gas and food products that cannot be grown in the US. Other products that are already subject to sectoral duties, including tariffs on pharmaceuticals and critical minerals, are also exempted. After the Supreme Court loss, Trump immediately announced plans to rebuild his tariff wall under a different legal authority. Under the Section 301 framework, the president can implement tariffs following an investigation into allegedly unfair foreign trading practices. While Section 301 tariffs are seen as more legally sound and flexible than other powers Trump has eyed, they’re also more time-consuming. An earlier investigation under the same legal authority into policies around forced labor from US trading partners resulted in tariffs on some 60 economies. Those duties are currently facing legal challenges. The new tariffs apply to Bangladesh, Cambodia, China, the European Union, India, Indonesia, Japan, Korea, Malaysia, Singapore, Switzerland, Taiwan, Thailand, and Vietnam. USTR also announced it is raising tariffs on imports from Brazil, altering a previously-conducted trade investigation into the country’s digital policies and trade practices. The US is considering increasing the out-of-quota tariff rate on raw and refined sugar and proposing a 10% tariff on finished aircraft. The increased levy on imports from Brazil comes weeks after Trump ally Flavio Bolsonaro lost his presidential election bid to progressive incumbent Luiz Inácio Lula da Silva. © 2026 Bloomberg L.P. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Guinea’s giant Simandou iron ore project, which began stepping up production this year, has exported its first cargo to a European customer, according to Kpler. The European Union has imposed a new round of sanctions targeting the shipowners, vessel managers, insurers and financial networks supporting Russia’s shadow fleet, expanding its efforts to disrupt the maritime... South Korea’s first container ship trial along the Northern Sea Route exposed the challenges of Arctic navigation, with crew members describing a near-abandonment decision after drifting ice blocked their path. The operator is now considering selling the vessel after a single round trip, reportedly negotiating a potential sale back to its former owner, HMM. Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
       "takeaways": [
@@ -1712,86 +1820,13 @@
         56.25
       ],
       "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
       "summary": "The International Maritime Organization (IMO) is calling on shipping companies to make more training berths available to cadets, highlighting a longstanding disconnect between the industry’s need for qualified seafarers and...",
       "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Photo courtesy IMO The International Maritime Organization (IMO) is calling on shipping companies to make more training berths available to cadets, highlighting a longstanding disconnect between the industry’s need for qualified seafarers and the lack of opportunities for young people to gain the sea time required to enter the profession. In many developing countries, aspiring officers complete their shore-based maritime education only to spend years waiting for an onboard training placement, even as shipping companies struggle to recruit qualified personnel. In an announcement Tuesday, the IMO outlined efforts to expand its NextWave Seafarers initiative, which aims to address the bottleneck through cooperation between governments, shipowners and maritime training institutions. More than 80 participants representing over 25 countries gathered at IMO headquarters in London on November 20 to formally launch the second phase of the initiative and explore ways to increase the availability of onboard training opportunities. The program’s pilot phase, developed in partnership with Saudi Arabia’s Transport General Authority and national shipping company Bahri, saw 19 cadets from developing island nations and least developed countries complete their onboard training aboard Bahri vessels. The second phase aims to train at least 30 additional cadets, with women accounting for half of participants. The IMO also wants to recruit at least five shipping companies to provide training berths, laying the groundwork for a wider international partnership. The workshop examined practical barriers to cadet placements, including visa restrictions complicating crew changes, as well as the importance of providing a safe and supportive working environment for young seafarers entering the industry. The shortage of training berths exposes a fundamental challenge in addressing the industry’s workforce needs. Expanding maritime education alone will do little to increase the supply of qualified officers if graduates cannot secure the mandatory sea time needed to earn their professional credentials. Without sufficient participation from shipowners, the industry risks leaving a pool of prospective seafarers untapped at a time when it needs to attract and retain the next generation of maritime professionals. The IMO is encouraging shipping companies and governments interested in supporting the initiative, including by offering training berths, to contact its Technical Cooperation and Implementation Division at [email protected] . Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Countries bordering the Red Sea and Western Indian Ocean are moving toward establishing a combined maritime task force to combat piracy, strengthen regional security and protect commercial shipping across some... A new study by the International Maritime Organization (IMO) has identified just $10.5 billion in direct maritime climate finance over a six-year period, accounting for only 0.14% of global climate... International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has called on governments to step up enforcement of international maritime regulations in the Strait of Hormuz, warning that unsafe shipping practices are... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
       "takeaways": [
         "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
         "The second phase aims to train at least 30 additional cadets, with women accounting for half of participants.",
         "The IMO also wants to recruit at least five shipping companies to provide training berths, laying the groundwork for a wider international partnership."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
-      "id": "SN-3C131FF096",
-      "title": "Red Sea and Indian Ocean Nations Advance Plans for Combined Maritime Security Force",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/red-sea-and-indian-ocean-nations-advance-plans-for-combined-maritime-security-force/",
-      "publishedAt": "2026-11-25T17:30:24Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "hormuz",
-        "red sea",
-        "imo"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
-      "summary": "Countries bordering the Red Sea and Western Indian Ocean are moving toward establishing a combined maritime task force to combat piracy, strengthen regional security and protect commercial shipping across some...",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network An EUNAVFOR warship escorts a CMA CGM containership in the Red Sea as part of the EU's Operation ASPIDES. Photo courtesy EUNAVFOR Countries bordering the Red Sea and Western Indian Ocean are moving toward establishing a combined maritime task force to combat piracy, strengthen regional security and protect commercial shipping across some of the world’s most strategically important waterways. The International Maritime Organization (IMO) announced that signatories to the Djibouti Code of Conduct and its Jeddah Amendment have adopted a new Regional Maritime Security Strategy and agreed to advance plans for a Combined Maritime Task Force (CMTF). The agreement was reached during a high-level meeting held November 11–13 in Antananarivo, Madagascar. The proposed task force would build on existing national and regional maritime security capabilities, improving coordination among participating countries. Governments agreed to develop the force’s legal framework and concept of operations in 2027. The initiative comes amid persistent threats to commercial shipping in the Red Sea and renewed concerns over piracy off the Horn of Africa, underscoring the need for greater regional cooperation in protecting international trade and seafarers. The broader security strategy covers the Western Indian Ocean, Gulf of Aden and Red Sea. Preparatory work began in Saudi Arabia in November 2024, with government representatives, navies, coast guards and maritime law enforcement agencies subsequently meeting in Mombasa, Kenya, earlier this month to finalize the framework. Originally adopted in 2009 in response to Somali piracy, the Djibouti Code of Conduct was expanded in 2017 through the Jeddah Amendment to address a wider range of maritime security threats. Somalia’s Minister of State Mohamed Abdulkadir Mohamed emphasized the human cost of attacks on commercial shipping during the meeting. “The protection of seafarers is not simply a maritime security obligation; it is a fundamental humanitarian responsibility,” he said. The meeting also marked a leadership milestone, with Tanzania’s Stella Katondo becoming the first woman elected to chair the regional initiative. South Africa will serve as deputy chair. While the agreement represents a significant step toward a more coordinated regional security presence, the proposed task force remains in development. The IMO has not announced a deployment timeline or details of participating naval assets. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! The International Maritime Organization (IMO) is calling on shipping companies to make more training berths available to cadets, highlighting a longstanding disconnect between the industry’s need for qualified seafarers and... A new study by the International Maritime Organization (IMO) has identified just $10.5 billion in direct maritime climate finance over a six-year period, accounting for only 0.14% of global climate... International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has called on governments to step up enforcement of international maritime regulations in the Strait of Hormuz, warning that unsafe shipping practices are... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "Join the leading maritime news network An EUNAVFOR warship escorts a CMA CGM containership in the Red Sea as part of the EU's Operation ASPIDES.",
-        "The agreement was reached during a high-level meeting held November 11–13 in Antananarivo, Madagascar."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
-      "id": "SN-B672547AF6",
-      "title": "Italy Rebukes Ukraine Over Attacks on Russian Ships in Libya",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/italy-rebukes-ukraine-over-attacks-on-russian-ships-in-libya/",
-      "publishedAt": "2026-11-25T16:44:12Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "port"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
-      "summary": "Italy has told Ukraine it was wrong to attack Russian ships in Libyan waters and warned Kyiv not to spread the war to new areas, Foreign Minister Antonio Tajani told Corriere della Sera newspaper on Wednesday.",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Finnish Border Guard's handout photo of the Russian cargo ship Sparta II as the extinguishing of the fire continues in the Gulf of Finland November 22, 2026. Finnish Border Guard/Handout via REUTERS ROME, Nov 25 (Reuters) – Italy has told Ukraine it was wrong to attack Russian ships in Libyan waters and warned Kyiv not to spread the war to new areas, Foreign Minister Antonio Tajani told Corriere della Sera newspaper on Wednesday. “It was a mistake to violate Libya’s sovereignty,” Tajani said, adding that Rome had received no advance warning of the Ukrainian operations. “Italy was absolutely unaware of Kyiv’s intentions to strike in Libyan territorial waters, even inside a port,” said the minister, who is head of the coalition Forza Italia party. Ukraine has said the maritime drone attack against a Russian naval corvette and a cargo ship at the weekend was a legitimate act of self-defence. Tajani said he had telephoned his Ukrainian counterpart, Andrii Sybiha, to express his concerns, stressing Italy’s commitment to Libya’s territorial integrity. Another coalition party, the far-right League, also condemned the attack, calling it “unacceptable” and warning that it risked destabilising the north African country. Italy has been a staunch supporter of Ukraine since Russia’s 2022 invasion, providing military aid and backing European sanctions against Moscow. However, Prime Minister Giorgia Meloni’s government has sent mixed signals, with her own party firmly behind Kyiv while the League, led by Matteo Salvini, has repeatedly criticised continued military assistance to Ukraine. Tajani said that Rome would carry on supporting Kyiv’s sovereignty while seeking to prevent the conflict from spreading. “Italy will remain on Ukraine’s side. Ours is a strategic choice,” he said. (Reporting by Crispian BalmerEditing by Keith Weir) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! President Volodymyr Zelenskyy said Ukraine was responsible for a drone strike on a Russian cargo ship in the Gulf of Finland in a widening campaign of retaliation against Moscow’s full-scale invasion. Nov 22 (Reuters) – Libya’s eastern-based government said on Sunday that a preliminary investigation indicated an explosion at the Benghazi naval base in eastern Libya occurred aboard a Russian ship docked at... A liquefied petroleum gas tanker sank off Bulgaria's Black Sea coast on Tuesday, Bulgaria's defense ministry said, a few dozen miles from where another ship went down after a drone attack a day earlier. Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "Join the leading maritime news network Finnish Border Guard's handout photo of the Russian cargo ship Sparta II as the extinguishing of the fire continues in the Gulf of Finland November 22, 2026.",
-        "“It was a mistake to violate Libya’s sovereignty,” Tajani said, adding that Rome had received no advance warning of the Ukrainian operations."
       ],
       "readingMinutes": 3,
       "readMinutes": 3
@@ -1927,42 +1962,6 @@
       ],
       "readingMinutes": 2,
       "readMinutes": 2
-    },
-    {
-      "id": "SN-3BC1FF3D19",
-      "title": "Most Large Fuel Tankers Now Ship ‘Dirty’ Crude, Upending Trading",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/most-large-fuel-tankers-now-ship-dirty-crude-upending-trading/",
-      "publishedAt": "2026-11-25T13:44:01Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Suez Canal & Eastern Med",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "tanker",
-        "port",
-        "hormuz"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
-      "summary": "A record three-quarters of the global fleet of large tankers designed to transport oil products are tapping higher earnings to ship crude, keeping the cost to move fuels elevated.",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Photo: Avigator Thailand/Shutterstock By Weilun Soon Nov 25, 2026 (Bloomberg) –A record three-quarters of the global fleet of large tankers designed to transport oil products are tapping higher earnings to ship crude, keeping the cost to move fuels elevated. Less than a quarter of the world’s 542 long-range 2, or LR2, tankers are currently transporting “clean” cargoes such as jet fuel, naphtha and diesel as of this week, according to Signal Ocean data. The vessels have cargo holds that are coated to transport refined fuels, and have to undergo an expensive cleaning process to return to the trade once they ship “dirty” crude oil. The shift in use of the LR2 fleet comes as crude flows recover through the Strait of Hormuz. A system of shuttling tankers and ship-to-ship transfers has helped exports from the Persian Gulf recover to pre-war levels, boosting freight rates and prompting charterers to tap smaller vessels to meet demand. Benchmark earnings for very-large crude carriers have soared, in turn enabling smaller-sized tankers — including Aframaxes, which are the crude-focused equivalent of LR2s, able to hold about 750,000 barrels — to command far higher fees. And an LR2 that dirties up can charge Aframax earnings. Shipping executives often look at how many LR2s are switching to plan on how much they can charge, and how they should deploy their tankers around the world. Even though the LR2 fleet has grown 12% since January last year and clean-fuel shipments have fallen due to the US-Iran war, the increased switching to crude has helped put a floor underneath the fees they can command to carry oil products. “Tracking LR2 employment between clean and dirty trades is becoming as important as monitoring the size of the fleet itself,” Signal analysts Maria Bertzeletou and Georgios Sakellariou said. The switching of LR2s started last year as traders sought to store more crude on vessels at sea, but accelerated in the initial phase of the Iran War from the end of February, when refineries in the Middle East were attacked by the Islamic Republic — reducing the need for clean tankers, Sakellariou said. Read More: Oil Tankers Get ‘Dirty’ Ditching Fuels for Crude as Rates Boom A lot of the processing plants in the region remain unavailable, reducing the need for products tankers. About 1.7 million out of the more than 9 million barrels a day of refining capacity is currently offline in the Middle East, RBC Capital Markets analysts including Christopher Louney and Helima Croft wrote in a note this week. Around 1 million barrels a day of that potentially needs months to repair, they said. Charterers are turning to smaller product tankers, with the share of LR2s in transporting fuels falling to just 12% between July and September, from almost 18% a year earlier, Signal data show. Meanwhile, a benchmark freight index reflecting daily LR2 earnings from the Mediterranean to Asia increased more than five-fold, while another from the Middle East to Europe jumped more than 10-fold in the year through end-September. © 2026 Bloomberg L.P. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Some of the world’s top commodity-trading houses are in talks to secure more long-term supplies of Qatari crude, seeking to build on their success at shuttling oil out of the Persian Gulf during the Iran-US war. Oil is increasingly moving through the Strait of Hormuz on smaller vessels, helping sustain exports as attacks on supertankers squeeze availability of the ships that typically dominate the trade. Russia’s October revenues from crude and petroleum-product exports hit the highest since May as the ongoing Iran war bolstered oil prices, according to the International Energy Agency. Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "Less than a quarter of the world’s 542 long-range 2, or LR2, tankers are currently transporting “clean” cargoes such as jet fuel, naphtha and diesel as of this week, according to Signal Ocean data.",
-        "The vessels have cargo holds that are coated to transport refined fuels, and have to undergo an expensive cleaning process to return to the trade once they ship “dirty” crude oil."
-      ],
-      "readingMinutes": 4,
-      "readMinutes": 4
     }
   ]
 }
