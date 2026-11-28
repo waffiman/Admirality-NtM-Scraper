@@ -1,71 +1,8 @@
 {
-  "synopticCycle": "0600 UTC",
-  "lastSyncUtc": "2026-11-28T06:34:29.676212+00:00",
+  "synopticCycle": "1500 UTC",
+  "lastSyncUtc": "2026-11-28T15:59:34.936259+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
-  "storms": [
-    {
-      "id": "SH972026",
-      "name": "Invest 97S",
-      "shortName": "97S",
-      "category": "Tropical Disturbance (Active Invest)",
-      "center": [
-        -10.0,
-        66.1
-      ],
-      "centralPressure": 1008,
-      "maxWinds": 20,
-      "gusts": 26,
-      "movement": "S at 7 kts",
-      "dangerRadiusNm": 65,
-      "forecastTrack": [
-        {
-          "tau": 12,
-          "coords": [
-            -11.3,
-            66.2
-          ],
-          "winds": 25,
-          "radiusNm": 45
-        },
-        {
-          "tau": 24,
-          "coords": [
-            -11.5,
-            66.6
-          ],
-          "winds": 30,
-          "radiusNm": 60
-        },
-        {
-          "tau": 36,
-          "coords": [
-            -11.7,
-            65.5
-          ],
-          "winds": 35,
-          "radiusNm": 75
-        },
-        {
-          "tau": 48,
-          "coords": [
-            -11.7,
-            65.2
-          ],
-          "winds": 40,
-          "radiusNm": 90
-        },
-        {
-          "tau": 60,
-          "coords": [
-            -11.7,
-            64.8
-          ],
-          "winds": 45,
-          "radiusNm": 105
-        }
-      ]
-    }
-  ],
+  "storms": [],
   "waves": [
     {
       "id": "W1",
@@ -75,8 +12,8 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 4.5,
-      "swellPeriod": 10,
+      "waveHeight": 4.7,
+      "swellPeriod": 11,
       "swellDir": "W"
     },
     {
@@ -88,20 +25,11 @@
       ],
       "radiusNm": 300,
       "waveHeight": 2.5,
-      "swellPeriod": 7,
-      "swellDir": "W"
+      "swellPeriod": 6,
+      "swellDir": "SW"
     }
   ],
   "pressureCenters": [
-    {
-      "type": "L",
-      "value": 1008,
-      "name": "Invest 97S Core Low",
-      "coords": [
-        -10.0,
-        66.1
-      ]
-    },
     {
       "type": "H",
       "value": 1026,
@@ -130,15 +58,5 @@
       ]
     }
   ],
-  "windVectors": [
-    {
-      "coords": [
-        -9.7,
-        66.4
-      ],
-      "dir": 200,
-      "speed": 20,
-      "label": "20 kts (97S)"
-    }
-  ]
+  "windVectors": []
 }
