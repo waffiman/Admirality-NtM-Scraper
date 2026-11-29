@@ -332,10 +332,11 @@
         setVis("ow-bathy-soundings", z >= 10);
         try {
           if (this._glMap.getLayer("ow-bathy-color-relief")) {
+            // Cap opacity so depth tint never visually smothers seamarks / light sectors above.
             this._glMap.setPaintProperty(
               "ow-bathy-color-relief",
               "color-relief-opacity",
-              z < 4 ? 0.55 : z < 7 ? 0.68 : 0.78
+              z < 4 ? 0.48 : z < 7 ? 0.56 : 0.62
             );
           }
         } catch (e) {}
@@ -432,7 +433,7 @@
           source: "seascape-dem",
           paint: {
             "color-relief-color": BATHY_COLOR_RELIEF,
-            "color-relief-opacity": 0.78
+            "color-relief-opacity": 0.58
           }
         },
         {

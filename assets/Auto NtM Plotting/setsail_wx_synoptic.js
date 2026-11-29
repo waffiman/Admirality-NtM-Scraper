@@ -2166,12 +2166,15 @@
   }
 
 
-  function precipDensityThreshold(pop) {
+  // PoP → matrix cell size (fraction of wind/current cell). High PoP = tight regular grid.
+  function precipMatrixStepFrac(pop) {
     var p = Number(pop);
     if (!Number.isFinite(p) || p < 12) return 0;
-    if (p < 40) return 28;
-    if (p < 70) return 58;
-    return 90;
+    if (p < 30) return 0.72; // sparse but still a regular lattice
+    if (p < 50) return 0.48;
+    if (p < 70) return 0.34; // ~60% → dense readable matrix
+    if (p < 85) return 0.26;
+    return 0.20; // near-full droplet field
   }
 
   function precipOpacityFromMmH(mmh) {
@@ -2746,25 +2749,33 @@
         }
       }
 
-      // Channel 4b: Precipitation droplet grid — half-cell offset so drops sit between wind/current arrows
+      // Channel 4b: Precipitation droplet MATRIX — half-cell offset vs wind/current arrows.
+      // Density is encoded as grid spacing (not random thinning): high PoP → tight regular lattice.
       var showPrecip = wxSub.precip !== false;
       var precipCount = 0;
       if (showPrecip && !fastDragMode) {
-        var half = cellPx * 0.5;
-        var dropScale = zoom <= 3 ? 0.72 : (zoom <= 5 ? 0.85 : 0.95);
-        for (var iyP = iyStart; iyP <= iyEnd; iyP++) {
-          var wyP = iyP * cellPx + half;
+        var halfWind = cellPx * 0.5;
+        // Finest matrix step used for sampling; local PoP decides whether a cell is active
+        // and which coarser sublattice (stride) it belongs to.
+        var baseStep = Math.max(18, cellPx * 0.20);
+        var dropScale = zoom <= 3 ? 0.62 : (zoom <= 5 ? 0.72 : 0.82);
+        var ixP0 = Math.floor((originX - halfWind - 24) / baseStep);
+        var ixP1 = Math.ceil((originX + cw - halfWind + 24) / baseStep);
+        var iyP0 = Math.floor((originY - halfWind - 24) / baseStep);
+        var iyP1 = Math.ceil((originY + ch - halfWind + 24) / baseStep);
+        for (var iyP = iyP0; iyP <= iyP1; iyP++) {
+          var wyP = iyP * baseStep + halfWind;
           var cyP = wyP - originY;
-          if (cyP < -16 || cyP > ch + 16) continue;
+          if (cyP < -14 || cyP > ch + 14) continue;
           var rowLatP = map.unproject(L.point(originX, wyP), zoom).lat;
           if (Math.abs(rowLatP) > 82) continue;
-          for (var icP = 0; icP < numSymCols; icP++) {
-            var wxP = (ixStart + icP) * cellPx + half;
+          for (var ixP = ixP0; ixP <= ixP1; ixP++) {
+            var wxP = ixP * baseStep + halfWind;
             var cxP = wxP - originX;
-            if (cxP < -16 || cxP > cw + 16) continue;
+            if (cxP < -14 || cxP > cw + 14) continue;
             var nearStormP = false;
             for (var sP = 0; sP < stormPts.length; sP++) {
-              if (Math.hypot(cxP - stormPts[sP].x, cyP - stormPts[sP].y) < 26) {
+              if (Math.hypot(cxP - stormPts[sP].x, cyP - stormPts[sP].y) < 24) {
                 nearStormP = true;
                 break;
               }
@@ -2773,16 +2784,16 @@
             var colLngP = map.unproject(L.point(wxP, originY), zoom).lng;
             var valP = sampleGridFieldAtLatLon(grid, rowLatP, colLngP);
             var popP = valP && valP.precipPop != null ? Number(valP.precipPop) : 0;
-            var dens = precipDensityThreshold(popP);
-            if (dens <= 0) continue;
-            // Stable pseudo-hash keeps density spatially coherent while thinning the grid
-            var h = ((ixStart + icP) * 73856093) ^ (iyP * 19349663) ^ 83492791;
-            var bucket = Math.abs(h) % 100;
-            if (bucket >= dens) continue;
+            var stepFrac = precipMatrixStepFrac(popP);
+            if (stepFrac <= 0) continue;
+            // Keep a regular matrix: only occupy every Nth fine-grid node for this PoP band
+            var stride = Math.max(1, Math.round(stepFrac / 0.20));
+            if ((ixP % stride) !== 0 || (iyP % stride) !== 0) continue;
             var mmP = valP && valP.precipMmH != null ? Number(valP.precipMmH) : 0;
             var op = precipOpacityFromMmH(mmP);
             if (op < 0.18) continue;
-            drawRaindrop(ctx, cxP, cyP, op, dropScale);
+            var localScale = dropScale * (stride >= 3 ? 1.05 : (stride === 1 ? 0.88 : 0.96));
+            drawRaindrop(ctx, cxP, cyP, op, localScale);
             precipCount += 1;
           }
         }

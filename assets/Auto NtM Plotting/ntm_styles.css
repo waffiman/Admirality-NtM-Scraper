@@ -16060,6 +16060,30 @@
 
 }
 
+/* v5.284: keep ECDIS bathymetry GL under navigational marks / light sectors */
+.leaflet-pane.leaflet-owBathyPane-pane,
+.leaflet-owBathyPane-pane {
+  z-index: 250 !important;
+  isolation: isolate;
+}
+.leaflet-pane.leaflet-owBathyPane-pane .setsail-ow-gl-root,
+.leaflet-pane.leaflet-owBathyPane-pane .maplibregl-canvas-container,
+.leaflet-pane.leaflet-owBathyPane-pane canvas {
+  z-index: 0 !important;
+}
+.leaflet-pane.leaflet-lightSectorsPane-pane,
+.leaflet-lightSectorsPane-pane {
+  z-index: 560 !important;
+  transform: translateZ(0);
+}
+.leaflet-pane.leaflet-tssPane-pane,
+.leaflet-tssPane-pane {
+  z-index: 520 !important;
+}
+.leaflet-overlay-pane {
+  z-index: 450 !important;
+}
+
 .setsail-ow-gl-root .maplibregl-ctrl-bottom-left,
 
 .setsail-ow-gl-root .maplibregl-ctrl-bottom-right,

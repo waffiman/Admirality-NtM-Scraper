@@ -19792,8 +19792,10 @@ function initNtMMap() {
       if (!mapRef || typeof mapRef.getPane !== "function") return;
       if (!mapRef.getPane("tssPane")) {
         const p = mapRef.createPane("tssPane");
-        p.style.zIndex = "430";
+        p.style.zIndex = "520";
         p.style.pointerEvents = "none";
+      } else {
+        try { mapRef.getPane("tssPane").style.zIndex = "520"; } catch (eTssZ) {}
       }
     }
 
@@ -19881,11 +19883,30 @@ function initNtMMap() {
 
     function ensureLightSectorsPane(mapRef) {
       if (!mapRef || typeof mapRef.getPane !== "function") return;
+      // Keep light sectors ABOVE bathymetry MapLibre (owBathyPane ~250).
+      // WebGL canvases can composite above later HTML panes unless nav panes are promoted.
       if (!mapRef.getPane("lightSectorsPane")) {
         const p = mapRef.createPane("lightSectorsPane");
-        p.style.zIndex = "440";
+        p.style.zIndex = "560";
         p.style.pointerEvents = "none";
+      } else {
+        try {
+          const lsPane = mapRef.getPane("lightSectorsPane");
+          lsPane.style.zIndex = "560";
+          lsPane.style.pointerEvents = "none";
+        } catch (eLsZ) {}
       }
+      try {
+        const ov = mapRef.getPane("overlayPane");
+        if (ov && Number(ov.style.zIndex || 0) < 450) ov.style.zIndex = "450";
+      } catch (eOvZ) {}
+      try {
+        const bathyPane = mapRef.getPane("owBathyPane");
+        if (bathyPane) {
+          bathyPane.style.zIndex = "250";
+          bathyPane.style.isolation = "isolate";
+        }
+      } catch (eBathyZ) {}
     }
 
     function buildLightSectorArc(lat, lon, startDeg, endDeg, radiusNm) {
