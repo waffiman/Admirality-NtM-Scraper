@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T12:58:50Z",
-  "generatedAt": "2026-11-29T12:58:50Z",
+  "updatedAt": "2026-11-29T21:15:17Z",
+  "generatedAt": "2026-11-29T21:15:17Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,388 @@
   ],
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "SN-0D84CBCFE6",
+      "title": "Panama Canal schedules second auction for 66 Panamax transit slots",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/panama-canal-schedules-second-auction-for-66-panamax-transit-slots/",
+      "publishedAt": "2026-11-29T21:00:48Z",
+      "category": "Ports & Terminals",
+      "region": "Panama Canal & Caribbean",
+      "regions": [
+        "Panama Canal & Caribbean",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "lpg",
+        "panama"
+      ],
+      "coords": [
+        9.08,
+        -79.68
+      ],
+      "navarea": "IV",
+      "image": "https://container-news.com/wp-content/uploads/2026/11/J4Q5LAPKL5EQBE2W7G57HVR2HA-300x200.jpg",
+      "summary": "The Panama Canal Authority (ACP) has announced a second auction for 66 transit slots under its Long-Term Slot Allocation (LoTSA) Panamax Pilot Program, following the first allocation round held on 24 November 2026. The new auction will take place on 3 December and will offer 13 packages that remained unawarded during...",
+      "body": "The Panama Canal Authority (ACP) has announced a second auction for 66 transit slots under its Long-Term Slot Allocation (LoTSA) Panamax Pilot Program, following the first allocation round held on 24 November 2026. The new auction will take place on 3 December and will offer 13 packages that remained unawarded during the initial competition. These represent 36 northbound and 30 southbound transits, covering booking dates between 3 January and 3 April 2027. According to the ACP, the remaining packages have been reconfigured and will be offered under the same terms, requirements and benefits established for the original programme. The auction will run from 10:00 a.m. to 11:50 a.m. Panama local time, with bidding organised into staggered cycles for different package types. The second round follows the launch of the LoTSA Panamax pilot, which was introduced to give shipping companies greater certainty when planning transits during the 2027 dry season. By securing slots several months in advance, operators can reduce their dependence on shorter-term booking competitions and plan vessel movements more effectively. The programme initially offered 51 packages comprising 288 transit slots, including 147 northbound and 141 southbound passages. Following the first sealed-bid competition, the ACP is now making the remaining 66 slots available through a further allocation round. The Panamax pilot complements the existing LoTSA Neopanamax programme, extending long-term booking arrangements to vessels using the canal’s smaller locks. The slots offered in the latest auction cover dry bulk, tanker and LPG shipping segments. The ACP confirmed that capacity not allocated through LoTSA will continue to be made available through the canal’s regular reservation system and auctions. The initiative forms part of the authority’s efforts to provide more predictable transit arrangements as shipping companies prepare their schedules for the coming dry season.",
+      "takeaways": [
+        "The Panama Canal Authority (ACP) has announced a second auction for 66 transit slots under its Long-Term Slot Allocation (LoTSA) Panamax Pilot Program, following the first allocation round held on 24 November 2026.",
+        "The new auction will take place on 3 December and will offer 13 packages that remained unawarded during the initial competition.",
+        "These represent 36 northbound and 30 southbound transits, covering booking dates between 3 January and 3 April 2027."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-9E6B0F457F",
+      "title": "MSC to apply peak season surcharge on European short-sea trades",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/msc-to-apply-peak-season-surcharge-on-european-short-sea-trades/",
+      "publishedAt": "2026-11-29T19:00:16Z",
+      "category": "Ports & Terminals",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "Panama Canal & Caribbean",
+        "Baltic Sea & Northern Europe"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "panama"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://container-news.com/wp-content/uploads/2026/06/1780468548114-300x225.jpeg",
+      "summary": "MSC will introduce a Peak Season Surcharge (PSS) on short-sea shipments to and from Scandinavia and the Baltic, North West Continent ports, the UK, northern Spain, Málaga and Portugal. The surcharge will apply to shipments with a bill of lading dated 7 December 2026 or later and will remain in effect until further...",
+      "body": "Rates & Surcharges Top Right MSC to apply peak season surcharge on European short-sea trades November 29, 2026 Facebook Twitter WhatsApp Linkedin Email MSC will introduce a Peak Season Surcharge (PSS) on short-sea shipments to and from Scandinavia and the Baltic, North West Continent ports, the UK, northern Spain, Málaga and Portugal. The surcharge will apply to shipments with a bill of lading dated 7 December 2026 or later and will remain in effect until further notice. MSC has set the charge at €100, £85 or US$110 per container for dry and reefer equipment of all sizes. TAGS Mediterranean Shipping Co. (MSC) Facebook Twitter WhatsApp Linkedin Email Previous article Nirint Shipping launches direct Sagunto–Mariel service Next article Panama Canal schedules second auction for 66 Panamax transit slots Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "The surcharge will apply to shipments with a bill of lading dated 7 December 2026 or later and will remain in effect until further notice.",
+        "MSC has set the charge at €100, £85 or US$110 per container for dry and reefer equipment of all sizes.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-895EDB60F6",
+      "title": "US disables ship in Gulf of Oman under Iran blockade",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/us-disables-ship-in-gulf-of-oman-under-iran-blockade/",
+      "publishedAt": "2026-11-29T18:00:58Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "US West Coast & Pacific"
+      ],
+      "tags": [
+        "port",
+        "hormuz"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "summary": "The United States military on Friday announced it had fired at a ship in the Gulf of Oman that it said was violating Washington’s blockade of Iranian ports. A US aircraft fired “precision munitions” in the stern of the Palau-flagged Pacific Archer, US Central Command (CENTCOM), said, adding that it “continues to...",
+      "body": "US disables ship in Gulf of Oman under Iran blockade in International Shipping News 29/11/2026 The United States military on Friday announced it had fired at a ship in the Gulf of Oman that it said was violating Washington’s blockade of Iranian ports. A US aircraft fired “precision munitions” in the stern of the Palau-flagged Pacific Archer, US Central Command (CENTCOM), said, adding that it “continues to strictly enforce the [US] blockade.” CENTCOM oversees US forces in the Middle East. The statement said that “the ship’s propulsion was ultimately disabled” and stressed that “the civilian crew was unharmed.” It said that the ship had left the Iranian port of Bandar Abbas. The US blockade has disabled six ships and redirected 158 others. Washington launched its blockade of Iranian ports in mid-July following the collapse of an agreement with Tehran. The war broke out in February after the US and Israel launched strikes on Iran, which prompted Tehran to impose its own blockade on the Strait of Hormuz. Kuwait summons Iran ambassador over strike on military site Meanwhile, Kuwait summoned Iran’s ambassador after a Thursday drone strike killed two Italian technicians at a Kuwaiti military site. A Kuwaiti citizen and a Pakistani citizen were also injured and hospitalized in the attack. Iran has denied responsibility for the strike. Kuwait’s Foreign Ministry said Deputy Foreign Minister Hamad Al-Mashaan condemned the “continued Iranian attacks” and said Kuwait reserved its right to self-defense. The two technicians worked for Rheinmetall Italia, a subsidiary of the German defense firm Rheinmetall. UN Secretary-General Antonio Guterres condemned the strike, calling on “all parties to exercise restraint.” Guterres is “deeply concerned by the continued escalation in the region,” according to his spokesman, Stephane Dujarric. “Renewed hostilities would have devastating consequences for the region and beyond.” Source: DW 2026-11-29 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "The statement said that “the ship’s propulsion was ultimately disabled” and stressed that “the civilian crew was unharmed.” It said that the ship had left the Iranian port of Bandar Abbas.",
+        "The US blockade has disabled six ships and redirected 158 others.",
+        "Washington launched its blockade of Iranian ports in mid-July following the collapse of an agreement with Tehran."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-1CB42349AD",
+      "title": "The Port of Bilbao presents itself in Colombia as the gateway between South America and Atlantic Europe",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/the-port-of-bilbao-presents-itself-in-colombia-as-the-gateway-between-south-america-and-atlantic-europe/",
+      "publishedAt": "2026-11-29T18:00:56Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "China & East Asia",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "imo"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80",
+      "summary": "The Bilbao Port Authority and Uniport, its multimodal logistics cluster, have taken active part in the FITAC 2026 International Congress, organised by the Colombian Federation of Logistics Agents in International Trade, from 25 to 27 November. Ivan Jimenez, President of the Bilbao Port Authority, and F. Jaber...",
+      "body": "The Port of Bilbao presents itself in Colombia as the gateway between South America and Atlantic Europe in Port News 29/11/2026 The Bilbao Port Authority and Uniport, its multimodal logistics cluster, have taken active part in the FITAC 2026 International Congress, organised by the Colombian Federation of Logistics Agents in International Trade, from 25 to 27 November. Ivan Jimenez, President of the Bilbao Port Authority, and F. Jaber Bringas, President of Uniport, have headed the delegation from the Bilbao port community, which has had a stand to showcase the Port of Bilbao as an efficient and competitive gateway between South America and Atlantic Europe. Over the course of these three days, the two organisations have engaged in business meetings with international industry representatives, sharing their experiences and attending the conference programme. In this respect, the programme has included a panel discussion entitled ‘How can we prepare for future disruptions in maritime transport?̕, featuring Ivan Jimenez, President of the Bilbao Port Authority, alongside Manuel Buitrago, President and CEO of the Barranquilla Port Group; Minghui Wang, Managing Director of COSCO Shipping Lines in Colombia; Ricardo Román, Managing Director of Sociedad Portuaria Palermo; Alberto José Acuña, CEO of COMPAS; and Ginna Castro, Commercial Vice-President of Puerto Antioquia. The panel was moderated by Miguel Garín, Director of International Development at Fundación Valenciaport. The FITAC International Congress, held in Cartagena de Indias, has brought together over 600 top-level international logistics operators, and is the leading logistics, customs and foreign trade congress in Latin America; as such, an event that representatives from the Port of Bilbao were keen not to miss. This marks the second time this year that the Bilbao port community has travelled to South America, following its attendance last April at Intermodal South America in São Paulo. Competitive advantages In the words of F. Jaber Bringas, President of Uniport: “The Port of Bilbao is the natural port for South American foreign trade with Europe. We have the infrastructure, multimodal connections and logistics services for all types of goods that Latin American companies may export to or import from Europe. We handle all types of cargo, from liquid and solid bulk to breakbulk and containers, as well as chilled and frozen foodstuffs, bulk food products, machinery and capital goods, special cargo, chemical and steel products and much more, with specialised terminals adapted to handle each type of cargo.” The president of Uniport also highlights that “Bilbao is a fast-moving and efficient port with no operational congestion, which helps to optimise port call times.” For his part, Ivan Jimenez, President of the Bilbao Port Authority, sees participation in FITAC as a key factor in strengthening economic relations between Colombia and Europe. With reference to the Port of Bilbao, he explained that “as the main port handling around 38 per cent of the tonnage for the whole of the north of the Iberian Peninsula, and since the trade agreement between Colombia and the European Union came into force in 2013, companies in both markets have benefited from a regulatory framework that facilitates trade between them. We want to continue leveraging this opportunity, bringing Colombian products closer to European markets and supporting local companies in gaining access to Colombia.” “In addition to this relationship,” he added, “new opportunities are opening up in other Latin American countries as a result of the EU–Mercosur agreement. This strengthening of trade links between the two regions reinforces the role of ports as infrastructure at the service of business activity, investment and employment.” Jimenez highlighted that “Bilbao offers connectivity that ensures the continuity of maritime transport to centres of production and consumption, and is the leading port in the Iberian Peninsula in terms of rail connectivity. The direct link with Cartagena is complemented by rail services to the main industrial and logistics hubs of the Iberian Peninsula, road links to mainland Spanish markets and to the south of France, and shipping routes to northern Europe. Our aim is to strengthen this role as a gateway for trade between both sides of the Atlantic.” “As the Port Authority, we are working to ensure that port infrastructure, connectivity and investment meet the present and future needs of business. Our commitment to rail, digitalisation and electrification forms part of that vision. Our presence in Cartagena, alongside Uniport, is an opportunity to strengthen cooperation with Colombia’s ports and logistics community, and to contribute to supply chains that are more competitive and better prepared to cope with disruptions”, he concluded. Source: Port of Bilbao 2026-11-29 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Ivan Jimenez, President of the Bilbao Port Authority, and F.",
+        "Over the course of these three days, the two organisations have engaged in business meetings with international industry representatives, sharing their experiences and attending the conference programme.",
+        "The panel was moderated by Miguel Garín, Director of International Development at Fundación Valenciaport."
+      ],
+      "readingMinutes": 4,
+      "readMinutes": 4
+    },
+    {
+      "id": "SN-E2D30C7019",
+      "title": "Barcelona launches tender for company to build and operate shore power system at port",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/barcelona-launches-tender-for-company-to-build-and-operate-shore-power-system-at-port/",
+      "publishedAt": "2026-11-29T18:00:54Z",
+      "category": "Weather & Cyclones",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "bunker"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=900&q=80",
+      "summary": "The Port of Barcelona’s board has approved a public tender for setting up a single company to design, build, run and maintain onshore power supply (OPS) at the port. OPS lets berthed ships shut down their engines and draw electricity from the quay instead of burning bunker fuel for onboard power. The company will...",
+      "body": "Barcelona launches tender for company to build and operate shore power system at port in Port News 29/11/2026 The Port of Barcelona’s board has approved a public tender for setting up a single company to design, build, run and maintain onshore power supply (OPS) at the port. OPS lets berthed ships shut down their engines and draw electricity from the quay instead of burning bunker fuel for onboard power. The company will take over work already under way, including the port substation, medium-voltage networks and quayside connections. It will then complete the work related to transformer and frequency conversion centres, ship connection systems, cable management and control systems. The port authority will hold 30% stake in the concession company, which must invest €150 million ($165 million) to complete OPS at container, ferry and cruise terminals before 2030. The €150 million is the balance of the €215 million ($236 million) Nexigen quay electrification plan of the port. The port has spent or is spending €65 million ($71 million) so far, and the plan already supplies power to container ships and ferries, the port said. The port authority did not say when bids are due. The port’s new substation, with an 80 MW connection to Spanish grid operator Red Eléctrica’s Cerdà substation, will start up in the first quarter of 2027. The first OPS at cruise terminals will be installed during 2027, and the rest at container, ferry and cruise terminals will be completed before 2030. Barcelona started shore power at a container terminal run by Hutchison Ports in July 2024, with an 8 MW system that connects two ships at once. It received its first OPS system for ferries at Italian shipping group Grimaldi Group’s terminal in 2024, and the system started operating in 2025. Under FuelEU Maritime, container and passenger ships above 5,000 GT must use shore power or an equivalent zero-emission technology at the EU’s main ports from January 2030. Valencia tendered a substation in October to support its own shore power rollout. Source: By Tuhin Roy, ENGINE, https://www.engine.online/news/ 2026-11-29 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "OPS lets berthed ships shut down their engines and draw electricity from the quay instead of burning bunker fuel for onboard power.",
+        "The company will take over work already under way, including the port substation, medium-voltage networks and quayside connections.",
+        "It will then complete the work related to transformer and frequency conversion centres, ship connection systems, cable management and control systems."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-9DDD1A36D1",
+      "title": "42nd OPEC and non-OPEC Ministerial Meeting",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/42nd-opec-and-non-opec-ministerial-meeting/",
+      "publishedAt": "2026-11-29T18:00:52Z",
+      "category": "Shipping & Tankers",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "shipping",
+        "singapore"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.unsplash.com/photo-1605281317010-fe5ffe798166?auto=format&fit=crop&w=900&q=80",
+      "summary": "In light of the continued commitment of the OPEC and non-OPEC Participating Countries in the Declaration of Cooperation (DoC) to achieve and sustain a stable oil market, the Participating Countries decided to: 1. Reaffirm the Framework of the Declaration of Cooperation, signed on 10 December 2016 and further endorsed...",
+      "body": "42nd OPEC and non-OPEC Ministerial Meeting in Oil & Companies News 29/11/2026 In light of the continued commitment of the OPEC and non-OPEC Participating Countries in the Declaration of Cooperation (DoC) to achieve and sustain a stable oil market, the Participating Countries decided to: 1. Reaffirm the Framework of the Declaration of Cooperation, signed on 10 December 2016 and further endorsed in subsequent meetings. 2. Reaffirm the mandate of the Joint Ministerial Monitoring Committee (JMMC) to closely review global oil market conditions and oil production levels, assisted by the OPEC Secretariat. The JMMC meeting is to be held every two months. 3. Reaffirm the JMMC’s authority to hold additional meetings, or to request an OPEC and non-OPEC Ministerial Meeting (ONOMM) at any time to address market developments, whenever deemed necessary. 4. Endorse the outcome of the Maximum Sustainable Production Capacity (MSC) assessment of the Participating Countries as a reference for determining 2027 production baselines, while noting that some Participating Countries requested further deliberations with the independent consultants to be concluded by the end of March 2027. 5. In view of current market conditions and uncertainty, the Participating Countries agreed to continue consultations and assess market developments, through existing mechanisms, with a decision on the required production levels for the subsequent period to be taken using the MSC assessment results at the 43rd OPEC and non-OPEC Ministerial Meeting on 6 June 2027, or earlier, if market conditions may permit. 6. Endorse the Charter of Cooperation (CoC) 2027 Calendar developed by OPEC Secretariat, including the selected studies, to achieve the objectives of the Charter of Cooperation (CoC), to start in January 2027. 7. Hold the 43rd OPEC and non-OPEC Ministerial Meeting on 6 June 2027. Source: OPEC 2026-11-29 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Reaffirm the Framework of the Declaration of Cooperation, signed on 10 December 2016 and further endorsed in subsequent meetings.",
+        "Reaffirm the mandate of the Joint Ministerial Monitoring Committee (JMMC) to closely review global oil market conditions and oil production levels, assisted by the OPEC Secretariat.",
+        "The JMMC meeting is to be held every two months."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-D990B6A520",
+      "title": "Nirint Shipping launches direct Sagunto–Mariel service",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/nirint-shipping-launches-direct-sagunto-mariel-service/",
+      "publishedAt": "2026-11-29T17:00:50Z",
+      "category": "Ports & Terminals",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://container-news.com/wp-content/uploads/2026/11/images-12-300x127.jpg",
+      "summary": "Nirint Shipping will launch a monthly container service linking Sagunto, near Valencia in Spain, directly with the Cuban port of Mariel. The first departure from Sagunto is scheduled for the last week of November 2026. Nirint has named BF Carp as the vessel for the service. According to DynaLiners, the ship has a...",
+      "body": "Services Top Right Nirint Shipping launches direct Sagunto–Mariel service November 29, 2026 Facebook Twitter WhatsApp Linkedin Email Nirint Shipping will launch a monthly container service linking Sagunto, near Valencia in Spain, directly with the Cuban port of Mariel. The first departure from Sagunto is scheduled for the last week of November 2026. Nirint has named BF Carp as the vessel for the service. According to DynaLiners, the ship has a capacity of approximately 1,000 TEU and will operate the shuttle on its own. TAGS Nirint Shipping Facebook Twitter WhatsApp Linkedin Email Previous article Maersk keeps Mexico inland fuel surcharge unchanged Next article MSC to apply peak season surcharge on European short-sea trades Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "The first departure from Sagunto is scheduled for the last week of November 2026.",
+        "Nirint has named BF Carp as the vessel for the service.",
+        "According to DynaLiners, the ship has a capacity of approximately 1,000 TEU and will operate the shuttle on its own."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-3942DE0428",
+      "title": "Maersk keeps Mexico inland fuel surcharge unchanged",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/maersk-keeps-mexico-inland-fuel-surcharge-unchanged/",
+      "publishedAt": "2026-11-29T15:30:36Z",
+      "category": "Ports & Terminals",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://container-news.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-22-at-12.47.54-PM-1-300x200.jpeg",
+      "summary": "Maersk will continue to apply a temporary fuel surcharge of 2% of inland haulage charges in Mexico. The rate applies from 1 December 2026 for non-FMC shipments and from 1 January 2027 for FMC-regulated shipments. Maersk attributed the measure to higher fuel costs linked to developments in the Middle East. It will...",
+      "body": "Rates & Surcharges Top Right Maersk keeps Mexico inland fuel surcharge unchanged November 29, 2026 Facebook Twitter WhatsApp Linkedin Email BANGKOK MAERSK Maersk will continue to apply a temporary fuel surcharge of 2% of inland haulage charges in Mexico. The rate applies from 1 December 2026 for non-FMC shipments and from 1 January 2027 for FMC-regulated shipments. Maersk attributed the measure to higher fuel costs linked to developments in the Middle East. It will review the surcharge monthly and list it on invoices as the Export Fuel Surcharge (EFS) or Import Fuel Surcharge (IFS). For non-FMC shipments, the Price Calculation Date (PCD) is the estimated departure date of the first vessel in the latest booking confirmation issued at the customer’s request. For FMC-regulated shipments, it is the date Maersk or its authorised agent takes possession of the last container listed on the transport document. If destination inland haulage is booked after the cargo has departed the origin port, Maersk uses the date the import shipment was created. TAGS A.P. Moeller-Maersk Facebook Twitter WhatsApp Linkedin Email Previous article UNCTAD sees maritime trade stalling as container volumes grow Next article Nirint Shipping launches direct Sagunto–Mariel service Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "The rate applies from 1 December 2026 for non-FMC shipments and from 1 January 2027 for FMC-regulated shipments.",
+        "Maersk attributed the measure to higher fuel costs linked to developments in the Middle East.",
+        "It will review the surcharge monthly and list it on invoices as the Export Fuel Surcharge (EFS) or Import Fuel Surcharge (IFS)."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-541C97EEEF",
+      "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
+      "publishedAt": "2026-11-29T15:08:11Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "red sea",
+        "safety"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "summary": "By Eman Abouhassira and Ahmed Tolba Nov 29 (Reuters) – Yemen’s Iran-aligned Houthis threatened on Sunday to strike Saudi Arabia’s Red Sea ports, including Jeddah, in retaliation for what they said was a...",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A ship passes by a beach in the Aqaba Gulf in front of Tiran island which transferred into Saudi Arabia in 2017 off the Red Sea resort of Sharm el-Sheikh, Egypt July 12, 2018. Picture taken July 12, 2018. REUTERS/Amr Abdallah Dalsh By Eman Abouhassira and Ahmed Tolba Nov 29 (Reuters) – Yemen’s Iran-aligned Houthis threatened on Sunday to strike Saudi Arabia’s Red Sea ports , including Jeddah, in retaliation for what they said was a Saudi attack on a major fuel terminal in Houthi-held territory in western Yemen. The threat marks a further escalation in hostilities between the kingdom and the Houthis, with both sides increasingly targeting economic infrastructure. Houthi-run Al Masirah TV reported that Saudi Arabia had attacked Ras Isa, the main port for fuel imports into Houthi-controlled areas, in Yemen’s western Hodeidah province. Moments earlier, the Saudi-led coalition had called on civilians to evacuate the port for their safety, in a statement accompanied by a map of the area. The coalition subsequently said it was carrying out a “military response” to Houthi attacks, without specifically confirming a strike on Ras Isa. Ras Isa served as a crude oil export terminal before Yemen’s war broke out in 2014 and has previously been targeted by both the United States and Israel. US forces struck Ras Isa in April 2025 in an operation designed to cut off the Houthis’ main fuel source and deprive the group of revenue. Israel also struck Ras Isa and two other Yemeni ports in July 2025, saying it was responding to repeated Houthi attacks on Israel. HOUTHIS URGE SHIPS TO LEAVE SAUDI PORTS The Houthis urged shipping companies to withdraw their vessels immediately from Saudi Red Sea ports and called on workers and civilians in the vicinity to evacuate. The group issued similar warnings earlier this month, when the Saudi-led coalition struck Yemen’s Hodeidah port, a major gateway for commercial imports and humanitarian aid serving millions of people in Houthi-controlled areas. The Houthis also claimed an attack on a port in Saudi Arabia’s southern Jazan province last week. Hostilities have intensified since the Houthis advanced towards the Bab al-Mandab Strait, a strategic shipping chokepoint linking the Red Sea to the Gulf of Aden. The group has stepped up attacks on Saudi airports, ports and energy facilities, while the kingdom has intensified airstrikes on Houthi targets in Yemen. Yemen’s war began in late 2014 when the Iran-aligned Houthis seized the capital Sanaa, prompting a Saudi-led military coalition to intervene in support of the internationally recognized government. A UN-brokered truce agreed in 2022 largely held until fighting resumed in July, worsening a long-running humanitarian crisis in Yemen. (Reporting by Eman Abouhassira, Ahmed Tolba and Mohammed Ghobari; Writing by Eman Abouhassira; Editing by Alison Williams and Christina Fincher) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Red Sea Gateway Terminal and CMA CGM Group have agreed to invest an initial $434 million to develop a new container terminal at Saudi Arabia’s Jeddah Islamic Port, adding up... July 7 (Reuters) – Israel has attacked Houthi targets in three Yemeni ports and a power plant, the Israeli military said early on Monday, marking the first Israeli attack on Yemen in almost a month.... By Mohammed Hatem and Marissa Newman Sep 29, 2024 (Bloomberg) –Israeli fighter jets bombed a seaport and several power stations in Yemen, its military said Sunday, following a string of attacks... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Join the leading maritime news network A ship passes by a beach in the Aqaba Gulf in front of Tiran island which transferred into Saudi Arabia in 2017 off the Red Sea resort of Sharm el-Sheikh, Egypt July 12, 2018.",
+        "The threat marks a further escalation in hostilities between the kingdom and the Houthis, with both sides increasingly targeting economic infrastructure."
+      ],
+      "readingMinutes": 4,
+      "readMinutes": 4
+    },
+    {
+      "id": "SN-D45D7FAD0C",
+      "title": "Greece Faces ‘Most Difficult’ Migrant Influx As 1,700 Rescued Or Arrive Near Crete",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/greece-faces-most-difficult-migrant-influx-as-1700-rescued-or-arrive-near-crete/",
+      "publishedAt": "2026-11-29T14:36:57Z",
+      "category": "Weather & Cyclones",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
+      ],
+      "tags": [
+        "port",
+        "red sea"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
+      "summary": "ATHENS, Nov 29 (Reuters) – Greece said on Sunday that the past 48 hours have been “the most difficult” of the year for migrant arrivals after about 1,000 people were rescued from...",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A undated handout photo provided by the Hellenic Coast Guard shows migrants onboard a boat during a rescue operation, before their boat capsized on the open sea, off Greece, June 14, 2023. Hellenic Coast Guard/Handout via REUTERS ATHENS, Nov 29 (Reuters) – Greece said on Sunday that the past 48 hours have been “the most difficult” of the year for migrant arrivals after about 1,000 people were rescued from boats off Crete and hundreds more reached the island over the weekend. Authorities rescued 190 people aboard three boats on Sunday after they were spotted by drones operated by the European Union’s border agency Frontex off Crete, the Greek coast guard said. They were taken to the nearby ports of Kaloi Limenes and Ierapetra, the Greek coast guard said. More than 1,000 migrants were rescued in more than a dozen separate operations off Crete on Saturday and a total of about 700 reached its shores, a Greek coast guard official told Reuters. The bodies of two migrants were recovered from a rocky stretch of land on the nearby island of Gavdos on the same day. Migration Minister Thanos Plevris told Skai television on Sunday that migrant arrivals over the past 48 hours had been the “most difficult” of the year, bringing the total number of migrants on the island to around 2,500 people, overwhelming local reception facilities. Hundreds of migrants were taken on buses to the Heraklion port in the east where many lodged outdoors as a temporary facility there was full, footage from local media showed. Plevris said a ship will sail to Crete next week to begin regular transfers of migrants to reception camps on the Greek mainland. Greece, a longstanding entry point to Europe for migrants and refugees from the Middle East, Africa and Asia, was on the frontline of Europe’s migration crisis in 2015 to 2016, when nearly one million people landed on its islands, mostly from Turkey. Although arrivals have since dropped as Athens has bolstered sea and border patrols, those from Libya have surged in recent years, mostly from Bangladesh and fleeing conflict in Sudan, opening a new southern route to the islands of Gavdos and the southern coast of Crete. The increase in migration across parts of Europe has fueled support for nationalist and far-right parties and pushed many governments towards tougher migration policies focused on border controls, deterrence and returns. Greece has stepped up repatriation of rejected asylum seekers so far this year and along with four other European Union countries, wants to send many of them to a deportation hub in Rwanda from next year. (Reporting by Angeliki Koutantou;Editing by Elaine Hardcastle) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! ATHENS, Dec 6 (Reuters) – Eighteen migrants drowned when their boat overturned 26 miles (40 km) south of the tiny southern Greek island of Chrysi, a coast guard official said on Saturday, while two... ADEN, Aug 3 (Reuters) – At least 54 died when a boat carrying around 150 people sank off Yemen’s coast in bad weather on Sunday, with dozens still unaccounted for, health officials said.... By Asli Kandemir (Bloomberg) Turkey said the Greek Coast Guard fired on a ship in international waters in the northern Aegean Sea, marking another potential escalation of tension between the NATO... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Authorities rescued 190 people aboard three boats on Sunday after they were spotted by drones operated by the European Union’s border agency Frontex off Crete, the Greek coast guard said.",
+        "They were taken to the nearby ports of Kaloi Limenes and Ierapetra, the Greek coast guard said."
+      ],
+      "readingMinutes": 4,
+      "readMinutes": 4
+    },
+    {
+      "id": "SN-8F335A8BD7",
+      "title": "UNCTAD sees maritime trade stalling as container volumes grow",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/unctad-sees-maritime-trade-stalling-as-container-volumes-grow/",
+      "publishedAt": "2026-11-29T14:00:39Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "red sea"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/06/paul-teysen-bukjsECgmeU-unsplash-300x199.jpg",
+      "summary": "Global seaborne trade is expected to stall in 2026, even as containerised trade grows by 3.3%, according to UN Trade and Development (UNCTAD). Container growth is forecast to slow from last year but still outpace maritime trade overall. Seaborne trade reached 12.3 billion tonnes in 2025, up 1.9% after growing 3.9% in...",
+      "body": "Global seaborne trade is expected to stall in 2026, even as containerised trade grows by 3.3%, according to UN Trade and Development (UNCTAD). Container growth is forecast to slow from last year but still outpace maritime trade overall. Seaborne trade reached 12.3 billion tonnes in 2025, up 1.9% after growing 3.9% in 2024. UNCTAD expects no growth in 2026 and projects a recovery of 3.2% in 2027. Despite flat cargo volumes, demand for maritime transport is projected to rise by 1.5% in tonne-miles, a measure that accounts for both cargo weight and distance travelled. Disruptions to major shipping routes have forced vessels onto longer voyages, raising fuel costs, stretching transit times and adding to port congestion. In the Red Sea, some liner operators have returned to the corridor, but many vessels continue to sail around the Cape of Good Hope. Container spot freight rates more than doubled between January and August 2026, UNCTAD said. Its analysis estimates that a sustained 70–80% rise in maritime fuel costs from pre-disruption levels would lift consumer prices by 0.19% globally, compared with 0.27% in small island developing states and 0.35% in least developed countries. UNCTAD urged governments and industry to plan alternative routes before disruptions occur and invest in better-connected, climate-resilient ports. It also called for predictable rules and affordable financing to support fleet renewal, alongside measures to protect seafarers and freedom of navigation.",
+      "takeaways": [
+        "Global seaborne trade is expected to stall in 2026, even as containerised trade grows by 3.3%, according to UN Trade and Development (UNCTAD).",
+        "Container growth is forecast to slow from last year but still outpace maritime trade overall.",
+        "Seaborne trade reached 12.3 billion tonnes in 2025, up 1.9% after growing 3.9% in 2024."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-EC54047C9C",
       "title": "CMA CGM restores Karachi call on EPIC service",
@@ -39,7 +421,7 @@
       "navarea": "IX",
       "image": "https://container-news.com/wp-content/uploads/2026/07/NAVIRE-CMA-CGM-NOTRE-DAME.png-300x169.webp",
       "summary": "CMA CGM will reinstate Karachi on its EPIC service in December, restoring a call that was replaced by Colombo in May 2025. According to DynaLiners, Colombo will drop out of the revised rotation. The first vessel on the revised service will be CMA CGM Centaurus, voyage EPC0Q0W19, which is scheduled to arrive in...",
-      "body": "Services Sticky News CMA CGM restores Karachi call on EPIC service November 29, 2026 Facebook Twitter WhatsApp Linkedin Email CMA CGM will reinstate Karachi on its EPIC service in December, restoring a call that was replaced by Colombo in May 2025. According to DynaLiners, Colombo will drop out of the revised rotation. The first vessel on the revised service will be CMA CGM Centaurus , voyage EPC0Q0W19, which is scheduled to arrive in Karachi on 13 December 2026. CMA CGM estimates a transit time of 21 days from Karachi to Southampton. The revised rotation, as reported by DynaLiners, is: Southampton – Rotterdam – Hamburg – Antwerp – Le Havre – Algeciras – Jeddah – Duqm – Nhava Sheva – Mundra – Karachi – Jeddah – Tangier – Southampton. TAGS CMA CGM Facebook Twitter WhatsApp Linkedin Email Previous article CMA CGM sets new FAK rates from South Asia to Europe and North Africa Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "body": "Services Sticky News CMA CGM restores Karachi call on EPIC service November 29, 2026 Facebook Twitter WhatsApp Linkedin Email CMA CGM will reinstate Karachi on its EPIC service in December, restoring a call that was replaced by Colombo in May 2025. According to DynaLiners, Colombo will drop out of the revised rotation. The first vessel on the revised service will be CMA CGM Centaurus , voyage EPC0Q0W19, which is scheduled to arrive in Karachi on 13 December 2026. CMA CGM estimates a transit time of 21 days from Karachi to Southampton. The revised rotation, as reported by DynaLiners, is: Southampton – Rotterdam – Hamburg – Antwerp – Le Havre – Algeciras – Jeddah – Duqm – Nhava Sheva – Mundra – Karachi – Jeddah – Tangier – Southampton. TAGS CMA CGM Facebook Twitter WhatsApp Linkedin Email Previous article CMA CGM sets new FAK rates from South Asia to Europe and North Africa Next article UNCTAD sees maritime trade stalling as container volumes grow Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
       "takeaways": [
         "According to DynaLiners, Colombo will drop out of the revised rotation.",
         "The first vessel on the revised service will be CMA CGM Centaurus , voyage EPC0Q0W19, which is scheduled to arrive in Karachi on 13 December 2026.",
@@ -184,78 +566,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-A039F1DBF7",
-      "title": "ONE cuts inland fuel charges in Thailand again",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/one-cuts-inland-fuel-charges-in-thailand-again/",
-      "publishedAt": "2026-11-29T03:30:56Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "suez"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://container-news.com/wp-content/uploads/2026/08/ONE-Truck-3-1280x640-1-300x150.jpg",
-      "summary": "Ocean Network Express (ONE) will reduce its Inland Fuel Charge for carrier haulage in Thailand from 4 December 2026. The new rates apply to imports and exports on both non-FMC and FMC-regulated trades, as well as Canadian trades. The charges will fall by about 22% across all three categories. They apply to containers...",
-      "body": "Rates & Surcharges Top Right ONE cuts inland fuel charges in Thailand again November 29, 2026 Facebook Twitter WhatsApp Linkedin Email Ocean Network Express (ONE) will reduce its Inland Fuel Charge for carrier haulage in Thailand from 4 December 2026. The new rates apply to imports and exports on both non-FMC and FMC-regulated trades, as well as Canadian trades. The charges will fall by about 22% across all three categories. They apply to containers moving through Laem Chabang terminals via Bangkok Private Wharfs or Lat Krabang, regardless of transport mode. Location Equipment Rate through 3 December Rate from 4 December Bangkok Private Wharfs 20-foot THB 270 THB 210 Bangkok Private Wharfs 40-foot THB 540 THB 420 Lat Krabang Per container THB 450 THB 350 The charge is listed as IFL for exports and IFD for imports. ONE reviews the rates every two weeks based on fuel costs. The charges remain in effect until further notice, subject to any applicable regulatory approvals and notice periods. TAGS Ocean Network Express (ONE) Facebook Twitter WhatsApp Linkedin Email Previous article Ocean Alliance set to route FAL1 via Suez in both directions Next article HHLA ends stock exchange listing after minority shareholder squeeze-out Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "The new rates apply to imports and exports on both non-FMC and FMC-regulated trades, as well as Canadian trades.",
-        "The charges will fall by about 22% across all three categories.",
-        "They apply to containers moving through Laem Chabang terminals via Bangkok Private Wharfs or Lat Krabang, regardless of transport mode."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-D358D6BF34",
-      "title": "Ocean Alliance set to route FAL1 via Suez in both directions",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/ocean-alliance-set-to-route-fal1-via-suez-in-both-directions/",
-      "publishedAt": "2026-11-29T02:00:48Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "suez",
-        "singapore"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://container-news.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-15-at-2.17.56-PM-4-300x200.webp",
-      "summary": "The Ocean Alliance is set to route the westbound leg of its Far East–North Europe FAL1 service through the Suez Canal, according to DynaLiners. The CMA CGM-operated service resumed eastbound Suez transits in October. The westbound switch would bring both directions of the service back through Suez. DynaLiners reports...",
-      "body": "Services Top Right Ocean Alliance set to route FAL1 via Suez in both directions November 29, 2026 Facebook Twitter WhatsApp Linkedin Email ONE CONTINUITY container ship The Ocean Alliance is set to route the westbound leg of its Far East–North Europe FAL1 service through the Suez Canal, according to DynaLiners. The CMA CGM-operated service resumed eastbound Suez transits in October. The westbound switch would bring both directions of the service back through Suez. DynaLiners reports that the change will reduce the number of vessels deployed from 15 to 14. CMA CGM’s service flyer lists 14 vessels and the following rotation: Ningbo – Shanghai – Shenzhen (Yantian) – Singapore – Tanger Med – Southampton – Dunkirk – Gdansk – Le Havre – Southampton – Port Klang – Ningbo. TAGS Ocean Network Express Facebook Twitter WhatsApp Linkedin Email Previous article Ohi container terminals earn Tokyo’s first Carbon Neutral Port certification Next article ONE cuts inland fuel charges in Thailand again Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "The CMA CGM-operated service resumed eastbound Suez transits in October.",
-        "The westbound switch would bring both directions of the service back through Suez.",
-        "DynaLiners reports that the change will reduce the number of vessels deployed from 15 to 14."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-C0D33BCB10",
       "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
       "source": "gCaptain",
@@ -327,114 +637,6 @@
       ],
       "readingMinutes": 4,
       "readMinutes": 4
-    },
-    {
-      "id": "SN-E4A4276251",
-      "title": "Ohi container terminals earn Tokyo’s first Carbon Neutral Port certification",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/ohi-container-terminals-earn-tokyos-first-carbon-neutral-port-certification/",
-      "publishedAt": "2026-11-29T00:00:45Z",
-      "category": "Ports & Terminals",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med",
-        "Japan & Korea"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "suez"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/11/261127-300x180.png",
-      "summary": "Terminals No. 1 and No. 2 at Tokyo’s Ohi Container Wharf have become the first in the Port of Tokyo to receive Japan’s Carbon Neutral Port (CNP) certification. The terminals, leased by K Line and operated by its subsidiary Daito Corporation, are also the first in the K Line Group to receive the certification. Japan’s...",
-      "body": "Port News Sticky News Ohi container terminals earn Tokyo’s first Carbon Neutral Port certification November 29, 2026 Facebook Twitter WhatsApp Linkedin Email Tokyo’s Ohi Container Wharf terminals No. 1 and No. 2 received Level 4++, the second-highest rating under Japan’s Carbon Neutral Port programme Terminals No. 1 and No. 2 at Tokyo’s Ohi Container Wharf have become the first in the Port of Tokyo to receive Japan’s Carbon Neutral Port (CNP) certification. The terminals, leased by K Line and operated by its subsidiary Daito Corporation, are also the first in the K Line Group to receive the certification. Japan’s Ministry of Land, Infrastructure, Transport and Tourism awarded the terminals a Level 4++ rating, the second highest under the programme. All gantry cranes at the two terminals use inverter controls, 92% of their rubber-tyred gantry cranes are hybrid, and all yard lighting is LED. The terminals have also introduced an incentive programme for vessels based on environmental performance. To ease congestion, they use a gate reservation system, open their gates early in the morning and allow trucks to drop off one container and collect another in a single visit. The certificates were presented on 26 November to Daito Corporation, which submitted the application, and its partners: K Line, the Tokyo Metropolitan Government Bureau of Port and Harbor, and Tokyo Port Terminal Corporation. TAGS Carbon Neutral Port Daito Corporation hybrid RTG cranes K-LINE Ohi Container Wharf PORT OF TOKYO terminal decarbonisation Facebook Twitter WhatsApp Linkedin Email Previous article ESL launches IRC2 service linking India with Jeddah and Aqaba Next article Ocean Alliance set to route FAL1 via Suez in both directions Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "Port News Sticky News Ohi container terminals earn Tokyo’s first Carbon Neutral Port certification November 29, 2026 Facebook Twitter WhatsApp Linkedin Email Tokyo’s Ohi Container Wharf terminals No.",
-        "2 received Level 4++, the second-highest rating under Japan’s Carbon Neutral Port programme Terminals No.",
-        "2 at Tokyo’s Ohi Container Wharf have become the first in the Port of Tokyo to receive Japan’s Carbon Neutral Port (CNP) certification."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-B7E9254DF6",
-      "title": "ESL launches IRC2 service linking India with Jeddah and Aqaba",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/esl-launches-irc2-service-linking-india-with-jeddah-and-aqaba/",
-      "publishedAt": "2026-11-28T22:00:15Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "China & East Asia",
-        "Japan & Korea"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "red sea"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2024/06/ESL-reefer-containers-300x203.png",
-      "summary": "ESL will launch its India Red Sea Connector 2 (IRC2) service from Mundra on 20 December 2026. The service will link Mundra and Nhava Sheva directly with Jeddah, Saudi Arabia, and Aqaba, Jordan. Nhava Sheva will also serve as a connection point for Red Sea-bound cargo from the Far East, Southeast Asia and East Africa....",
-      "body": "Services Sticky News ESL launches IRC2 service linking India with Jeddah and Aqaba November 29, 2026 Facebook Twitter WhatsApp Linkedin Email ESL will launch its India Red Sea Connector 2 (IRC2) service from Mundra on 20 December 2026. The service will link Mundra and Nhava Sheva directly with Jeddah, Saudi Arabia, and Aqaba, Jordan. Nhava Sheva will also serve as a connection point for Red Sea-bound cargo from the Far East, Southeast Asia and East Africa. ESL will offer inland and intermodal transport to and from both Indian ports and says Aqaba will provide onward access to Iraq and Gulf markets. IRC2 will complement ESL’s North Red Sea (NRS) service, which links Mundra with Sokhna, Aqaba and Sohar, and its South Red Sea (SRS) service, which links Mundra with Jeddah and Djibouti. TAGS Emirates Shipping Line Facebook Twitter WhatsApp Linkedin Email Previous article CSSC Hong Kong Shipping to acquire two 5,300 TEU containerships Next article Ohi container terminals earn Tokyo’s first Carbon Neutral Port certification Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "The service will link Mundra and Nhava Sheva directly with Jeddah, Saudi Arabia, and Aqaba, Jordan.",
-        "Nhava Sheva will also serve as a connection point for Red Sea-bound cargo from the Far East, Southeast Asia and East Africa.",
-        "ESL will offer inland and intermodal transport to and from both Indian ports and says Aqaba will provide onward access to Iraq and Gulf markets."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-6B09FBD3B7",
-      "title": "CSSC Hong Kong Shipping to acquire two 5,300 TEU containerships",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/cssc-hong-kong-shipping-to-acquire-two-5300-teu-containerships/",
-      "publishedAt": "2026-11-28T20:00:01Z",
-      "category": "Ports & Terminals",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "china"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/11/bt4ht-300x226.png",
-      "summary": "CSSC (Hong Kong) Shipping has agreed to take over shipbuilding contracts for two 5,300 TEU containerships through its subsidiary CA Shipping. The vessels are priced at US$61.4 million each, for a combined US$122.8 million. Under the agreements signed on 17 November 2026, CA Shipping will assume the rights and...",
-      "body": "News Top Right CSSC Hong Kong Shipping to acquire two 5,300 TEU containerships November 28, 2026 Facebook Twitter WhatsApp Linkedin Email Containers awaiting discharge at a port terminal, where electronics shipments begin their domestic leg CSSC (Hong Kong) Shipping has agreed to take over shipbuilding contracts for two 5,300 TEU containerships through its subsidiary CA Shipping. The vessels are priced at US$61.4 million each, for a combined US$122.8 million. Under the agreements signed on 17 November 2026, CA Shipping will assume the rights and obligations of the original buyer, ASL Shipping. Guangzhou Wenchong and China Shipbuilding Trading Company (CSTC) are the sellers. The ships are due for delivery by 30 September and 30 November 2028, respectively, subject to the contracts’ provisions on extensions and delays. In the same filing, CSSC Hong Kong Shipping disclosed separate contracts for two 80,000 dwt grain carriers at CNH326 million each. The transactions require approval from independent shareholders, and the agreements are also contingent on the relevant bareboat charters taking effect. TAGS CSSC Hong Kong Shipping Facebook Twitter WhatsApp Linkedin Email Previous article Hong Kong passes tax concessions for shipping and commodity trading Next article ESL launches IRC2 service linking India with Jeddah and Aqaba Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "The vessels are priced at US$61.4 million each, for a combined US$122.8 million.",
-        "Under the agreements signed on 17 November 2026, CA Shipping will assume the rights and obligations of the original buyer, ASL Shipping.",
-        "Guangzhou Wenchong and China Shipbuilding Trading Company (CSTC) are the sellers."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
     },
     {
       "id": "SN-0DEA86DAA1",
@@ -824,150 +1026,6 @@
       "readMinutes": 11
     },
     {
-      "id": "SN-970D7F3F10",
-      "title": "GMS Week 48 – The Price of Standing Still",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/gms-week-48-the-price-of-standing-still/",
-      "publishedAt": "2026-11-27T22:00:54Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Panama Canal & Caribbean",
-        "Baltic Sea & Northern Europe"
-      ],
-      "tags": [
-        "tanker",
-        "port",
-        "panama"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
-      "summary": "Stability in the recycling market is becoming increasingly deceptive. While recycling indications remain unchanged across all four destinations, the commercial circumstances supporting them continue to evolve. Nowhere is this more apparent than in Bangladesh, where financially stretched recyclers are pursuing...",
-      "body": "GMS Week 48 – The Price of Standing Still in Weekly Demolition Reports 28/11/2026 Stability in the recycling market is becoming increasingly deceptive. While recycling indications remain unchanged across all four destinations, the commercial circumstances supporting them continue to evolve. Nowhere is this more apparent than in Bangladesh, where financially stretched recyclers are pursuing additional tonnage despite challenging downstream conditions. The overall market has barely moved, but maintaining that position is becoming a more complicated exercise for buyers. Dry freight has reversed last week’s retreat, with the Baltic Dry Index advancing from 2,901 on November 19 to 3,152 on Thursday, November 26. Capesizes strengthened to 5,100, Panamaxes improved to 2,273 and Supramaxes edged higher to 1,816. The recovery provides ageing vessels with renewed employment opportunities, offering little encouragement to recyclers awaiting a more consistent flow of candidates. Crude oil also reversed its recent downward trajectory. Brent traded around USD 97 per barrel on Friday morning, with WTI approaching USD 86, as renewed concerns over Middle Eastern energy supplies and shipping security supported prices. The recovery threatens to erode some of the recent relief in energy costs, while continuing uncertainty surrounding Gulf trading conditions may prolong employment opportunities for older tankers. Regional steel markets provided limited encouragement. Indian plate weakened considerably compared with last Friday, while Chinese quotations extended their decline. Bangladesh and Pakistan remained unchanged throughout the week. With downstream fundamentals offering little justification for stronger purchasing ideas, competition driven primarily by yard requirements deserves increasingly careful consideration. Bangladesh continues to display mixed buying sentiment, with financial commitments influencing the purchasing behaviour of certain recyclers. India encountered another regulatory hurdle following the European Parliament’s vote opposing the inclusion of two Alang facilities on the European List. Pakistan and Turkey maintained their measured approaches without any material change in underlying recycling sentiment. Waterfront activity continued across Alang and Chattogram, where several previously secured vessels progressed through delivery. Gadani’s position remained unchanged. Despite these movements, no new recycling sales were reported during the week, leaving the fresh sales pipeline considerably quieter than the operational waterfront. The market approaches December with familiar pricing but increasingly demanding commercial calculations. Stronger freight has restored confidence to owners, while recyclers must contend with uneven steel markets and the financial consequences of securing scarce tonnage. Standing still may appear the safest course, but for buyers carrying substantial financial commitments, even maintaining an existing position comes at a cost. For Week 48 of 2026, GMS Market Rankings / Vessel indications are as below. Download PDF Source: GMS,Inc. https://www.gmsinc.net/gms_new/index.php/web 2026-11-28 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "GMS Week 48 – The Price of Standing Still in Weekly Demolition Reports 28/11/2026 Stability in the recycling market is becoming increasingly deceptive.",
-        "While recycling indications remain unchanged across all four destinations, the commercial circumstances supporting them continue to evolve.",
-        "Nowhere is this more apparent than in Bangladesh, where financially stretched recyclers are pursuing additional tonnage despite challenging downstream conditions."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-25E4A9DE26",
-      "title": "VHBS New ConTex Container Ship Time Charter Assessment Index Week 48",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/vhbs-new-contex-container-ship-time-charter-assessment-index-week-48-3/",
-      "publishedAt": "2026-11-27T22:00:54Z",
-      "category": "Ports & Terminals",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80",
-      "summary": "The New ConTex gained another 5 points this week, bringing the index to 1,697. This represents an increase of 0.3% week-on-week and 1.1% Source: Verband Hamburger und Bremer Schiffsmakler e.V",
-      "body": "VHBS New ConTex Container Ship Time Charter Assessment Index Week 48 in Weekly Container Reports Index 28/11/2026 The New ConTex gained another 5 points this week, bringing the index to 1,697. This represents an increase of 0.3% week-on-week and 1.1% Download PDF Source: Verband Hamburger und Bremer Schiffsmakler e.V 2026-11-28 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "VHBS New ConTex Container Ship Time Charter Assessment Index Week 48 in Weekly Container Reports Index 28/11/2026 The New ConTex gained another 5 points this week, bringing the index to 1,697.",
-        "This represents an increase of 0.3% week-on-week and 1.1% Download PDF Source: Verband Hamburger und Bremer Schiffsmakler e.V 2026-11-28 hellenicshippingnews...",
-        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-1A77D18AB1",
-      "title": "Frantic back-room haggling as climate deal for global shipping goes down to the wire",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/frantic-back-room-haggling-as-climate-deal-for-global-shipping-goes-down-to-the-wire/",
-      "publishedAt": "2026-11-27T22:00:53Z",
-      "category": "Weather & Cyclones",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "China & East Asia",
-        "Japan & Korea"
-      ],
-      "tags": [
-        "lng",
-        "port",
-        "china",
-        "imo"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=900&q=80",
-      "summary": "Over 120 governments are frantically trying to reach a compromise on the Net-Zero Framework (NZF), a historic climate agreement that would introduce the world’s first global carbon pricing, at the UN’s International Maritime Organization (IMO) in London. This week has been the technical negotiations (ISWG-GHG-23) on...",
-      "body": "Frantic back-room haggling as climate deal for global shipping goes down to the wire in International Shipping News 28/11/2026 Over 120 governments are frantically trying to reach a compromise on the Net-Zero Framework (NZF), a historic climate agreement that would introduce the world’s first global carbon pricing, at the UN’s International Maritime Organization (IMO) in London. This week has been the technical negotiations (ISWG-GHG-23) on 23-27 November. The IMO meets next week for decisive political negotiations (MEPC 85), on 30 November – 3 December, and (unlikely) the Extraordinary Session (MEPC E.2) on 4 December if the room is ready to adopt. Delegates met in the working group on Monday and in closed, informal discussions throughout the week, led by Japan and co-facilitated by Brazil, Canada, the European Commission, Ireland, Norway and China, to work towards consensus on the NZF’s key elements: the agreed limits to phase-out fossil fuels, clean energy and the carbon pricing revenues. The informal discussions are referenced in the outcome report of the meeting and are set to continue next week. Delegates observed that the majority of countries engaged constructively in the informal discussions to preserve the ambition in the NZF, with its opponents (US, Saudi Arabia and fellow petro states) looking increasingly isolated. Experts warn any further compromises that would water down the NZF’s elements would put at jeopardy the industry’s clean transition as well as vulnerable countries, and it would move the IMO even further away from achieving its own 2023 Revised Strategy commitments. Economic analysis by RMI + UCL says that the NZF is the best, most cost-effective policy tool amidst other alternatives to achieve the IMO’s own target: reaching net-zero by/around 2050 in an equitable way. The NZF remains on the table and it is the most mature policy package that can be adopted next week. Why this matters: Decisions at the IMO will decide the fate of ~5% of global oil demand represented by global shipping, responsible for around 3% of global emissions annually. Governments at the IMO committed to decarbonise the sector on a pathway consistent with the Paris Agreement’s safe temperature goals. Failing to agree on a global regulation for shipping would likely lead to a patchwork of national and regional regulation, which is already emerging in the EU, the UK and Africa, which would result in delay, uncertainty, and higher costs in the sector. Em Fenton (they/them), Senior Director of Climate Diplomacy at Opportunity Green, says: “The levels of ambition in the Net-Zero Framework have survived the first week of negotiations at the International Maritime Organization, but may not ultimately survive unscathed – with further compromise on the horizon. It is essential that Member States stand with courage in solidarity with the climate-vulnerable states whose very existence is threatened by a poor outcome at the IMO. Weakened ambition serves no one, it abandons developing countries and overlooks a genuine opportunity to deliver an economically-responsible maritime transition that’s fair for all. Member States must adopt the most ambitious outcome possible and accelerate a global maritime transition that leaves no country behind.” Lukas Leppert, President of the Clean Shipping Coalition, said: “After some IMO member states continued to launch attacks on climate ambition this week, the Marine Environment Protection Committee must turn things around. Next week, climate leaders within IMO member states have the singular opportunity of translating the IMO GHG Strategy into action – they must stand shoulder to shoulder, ignore distraction from false solutions and establish a global framework that meets shipping’s obligation to clean-up its climate warming emissions in a manner that leaves no state behind.” Angie Farrah-Thibault, Vice President, Global Transportation at Environmental Defense Fund, said: “The momentum at the IMO is real. While differences remain, Member States have been constructively building a blueprint for a maritime energy transition. Next week, they have the opportunity to turn that progress into action by adopting a binding global framework that gives industry the certainty to invest and deliver cleaner, more energy-secure and fairer shipping for everyone.” Fanny Devaux, Director, Shipping (Brussels, EU), T&E, said: “It is encouraging to see delegations engaging intensively, but dialogue must translate into concrete results next week. A deal is not an end in itself, it must be measured by its ability to deliver real emission cuts, not by how far governments compromise to protect fossil fuel interests.” Jamie Yates, Climate and Renewable Energy Manager, Pacific Environment, said: “We are heartened to see constructive engagement from all parties this week, as well as the continued development of an economic element as a critical component of the package. Next week will be the true test if climate ambition can survive compromise and whether any agreement will drive real change. Shipping needs a clear, strong framework to move towards net-zero and truly zero emissions. We urge member states to come refreshed to MEPC 85 ready to close the deal and move the industry off of fossil fuels and the sector towards a just and equitable transition.” Christiaan De Beukelaer, Senior Lecturer, University of Melbourne, said: “What the world needs is a proverbial horse-strength dose of antibiotics, to be able to withstand the climate crisis. This week, while most wanted to start administering a cure as soon as possible, petro-states, once again, tried to fool everyone into believing that a homeopathic dose is it. The NZF is nowhere near the ambition needed, but adopting anything weaker will simply lock in fossil LNG, thereby strengthening the disease all IMO member states have committed to eliminating.” Alisa Kreynes, Director of Ports and Shipping at C40 Cities, said, “The agreed Net-Zero Framework is an important basis for a just transition to cleaner shipping, but it is already a compromise. At the International Maritime Organization’s (IMO) MEPC 85, Member States must preserve the elements agreed in April 2025, including the fuel intensity standard and greenhouse gas pricing mechanism, and avoid weakening them further. Especially after the disappointing outcomes of COP31, the shipping sector must maintain high ambition to stay within the 1.5°C limit in the Paris Agreement, while delivering fair support and tangible benefits to vulnerable countries and port communities.” Mike Robinson, CEO at 426 Maritime, said: “Electrification is no longer a promise, it is a product. More than 3,000 ships are already operating or on order with battery systems, built by over 100 manufacturers in 20 countries, and readiness levels have risen since 2023. What the industry needs now is a clear, durable signal from the IMO. Regulatory certainty is what turns proven technology into orders, and orders into scale.” Sources: Opportunity Green, Clean Shipping Coalition, Global Transportation at Environmental Defense Fund, T&E, Pacific Environment, University of Melbourne, C40 Cities and 426 Maritime 2026-11-28 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "This week has been the technical negotiations (ISWG-GHG-23) on 23-27 November.",
-        "The IMO meets next week for decisive political negotiations (MEPC 85), on 30 November – 3 December, and (unlikely) the Extraordinary Session (MEPC E.2) on 4 December if the room is ready to adopt.",
-        "The informal discussions are referenced in the outcome report of the meeting and are set to continue next week."
-      ],
-      "readingMinutes": 6,
-      "readMinutes": 6
-    },
-    {
-      "id": "SN-665639A94B",
-      "title": "Drewry: World Container Index Down 3% Last Week",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/drewry-world-container-index-down-3-last-week-9/",
-      "publishedAt": "2026-11-27T22:00:51Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "hormuz",
-        "red sea",
-        "suez"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
-      "summary": "For many years, World Container Index (WCI) has been the go-to, independent, global reference for index-linked contracts. If your organisation requires regional visibility/coverage beyond the eight trade lanes provided below, contact the team. Our detailed assessment for Thursday, 26 Nov 2026 • The Drewry World...",
-      "body": "Drewry: World Container Index Down 3% Last Week in International Shipping News 28/11/2026 For many years, World Container Index (WCI) has been the go-to, independent, global reference for index-linked contracts. If your organisation requires regional visibility/coverage beyond the eight trade lanes provided below, contact the team. Our detailed assessment for Thursday, 26 Nov 2026 • The Drewry World Container Index (WCI), the benchmark widely referenced by procurement teams, decreased 3% to $4,032 per 40ft container this week, driven by lower rates on the Transpacific trade route amid weak demand. • On the Transpacific trade route, rates continued their downtrend for the eighth consecutive week. Spot rates from Shanghai to New York decreased 7% to $7,615 per 40ft container, and those from Shanghai to Los Angeles fell 8% to $6,437 per 40ft container. Amid weak demand, carriers are reducing capacity through blank sailings. According to Drewry’s Container Capacity Insight, seven blank sailings have been announced for next week, compared with five this week. Despite these capacity reductions, Drewry expects freight rates to decrease further next week. • On the Asia-Europe/Med trade route, spot rates from Shanghai to Genoa increased 8% to $4,802 per 40ft container, while Shanghai to Rotterdam rates remained the same for the second consecutive week at $3,485 per 40ft container. Carriers are managing capacity through blank sailings. According to Drewry’s Container Capacity Insight, seven blank sailings (3 Asia-Europe, 4 Asia-Med) are announced for next week, higher than four (3 Asia-Europe, 1 Asia-Med) this week. As demand is expected to strengthen in December ahead of the new contract season and upcoming CNY, many carriers have announced PSS of $1,000–$1,500 per 40ft container on the Asia–Europe trade route, along with higher FAK rates of $4,500–$4,600 per 40ft container for Asia to North Europe and $6,400–$6,800 per 40ft container for Asia to Med, effective 1 December. As a result, Drewry expects rates to increase in the coming weeks. • The East–West container freight market is showing diverging trends, with rates increasing on Asia–Med while declining on Transpacific trade routes amid easing demand. Demand is expected to strengthen on Asia–Europe/Med trade routes in December. Meanwhile, European port congestion and continued geopolitical uncertainty in the Strait of Hormuz remain key concerns. • Suez Canal transits have been increasing as more carriers resume Red Sea routings; last week, 60 vessels transited the canal. The immediate risk of a watchmen strike at Los Angeles/Long Beach has eased following a tentative agreement. Shippers should expect continued freight rate volatility in December, driven by demand fluctuations, capacity management, port congestion, and geopolitical developments. Ocean spot market freight rates against 6,700 global port pairs If you need spot market container freight rate information on other routes to those above, find out more about our Container Freight Rate Insight (CFRI) online service, which covers 6,700 global port pairs updated monthly (2,450 updated fortnightly). Source: Drewry 2026-11-28 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "Drewry: World Container Index Down 3% Last Week in International Shipping News 28/11/2026 For many years, World Container Index (WCI) has been the go-to, independent, global reference for index-linked contracts.",
-        "If your organisation requires regional visibility/coverage beyond the eight trade lanes provided below, contact the team.",
-        "• On the Transpacific trade route, rates continued their downtrend for the eighth consecutive week."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
       "id": "SN-5EC1FC7758",
       "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
       "source": "gCaptain",
@@ -1275,78 +1333,6 @@
       ],
       "readingMinutes": 2,
       "readMinutes": 2
-    },
-    {
-      "id": "SN-AEDDDFD3D5",
-      "title": "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/",
-      "publishedAt": "2026-11-26T14:48:04Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "port",
-        "hormuz",
-        "suez"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
-      "summary": "Tanker traffic through the Strait of Hormuz has risen this month, according to data from Vortexa, even as attacks on vessels in the contested waterway have increased.",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Vessels in the Strait of Hormuz near the beach of Bandar Abbas, Iran, September 28, 2026. Amirhosein Khorgooi/ISNA/via WANA (West Asia News Agency) via REUTERS By Weilun Soon Nov 26, 2026 (Bloomberg) –Tanker traffic through the Strait of Hormuz has risen this month, according to data from Vortexa , even as attacks on vessels in the contested waterway have increased. The number of ships carrying crude, fuels and liquefied natural gas stayed above 26, on a seven-day moving average basis, this month through Nov. 19, the figures show. That compares with October, when transits were below 25 on at least two-thirds of the days. The Vortexa data also show the amount of very large crude carriers and Suezmaxes crossing the strait has decreased slightly, while the number of smaller vessels has risen. This comes as oil-product tankers, which are smaller than crude carriers, are increasingly being converted to transport oil. The danger of shipping energy through Hormuz has increased in recent weeks. Iran has launched a wave of attacks on tankers, while widening the scope of vessels it says shouldn’t be transiting the waterway to include tugboats . Meanwhile, the cost to shuttle oil through the strait and additional insurance fees have also risen to near war-time highs, a reflection of the risks shipowners are taking to make the passage. The numbers, however, may not capture all of the vessels moving through Hormuz. Signal interference, spoofing and dark transits may affect real-time monitoring of data and the tally may be revised when more information becomes available, Vortexa said. © 2026 Bloomberg L.P. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Four more commercial vessels have been attacked in and around the Strait of Hormuz, bringing the number of reported tanker strikes in the strategic waterway to 10 in a single... Marine insurer The Swedish Club is warning shipowners against non-essential transits of the Strait of Hormuz as escalating attacks on commercial shipping, mounting congestion and persistent navigational interference further deteriorate... The war with Iran has so severely distorted the global oil tanker market that 15-year-old supertankers are now worth considerably more than brand-new vessels, highlighting the extraordinary premium placed on... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "Join the leading maritime news network Vessels in the Strait of Hormuz near the beach of Bandar Abbas, Iran, September 28, 2026.",
-        "The number of ships carrying crude, fuels and liquefied natural gas stayed above 26, on a seven-day moving average basis, this month through Nov."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
-      "id": "SN-CF4FD8CFE3",
-      "title": "Crew Member Dies After Diesel Tanker Capsizes Off Ibiza, No Pollution So Far",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/crew-member-dies-after-diesel-tanker-capsizes-off-ibiza-no-pollution-so-far/",
-      "publishedAt": "2026-11-26T14:44:22Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "port"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
-      "summary": "At least one crew member aboard a ship carrying diesel has died after the vessel capsized and partially sank off the Spanish island of Ibiza on Thursday, regional authorities said, adding there were no signs of pollution so far.",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A capsized diesel tanker at sea, as seen from helicopter, off the Spanish island of Ibiza November 26, 2026, in this screen grab obtained from a handout video. Spanish Transport Ministry/via Reuters TV/Handout via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY MADRID, Nov 26 (Reuters) – At least one crew member aboard a ship carrying diesel has died after the vessel capsized and partially sank off the Spanish island of Ibiza on Thursday, regional authorities said, adding there were no signs of pollution so far. The Malta-flagged chemical tanker Med Emre was sailing from Algeciras to Barcelona and may have been carrying up to 7,000 metric tons of diesel when it keeled over about 30 nautical miles (56 km) off Ibiza’s northwestern coast, the Balearic Islands’ interior department said. Emergency services said all 17 crew members were rescued, but one died after being taken directly to Ibiza’s Can Misses hospital. Six others were brought to Ibiza airport and taken to two hospitals with light injuries, primarily hypothermia. Of the remaining crew, five were taken to Valencia and five remained in good condition aboard a rescue vessel, they added. Pablo Garriz, the Balearic Islands’ regional head of emergencies, said the crew included Turkish and Indian nationals, but he could not yet confirm the nationality of the deceased. The tanker remained partially submerged with its keel protruding above the surface, Garriz told reporters, despite initial indications that it had sunk completely. “The positive news is that the vessel is not on the seabed but remains semi-submerged at the surface, which allows salvage and containment operations,” he said, adding there was currently no impact on Balearic waters or coastline and no evidence of a significant spill, although small sheens had been observed. Technical experts were assessing the vessel’s stability before deciding on salvage and cargo-recovery operations, he added. Spain’s maritime rescue service sent an aircraft and a vessel specialized in oil-spill response, the Clara Campoamor, to survey the area. Three helicopters took part in the rescue, along with nearby merchant vessels. Spain’s merchant marine authority activated the national maritime pollution contingency plan at level 2, the second-highest. The waters surrounding Ibiza are a habitat for sea turtles, dolphins and the Balearic shearwater, one of Europe’s most threatened seabirds. The area is also home to extensive meadows of Posidonia oceanica seagrass, which plays a vital role in supporting marine biodiversity. Spain’s worst maritime environmental disaster occurred in 2002, when the Bahamas-flagged tanker Prestige sank off the northwestern Galicia region, spilling tens of thousands of tons of heavy fuel oil and fouling hundreds of beaches in Spain and France. The Balearic regional government said it was gathering information on the accident and its possible consequences, including any risk of fuel pollution, before deciding on further measures. (Reporting by David Latona and Emma Pinedo; Additional reporting by Mireia Merino and Miguel Gutiérrez; Editing Peter Graff and Louise Heavens) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Hundreds of Indonesian rescuers including the coast guard and the navy raced on Monday to board a passenger ship that capsized in the Java Sea over the weekend as they searched for 129 people still missing, officials said, with the confirmed death toll at six. Turkish authorities continued searching on Thursday for 10 crew members missing after a cargo ship sank off the coast of Istanbul following a collision with another vessel, state-owned Anadolu Agency reported. July 26 (Reuters) – An international cargo vessel sank off the coast of Ukraine’s Black Sea port of Odesa on Sunday, a week after Ukrainian officials said it had been struck by Russian forces.... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "Join the leading maritime news network A capsized diesel tanker at sea, as seen from helicopter, off the Spanish island of Ibiza November 26, 2026, in this screen grab obtained from a handout video.",
-        "Emergency services said all 17 crew members were rescued, but one died after being taken directly to Ibiza’s Can Misses hospital."
-      ],
-      "readingMinutes": 4,
-      "readMinutes": 4
     },
     {
       "id": "SN-1B9EB35E24",
