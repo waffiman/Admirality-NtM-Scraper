@@ -2196,14 +2196,15 @@
     ctx.bezierCurveTo(3.2, -1.2, 3.4, 2.2, 0, 4.6);
     ctx.bezierCurveTo(-3.4, 2.2, -3.2, -1.2, 0, -5.2);
     ctx.closePath();
-    // Clear rain blue (opacity = intensity); dark-blue hairline keeps drops readable on pressure tint
+    // Clear rain blue (opacity = intensity); thin black hairline matches fill alpha so drops stay
+    // readable when the pressure fill underneath is a similar blue.
     ctx.shadowColor = "rgba(15, 23, 42, 0.35)";
     ctx.shadowBlur = 1.2;
     ctx.fillStyle = "rgba(37, 99, 235, " + o.toFixed(3) + ")";
     ctx.fill();
     ctx.shadowBlur = 0;
     ctx.lineWidth = 0.85;
-    ctx.strokeStyle = "rgba(30, 64, 175, " + Math.min(0.95, o + 0.28).toFixed(3) + ")";
+    ctx.strokeStyle = "rgba(0, 0, 0, " + o.toFixed(3) + ")";
     ctx.stroke();
     ctx.restore();
   }
