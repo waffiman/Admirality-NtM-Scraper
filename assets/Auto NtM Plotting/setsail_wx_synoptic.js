@@ -2196,13 +2196,14 @@
     ctx.bezierCurveTo(3.2, -1.2, 3.4, 2.2, 0, 4.6);
     ctx.bezierCurveTo(-3.4, 2.2, -3.2, -1.2, 0, -5.2);
     ctx.closePath();
-    ctx.shadowColor = "rgba(4, 10, 22, 0.55)";
-    ctx.shadowBlur = 1.6;
-    ctx.fillStyle = "rgba(125, 211, 252, " + o.toFixed(3) + ")";
+    // Clear rain blue (opacity = intensity); dark-blue hairline keeps drops readable on pressure tint
+    ctx.shadowColor = "rgba(15, 23, 42, 0.35)";
+    ctx.shadowBlur = 1.2;
+    ctx.fillStyle = "rgba(37, 99, 235, " + o.toFixed(3) + ")";
     ctx.fill();
     ctx.shadowBlur = 0;
-    ctx.lineWidth = 0.9;
-    ctx.strokeStyle = "rgba(8, 18, 36, " + Math.min(0.92, o + 0.25).toFixed(3) + ")";
+    ctx.lineWidth = 0.85;
+    ctx.strokeStyle = "rgba(30, 64, 175, " + Math.min(0.95, o + 0.28).toFixed(3) + ")";
     ctx.stroke();
     ctx.restore();
   }
@@ -2706,6 +2707,55 @@
       var currCount = 0;
       var badgeQueue = [];
 
+      // Channel 2b: Precipitation droplet MATRIX
+      // Draw ABOVE pressure/wave fill, but BELOW wind barbs, current arrows & cyclone cores
+      // so drops never compete with directional symbols.
+      var showPrecip = wxSub.precip !== false;
+      var precipCount = 0;
+      if (showPrecip && !fastDragMode) {
+        var halfWind = cellPx * 0.5;
+        var baseStep = Math.max(18, cellPx * 0.20);
+        var dropScale = zoom <= 3 ? 0.62 : (zoom <= 5 ? 0.72 : 0.82);
+        var ixP0 = Math.floor((originX - halfWind - 24) / baseStep);
+        var ixP1 = Math.ceil((originX + cw - halfWind + 24) / baseStep);
+        var iyP0 = Math.floor((originY - halfWind - 24) / baseStep);
+        var iyP1 = Math.ceil((originY + ch - halfWind + 24) / baseStep);
+        for (var iyP = iyP0; iyP <= iyP1; iyP++) {
+          var wyP = iyP * baseStep + halfWind;
+          var cyP = wyP - originY;
+          if (cyP < -14 || cyP > ch + 14) continue;
+          var rowLatP = map.unproject(L.point(originX, wyP), zoom).lat;
+          if (Math.abs(rowLatP) > 82) continue;
+          for (var ixP = ixP0; ixP <= ixP1; ixP++) {
+            var wxP = ixP * baseStep + halfWind;
+            var cxP = wxP - originX;
+            if (cxP < -14 || cxP > cw + 14) continue;
+            var nearStormP = false;
+            for (var sP = 0; sP < stormPts.length; sP++) {
+              // Keep cyclone cores clear of droplet clutter
+              if (Math.hypot(cxP - stormPts[sP].x, cyP - stormPts[sP].y) < 34) {
+                nearStormP = true;
+                break;
+              }
+            }
+            if (nearStormP) continue;
+            var colLngP = map.unproject(L.point(wxP, originY), zoom).lng;
+            var valP = sampleGridFieldAtLatLon(grid, rowLatP, colLngP);
+            var popP = valP && valP.precipPop != null ? Number(valP.precipPop) : 0;
+            var stepFrac = precipMatrixStepFrac(popP);
+            if (stepFrac <= 0) continue;
+            var stride = Math.max(1, Math.round(stepFrac / 0.20));
+            if ((ixP % stride) !== 0 || (iyP % stride) !== 0) continue;
+            var mmP = valP && valP.precipMmH != null ? Number(valP.precipMmH) : 0;
+            var op = precipOpacityFromMmH(mmP);
+            if (op < 0.18) continue;
+            var localScale = dropScale * (stride >= 3 ? 1.05 : (stride === 1 ? 0.88 : 0.96));
+            drawRaindrop(ctx, cxP, cyP, op, localScale);
+            precipCount += 1;
+          }
+        }
+      }
+
       for (var iy = iyStart; iy <= iyEnd; iy++) {
         var wy = iy * cellPx;
         var cy = wy - originY;
@@ -2730,13 +2780,13 @@
           var colSymLng = symLngs[ic2];
           var val = sampleGridFieldAtLatLon(grid, rowSymLat, colSymLng);
 
-          // Channel 3: Meteorological Wind Barb
+          // Channel 3: Meteorological Wind Barb (above precip droplets)
           if (showWinds) {
             drawWindBarb(ctx, cx, cy, val.windKt, val.windDir, rowSymLat);
             barbCount += 1;
           }
 
-          // Channel 4: Ocean Current Vector (all zoom levels, sea only, speed color + chevrons)
+          // Channel 4: Ocean Current Vector (above precip droplets)
           if (showCurrents && val.isSea && val.currKt >= 0.05) {
             drawCurrentVector(ctx, cx + 15 * currScale, cy + 9 * currScale, val.currKt, val.currDir, currScale);
             currCount += 1;
@@ -2745,56 +2795,6 @@
           // Channel 5: Wave + Temp + Current Micro-Badge (Zoom >= 6, sea only, batched without shadowBlur)
           if (showBadges && val.isSea && val.wave != null && cx >= 32 && cx <= cw - 32 && cy >= 0 && cy <= ch - 24) {
             badgeQueue.push(cx, cy + 16, val.wave, val.tempC, val.currKt);
-          }
-        }
-      }
-
-      // Channel 4b: Precipitation droplet MATRIX — half-cell offset vs wind/current arrows.
-      // Density is encoded as grid spacing (not random thinning): high PoP → tight regular lattice.
-      var showPrecip = wxSub.precip !== false;
-      var precipCount = 0;
-      if (showPrecip && !fastDragMode) {
-        var halfWind = cellPx * 0.5;
-        // Finest matrix step used for sampling; local PoP decides whether a cell is active
-        // and which coarser sublattice (stride) it belongs to.
-        var baseStep = Math.max(18, cellPx * 0.20);
-        var dropScale = zoom <= 3 ? 0.62 : (zoom <= 5 ? 0.72 : 0.82);
-        var ixP0 = Math.floor((originX - halfWind - 24) / baseStep);
-        var ixP1 = Math.ceil((originX + cw - halfWind + 24) / baseStep);
-        var iyP0 = Math.floor((originY - halfWind - 24) / baseStep);
-        var iyP1 = Math.ceil((originY + ch - halfWind + 24) / baseStep);
-        for (var iyP = iyP0; iyP <= iyP1; iyP++) {
-          var wyP = iyP * baseStep + halfWind;
-          var cyP = wyP - originY;
-          if (cyP < -14 || cyP > ch + 14) continue;
-          var rowLatP = map.unproject(L.point(originX, wyP), zoom).lat;
-          if (Math.abs(rowLatP) > 82) continue;
-          for (var ixP = ixP0; ixP <= ixP1; ixP++) {
-            var wxP = ixP * baseStep + halfWind;
-            var cxP = wxP - originX;
-            if (cxP < -14 || cxP > cw + 14) continue;
-            var nearStormP = false;
-            for (var sP = 0; sP < stormPts.length; sP++) {
-              if (Math.hypot(cxP - stormPts[sP].x, cyP - stormPts[sP].y) < 24) {
-                nearStormP = true;
-                break;
-              }
-            }
-            if (nearStormP) continue;
-            var colLngP = map.unproject(L.point(wxP, originY), zoom).lng;
-            var valP = sampleGridFieldAtLatLon(grid, rowLatP, colLngP);
-            var popP = valP && valP.precipPop != null ? Number(valP.precipPop) : 0;
-            var stepFrac = precipMatrixStepFrac(popP);
-            if (stepFrac <= 0) continue;
-            // Keep a regular matrix: only occupy every Nth fine-grid node for this PoP band
-            var stride = Math.max(1, Math.round(stepFrac / 0.20));
-            if ((ixP % stride) !== 0 || (iyP % stride) !== 0) continue;
-            var mmP = valP && valP.precipMmH != null ? Number(valP.precipMmH) : 0;
-            var op = precipOpacityFromMmH(mmP);
-            if (op < 0.18) continue;
-            var localScale = dropScale * (stride >= 3 ? 1.05 : (stride === 1 ? 0.88 : 0.96));
-            drawRaindrop(ctx, cxP, cyP, op, localScale);
-            precipCount += 1;
           }
         }
       }
