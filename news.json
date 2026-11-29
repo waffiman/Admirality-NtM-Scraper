@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T03:31:38Z",
-  "generatedAt": "2026-11-29T03:31:38Z",
+  "updatedAt": "2026-11-29T12:58:50Z",
+  "generatedAt": "2026-11-29T12:58:50Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -11,8 +11,178 @@
     "Hellenic Shipping News",
     "Container News"
   ],
-  "totalArticles": 60,
+  "totalArticles": 50,
   "articles": [
+    {
+      "id": "SN-EC54047C9C",
+      "title": "CMA CGM restores Karachi call on EPIC service",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/cma-cgm-restores-karachi-call-on-epic-service/",
+      "publishedAt": "2026-11-29T12:00:53Z",
+      "category": "Ports & Terminals",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "Rotterdam & North Sea",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/07/NAVIRE-CMA-CGM-NOTRE-DAME.png-300x169.webp",
+      "summary": "CMA CGM will reinstate Karachi on its EPIC service in December, restoring a call that was replaced by Colombo in May 2025. According to DynaLiners, Colombo will drop out of the revised rotation. The first vessel on the revised service will be CMA CGM Centaurus, voyage EPC0Q0W19, which is scheduled to arrive in...",
+      "body": "Services Sticky News CMA CGM restores Karachi call on EPIC service November 29, 2026 Facebook Twitter WhatsApp Linkedin Email CMA CGM will reinstate Karachi on its EPIC service in December, restoring a call that was replaced by Colombo in May 2025. According to DynaLiners, Colombo will drop out of the revised rotation. The first vessel on the revised service will be CMA CGM Centaurus , voyage EPC0Q0W19, which is scheduled to arrive in Karachi on 13 December 2026. CMA CGM estimates a transit time of 21 days from Karachi to Southampton. The revised rotation, as reported by DynaLiners, is: Southampton – Rotterdam – Hamburg – Antwerp – Le Havre – Algeciras – Jeddah – Duqm – Nhava Sheva – Mundra – Karachi – Jeddah – Tangier – Southampton. TAGS CMA CGM Facebook Twitter WhatsApp Linkedin Email Previous article CMA CGM sets new FAK rates from South Asia to Europe and North Africa Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "According to DynaLiners, Colombo will drop out of the revised rotation.",
+        "The first vessel on the revised service will be CMA CGM Centaurus , voyage EPC0Q0W19, which is scheduled to arrive in Karachi on 13 December 2026.",
+        "CMA CGM estimates a transit time of 21 days from Karachi to Southampton."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-4755746281",
+      "title": "CMA CGM sets new FAK rates from South Asia to Europe and North Africa",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/cma-cgm-sets-new-fak-rates-from-south-asia-to-europe-and-north-africa/",
+      "publishedAt": "2026-11-29T10:30:50Z",
+      "category": "Ports & Terminals",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "container"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://container-news.com/wp-content/uploads/2026/06/CMA-CGM-Notre-Dame-2-300x200.jpg",
+      "summary": "CMA CGM will apply new Freight All Kinds (FAK) rates on dry cargo from northwestern and southeastern India, Sri Lanka and Pakistan to Northern Europe, the Mediterranean and North Africa from 15 December 2026. The rates vary by origin and destination, but the same amount applies to 20-foot and 40-foot dry containers...",
+      "body": "Rates & Surcharges Top Right CMA CGM sets new FAK rates from South Asia to Europe and North Africa November 29, 2026 Facebook Twitter WhatsApp Linkedin Email CMA CGM will apply new Freight All Kinds (FAK) rates on dry cargo from northwestern and southeastern India, Sri Lanka and Pakistan to Northern Europe, the Mediterranean and North Africa from 15 December 2026. The rates vary by origin and destination, but the same amount applies to 20-foot and 40-foot dry containers on each route. Destination Northwestern India Southeastern India, Sri Lanka and Pakistan Northern Europe US$4,400 US$5,000 Mediterranean US$4,700 US$5,300 North Africa US$5,700 US$6,300 The rates are per container and will remain in effect until further notice. For shipments from India, the effective date is based on the container gate-in date. For Sri Lanka and Pakistan, it is based on the sailing date. TAGS CMA CGM Facebook Twitter WhatsApp Linkedin Email Previous article DP World win logistics service provider award for rail freight service Next article CMA CGM restores Karachi call on EPIC service Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "The rates vary by origin and destination, but the same amount applies to 20-foot and 40-foot dry containers on each route.",
+        "For shipments from India, the effective date is based on the container gate-in date.",
+        "For Sri Lanka and Pakistan, it is based on the sailing date."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-AB7CD2A04E",
+      "title": "DP World win logistics service provider award for rail freight service",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/dp-world-win-logistics-service-provider-award-for-rail-freight-service/",
+      "publishedAt": "2026-11-29T09:00:17Z",
+      "category": "Ports & Terminals",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "imo"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://container-news.com/wp-content/uploads/2026/11/800_45ft-intermodal-containers-300x200.jpg",
+      "summary": "DP World’s Marine Services business, Multimodal Solutions, and Belgian logistics provider H.Essers have jointly received the 2026 Trailblazing Logistics Service Provider Award from the Flanders Institute for Logistics. The award recognises their rail freight service linking Zeebrugge with La Llagosta near Barcelona,...",
+      "body": "DP World’s Marine Services business, Multimodal Solutions, and Belgian logistics provider H.Essers have jointly received the 2026 Trailblazing Logistics Service Provider Award from the Flanders Institute for Logistics. The award recognises their rail freight service linking Zeebrugge with La Llagosta near Barcelona, which shows how logistics providers can pool cargo volumes to create a commercially viable alternative to road transport while cutting emissions. The Trailblazer Awards, organised by VIL through its Multimodal Vlaanderen department, honour innovation in logistics. Freight between Belgium and Spain has traditionally depended on road transport, with driver shortages and limited rail capacity posing problems. Regular rail services need enough cargo to be viable, so the two partners combined complementary volumes on the same corridor: Multimodal Solutions moves palletised goods, while H.Essers specialises in tank containers. Because the cargo would otherwise move separately, the partners reached the scale needed for a regular service without competing for the same freight. The service runs without subsidies. Its 650-metre train carries up to 45 transport units with a total weight of 1,800 tonnes and completes the journey in about 36 hours. It currently makes two round trips a week, with plans to increase to three by the end of 2026 and four in 2027. It is expected to save 17,000 tonnes of tank-to-wheel CO2 emissions a year, a 95% reduction against equivalent road transport, and to remove about 7,200 truck movements and one million kilometres of road transport in Belgium annually. Timm Niebergall, CEO of Multimodal Solutions at DP World Marine Services, said that making rail freight work is about bringing together the right volumes, partners and operational capabilities to create a service customers can rely on. Ηe added that the recognition shows how such partnerships can speed the shift toward more sustainable freight transport across Europe.",
+      "takeaways": [
+        "DP World’s Marine Services business, Multimodal Solutions, and Belgian logistics provider H.Essers have jointly received the 2026 Trailblazing Logistics Service Provider Award from the Flanders Institute for Logistics.",
+        "The Trailblazer Awards, organised by VIL through its Multimodal Vlaanderen department, honour innovation in logistics.",
+        "Freight between Belgium and Spain has traditionally depended on road transport, with driver shortages and limited rail capacity posing problems."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-7D52AC7EEB",
+      "title": "Messina Line adds Sohar call to Jolly Line service",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/messina-line-adds-sohar-call-to-jolly-line-service/",
+      "publishedAt": "2026-11-29T07:00:47Z",
+      "category": "Ports & Terminals",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "container"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/08/Jolly-Giada-messina-300x200.jpg",
+      "summary": "Messina Line has added a regular call at Sohar, Oman, to the northbound leg of its Jolly Line service, according to DynaLiners. The service will call at Sohar after Nhava Sheva and before Jeddah, adding an Oman stop on the return leg from India to the Mediterranean. The revised rotation is: Genoa – Naples – […]",
+      "body": "Services Top Right Messina Line adds Sohar call to Jolly Line service November 29, 2026 Facebook Twitter WhatsApp Linkedin Email JOLLY GIADA; SOURCE: VesselFinder Messina Line has added a regular call at Sohar, Oman, to the northbound leg of its Jolly Line service, according to DynaLiners. The service will call at Sohar after Nhava Sheva and before Jeddah, adding an Oman stop on the return leg from India to the Mediterranean. The revised rotation is: Genoa – Naples – Alexandria – Iskenderun – Jeddah – Lamu – Mombasa – Mundra – Nhava Sheva – Sohar – Jeddah – Misurata – Genoa. TAGS Ignazio Messina Facebook Twitter WhatsApp Linkedin Email Previous article HHLA ends stock exchange listing after minority shareholder squeeze-out Next article DP World win logistics service provider award for rail freight service Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "The service will call at Sohar after Nhava Sheva and before Jeddah, adding an Oman stop on the return leg from India to the Mediterranean.",
+        "The revised rotation is: Genoa – Naples – Alexandria – Iskenderun – Jeddah – Lamu – Mombasa – Mundra – Nhava Sheva – Sohar – Jeddah – Misurata – Genoa.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-443BF944F1",
+      "title": "HHLA ends stock exchange listing after minority shareholder squeeze-out",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/hhla-ends-stock-exchange-listing-after-minority-shareholder-squeeze-out/",
+      "publishedAt": "2026-11-29T05:00:35Z",
+      "category": "Ports & Terminals",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://container-news.com/wp-content/uploads/2026/11/Hamburg-Hoch-HHLA-Containerterminal-Altenwerder-Hafen_ELS_0943220926_cut-300x200.jpg",
+      "summary": "Hamburger Hafen und Logistik AG (HHLA) has ended its stock exchange listing after the squeeze-out of its minority shareholders was entered in the commercial register. Trading in HHLA shares ceased following the registration. The registration transferred the remaining minority shares by operation of law to Port of...",
+      "body": "Port News Top Right HHLA ends stock exchange listing after minority shareholder squeeze-out November 29, 2026 Facebook Twitter WhatsApp Linkedin Email HHLA / Martin Elsen HHLA Container Terminal Altenwerder in Hamburg Hamburger Hafen und Logistik AG (HHLA) has ended its stock exchange listing after the squeeze-out of its minority shareholders was entered in the commercial register. Trading in HHLA shares ceased following the registration. The registration transferred the remaining minority shares by operation of law to Port of Hamburg Beteiligungsgesellschaft SE (PoH), HHLA’s majority shareholder. Affected shareholders will receive €21.16 in cash per Class A share. The amount took into account the average share price over the three months before the squeeze-out was announced and an independent business valuation. A court-appointed auditor reviewed the adequacy of the compensation. The City of Hamburg will hold a 50.1% stake and jointly manage HHLA with MSC Group, which holds 49.9%, under their strategic partnership. HHLA said the delisting will not change its operations or legal form. The company will continue to focus on improving the performance of its Hamburg container terminals and expanding its European intermodal network. TAGS City of Hamburg delisting HHLA MSC GROUP Port of Hamburg shareholder squeeze-out Facebook Twitter WhatsApp Linkedin Email Previous article ONE cuts inland fuel charges in Thailand again Next article Messina Line adds Sohar call to Jolly Line service Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "Trading in HHLA shares ceased following the registration.",
+        "The registration transferred the remaining minority shares by operation of law to Port of Hamburg Beteiligungsgesellschaft SE (PoH), HHLA’s majority shareholder.",
+        "Affected shareholders will receive €21.16 in cash per Class A share."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-A039F1DBF7",
       "title": "ONE cuts inland fuel charges in Thailand again",
@@ -39,7 +209,7 @@
       "navarea": "III",
       "image": "https://container-news.com/wp-content/uploads/2026/08/ONE-Truck-3-1280x640-1-300x150.jpg",
       "summary": "Ocean Network Express (ONE) will reduce its Inland Fuel Charge for carrier haulage in Thailand from 4 December 2026. The new rates apply to imports and exports on both non-FMC and FMC-regulated trades, as well as Canadian trades. The charges will fall by about 22% across all three categories. They apply to containers...",
-      "body": "Rates & Surcharges Top Right ONE cuts inland fuel charges in Thailand again November 29, 2026 Facebook Twitter WhatsApp Linkedin Email Ocean Network Express (ONE) will reduce its Inland Fuel Charge for carrier haulage in Thailand from 4 December 2026. The new rates apply to imports and exports on both non-FMC and FMC-regulated trades, as well as Canadian trades. The charges will fall by about 22% across all three categories. They apply to containers moving through Laem Chabang terminals via Bangkok Private Wharfs or Lat Krabang, regardless of transport mode. Location Equipment Rate through 3 December Rate from 4 December Bangkok Private Wharfs 20-foot THB 270 THB 210 Bangkok Private Wharfs 40-foot THB 540 THB 420 Lat Krabang Per container THB 450 THB 350 The charge is listed as IFL for exports and IFD for imports. ONE reviews the rates every two weeks based on fuel costs. The charges remain in effect until further notice, subject to any applicable regulatory approvals and notice periods. TAGS Ocean Network Express (ONE) Facebook Twitter WhatsApp Linkedin Email Previous article Ocean Alliance set to route FAL1 via Suez in both directions Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "body": "Rates & Surcharges Top Right ONE cuts inland fuel charges in Thailand again November 29, 2026 Facebook Twitter WhatsApp Linkedin Email Ocean Network Express (ONE) will reduce its Inland Fuel Charge for carrier haulage in Thailand from 4 December 2026. The new rates apply to imports and exports on both non-FMC and FMC-regulated trades, as well as Canadian trades. The charges will fall by about 22% across all three categories. They apply to containers moving through Laem Chabang terminals via Bangkok Private Wharfs or Lat Krabang, regardless of transport mode. Location Equipment Rate through 3 December Rate from 4 December Bangkok Private Wharfs 20-foot THB 270 THB 210 Bangkok Private Wharfs 40-foot THB 540 THB 420 Lat Krabang Per container THB 450 THB 350 The charge is listed as IFL for exports and IFD for imports. ONE reviews the rates every two weeks based on fuel costs. The charges remain in effect until further notice, subject to any applicable regulatory approvals and notice periods. TAGS Ocean Network Express (ONE) Facebook Twitter WhatsApp Linkedin Email Previous article Ocean Alliance set to route FAL1 via Suez in both directions Next article HHLA ends stock exchange listing after minority shareholder squeeze-out Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
       "takeaways": [
         "The new rates apply to imports and exports on both non-FMC and FMC-regulated trades, as well as Canadian trades.",
         "The charges will fall by about 22% across all three categories.",
@@ -301,74 +471,6 @@
       "readMinutes": 3
     },
     {
-      "id": "SN-80D1ABF95E",
-      "title": "Hong Kong passes tax concessions for shipping and commodity trading",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/hong-kong-passes-tax-concessions-for-shipping-and-commodity-trading/",
-      "publishedAt": "2026-11-28T18:00:15Z",
-      "category": "Ports & Terminals",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2026/11/pexels-jimbear-3327505-300x204.jpg",
-      "summary": "Hong Kong’s Legislative Council has passed a bill introducing a half-rate profits tax concession for physical commodity trading and expanding existing tax concessions for shipping-related activities. The amendment ordinance is scheduled to be published in the Government Gazette on 4 December 2026. The concessions...",
-      "body": "Hong Kong’s Legislative Council has passed a bill introducing a half-rate profits tax concession for physical commodity trading and expanding existing tax concessions for shipping-related activities. The amendment ordinance is scheduled to be published in the Government Gazette on 4 December 2026. The concessions will apply to qualifying profits for years of assessment beginning on or after 1 April 2025. The half-rate concession is designed to attract physical commodity traders to Hong Kong. Qualifying traders that incur expenses on specified maritime services must spend a prescribed share of that expenditure with Hong Kong service providers. The bill also adds a 15% concessionary tax rate option under existing shipping-related regimes and makes it available to qualifying physical commodity traders. The government said the option is intended to ease compliance costs for eligible multinational enterprises under the OECD’s BEPS 2.0 framework. The legislation also introduces tax deduction arrangements aligned with international standards. The government said the measures support its strategy to strengthen the port’s competitiveness and grow Hong Kong’s higher-value maritime services. The Inland Revenue Department will issue guidance on the new requirements.",
-      "takeaways": [
-        "Hong Kong’s Legislative Council has passed a bill introducing a half-rate profits tax concession for physical commodity trading and expanding existing tax concessions for shipping-related activities.",
-        "The amendment ordinance is scheduled to be published in the Government Gazette on 4 December 2026.",
-        "The concessions will apply to qualifying profits for years of assessment beginning on or after 1 April 2025."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-2B9B796A84",
-      "title": "MSC to launch Shaheen and restore Clanga as it shortens Shikra",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/msc-to-launch-shaheen-and-restore-clanga-as-it-shortens-shikra/",
-      "publishedAt": "2026-11-28T16:00:28Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "singapore"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://container-news.com/wp-content/uploads/2026/08/msc-ship-at-Port-of-Oakland-300x201.jpg",
-      "summary": "MSC plans to launch its Shaheen service between the Far East and the Indian Subcontinent in December, while reinstating the Clanga service and shortening Shikra, according to DynaLiners. Shaheen will link Shanghai, Ningbo and Shekou with Mundra and Karachi using ships of 4,000–6,000 TEU. Clanga, which was suspended...",
-      "body": "Services Sticky News MSC to launch Shaheen and restore Clanga as it shortens Shikra November 28, 2026 Facebook Twitter WhatsApp Linkedin Email MSC plans to launch its Shaheen service between the Far East and the Indian Subcontinent in December, while reinstating the Clanga service and shortening Shikra, according to DynaLiners. Shaheen will link Shanghai, Ningbo and Shekou with Mundra and Karachi using ships of 4,000–6,000 TEU. Clanga, which was suspended in March, will return with vessels of around 6,600 TEU and call at Khor Fakkan before Mundra. Shikra will drop its Gulf extension and calls at Karachi, Colombo and Shanghai. It will add Hazira and replace its westbound Shekou call with an eastbound call at Yantian. Its deployment will fall to seven vessels, DynaLiners reported. Service Rotation Shaheen Shanghai – Ningbo – Shenzhen (Shekou) – Mundra – Karachi – Shanghai Shikra Dalian – Tianjin – Qingdao – Ningbo – Singapore – Nhava Sheva – Hazira – Mundra – Shenzhen (Yantian) – Dalian Clanga Shanghai – Shenzhen (Shekou) – Singapore – Khor Fakkan – Mundra – Shanghai TAGS Mediterranean Shipping Co. (MSC) Facebook Twitter WhatsApp Linkedin Email Previous article CMA CGM streamlines Baltic feeder and adds Antalya to EGAL Next article Hong Kong passes tax concessions for shipping and commodity trading Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "Shaheen will link Shanghai, Ningbo and Shekou with Mundra and Karachi using ships of 4,000–6,000 TEU.",
-        "Clanga, which was suspended in March, will return with vessels of around 6,600 TEU and call at Khor Fakkan before Mundra.",
-        "Shikra will drop its Gulf extension and calls at Karachi, Colombo and Shanghai."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-985DB8F068",
       "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
       "source": "gCaptain",
@@ -438,113 +540,6 @@
       ],
       "readingMinutes": 4,
       "readMinutes": 4
-    },
-    {
-      "id": "SN-577ED54DEB",
-      "title": "CMA CGM streamlines Baltic feeder and adds Antalya to EGAL",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/cma-cgm-streamlines-baltic-feeder-and-adds-antalya-to-egal/",
-      "publishedAt": "2026-11-28T14:00:26Z",
-      "category": "Navigation & Safety",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Rotterdam & North Sea",
-        "Baltic Sea & Northern Europe"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://container-news.com/wp-content/uploads/2026/05/CCND-CMA-CGM-2-300x199.jpg",
-      "summary": "CMA CGM is set to drop Klaipėda and Antwerp from its weekly BALT1 feeder service, according to DynaLiners. The revised loop will retain calls at Helsinki, Tallinn and Riga, as well as Teesport, Zeebrugge and Rotterdam. Separately, the carrier has added Antalya, Türkiye, to its Egypt Greece Algeria Line (EGAL)....",
-      "body": "Services Top Right CMA CGM streamlines Baltic feeder and adds Antalya to EGAL November 28, 2026 Facebook Twitter WhatsApp Linkedin Email CMA CGM is set to drop Klaipėda and Antwerp from its weekly BALT1 feeder service, according to DynaLiners. The revised loop will retain calls at Helsinki, Tallinn and Riga, as well as Teesport, Zeebrugge and Rotterdam. Separately, the carrier has added Antalya, Türkiye, to its Egypt Greece Algeria Line (EGAL). Antalya follows Annaba and is the last call before the service returns to Alexandria. Service Revised rotation BALT1 Helsinki – Tallinn – Riga – Teesport – Zeebrugge – Rotterdam – Helsinki EGAL Alexandria – Limassol – Piraeus – Thessaloniki – Piraeus – Marsaxlokk – Annaba – Antalya – Alexandria TAGS CMA CGM Facebook Twitter WhatsApp Linkedin Email Previous article Wan Hai drops Hong Kong from Kanto Major service Next article MSC to launch Shaheen and restore Clanga as it shortens Shikra Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "The revised loop will retain calls at Helsinki, Tallinn and Riga, as well as Teesport, Zeebrugge and Rotterdam.",
-        "Separately, the carrier has added Antalya, Türkiye, to its Egypt Greece Algeria Line (EGAL).",
-        "Antalya follows Annaba and is the last call before the service returns to Alexandria."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-F8D8421395",
-      "title": "Wan Hai drops Hong Kong from Kanto Major service",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/wan-hai-drops-hong-kong-from-kanto-major-service/",
-      "publishedAt": "2026-11-28T12:00:24Z",
-      "category": "Ports & Terminals",
-      "region": "Baltic Sea & Northern Europe",
-      "regions": [
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "singapore"
-      ],
-      "coords": [
-        57.5,
-        19.5
-      ],
-      "navarea": "I",
-      "image": "https://container-news.com/wp-content/uploads/2025/10/Wan-Hai_A07_20250814-300x200.jpg",
-      "summary": "Wan Hai Lines has removed Hong Kong from its Kanto Major Service (JTS), which links Japan, Taiwan and Southeast Asia, according to DynaLiners. The change follows the earlier removal of Shenzhen’s Shekou call. The revised service retains Nansha, with ships calling there after Kaohsiung and before Singapore. The...",
-      "body": "Services Top Right Wan Hai drops Hong Kong from Kanto Major service November 28, 2026 Facebook Twitter WhatsApp Linkedin Email Wan Hai Lines has removed Hong Kong from its Kanto Major Service (JTS), which links Japan, Taiwan and Southeast Asia, according to DynaLiners. The change follows the earlier removal of Shenzhen’s Shekou call. The revised service retains Nansha, with ships calling there after Kaohsiung and before Singapore. The revised rotation is: Tokyo – Yokohama – Nagoya – Shimizu – Taipei – Kaohsiung – Nansha – Singapore – Port Klang – Taichung – Taipei – Tokyo. TAGS WAN HAI Facebook Twitter WhatsApp Linkedin Email Previous article Shipping Corporation of India seeks six 18,000 TEU containerships Next article CMA CGM streamlines Baltic feeder and adds Antalya to EGAL Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "The change follows the earlier removal of Shenzhen’s Shekou call.",
-        "The revised service retains Nansha, with ships calling there after Kaohsiung and before Singapore.",
-        "The revised rotation is: Tokyo – Yokohama – Nagoya – Shimizu – Taipei – Kaohsiung – Nansha – Singapore – Port Klang – Taichung – Taipei – Tokyo."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-775E760C8F",
-      "title": "Shipping Corporation of India seeks six 18,000 TEU containerships",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/shipping-corporation-of-india-seeks-six-18000-teu-containerships/",
-      "publishedAt": "2026-11-28T10:00:21Z",
-      "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia",
-        "India & Indian Ocean"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "china"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2026/11/images-19-1-300x205.jpg",
-      "summary": "Shipping Corporation of India (SCI) has issued further tenders for newbuild and second-hand containerships, including six 18,000 TEU vessels. Four of the six are to be built in India. SCI is expected to operate two of the newbuilds, with the other four earmarked for Bharat Container Line, a planned joint venture...",
-      "body": "News Sticky News Shipping Corporation of India seeks six 18,000 TEU containerships November 28, 2026 Facebook Twitter WhatsApp Linkedin Email Shipping Corporation of India (SCI) has issued further tenders for newbuild and second-hand containerships, including six 18,000 TEU vessels. Four of the six are to be built in India. SCI is expected to operate two of the newbuilds, with the other four earmarked for Bharat Container Line, a planned joint venture between SCI and other Indian partners, including ports. The company is also seeking at least two and potentially up to four second-hand containerships of 1,500–2,500 TEU. The latest tenders follow earlier invitations for two firm vessels plus four options in each of the 1,700 TEU and 8,000 TEU size classes. TAGS Shipping Corporation of India (SCI) Facebook Twitter WhatsApp Linkedin Email Previous article MSC extends Zephyr to China and Vietnam, plans Gazelle service Next article Wan Hai drops Hong Kong from Kanto Major service Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "Four of the six are to be built in India.",
-        "SCI is expected to operate two of the newbuilds, with the other four earmarked for Bharat Container Line, a planned joint venture between SCI and other Indian partners, including ports.",
-        "The company is also seeking at least two and potentially up to four second-hand containerships of 1,500–2,500 TEU."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
     },
     {
       "id": "SN-32EE7CF52F",
@@ -973,41 +968,6 @@
       "readMinutes": 3
     },
     {
-      "id": "SN-13CD3128FB",
-      "title": "Precious Shipping lines up five-ship buying spree",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
-      "publishedAt": "2026-11-27T17:50:09Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "tanker",
-        "singapore",
-        "china"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2024/11/Khalid-Hashim-300x180.jpg",
-      "summary": "Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry bulk owner said its wholly owned Singapore subsidiary, PSL Energy, had signed five joint venture...",
-      "body": "Asia Dry Cargo Tankers Precious Shipping lines up five-ship buying spree Adis Ajdin November 28, 2026 0 388 1 minute read Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry bulk owner said its wholly owned Singapore subsidiary, PSL Energy, had signed five joint venture agreements with the two companies, paving the way for five separate shipowning entities in Singapore. Each venture will acquire, own and operate one vessel, although ship types, acquisition prices and delivery schedules have yet to be disclosed. Precious and Lianson will each hold 49% of the new companies, with Emstraits taking the remaining 2%. The five ventures, provisionally named Nusantara Dahlia, Nusantara Hibiscus, Nusantara Iris, Nusantara Jasmines and Nusantara Lotus , are expected to be established within a month. The latest agreements build on an existing partnership between the three companies, which joined forces in March 2025 to establish Malaysia-based Nusantara Maritime, with Precious and Lianson each holding 45% and Emstraits controlling 10%. That venture has already taken Precious into the product tanker market. Earlier this year, the partners acquired the 2012-built, 51,758 dwt MR tanker High Tide for $28.45m. The vessel, since renamed Nusa Orchid , joined the Singapore-based Nusantara Orchid venture earlier this month. Precious has been widening its exposure beyond dry bulk while pressing ahead with the renewal of its core fleet. In September, the Bangkok-based owner ordered four 64,500 dwt ultramaxes at China’s Taizhou Sanfu Ship Engineering for a combined $141.8m, with deliveries stretching from 2030 into early 2031. Tags Thailand Adis Ajdin November 28, 2026 0 388 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "Each venture will acquire, own and operate one vessel, although ship types, acquisition prices and delivery schedules have yet to be disclosed.",
-        "Precious and Lianson will each hold 49% of the new companies, with Emstraits taking the remaining 2%.",
-        "The five ventures, provisionally named Nusantara Dahlia, Nusantara Hibiscus, Nusantara Iris, Nusantara Jasmines and Nusantara Lotus , are expected to be established within a month."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-5EC1FC7758",
       "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
       "source": "gCaptain",
@@ -1153,246 +1113,6 @@
       "readMinutes": 3
     },
     {
-      "id": "SN-C254365DDD",
-      "title": "Marine Alliance snaps up German marine insurance broker Marincon",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/marine-alliance-snaps-up-german-marine-insurance-broker-marincon/",
-      "publishedAt": "2026-11-27T13:42:53Z",
-      "category": "Ports & Terminals",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://splash247.com/wp-content/uploads/2026/11/Marincon-300x180.jpg",
-      "summary": "Norwegian marine insurance group Marine Alliance has acquired Hamburg-based Marincon, adding a fourth specialist brokerage to its growing European network. The company has taken full ownership of Marincon GmbH & Co. KG, a marine and transport insurance broker established in 2004. Financial terms of the transaction...",
-      "body": "Europe Finance and Insurance Marine Alliance snaps up German marine insurance broker Marincon Adis Ajdin November 27, 2026 0 290 1 minute read Marincon Marincon Norwegian marine insurance group Marine Alliance has acquired Hamburg-based Marincon, adding a fourth specialist brokerage to its growing European network. The company has taken full ownership of Marincon GmbH & Co. KG, a marine and transport insurance broker established in 2004. Financial terms of the transaction were not disclosed. Marincon provides insurance services covering protection and indemnity (P&I), hull and machinery, marine liabilities, cargo and business interruption, serving shipowners, charterers, logistics companies and commodity traders. Founder and managing partner Frank Lehmann will remain in charge of the Hamburg business alongside his existing team, with plans for him to join the board of Marine Alliance. The brokerage will continue operating under the Marincon brand from its offices in Hamburg’s historic Speicherstadt district. The latest acquisition follows Marine Alliance’s purchase of a majority stake in London’s Speedwell Insurance Brokers in February 2025, expanding its presence in the Lloyd’s insurance market. The group now brings together four specialist brokers: Fram Insurance Brokers in Kristiansand, Marine Assekuranz and Marincon in Hamburg, and Speedwell in London. Marine Alliance was established in 2022 with backing from Söderberg & Partners and Martens & Prahl, bringing together independent marine insurance brokers under a common holding structure. Thomas Hackmann, chief operating officer of Marine Alliance, said Marincon would strengthen the group’s position in shipping, chartering, logistics and trade. He also signalled further acquisitions or partnerships. “Additional partnerships are planned, which will expand our portfolio of highly specialised offerings,” Hackmann said. Tags Germany Norway Adis Ajdin November 27, 2026 0 290 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The company has taken full ownership of Marincon GmbH & Co.",
-        "KG, a marine and transport insurance broker established in 2004.",
-        "Financial terms of the transaction were not disclosed."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-2829A0FD36",
-      "title": "Seamec lands fresh DSV charter offshore India",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/seamec-lands-fresh-dsv-charter-offshore-india/",
-      "publishedAt": "2026-11-27T13:00:00Z",
-      "category": "Ports & Terminals",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Singapore & Malacca Strait",
-        "India & Indian Ocean"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://splash247.com/wp-content/uploads/2025/06/Seamec-III-Seamec-300x182.jpg",
-      "summary": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-built Seamec III at an oilfield off India’s western coast. The...",
-      "body": "Asia Offshore Seamec lands fresh DSV charter offshore India Bojan Lepic November 27, 2026 0 809 1 minute read Seamec Seamec Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-built Seamec III at an oilfield off India’s western coast. The vessel will undertake saturation and air diving operations under a firm 13-day charter, with an option for additional employment on mutually agreed terms. The contract is worth approximately INR180.7m ($1.94m), excluding taxes, with operations expected to begin during the first week of December. The 43-year-old DSV has previously worked for Indian state-owned energy giant ONGC and other offshore contractors operating in the country. In June last year, Dubai-based Mubarak Bridge Maritime hired the vessel under a 20-day firm charter worth $2.16m, including mobilisation and demobilisation costs. That agreement covered offshore operations off India’s western coast, including saturation diving, remotely operated vehicle support, surveys, and subsea lifting work. Seamec has also been expanding its diving support vessel fleet. Earlier this year, the company agreed to acquire the Seamec Anant from parent company HAL Offshore for $70m as part of a transaction involving the vessel’s subsequent charter back to HAL Offshore. Tags India Bojan Lepic November 27, 2026 0 809 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-built Seamec III at an oilfield off India’s western coast.",
-        "The vessel will undertake saturation and air diving operations under a firm 13-day charter, with an option for additional employment on mutually agreed terms.",
-        "The contract is worth approximately INR180.7m ($1.94m), excluding taxes, with operations expected to begin during the first week of December."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-6019E19C98",
-      "title": "Netherlands opens 2GW offshore wind tender",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
-      "publishedAt": "2026-11-27T12:00:00Z",
-      "category": "Ports & Terminals",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://splash247.com/wp-content/uploads/2025/11/Alpha-Ventus-offshore-wind-300x180.jpg",
-      "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development permits for the IJmuiden Ver Gamma-A and Gamma-B offshore...",
-      "body": "Europe Offshore Renewables Netherlands opens 2GW offshore wind tender Bojan Lepic November 27, 2026 0 375 1 minute read Alpha Ventus Alpha Ventus The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development permits for the IJmuiden Ver Gamma-A and Gamma-B offshore wind sites. Each site can accommodate a 1GW offshore wind farm, with applications open until December 10. The maximum subsidy budget has been set at €4.758bn for Gamma-A and €4.698bn for Gamma-B, with maximum tender prices of €117 and €116 per MWh, respectively. Developers can submit bids under either a subsidy-free auction or a government-backed subsidy procedure. The two procedures will run simultaneously, with priority given to qualifying subsidy-free bids. If no such bids are received, applications seeking financial support will be ranked according to the lowest subsidy requested. The Dutch government increased the maximum combined subsidy budget from around €7.9bn earlier this year following concerns over rising offshore wind development costs and the planned introduction of charges for using the high-voltage electricity grid. The tender is being conducted under a temporary offshore wind support mechanism introduced ahead of the Netherlands’ planned adoption of a contract-for-difference system from mid-2027. The two wind farms will share offshore grid infrastructure developed by Dutch transmission system operator TenneT, including a 2GW direct current connection to the mainland. The Gamma sites form part of the wider IJmuiden Ver offshore wind zone, which is expected to accommodate around 6GW of generating capacity. RVO expects to award the development permits during the first quarter of 2027, with both wind farms scheduled to enter commercial operation in 2032. Tags Netherlands Offshore Wind Bojan Lepic November 27, 2026 0 375 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development permits for the IJmuiden Ver Gamma-A and Gamma-B offshore wind sites.",
-        "Each site can accommodate a 1GW offshore wind farm, with applications open until December 10.",
-        "The maximum subsidy budget has been set at €4.758bn for Gamma-A and €4.698bn for Gamma-B, with maximum tender prices of €117 and €116 per MWh, respectively."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-BEA4833A71",
-      "title": "Navibulgar adds handymax pair to growing China orderbook",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/navibulgar-adds-handymax-pair-to-growing-china-orderbook/",
-      "publishedAt": "2026-11-27T11:10:25Z",
-      "category": "Shipping & Tankers",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "china"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2021/02/navibulgar-yangzijiang-300x179.jpg",
-      "summary": "Bulgarian dry bulk owner Navibulgar has returned to China’s Yangzijiang Shipbuilding for another pair of handymax bulk carriers, expanding its newbuilding programme to 13 vessels. The Varna-based company has signed up for two 47,000 dwt bulkers at Jiangsu New Yangzi Shipbuilding, with both scheduled for delivery in...",
-      "body": "Dry Cargo Europe Navibulgar adds handymax pair to growing China orderbook Adis Ajdin November 27, 2026 0 708 1 minute read Yangzijiang Shipbuilding Yangzijiang Shipbuilding Bulgarian dry bulk owner Navibulgar has returned to China’s Yangzijiang Shipbuilding for another pair of handymax bulk carriers, expanding its newbuilding programme to 13 vessels. The Varna-based company has signed up for two 47,000 dwt bulkers at Jiangsu New Yangzi Shipbuilding, with both scheduled for delivery in 2030. Financial terms have not been disclosed. Navibulgar’s own fleet register confirms the vessels, identifying them as Vihren , due in February 2030, and Botev , earmarked for April of the same year. The pair also matches two 47,000 dwt bulk carriers included in Yangzijiang’s latest stock exchange update, which showed the orders already on its books at the end of October. The latest additions extend Navibulgar’s long-running fleet renewal programme at the Chinese shipbuilding group. The owner has three 45,000 dwt handymaxes scheduled for delivery in 2027, followed by eight 71,000 dwt bulkers due between 2028 and 2029. The company has been steadily investing in larger and more efficient geared bulkers while maintaining a sizeable presence in the handysize and handymax markets. Its existing fleet includes several 47,000 dwt vessels built between 2019 and 2020, including Buzludja, Midjur, Malyovitsa and Milin Kamak . Tags Bulgaria Adis Ajdin November 27, 2026 0 708 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Varna-based company has signed up for two 47,000 dwt bulkers at Jiangsu New Yangzi Shipbuilding, with both scheduled for delivery in 2030.",
-        "Financial terms have not been disclosed.",
-        "Navibulgar’s own fleet register confirms the vessels, identifying them as Vihren , due in February 2030, and Botev , earmarked for April of the same year."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-CC1DE43E14",
-      "title": "EDT Offshore kicks off fleet renewal with subsea newbuild",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/edt-offshore-kicks-off-fleet-renewal-with-subsea-newbuild/",
-      "publishedAt": "2026-11-27T11:05:00Z",
-      "category": "Weather & Cyclones",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "port",
-        "singapore",
-        "china",
-        "shipyard"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://splash247.com/wp-content/uploads/2026/11/EDT-Offshore-subsea-vessel-newbuild-300x180.jpg",
-      "summary": "Cyprus-based EDT Offshore has ordered a subsea construction vessel at China’s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capabilities. The Limassol-headquartered owner has signed a contract with the Shanghai-based shipbuilder for a Skipsteknisk-designed...",
-      "body": "Europe Greater China Offshore Shipyards EDT Offshore kicks off fleet renewal with subsea newbuild Adis Ajdin November 27, 2026 0 1,255 1 minute read EDT Offshore EDT Offshore Cyprus-based EDT Offshore has ordered a subsea construction vessel at China’s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capabilities. The Limassol-headquartered owner has signed a contract with the Shanghai-based shipbuilder for a Skipsteknisk-designed energy subsea construction vessel (ESCV), with delivery scheduled for early 2029. The ST-245 design methanol-ready newbuilding will feature an integrated electric propulsion system, battery storage, DC switchboards, azimuth thrusters and dynamic positioning technology. Financial details of the shipbuilding contract have not been disclosed. “This order is a major commitment to EDT’s future,” said managing director Darios Melas. “It is the first step in our fleet invigoration programme,” he added. EDT has also brought in Schulte Marine Concept to supervise construction at the Chinese yard. The family-controlled company operates a fleet of offshore support and multipurpose vessels, with activities spanning subsea construction support, offshore energy operations, towage and salvage. Last year, EDT teamed up with Singapore’s Synergy Marine Group to establish EDT Synergy Shipmanagement, a Cyprus-based venture targeting the offshore vessel management market. Norwegian naval architect Skipsteknisk has seen growing demand for its ST-245 platform, which has also been selected by Rem Offshore and Sea1 Offshore for their subsea and offshore energy support newbuilding programmes. For ZPMC, the contract adds to its offshore vessel portfolio, which includes service operation vessels, heavylift ships and other specialised construction tonnage. Tags Cyprus Adis Ajdin November 27, 2026 0 1,255 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Limassol-headquartered owner has signed a contract with the Shanghai-based shipbuilder for a Skipsteknisk-designed energy subsea construction vessel (ESCV), with delivery scheduled for early 2029.",
-        "The ST-245 design methanol-ready newbuilding will feature an integrated electric propulsion system, battery storage, DC switchboards, azimuth thrusters and dynamic positioning technology.",
-        "Financial details of the shipbuilding contract have not been disclosed."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-73EA0A725B",
-      "title": "Prysmian gets green light for $1bn Greek cable programme",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/prysmian-gets-green-light-for-1bn-greek-cable-programme/",
-      "publishedAt": "2026-11-27T10:00:00Z",
-      "category": "Weather & Cyclones",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://splash247.com/wp-content/uploads/2025/03/Leonardo-da-Vinci-Prysmian-300x180.jpg",
-      "summary": "Italian cabling giant Prysmian has received the go-ahead from Greece’s Independent Power Transmission Operator (IPTO) to proceed with seven electricity interconnection projects worth up to €910m ($998.3m). The notice to proceed covers projects linking the Dodecanese and North Aegean islands to Greece’s national...",
-      "body": "Europe Offshore Prysmian gets green light for $1bn Greek cable programme Bojan Lepic November 27, 2026 0 283 1 minute read Prysmian Prysmian Italian cabling giant Prysmian has received the go-ahead from Greece’s Independent Power Transmission Operator (IPTO) to proceed with seven electricity interconnection projects worth up to €910m ($998.3m). The notice to proceed covers projects linking the Dodecanese and North Aegean islands to Greece’s national electricity grid under a framework agreement awarded earlier this year. The projects will now be added to Prysmian’s order backlog. As Splash reported in June , the agreement covers the engineering, manufacturing, and installation of more than 900 km of high-voltage alternating current (HVAC) cables across offshore and onshore sections. Final delivery of the infrastructure is scheduled for 2033. Part of the offshore installation work will take place in water depths exceeding 1,150 m, which Prysmian expects will set a world record for installing static three-core 150kV HVAC cables. Prysmian has previously worked with IPTO on the Cyclades islands interconnections, as well as the links connecting Crete with Attica and the Peloponnese. The company intends to deploy its specialist deepwater cable-installation assets for the latest programme, although it has not named the vessels involved. The new interconnectors will reduce the islands’ dependence on diesel and oil-fired electricity generation while allowing locally produced renewable energy to be exported to the mainland. Prysmian’s executive vice president for transmission, Raul Gil, said the company would draw on its cable technology, installation fleet, and offshore expertise to deliver the deepwater connections. The projects form part of Greece’s wider programme to strengthen electricity supply to its islands and integrate additional renewable generating capacity into the national grid. Tags Greece Italy Bojan Lepic November 27, 2026 0 283 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The notice to proceed covers projects linking the Dodecanese and North Aegean islands to Greece’s national electricity grid under a framework agreement awarded earlier this year.",
-        "The projects will now be added to Prysmian’s order backlog.",
-        "As Splash reported in June , the agreement covers the engineering, manufacturing, and installation of more than 900 km of high-voltage alternating current (HVAC) cables across offshore and onshore sections."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-19A26F0EBC",
-      "title": "Sallaum Lines seals $60m US shipping deal",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/sallaum-lines-seals-60m-us-shipping-deal/",
-      "publishedAt": "2026-11-27T09:53:51Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "lng",
-        "port",
-        "china",
-        "shipyard"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://splash247.com/wp-content/uploads/2026/01/Sallaum-Lines-Vessel-300x180.jpg",
-      "summary": "Car carrier operator Sallaum Lines has secured a two-year extension to a shipping contract with an undisclosed American manufacturer in a deal worth $60m. The company said it would deploy vessels from its LNG dual-fuel Ocean Class series under the extended agreement. Neither the identity of the customer nor the trade...",
-      "body": "Europe Operations Sallaum Lines seals $60m US shipping deal Adis Ajdin November 27, 2026 0 320 1 minute read Sallaum Lines Sallaum Lines Car carrier operator Sallaum Lines has secured a two-year extension to a shipping contract with an undisclosed American manufacturer in a deal worth $60m. The company said it would deploy vessels from its LNG dual-fuel Ocean Class series under the extended agreement. Neither the identity of the customer nor the trade route has been disclosed. The deal provides further employment for the company’s modern car carrier fleet following a sizeable investment in new tonnage at Chinese shipyards. Sallaum’s Ocean Class series comprises vessels with capacities of around 7,400 to 7,500 ceu. The contract extension follows a busy year on the newbuilding front for Sallaum Lines. As previously reported by Splash , the company returned to China Merchants Shipyard in July for one firm 8,600 ceu car carrier with an option for a second, following an earlier deal for two firm and two optional vessels of the same capacity at Xiamen Shipbuilding Industry. The July order took Sallaum’s newbuilding programme to nine firm vessels, representing an investment of more than $850m. The larger ships are scheduled to join the fleet in 2029. Tags Cyprus Adis Ajdin November 27, 2026 0 320 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The company said it would deploy vessels from its LNG dual-fuel Ocean Class series under the extended agreement.",
-        "Neither the identity of the customer nor the trade route has been disclosed.",
-        "The deal provides further employment for the company’s modern car carrier fleet following a sizeable investment in new tonnage at Chinese shipyards."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-0491BDEA6B",
       "title": "OFAC Iran-sanctioned tanker crosses US blockade",
       "source": "Seatrade Maritime",
@@ -1420,74 +1140,6 @@
         "Windward flagged up two OFAC sanctioned tankers that appeared to be openly lining up attempts to run the US blockade at the edge of the Gulf of Oman",
         "Operational Area: Strait of Hormuz & Persian Gulf.",
         "Assess strait transit security posture, war-risk advisories, and routing alternatives."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-D096A72799",
-      "title": "Japan turns to South Korea to revive LNG carrier construction",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/japan-turns-to-south-korea-to-revive-lng-carrier-construction/",
-      "publishedAt": "2026-11-27T09:24:00Z",
-      "category": "Weather & Cyclones",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia",
-        "Japan & Korea"
-      ],
-      "tags": [
-        "lng",
-        "port",
-        "china",
-        "shipyard"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2023/08/Mitsubishi-300x201.jpg",
-      "summary": "Japan is seeking technological assistance from South Korea as it looks to re-establish itself in the lucrative LNG carrier construction market, marking a significant shift in relations between two longstanding shipbuilding rivals. Motoharu Adachi, director-general of the maritime bureau at Japan’s Ministry of Land,...",
-      "body": "Asia Gas Shipyards Japan turns to South Korea to revive LNG carrier construction Sam Chambers November 27, 2026 0 1,848 1 minute read Mitsubishi Mitsubishi Japan is seeking technological assistance from South Korea as it looks to re-establish itself in the lucrative LNG carrier construction market, marking a significant shift in relations between two longstanding shipbuilding rivals. Motoharu Adachi, director-general of the maritime bureau at Japan’s Ministry of Land, Infrastructure, Transport and Tourism, revealed at a press conference yesterday that discussions were underway to secure South Korean cooperation. The Japanese government is examining a range of financial incentives to encourage domestic yards to resume LNG carrier construction, including subsidies for production facilities and potentially covering the difference between initial construction costs and prevailing international newbuilding prices. Japan was once a pioneer in LNG carrier construction, with Mitsubishi Heavy Industries, Kawasaki Heavy Industries and Mitsui Engineering & Shipbuilding among the leading builders of the specialised vessels. However, South Korea’s shipbuilding giants have come to dominate the sector over the past two decades, with China making considerable inroads more recently. Re-entering the market will require Japanese yards to rebuild specialist engineering expertise, secure access to modern cargo containment technology and re-establish supply chains for cryogenic equipment. The proposed cooperation comes as Tokyo looks to double Japan’s annual shipbuilding output to 18m gt by 2035, reversing decades of declining global market share. LNG carriers represent one of the highest-value segments of the commercial shipbuilding market, with newbuilding prices remaining above $200m. Japan is also one of the world’s largest LNG importers, providing a sizeable domestic customer base for any revived construction programme. Tags Japan South Korea Sam Chambers November 27, 2026 0 1,848 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "Japan was once a pioneer in LNG carrier construction, with Mitsubishi Heavy Industries, Kawasaki Heavy Industries and Mitsui Engineering & Shipbuilding among the leading builders of the specialised vessels.",
-        "However, South Korea’s shipbuilding giants have come to dominate the sector over the past two decades, with China making considerable inroads more recently.",
-        "Re-entering the market will require Japanese yards to rebuild specialist engineering expertise, secure access to modern cargo containment technology and re-establish supply chains for cryogenic equipment."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-F3138E0771",
-      "title": "Wood scores FEED work on Spain-France offshore hydrogen link",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/wood-scores-feed-work-on-spain-france-offshore-hydrogen-link/",
-      "publishedAt": "2026-11-27T09:20:00Z",
-      "category": "Ports & Terminals",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://splash247.com/wp-content/uploads/2024/05/Wood-workers-300x187.jpg",
-      "summary": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish gas transmission operator Enagás and its French counterparts NaTran and Teréga, awarded the...",
-      "body": "Europe Offshore Wood scores FEED work on Spain-France offshore hydrogen link Bojan Lepic November 27, 2026 0 243 1 minute read Wood Wood UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France. The BarMar consortium, comprising Spanish gas transmission operator Enagás and its French counterparts NaTran and Teréga, awarded the contract. Wood will undertake engineering work for the approximately 380km offshore pipeline and associated compression facilities, both designed to handle pure hydrogen. The scope includes subsea pipeline design, route engineering, microtunnelling, and hydrogen infrastructure engineering. Wood’s teams in Spain and the UK will lead the work, with completion scheduled for April 2028. Wood has been involved since the project’s conceptual stages in 2022, previously carrying out pre-FEED engineering for the pipeline and compression facilities, alongside technical support for offshore route investigations. As Splash reported on Thursday, Italian offshore survey specialist Next Geosolutions secured a contract from BarMar to investigate a 366km offshore corridor between Barcelona and Fos-sur-Mer. The Italian firm will deploy two vessels for geophysical and geotechnical investigations, unexploded ordnance surveys, seabed sampling, and remotely operated vehicle inspections. Offshore work is expected to begin before the end of this year and wrap up around mid-2027. The BarMar pipeline, estimated to cost €2.4bn ($2.6bn), forms part of the wider €2.85bn ($3.12bn) H2med hydrogen transport corridor, which also includes the CelZa pipeline between Portugal and Spain. The developers are targeting commercial operations in 2032, with the infrastructure designed to transport up to 2m tonnes of green hydrogen annually from the Iberian Peninsula to industrial markets across Europe. Tags France Spain United Kingdom Bojan Lepic November 27, 2026 0 243 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The BarMar consortium, comprising Spanish gas transmission operator Enagás and its French counterparts NaTran and Teréga, awarded the contract.",
-        "Wood will undertake engineering work for the approximately 380km offshore pipeline and associated compression facilities, both designed to handle pure hydrogen.",
-        "The scope includes subsea pipeline design, route engineering, microtunnelling, and hydrogen infrastructure engineering."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1959,6 +1611,144 @@
         "Dutch Shipowner Picks Wärtsilä Engines for Four Newbuilds Maritime Activity Reports, Inc.",
         "The four vessels will be equipped with Wärtsilä 25 engines, following the selection of the same engine type for the first two EasyMax 2.0 ships in 2025, the Finnish technology group announced on November 25.",
         "The new vessels are being constructed at Royal Niestern Sander shipyard in the Netherlands, with deliveries of Wärtsilä equipment scheduled to begin in 2027."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-8A8B762D41",
+      "title": "Petronas Names ‘World's First’ Nearshore FLNG Facility",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/petronas-names-worlds-first-nearshore-544579",
+      "publishedAt": "2026-11-25T11:43:07Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Japan & Korea"
+      ],
+      "tags": [
+        "lng",
+        "port",
+        "shipyard"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.marinelink.com/images/maritime/w150/credit-petronas-175309.jpg",
+      "summary": "Petronas has officially named its third floating liquefied natural gas (FLNG) facility, PFLNG TIGA, at Samsung Heavy Industries' shipyard in South Korea, ahead of its planned deployment to Malaysia and start-up in the third quarter of 2027.Described…",
+      "body": "Petronas Names ‘World's First’ Nearshore FLNG Facility Maritime Activity Reports, Inc. November 25, 2026 (Credit: Petronas) Petronas has officially named its third floating liquefied natural gas (FLNG) facility, PFLNG TIGA, at Samsung Heavy Industries' shipyard in South Korea, ahead of its planned deployment to Malaysia and start-up in the third quarter of 2027. Described by Petronas as the world's first nearshore FLNG facility, PFLNG TIGA is currently under construction at the shipyard on Geoje Island and will be deployed to Sipitang, Sabah, Malaysia. The facility is designed to produce 2 million tonnes of LNG annually and measures 281 metres in length, 64 metres in width and 32 metres in depth. PFLNG TIGA will become the third floating LNG facility developed by Petronas , expanding its portfolio of facilities designed for shallow-water, deepwater and nearshore environments. The new facility is intended to support the development and commercialisation of gas resources while strengthening Malaysia's LNG supply capabilities. Petronas said the addition would provide greater flexibility in bringing gas resources to market and meeting regional and international demand. The company has been active in the LNG industry for more than four decades, with PFLNG TIGA representing another addition to its integrated LNG portfolio.",
+      "takeaways": [
+        "Petronas Names ‘World's First’ Nearshore FLNG Facility Maritime Activity Reports, Inc.",
+        "Described by Petronas as the world's first nearshore FLNG facility, PFLNG TIGA is currently under construction at the shipyard on Geoje Island and will be deployed to Sipitang, Sabah, Malaysia.",
+        "The facility is designed to produce 2 million tonnes of LNG annually and measures 281 metres in length, 64 metres in width and 32 metres in depth."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-E6BACAEAF7",
+      "title": "Oil Falls as Supply Glut Concerns Overshadow Hormuz Shipping Risks",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/oil-falls-supply-glut-concerns-overshadow-544578",
+      "publishedAt": "2026-11-25T11:11:27Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "US Gulf & Port of Houston"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "hormuz",
+        "singapore"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.marinelink.com/images/maritime/w150/miha-creative-adobe-stock-175308.jpeg",
+      "summary": "Crude oil prices fell on Wednesday as the prospect of a market surplus offset concerns about disruptions to oil exports in the Middle East.Brent crude futures LCOc1 declined 44 cents, or 0.5%, to $90.96 a barrel at 1035 GMT. US West Texas Intermediate crude futures CLc1 slipped 62 cents…",
+      "body": "Oil Falls as Supply Glut Concerns Overshadow Hormuz Shipping Risks Maritime Activity Reports, Inc. November 25, 2026 © Miha Creative / Adobe Stock Crude oil prices fell on Wednesday as the prospect of a market surplus offset concerns about disruptions to oil exports in the Middle East. Brent crude futures LCOc1 declined 44 cents, or 0.5%, to $90.96 a barrel at 1035 GMT. US West Texas Intermediate crude futures CLc1 slipped 62 cents, or 0.8%, to $81.43 a barrel. Both benchmarks gained more than 2% on Tuesday. \"Investors are preoccupied with the thought of supply exceeding demand,\" said Tamas Varga, an oil analyst at PVM, a brokerage. On Wednesday, Yemen's Houthis said they had attacked Saudi Arabia's Ras Tanura oil refinery ‌and Riyadh's financial district. Ras Tanura, Saudi Arabia's largest refinery, is part of a complex on the kingdom's Gulf coast ‌that ⁠also serves as a major export terminal for Saudi crude. A build-up in crude inventories is also contributing to the softer oil prices, Varga said. US crude stocks rose by 126,000 barrels in the week ended November 20, market sources said on Tuesday, citing data from the American Petroleum Institute. API/S Eight analysts polled by Reuters estimated that crude inventories rose by about 1.5 million barrels on average. \"Uncertainty about OPEC's 2027 policies in the upcoming November 29 meeting, especially with the UAE no longer restricted by OPEC+ policies and Iraq seeking higher oil output capacity, as well as broader market risk-off are some reasons,\" said Zhenqiang Seto, a senior research specialist for oil at LSEG. OPEC+ ministers will hold a series of meetings on November 29 to decide on their 2027 output policy. \"Since the release of an IEA report this month, perceptions of a global supply glut have kept prices in check,\" said Tsuyoshi Ueno, senior economist at NLI Research Institute. Attention is also focused on how next year's production quotas will be determined at the OPEC+ meeting, Ueno said. Iraq is pressing OPEC+ to lift its estimate of the country's crude oil production capacity, four people familiar with the matter said, heightening tensions over a review that will help determine how much members can pump next year. Libya's Sharara oil pipeline has also reopened after an \"unlawful group\" closed a valve on the pipeline, with oil beginning to flow into storage tanks at the Akakus facility in Zawiya. \"However, attacks on ships near the Strait of Hormuz and exchanges of attacks between Saudi Arabia and the Houthis have raised uncertainty over the sustainability of this trend,\" Ueno said. A container ship was targeted and came to a stop on Tuesday while sailing an \"unauthorised\" route near the Strait of Hormuz, Iran's Revolutionary Guards said, according to state media. On Monday, three vessels were struck by unidentified projectiles as they sailed east through the strait, the United Kingdom Maritime Trade Operations said on Tuesday. (Reuters - Reporting by Anna Hirtenstein in London. Additional reporting by Jeslyn Lerh in Singapore and Yuka Obayashi in Tokyo; Editing by Thomas Derpinghaus)",
+      "takeaways": [
+        "Oil Falls as Supply Glut Concerns Overshadow Hormuz Shipping Risks Maritime Activity Reports, Inc.",
+        "November 25, 2026 © Miha Creative / Adobe Stock Crude oil prices fell on Wednesday as the prospect of a market surplus offset concerns about disruptions to oil exports in the Middle East.",
+        "Brent crude futures LCOc1 declined 44 cents, or 0.5%, to $90.96 a barrel at 1035 GMT."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-A3F0CB5139",
+      "title": "Windcat Expands Offshore Fleet with Second Damen Multi-Purpose Vessel",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/windcat-expands-offshore-fleet-second-544577",
+      "publishedAt": "2026-11-25T11:00:15Z",
+      "category": "Weather & Cyclones",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port",
+        "shipyard"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://images.marinelink.com/images/maritime/w150/credit-windcat-175307.jpg",
+      "summary": "Windcat has signed a contract with Damen Shipyards Group for a second Multi-Purpose Accommodation Support Vessel (MP-ASV) under its Innovation Series, expanding its planned fleet of vessels designed for offshore energy operations.The agreement…",
+      "body": "Windcat Expands Offshore Fleet with Second Damen Multi-Purpose Vessel Maritime Activity Reports, Inc. November 25, 2026 (Credit: Windcat) Windcat has signed a contract with Damen Shipyards Group for a second Multi-Purpose Accommodation Support Vessel (MP-ASV) under its Innovation Series, expanding its planned fleet of vessels designed for offshore energy operations. The agreement, signed on November 24, follows Windcat's initial order in November 2025 for the first vessel in the series, which included an option for five additional units. The new MP-ASV design builds on the companies' earlier collaboration on the Elevation Series commissioning service operations vessels (CSOVs), incorporating additional capabilities for offshore wind, subsea cable repair, offshore accommodation and remotely operated vehicle (ROV) support. The vessels will measure 102 meters in length and 20 meters in width, with approximately 750 square meters of deck space and 111 cabins accommodating up to 190 personnel. Each MP-ASV will feature an offshore crane capable of operating as a 150-tonne subsea crane or a 15-tonne three-dimensional motion-compensated crane, alongside provisions for ROV installation. Personnel transfers will be supported by a 3D motion-compensated gangway with interchangeable tips designed for short connections in offshore wind operations and longer continuous connections. The vessels will also feature a DP2+ dynamic positioning system with DNV CBS and CBT class notations, incorporating additional bow and stern tunnel thrusters to improve redundancy during offshore operations. The propulsion and power arrangement will include a battery system for peak shaving, spinning reserve and electrical sailing, together with a dual-fuel hydrogen auxiliary generator. Three main generator sets supplied by ABC will feature its Evolve technology, designed to accommodate different fuel options, including biodiesel, hydrotreated vegetable oil (HVO), dual-fuel operation and gas. The MP-ASVs are designed for extended offshore deployments of up to 150 days, supported by increased fuel capacity and accommodation facilities intended for prolonged stays at sea. The Innovation Series builds on Damen and Windcat's Elevation Series partnership, which includes the Windcat Rotterdam, named KNVTS Ship of the Year at the 2026 Maritime Awards Gala.",
+      "takeaways": [
+        "Windcat Expands Offshore Fleet with Second Damen Multi-Purpose Vessel Maritime Activity Reports, Inc.",
+        "The agreement, signed on November 24, follows Windcat's initial order in November 2025 for the first vessel in the series, which included an option for five additional units.",
+        "The vessels will measure 102 meters in length and 20 meters in width, with approximately 750 square meters of deck space and 111 cabins accommodating up to 190 personnel."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-74291BAB49",
+      "title": "NextGeo Gets $12.7M Offshore Survey Job for Spain-France Hydrogen Link",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/nextgeo-gets-m-offshore-survey-job-544576",
+      "publishedAt": "2026-11-25T10:34:58Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.marinelink.com/images/maritime/w150/-175306.jpg",
+      "summary": "Italian offshore services provider Next Geosolutions (NextGeo) has secured a contract worth approximately $12.7 million (€11.6 million) from BarMar for offshore survey work supporting the development of a planned hydrogen pipeline connecting…",
+      "body": "NextGeo Gets $12.7M Offshore Survey Job for Spain-France Hydrogen Link Maritime Activity Reports, Inc. November 25, 2026 Italian offshore services provider Next Geosolutions (NextGeo) has secured a contract worth approximately $12.7 million (€11.6 million) from BarMar for offshore survey work supporting the development of a planned hydrogen pipeline connecting Spain and France. The contract covers an integrated survey campaign along an approximately 366-kilometre offshore corridor between Barcelona, Spain, and Fos-sur-Mer, France. The scope includes geophysical, geotechnical and UXO surveys, grab sampling, remotely operated vehicle (ROV) inspections and surveys of crossings with existing subsea infrastructure. The data collected will be used to characterise seabed and sub-seabed conditions to support the planning and design of the future pipeline. NextGeo will deploy two dedicated vessels for the offshore operations, which are expected to begin by the end of 2026. The campaign is currently scheduled for completion between the end of the second quarter and the beginning of the third quarter of 2027, depending on any additional work requested during execution. The BarMar pipeline forms part of H2med, a cross-border initiative designed to connect hydrogen networks in the Iberian Peninsula with northwestern Europe. The project is being developed by BarMar S.A.S., whose shareholders are NaTran, Enagás and Teréga. H2med is included on the European Union's list of Projects of Common Interest, with BarMar providing the planned maritime hydrogen transport connection between Spain and France. The award marks NextGeo's first contract with BarMar, expanding its offshore survey activities into hydrogen infrastructure development.",
+      "takeaways": [
+        "NextGeo Gets $12.7M Offshore Survey Job for Spain-France Hydrogen Link Maritime Activity Reports, Inc.",
+        "The contract covers an integrated survey campaign along an approximately 366-kilometre offshore corridor between Barcelona, Spain, and Fos-sur-Mer, France.",
+        "The scope includes geophysical, geotechnical and UXO surveys, grab sampling, remotely operated vehicle (ROV) inspections and surveys of crossings with existing subsea infrastructure."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
