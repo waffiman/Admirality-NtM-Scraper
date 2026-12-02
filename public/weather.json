@@ -1,8 +1,71 @@
 {
-  "synopticCycle": "0100 UTC",
-  "lastSyncUtc": "2026-12-02T01:24:03.196215+00:00",
+  "synopticCycle": "2300 UTC",
+  "lastSyncUtc": "2026-12-02T23:57:00.617839+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
-  "storms": [],
+  "storms": [
+    {
+      "id": "SH902026",
+      "name": "Invest 90S",
+      "shortName": "90S",
+      "category": "Tropical Disturbance (Active Invest)",
+      "center": [
+        -4.7,
+        93.3
+      ],
+      "centralPressure": 1007,
+      "maxWinds": 30,
+      "gusts": 39,
+      "movement": "N at 6 kts",
+      "dangerRadiusNm": 65,
+      "forecastTrack": [
+        {
+          "tau": 12,
+          "coords": [
+            -3.5,
+            93.5
+          ],
+          "winds": 35,
+          "radiusNm": 45
+        },
+        {
+          "tau": 24,
+          "coords": [
+            -3.6,
+            92.5
+          ],
+          "winds": 40,
+          "radiusNm": 60
+        },
+        {
+          "tau": 36,
+          "coords": [
+            -3.9,
+            92.1
+          ],
+          "winds": 45,
+          "radiusNm": 75
+        },
+        {
+          "tau": 48,
+          "coords": [
+            -4.4,
+            91.5
+          ],
+          "winds": 50,
+          "radiusNm": 90
+        },
+        {
+          "tau": 60,
+          "coords": [
+            -5.0,
+            90.9
+          ],
+          "winds": 55,
+          "radiusNm": 105
+        }
+      ]
+    }
+  ],
   "waves": [
     {
       "id": "W1",
@@ -12,9 +75,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 3.5,
+      "waveHeight": 4.8,
       "swellPeriod": 9,
-      "swellDir": "W"
+      "swellDir": "SSW"
     },
     {
       "id": "W2",
@@ -24,12 +87,33 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.0,
+      "waveHeight": 2.6,
       "swellPeriod": 10,
       "swellDir": "W"
+    },
+    {
+      "id": "WS1",
+      "name": "90S Cyclonic Wave Field",
+      "center": [
+        -4.7,
+        93.3
+      ],
+      "radiusNm": 150,
+      "waveHeight": 2.5,
+      "swellPeriod": 8,
+      "swellDir": "ESE"
     }
   ],
   "pressureCenters": [
+    {
+      "type": "L",
+      "value": 1007,
+      "name": "Invest 90S Core Low",
+      "coords": [
+        -4.7,
+        93.3
+      ]
+    },
     {
       "type": "H",
       "value": 1026,
@@ -58,5 +142,15 @@
       ]
     }
   ],
-  "windVectors": []
+  "windVectors": [
+    {
+      "coords": [
+        -4.4,
+        93.6
+      ],
+      "dir": 200,
+      "speed": 30,
+      "label": "30 kts (90S)"
+    }
+  ]
 }
