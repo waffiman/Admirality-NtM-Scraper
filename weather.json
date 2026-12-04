@@ -1,117 +1,117 @@
 {
-  "synopticCycle": "0000 UTC",
-  "lastSyncUtc": "2026-12-04T00:14:46.542511+00:00",
+  "synopticCycle": "1300 UTC",
+  "lastSyncUtc": "2026-12-04T13:31:07.773556+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
       "id": "SH-05",
-      "name": "Tropical Storm BERTRAND",
+      "name": "Hurricane BERTRAND",
       "shortName": "Bertrand",
-      "category": "Tropical Storm (JTWC)",
+      "category": "Category 2 Hurricane (JTWC)",
       "center": [
-        -5.8,
-        89.2
+        -5.4,
+        87.8
       ],
-      "centralPressure": 997,
-      "maxWinds": 50,
-      "gusts": 62,
-      "movement": "WNW at 7 kts",
-      "dangerRadiusNm": 65,
+      "centralPressure": 973,
+      "maxWinds": 85,
+      "gusts": 106,
+      "movement": "WNW at 5 kts",
+      "dangerRadiusNm": 102,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -5.5,
-            87.9
+            -5.2,
+            86.8
           ],
-          "winds": 60,
+          "winds": 100,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -5.3,
-            86.9
+            -5.1,
+            85.8
           ],
-          "winds": 75,
+          "winds": 115,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
             -5.0,
-            85.8
+            84.7
           ],
-          "winds": 90,
+          "winds": 120,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            -4.8,
-            84.9
+            -5.0,
+            83.8
           ],
-          "winds": 100,
+          "winds": 125,
           "radiusNm": 107
         },
         {
           "tau": 60,
           "coords": [
-            -4.8,
-            83.8
+            -5.1,
+            82.8
           ],
-          "winds": 105,
+          "winds": 120,
           "radiusNm": 124
         },
         {
           "tau": 72,
           "coords": [
-            -4.9,
-            82.8
+            -5.3,
+            82.0
           ],
-          "winds": 110,
+          "winds": 120,
           "radiusNm": 140
         },
         {
           "tau": 84,
           "coords": [
-            -5.4,
-            81.1
+            -6.0,
+            80.4
           ],
-          "winds": 110,
+          "winds": 120,
           "radiusNm": 157
         }
       ]
     },
     {
       "id": "SH-06",
-      "name": "Tropical Storm SIX",
-      "shortName": "Six",
+      "name": "Tropical Storm XAVIER",
+      "shortName": "Xavier",
       "category": "Tropical Storm (JTWC)",
       "center": [
-        -10.6,
-        174.9
+        -11.0,
+        172.6
       ],
-      "centralPressure": 1000,
-      "maxWinds": 40,
-      "gusts": 50,
-      "movement": "WSW at 7 kts",
+      "centralPressure": 1001,
+      "maxWinds": 45,
+      "gusts": 56,
+      "movement": "SW at 2 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -10.9,
-            173.6
+            -11.2,
+            172.3
           ],
-          "winds": 40,
+          "winds": 45,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -11.2,
-            171.8
+            -11.4,
+            170.6
           ],
           "winds": 40,
           "radiusNm": 73
@@ -119,17 +119,17 @@
         {
           "tau": 36,
           "coords": [
-            -11.4,
-            169.9
+            -11.6,
+            169.2
           ],
-          "winds": 35,
+          "winds": 40,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
             -11.8,
-            168.4
+            167.9
           ],
           "winds": 35,
           "radiusNm": 107
@@ -137,20 +137,11 @@
         {
           "tau": 60,
           "coords": [
-            -12.1,
-            167.3
+            -12.0,
+            166.7
           ],
           "winds": 30,
           "radiusNm": 124
-        },
-        {
-          "tau": 72,
-          "coords": [
-            -12.4,
-            166.4
-          ],
-          "winds": 25,
-          "radiusNm": 140
         }
       ]
     }
@@ -164,9 +155,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 4.8,
+      "waveHeight": 4.2,
       "swellPeriod": 11,
-      "swellDir": "WSW"
+      "swellDir": "W"
     },
     {
       "id": "W2",
@@ -176,52 +167,52 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 2.6,
-      "swellPeriod": 10,
-      "swellDir": "WSW"
+      "waveHeight": 2.5,
+      "swellPeriod": 11,
+      "swellDir": "W"
     },
     {
       "id": "WS1",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -5.8,
-        89.2
+        -5.4,
+        87.8
       ],
-      "radiusNm": 150,
-      "waveHeight": 2.5,
+      "radiusNm": 204,
+      "waveHeight": 2.8,
       "swellPeriod": 7,
-      "swellDir": "ESE"
+      "swellDir": "SSW"
     },
     {
       "id": "WS2",
-      "name": "Six Cyclonic Wave Field",
+      "name": "Xavier Cyclonic Wave Field",
       "center": [
-        -10.6,
-        174.9
+        -11.0,
+        172.6
       ],
       "radiusNm": 150,
-      "waveHeight": 2.9,
+      "waveHeight": 2.8,
       "swellPeriod": 8,
-      "swellDir": "ENE"
+      "swellDir": "E"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 997,
-      "name": "Tropical Storm BERTRAND Core Low",
+      "value": 973,
+      "name": "Hurricane BERTRAND Core Low",
       "coords": [
-        -5.8,
-        89.2
+        -5.4,
+        87.8
       ]
     },
     {
       "type": "L",
-      "value": 1000,
-      "name": "Tropical Storm SIX Core Low",
+      "value": 1001,
+      "name": "Tropical Storm XAVIER Core Low",
       "coords": [
-        -10.6,
-        174.9
+        -11.0,
+        172.6
       ]
     },
     {
@@ -255,21 +246,21 @@
   "windVectors": [
     {
       "coords": [
-        -5.5,
-        89.5
+        -5.1,
+        88.1
       ],
       "dir": 200,
-      "speed": 50,
-      "label": "50 kts (Bertrand)"
+      "speed": 85,
+      "label": "85 kts (Bertrand)"
     },
     {
       "coords": [
-        -10.3,
-        175.2
+        -10.7,
+        172.9
       ],
       "dir": 200,
-      "speed": 40,
-      "label": "40 kts (Six)"
+      "speed": 45,
+      "label": "45 kts (Xavier)"
     }
   ]
 }
