@@ -1,67 +1,156 @@
 {
-  "synopticCycle": "2300 UTC",
-  "lastSyncUtc": "2026-12-02T23:57:00.617839+00:00",
+  "synopticCycle": "0000 UTC",
+  "lastSyncUtc": "2026-12-04T00:14:46.542511+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
-      "id": "SH902026",
-      "name": "Invest 90S",
-      "shortName": "90S",
-      "category": "Tropical Disturbance (Active Invest)",
+      "id": "SH-05",
+      "name": "Tropical Storm BERTRAND",
+      "shortName": "Bertrand",
+      "category": "Tropical Storm (JTWC)",
       "center": [
-        -4.7,
-        93.3
+        -5.8,
+        89.2
       ],
-      "centralPressure": 1007,
-      "maxWinds": 30,
-      "gusts": 39,
-      "movement": "N at 6 kts",
+      "centralPressure": 997,
+      "maxWinds": 50,
+      "gusts": 62,
+      "movement": "WNW at 7 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -3.5,
-            93.5
+            -5.5,
+            87.9
           ],
-          "winds": 35,
-          "radiusNm": 45
+          "winds": 60,
+          "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -3.6,
-            92.5
+            -5.3,
+            86.9
           ],
-          "winds": 40,
-          "radiusNm": 60
+          "winds": 75,
+          "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            -3.9,
-            92.1
+            -5.0,
+            85.8
           ],
-          "winds": 45,
-          "radiusNm": 75
+          "winds": 90,
+          "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            -4.4,
-            91.5
+            -4.8,
+            84.9
           ],
-          "winds": 50,
-          "radiusNm": 90
+          "winds": 100,
+          "radiusNm": 107
         },
         {
           "tau": 60,
           "coords": [
-            -5.0,
-            90.9
+            -4.8,
+            83.8
           ],
-          "winds": 55,
-          "radiusNm": 105
+          "winds": 105,
+          "radiusNm": 124
+        },
+        {
+          "tau": 72,
+          "coords": [
+            -4.9,
+            82.8
+          ],
+          "winds": 110,
+          "radiusNm": 140
+        },
+        {
+          "tau": 84,
+          "coords": [
+            -5.4,
+            81.1
+          ],
+          "winds": 110,
+          "radiusNm": 157
+        }
+      ]
+    },
+    {
+      "id": "SH-06",
+      "name": "Tropical Storm SIX",
+      "shortName": "Six",
+      "category": "Tropical Storm (JTWC)",
+      "center": [
+        -10.6,
+        174.9
+      ],
+      "centralPressure": 1000,
+      "maxWinds": 40,
+      "gusts": 50,
+      "movement": "WSW at 7 kts",
+      "dangerRadiusNm": 65,
+      "forecastTrack": [
+        {
+          "tau": 12,
+          "coords": [
+            -10.9,
+            173.6
+          ],
+          "winds": 40,
+          "radiusNm": 56
+        },
+        {
+          "tau": 24,
+          "coords": [
+            -11.2,
+            171.8
+          ],
+          "winds": 40,
+          "radiusNm": 73
+        },
+        {
+          "tau": 36,
+          "coords": [
+            -11.4,
+            169.9
+          ],
+          "winds": 35,
+          "radiusNm": 90
+        },
+        {
+          "tau": 48,
+          "coords": [
+            -11.8,
+            168.4
+          ],
+          "winds": 35,
+          "radiusNm": 107
+        },
+        {
+          "tau": 60,
+          "coords": [
+            -12.1,
+            167.3
+          ],
+          "winds": 30,
+          "radiusNm": 124
+        },
+        {
+          "tau": 72,
+          "coords": [
+            -12.4,
+            166.4
+          ],
+          "winds": 25,
+          "radiusNm": 140
         }
       ]
     }
@@ -76,8 +165,8 @@
       ],
       "radiusNm": 240,
       "waveHeight": 4.8,
-      "swellPeriod": 9,
-      "swellDir": "SSW"
+      "swellPeriod": 11,
+      "swellDir": "WSW"
     },
     {
       "id": "W2",
@@ -89,29 +178,50 @@
       "radiusNm": 300,
       "waveHeight": 2.6,
       "swellPeriod": 10,
-      "swellDir": "W"
+      "swellDir": "WSW"
     },
     {
       "id": "WS1",
-      "name": "90S Cyclonic Wave Field",
+      "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -4.7,
-        93.3
+        -5.8,
+        89.2
       ],
       "radiusNm": 150,
       "waveHeight": 2.5,
-      "swellPeriod": 8,
+      "swellPeriod": 7,
       "swellDir": "ESE"
+    },
+    {
+      "id": "WS2",
+      "name": "Six Cyclonic Wave Field",
+      "center": [
+        -10.6,
+        174.9
+      ],
+      "radiusNm": 150,
+      "waveHeight": 2.9,
+      "swellPeriod": 8,
+      "swellDir": "ENE"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 1007,
-      "name": "Invest 90S Core Low",
+      "value": 997,
+      "name": "Tropical Storm BERTRAND Core Low",
       "coords": [
-        -4.7,
-        93.3
+        -5.8,
+        89.2
+      ]
+    },
+    {
+      "type": "L",
+      "value": 1000,
+      "name": "Tropical Storm SIX Core Low",
+      "coords": [
+        -10.6,
+        174.9
       ]
     },
     {
@@ -145,12 +255,21 @@
   "windVectors": [
     {
       "coords": [
-        -4.4,
-        93.6
+        -5.5,
+        89.5
       ],
       "dir": 200,
-      "speed": 30,
-      "label": "30 kts (90S)"
+      "speed": 50,
+      "label": "50 kts (Bertrand)"
+    },
+    {
+      "coords": [
+        -10.3,
+        175.2
+      ],
+      "dir": 200,
+      "speed": 40,
+      "label": "40 kts (Six)"
     }
   ]
 }
