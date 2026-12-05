@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "2100 UTC",
-  "lastSyncUtc": "2026-12-04T21:51:09.586854+00:00",
+  "synopticCycle": "0300 UTC",
+  "lastSyncUtc": "2026-12-05T03:23:25.020338+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,13 +9,13 @@
       "shortName": "Bertrand",
       "category": "Category 1 Hurricane (JTWC)",
       "center": [
-        -5.2,
-        87.1
+        -5.0,
+        86.7
       ],
-      "centralPressure": 976,
+      "centralPressure": 975,
       "maxWinds": 80,
       "gusts": 100,
-      "movement": "WNW at 4 kts",
+      "movement": "W at 2 kts",
       "dangerRadiusNm": 96,
       "forecastTrack": [
         {
@@ -89,50 +89,32 @@
       "shortName": "Xavier",
       "category": "Tropical Storm (JTWC)",
       "center": [
-        -11.4,
-        170.8
+        -11.0,
+        169.0
       ],
-      "centralPressure": 1002,
-      "maxWinds": 40,
-      "gusts": 50,
-      "movement": "W at 5 kts",
+      "centralPressure": 1004,
+      "maxWinds": 35,
+      "gusts": 44,
+      "movement": "W at 10 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -11.4,
-            169.8
+            -11.1,
+            167.0
           ],
-          "winds": 40,
+          "winds": 30,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -11.6,
-            168.1
+            -11.2,
+            165.3
           ],
-          "winds": 35,
+          "winds": 25,
           "radiusNm": 73
-        },
-        {
-          "tau": 36,
-          "coords": [
-            -11.8,
-            166.7
-          ],
-          "winds": 35,
-          "radiusNm": 90
-        },
-        {
-          "tau": 48,
-          "coords": [
-            -12.0,
-            165.5
-          ],
-          "winds": 30,
-          "radiusNm": 107
         }
       ]
     }
@@ -146,7 +128,7 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 3.8,
+      "waveHeight": 3.5,
       "swellPeriod": 11,
       "swellDir": "W"
     },
@@ -158,52 +140,52 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 6.0,
-      "swellPeriod": 9,
+      "waveHeight": 5.9,
+      "swellPeriod": 10,
       "swellDir": "SW"
     },
     {
       "id": "WS1",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -5.2,
-        87.1
+        -5.0,
+        86.7
       ],
       "radiusNm": 192,
-      "waveHeight": 2.5,
+      "waveHeight": 3.1,
       "swellPeriod": 7,
-      "swellDir": "SW"
+      "swellDir": "S"
     },
     {
       "id": "WS2",
       "name": "Xavier Cyclonic Wave Field",
       "center": [
-        -11.4,
-        170.8
+        -11.0,
+        169.0
       ],
       "radiusNm": 150,
-      "waveHeight": 3.2,
-      "swellPeriod": 8,
+      "waveHeight": 3.3,
+      "swellPeriod": 9,
       "swellDir": "SE"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 976,
+      "value": 975,
       "name": "Hurricane BERTRAND Core Low",
       "coords": [
-        -5.2,
-        87.1
+        -5.0,
+        86.7
       ]
     },
     {
       "type": "L",
-      "value": 1002,
+      "value": 1004,
       "name": "Tropical Storm XAVIER Core Low",
       "coords": [
-        -11.4,
-        170.8
+        -11.0,
+        169.0
       ]
     },
     {
@@ -237,8 +219,8 @@
   "windVectors": [
     {
       "coords": [
-        -4.9,
-        87.4
+        -4.7,
+        87.0
       ],
       "dir": 200,
       "speed": 80,
@@ -246,12 +228,12 @@
     },
     {
       "coords": [
-        -11.1,
-        171.1
+        -10.7,
+        169.3
       ],
       "dir": 200,
-      "speed": 40,
-      "label": "40 kts (Xavier)"
+      "speed": 35,
+      "label": "35 kts (Xavier)"
     }
   ]
 }
