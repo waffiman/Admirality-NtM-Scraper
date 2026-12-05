@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "0300 UTC",
-  "lastSyncUtc": "2026-12-05T03:23:25.020338+00:00",
+  "synopticCycle": "1200 UTC",
+  "lastSyncUtc": "2026-12-05T12:59:20.926810+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -10,19 +10,19 @@
       "category": "Category 1 Hurricane (JTWC)",
       "center": [
         -5.0,
-        86.7
+        86.3
       ],
-      "centralPressure": 975,
-      "maxWinds": 80,
-      "gusts": 100,
-      "movement": "W at 2 kts",
-      "dangerRadiusNm": 96,
+      "centralPressure": 979,
+      "maxWinds": 75,
+      "gusts": 94,
+      "movement": "W at 4 kts",
+      "dangerRadiusNm": 90,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
             -5.0,
-            86.3
+            85.5
           ],
           "winds": 85,
           "radiusNm": 56
@@ -30,35 +30,35 @@
         {
           "tau": 24,
           "coords": [
-            -5.0,
-            85.4
+            -5.1,
+            84.7
           ],
-          "winds": 95,
+          "winds": 90,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            -5.1,
-            84.5
+            -5.2,
+            83.9
           ],
-          "winds": 100,
+          "winds": 95,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            -5.2,
-            83.6
+            -5.3,
+            83.2
           ],
-          "winds": 105,
+          "winds": 100,
           "radiusNm": 107
         },
         {
           "tau": 60,
           "coords": [
-            -5.3,
-            82.8
+            -5.6,
+            82.5
           ],
           "winds": 105,
           "radiusNm": 124
@@ -66,8 +66,8 @@
         {
           "tau": 72,
           "coords": [
-            -5.6,
-            81.9
+            -6.2,
+            81.7
           ],
           "winds": 110,
           "radiusNm": 140
@@ -75,10 +75,10 @@
         {
           "tau": 84,
           "coords": [
-            -6.7,
-            80.2
+            -7.4,
+            80.5
           ],
-          "winds": 115,
+          "winds": 110,
           "radiusNm": 157
         }
       ]
@@ -89,13 +89,13 @@
       "shortName": "Xavier",
       "category": "Tropical Storm (JTWC)",
       "center": [
-        -11.0,
-        169.0
+        -10.6,
+        168.2
       ],
       "centralPressure": 1004,
       "maxWinds": 35,
       "gusts": 44,
-      "movement": "W at 10 kts",
+      "movement": "WSW at 6 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
@@ -128,8 +128,8 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 3.5,
-      "swellPeriod": 11,
+      "waveHeight": 2.8,
+      "swellPeriod": 10,
       "swellDir": "W"
     },
     {
@@ -140,7 +140,7 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 5.9,
+      "waveHeight": 6.3,
       "swellPeriod": 10,
       "swellDir": "SW"
     },
@@ -149,34 +149,34 @@
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
         -5.0,
-        86.7
+        86.3
       ],
-      "radiusNm": 192,
-      "waveHeight": 3.1,
-      "swellPeriod": 7,
-      "swellDir": "S"
+      "radiusNm": 180,
+      "waveHeight": 2.8,
+      "swellPeriod": 6,
+      "swellDir": "ENE"
     },
     {
       "id": "WS2",
       "name": "Xavier Cyclonic Wave Field",
       "center": [
-        -11.0,
-        169.0
+        -10.6,
+        168.2
       ],
       "radiusNm": 150,
-      "waveHeight": 3.3,
-      "swellPeriod": 9,
-      "swellDir": "SE"
+      "waveHeight": 2.5,
+      "swellPeriod": 8,
+      "swellDir": "ESE"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 975,
+      "value": 979,
       "name": "Hurricane BERTRAND Core Low",
       "coords": [
         -5.0,
-        86.7
+        86.3
       ]
     },
     {
@@ -184,8 +184,8 @@
       "value": 1004,
       "name": "Tropical Storm XAVIER Core Low",
       "coords": [
-        -11.0,
-        169.0
+        -10.6,
+        168.2
       ]
     },
     {
@@ -220,16 +220,16 @@
     {
       "coords": [
         -4.7,
-        87.0
+        86.6
       ],
       "dir": 200,
-      "speed": 80,
-      "label": "80 kts (Bertrand)"
+      "speed": 75,
+      "label": "75 kts (Bertrand)"
     },
     {
       "coords": [
-        -10.7,
-        169.3
+        -10.3,
+        168.5
       ],
       "dir": 200,
       "speed": 35,
