@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "0300 UTC",
-  "lastSyncUtc": "2026-12-06T03:00:43.519375+00:00",
+  "synopticCycle": "1100 UTC",
+  "lastSyncUtc": "2026-12-06T11:42:52.441237+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,13 +9,13 @@
       "shortName": "Bertrand",
       "category": "Category 2 Hurricane (JTWC)",
       "center": [
-        -5.3,
-        84.8
+        -5.1,
+        84.2
       ],
       "centralPressure": 968,
       "maxWinds": 90,
       "gusts": 112,
-      "movement": "W at 1 kts",
+      "movement": "ESE at 2 kts",
       "dangerRadiusNm": 108,
       "forecastTrack": [
         {
@@ -190,9 +190,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 3.1,
+      "waveHeight": 3.2,
       "swellPeriod": 8,
-      "swellDir": "ESE"
+      "swellDir": "SE"
     },
     {
       "id": "W2",
@@ -202,7 +202,7 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 5.8,
+      "waveHeight": 4.4,
       "swellPeriod": 10,
       "swellDir": "SW"
     },
@@ -210,13 +210,13 @@
       "id": "WS1",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -5.3,
-        84.8
+        -5.1,
+        84.2
       ],
       "radiusNm": 216,
-      "waveHeight": 4.9,
+      "waveHeight": 5.2,
       "swellPeriod": 8,
-      "swellDir": "SSE"
+      "swellDir": "S"
     },
     {
       "id": "WS2",
@@ -228,7 +228,7 @@
       "radiusNm": 150,
       "waveHeight": 2.5,
       "swellPeriod": 8,
-      "swellDir": "ENE"
+      "swellDir": "E"
     }
   ],
   "pressureCenters": [
@@ -237,8 +237,8 @@
       "value": 968,
       "name": "Hurricane BERTRAND Core Low",
       "coords": [
-        -5.3,
-        84.8
+        -5.1,
+        84.2
       ]
     },
     {
@@ -290,8 +290,8 @@
   "windVectors": [
     {
       "coords": [
-        -5.0,
-        85.1
+        -4.8,
+        84.5
       ],
       "dir": 200,
       "speed": 90,

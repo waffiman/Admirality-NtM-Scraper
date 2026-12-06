@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T03:00:45Z",
-  "generatedAt": "2026-12-06T03:00:45Z",
+  "updatedAt": "2026-12-06T11:42:55Z",
+  "generatedAt": "2026-12-06T11:42:55Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -14,6 +14,107 @@
   "totalArticles": 60,
   "articles": [
     {
+      "id": "SN-83F2DACAAB",
+      "title": "Namsung adds fortnightly Oita call to South Korea–Japan service",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/namsung-adds-fortnightly-oita-call-to-south-korea-japan-service/",
+      "publishedAt": "2026-12-06T09:50:02Z",
+      "category": "Ports & Terminals",
+      "region": "Japan & Korea",
+      "regions": [
+        "Japan & Korea"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        35.1,
+        129.04
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2023/11/Namsung-reefer-container-300x222.png",
+      "summary": "Namsung Shipping will add Oita to its BJ1 service between South Korea and Japan. Oita will alternate with Hakata as the final Japanese port before the vessel returns to Busan, giving Oita a call every two weeks. Namsung operates the loop with one 1,000 TEU vessel. Under the revised schedule, the ship will sail from […]",
+      "body": "Services Sticky News Namsung adds fortnightly Oita call to South Korea–Japan service December 6, 2026 Facebook Twitter WhatsApp Linkedin Email Namsung Shipping will add Oita to its BJ1 service between South Korea and Japan. Oita will alternate with Hakata as the final Japanese port before the vessel returns to Busan, giving Oita a call every two weeks. Namsung operates the loop with one 1,000 TEU vessel. Under the revised schedule, the ship will sail from Busan to Hiroshima and make the first of two calls at Iyomishima. It will then visit Matsuyama and Imabari before calling at Iyomishima again and continuing to Mizushima. From Mizushima, the vessel will sail to either Hakata or Oita, depending on the rotation, before completing the round trip to Busan. TAGS BJ1 Busan Hakata JAPAN Namsung Shipping Oita South Korea Facebook Twitter WhatsApp Linkedin Email Previous article Maersk to launch Jakarta–Tanjung Pelepas shuttle and add Subic Bay to PH1 Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "Oita will alternate with Hakata as the final Japanese port before the vessel returns to Busan, giving Oita a call every two weeks.",
+        "Namsung operates the loop with one 1,000 TEU vessel.",
+        "Under the revised schedule, the ship will sail from Busan to Hiroshima and make the first of two calls at Iyomishima."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-2F3F6FCD88",
+      "title": "Maersk to launch Jakarta–Tanjung Pelepas shuttle and add Subic Bay to PH1",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/maersk-to-launch-jakarta-tanjung-pelepas-shuttle-and-add-subic-bay-to-ph1/",
+      "publishedAt": "2026-12-06T07:30:01Z",
+      "category": "Ports & Terminals",
+      "region": "Panama Canal & Caribbean",
+      "regions": [
+        "Panama Canal & Caribbean",
+        "Singapore & Malacca Strait",
+        "China & East Asia"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        9.08,
+        -79.68
+      ],
+      "navarea": "IV",
+      "image": "https://container-news.com/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-10-at-2.50.19-PM-1.jpeg-300x200.jpg",
+      "summary": "Maersk will expand its Indonesian feeder network in late December 2026 with a weekly shuttle between Jakarta and Tanjung Pelepas. The carrier will deploy a single 2,500 TEU vessel on the new service, which it will market as IN3. A second change will follow in early January 2027, when Maersk adds Subic Bay to its […]",
+      "body": "Services Top Right Maersk to launch Jakarta–Tanjung Pelepas shuttle and add Subic Bay to PH1 December 6, 2026 Facebook Twitter WhatsApp Linkedin Email ASTRID MAERSK Maersk will expand its Indonesian feeder network in late December 2026 with a weekly shuttle between Jakarta and Tanjung Pelepas. The carrier will deploy a single 2,500 TEU vessel on the new service, which it will market as IN3. A second change will follow in early January 2027, when Maersk adds Subic Bay to its weekly Northeast Asia–Philippines service (PH1). The new call will give PH1 two successive stops in the Philippines, with vessels sailing from Manila to Subic Bay before heading to Nansha. Four vessels of around 2,400 TEU each will operate the revised PH1 rotation. From Busan, they will call at Tianjin, Qingdao and Ningbo before sailing to the Philippines. After Manila and Subic Bay, the ships will call at Nansha and Hong Kong before returning to Busan. TAGS A.P. Moeller-Maersk Facebook Twitter WhatsApp Linkedin Email Previous article Caribbean Feeder Services restores Port of Spain call on weekly Guyana loop Next article Namsung adds fortnightly Oita call to South Korea–Japan service Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "The carrier will deploy a single 2,500 TEU vessel on the new service, which it will market as IN3.",
+        "A second change will follow in early January 2027, when Maersk adds Subic Bay to its weekly Northeast Asia–Philippines service (PH1).",
+        "The new call will give PH1 two successive stops in the Philippines, with vessels sailing from Manila to Subic Bay before heading to Nansha."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-DB3B09CA8A",
+      "title": "Caribbean Feeder Services restores Port of Spain call on weekly Guyana loop",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/caribbean-feeder-services-restores-port-of-spain-call-on-weekly-guyana-loop/",
+      "publishedAt": "2026-12-06T05:00:25Z",
+      "category": "Ports & Terminals",
+      "region": "Panama Canal & Caribbean",
+      "regions": [
+        "Panama Canal & Caribbean"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        9.08,
+        -79.68
+      ],
+      "navarea": "IV",
+      "image": "https://container-news.com/wp-content/uploads/2026/06/paul-teysen-bukjsECgmeU-unsplash-300x199.jpg",
+      "summary": "Caribbean Feeder Services (CFS) has reinstated Port of Spain on its weekly Guyana–Trinidad and Tobago Service (TGS). The revised rotation gives Port of Spain a direct weekly sailing to Georgetown, Guyana. From Point Lisas, the vessel calls at Port of Spain before sailing to Georgetown. On the return leg from Guyana,...",
+      "body": "Services Top Right Caribbean Feeder Services restores Port of Spain call on weekly Guyana loop December 6, 2026 Facebook Twitter WhatsApp Linkedin Email Caribbean Feeder Services (CFS) has reinstated Port of Spain on its weekly Guyana–Trinidad and Tobago Service (TGS). The revised rotation gives Port of Spain a direct weekly sailing to Georgetown, Guyana. From Point Lisas, the vessel calls at Port of Spain before sailing to Georgetown. On the return leg from Guyana, it sails directly to Point Lisas. CFS has also switched to a smaller vessel on the route. The ship now deployed has a capacity of 470 TEU, down from 740 TEU on the previous vessel. TAGS Caribbean Feeder Services Facebook Twitter WhatsApp Linkedin Email Previous article MTT Shipping orders four feeder ships from Linhai Huipu Next article Maersk to launch Jakarta–Tanjung Pelepas shuttle and add Subic Bay to PH1 Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "The revised rotation gives Port of Spain a direct weekly sailing to Georgetown, Guyana.",
+        "From Point Lisas, the vessel calls at Port of Spain before sailing to Georgetown.",
+        "On the return leg from Guyana, it sails directly to Point Lisas."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
       "id": "SN-965CC57C9F",
       "title": "MTT Shipping orders four feeder ships from Linhai Huipu",
       "source": "Container News",
@@ -22,24 +123,26 @@
       "url": "https://container-news.com/mtt-shipping-orders-four-feeder-ships-from-linhai-huipu/",
       "publishedAt": "2026-12-06T03:00:23Z",
       "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
+      "region": "Panama Canal & Caribbean",
       "regions": [
+        "Panama Canal & Caribbean",
         "Singapore & Malacca Strait",
         "China & East Asia"
       ],
       "tags": [
         "container",
+        "port",
         "china",
         "shipyard"
       ],
       "coords": [
-        1.26,
-        103.82
+        9.08,
+        -79.68
       ],
-      "navarea": "XI",
+      "navarea": "IV",
       "image": "https://container-news.com/wp-content/uploads/2026/12/images-59-300x226.jpg",
       "summary": "Malaysia’s MTT Shipping has ordered four containerships from China’s Linhai Huipu Shipbuilding. The order comprises two 1,100 TEU ships and two 1,400 TEU ships, with a combined capacity of 5,000 TEU. Linhai Huipu delivered six ships to MTT Shipping in 2024 and 2025, including four 500 TEU vessels and two 1,200 TEU...",
-      "body": "News Sticky News MTT Shipping orders four feeder ships from Linhai Huipu December 6, 2026 Facebook Twitter WhatsApp Linkedin Email Malaysia’s MTT Shipping has ordered four containerships from China’s Linhai Huipu Shipbuilding. The order comprises two 1,100 TEU ships and two 1,400 TEU ships, with a combined capacity of 5,000 TEU. Linhai Huipu delivered six ships to MTT Shipping in 2024 and 2025, including four 500 TEU vessels and two 1,200 TEU vessels. A further four 1,400 TEU ships from an earlier order are due in 2026 and 2027. The latest order brings the number of 1,400 TEU vessels MTT Shipping has commissioned from the yard to six. MTT Shipping also has six larger containerships on order at Wuhu Shipyard. Those vessels, each with a capacity of 3,300 TEU, are due for delivery in 2028 and 2029. TAGS Linhai Huipu Shipbuilding MTT Shipping Wuhu Shipyard Facebook Twitter WhatsApp Linkedin Email Previous article Maersk routes cargo via Indjija and Leget amid Rijeka congestion Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "body": "News Sticky News MTT Shipping orders four feeder ships from Linhai Huipu December 6, 2026 Facebook Twitter WhatsApp Linkedin Email Malaysia’s MTT Shipping has ordered four containerships from China’s Linhai Huipu Shipbuilding. The order comprises two 1,100 TEU ships and two 1,400 TEU ships, with a combined capacity of 5,000 TEU. Linhai Huipu delivered six ships to MTT Shipping in 2024 and 2025, including four 500 TEU vessels and two 1,200 TEU vessels. A further four 1,400 TEU ships from an earlier order are due in 2026 and 2027. The latest order brings the number of 1,400 TEU vessels MTT Shipping has commissioned from the yard to six. MTT Shipping also has six larger containerships on order at Wuhu Shipyard. Those vessels, each with a capacity of 3,300 TEU, are due for delivery in 2028 and 2029. TAGS Linhai Huipu Shipbuilding MTT Shipping Wuhu Shipyard Facebook Twitter WhatsApp Linkedin Email Previous article Maersk routes cargo via Indjija and Leget amid Rijeka congestion Next article Caribbean Feeder Services restores Port of Spain call on weekly Guyana loop Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
       "takeaways": [
         "The order comprises two 1,100 TEU ships and two 1,400 TEU ships, with a combined capacity of 5,000 TEU.",
         "Linhai Huipu delivered six ships to MTT Shipping in 2024 and 2025, including four 500 TEU vessels and two 1,200 TEU vessels.",
@@ -434,114 +537,6 @@
         "KMTC and Namsung Shipping will revise three joint services linking China, South Korea and Japan from mid-December.",
         "Kushiro will join the NTP rotation, while Kawasaki, Shimizu, Kamaishi and Sakata will drop out of the three-service network.",
         "The carriers will deploy three 1,000 TEU vessels on each loop."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-77FF9CD335",
-      "title": "DP World to take slots on ZIM’s Levant Black Sea Express",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/dp-world-to-take-slots-on-zims-levant-black-sea-express/",
-      "publishedAt": "2026-12-05T11:00:23Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med",
-        "Japan & Korea"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "red sea"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/07/1dee53fc2577c80014d808769add215b-300x168.jpeg",
-      "summary": "DP World Shipping Solutions will take slots on ZIM’s recently relaunched Levant Black Sea Express (LBX) and market the service as Israel–Black Sea. The service calls at Ashdod and Haifa before sailing to Constanta and Varna. From Varna, it returns to Haifa.",
-      "body": "Services Top Right DP World to take slots on ZIM’s Levant Black Sea Express December 5, 2026 Facebook Twitter WhatsApp Linkedin Email DP World Shipping Solutions will take slots on ZIM’s recently relaunched Levant Black Sea Express (LBX) and market the service as Israel–Black Sea. The service calls at Ashdod and Haifa before sailing to Constanta and Varna. From Varna, it returns to Haifa. TAGS Ashdod Constanta DP World Shipping Solutions Haifa LBX Varna ZIM Facebook Twitter WhatsApp Linkedin Email Previous article Emirates Shipping Line and Wan Hai to launch India–Red Sea service Next article KMTC and Namsung add Kushiro and drop four Japanese ports across three services Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "The service calls at Ashdod and Haifa before sailing to Constanta and Varna.",
-        "Operational Area: Red Sea & Bab el-Mandeb, Suez Canal & Eastern Med, Japan & Korea.",
-        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-9B20D66032",
-      "title": "Emirates Shipping Line and Wan Hai to launch India–Red Sea service",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/emirates-shipping-line-and-wan-hai-to-launch-india-red-sea-service/",
-      "publishedAt": "2026-12-05T09:00:20Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med",
-        "India & Indian Ocean"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "red sea"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/06/paul-teysen-bukjsECgmeU-unsplash-300x199.jpg",
-      "summary": "Emirates Shipping Line and Wan Hai Lines will launch a joint service in mid-December linking Mundra and Nhava Sheva with Jeddah and Aqaba. Each carrier will deploy two ships, with the four vessels averaging 2,800 TEU each. As reported by DynaLiners, the service marks Wan Hai’s return to the direct trade between the...",
-      "body": "Services Sticky News Emirates Shipping Line and Wan Hai to launch India–Red Sea service December 5, 2026 Facebook Twitter WhatsApp Linkedin Email Emirates Shipping Line and Wan Hai Lines will launch a joint service in mid-December linking Mundra and Nhava Sheva with Jeddah and Aqaba. Each carrier will deploy two ships, with the four vessels averaging 2,800 TEU each. As reported by DynaLiners, the service marks Wan Hai’s return to the direct trade between the Indian subcontinent and the Red Sea. Wan Hai will market it as Extra Loader for India to Red Sea (IRX). Emirates will call it India Red Sea Connector 2 (IRC2) and operate it alongside its existing IRC service, previously marketed under the SRS and NRS codes. Service Port rotation IRC2 / IRX — Emirates and Wan Hai Mundra → Nhava Sheva → Jeddah → Aqaba → Mundra IRC — Emirates Nhava Sheva → Djibouti → Jeddah → Aqaba → Sokhna → Sohar → Nhava Sheva TAGS Aqaba Emirates Shipping Line IRC2 IRX Jeddah Mundra Nhava Sheva WAN HAI LINES Facebook Twitter WhatsApp Linkedin Email Previous article Straits Orient Lines launches fortnightly Port Klang–east India service Next article DP World to take slots on ZIM’s Levant Black Sea Express Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "Each carrier will deploy two ships, with the four vessels averaging 2,800 TEU each.",
-        "As reported by DynaLiners, the service marks Wan Hai’s return to the direct trade between the Indian subcontinent and the Red Sea.",
-        "Wan Hai will market it as Extra Loader for India to Red Sea (IRX)."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-6810947C94",
-      "title": "Straits Orient Lines launches fortnightly Port Klang–east India service",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/straits-orient-lines-launches-fortnightly-port-klang-east-india-service/",
-      "publishedAt": "2026-12-05T07:00:59Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Singapore & Malacca Strait",
-        "India & Indian Ocean"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "red sea"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2024/01/AdobeStock_64430902-300x182.jpg",
-      "summary": "Straits Orient Lines has launched the Straits East Coast Service (SES), linking Malaysia’s Port Klang with Visakhapatnam and Chennai on India’s east coast. The carrier operates the loop with a single 1,700 TEU vessel. Every two weeks, the ship sails from Port Klang to Visakhapatnam, calls at Chennai and returns to...",
-      "body": "Services Top Right Straits Orient Lines launches fortnightly Port Klang–east India service December 5, 2026 Facebook Twitter WhatsApp Linkedin Email Straits Orient Lines has launched the Straits East Coast Service (SES), linking Malaysia’s Port Klang with Visakhapatnam and Chennai on India’s east coast. The carrier operates the loop with a single 1,700 TEU vessel. Every two weeks, the ship sails from Port Klang to Visakhapatnam, calls at Chennai and returns to Port Klang. OOCL holds a slot allocation on the service and markets it under the FCS4 code. TAGS Chennai FCS4 OOCL Port Klang SES Straits Orient Lines Visakhapatnam Facebook Twitter WhatsApp Linkedin Email Previous article CU Lines to operate Red Sea Express alone after X-Press Feeders exits Next article Emirates Shipping Line and Wan Hai to launch India–Red Sea service Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
-      "takeaways": [
-        "The carrier operates the loop with a single 1,700 TEU vessel.",
-        "Every two weeks, the ship sails from Port Klang to Visakhapatnam, calls at Chennai and returns to Port Klang.",
-        "OOCL holds a slot allocation on the service and markets it under the FCS4 code."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
