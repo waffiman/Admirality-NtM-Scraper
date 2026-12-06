@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "1100 UTC",
-  "lastSyncUtc": "2026-12-06T11:42:52.441237+00:00",
+  "synopticCycle": "1900 UTC",
+  "lastSyncUtc": "2026-12-06T19:56:20.739510+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,47 +9,47 @@
       "shortName": "Bertrand",
       "category": "Category 2 Hurricane (JTWC)",
       "center": [
-        -5.1,
-        84.2
+        -4.8,
+        83.3
       ],
-      "centralPressure": 968,
-      "maxWinds": 90,
-      "gusts": 112,
-      "movement": "ESE at 2 kts",
-      "dangerRadiusNm": 108,
+      "centralPressure": 965,
+      "maxWinds": 95,
+      "gusts": 119,
+      "movement": "ESE at 1 kts",
+      "dangerRadiusNm": 114,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -5.3,
-            84.6
+            -4.9,
+            83.5
           ],
-          "winds": 95,
+          "winds": 90,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -5.3,
-            83.8
+            -5.1,
+            83.0
           ],
-          "winds": 105,
+          "winds": 90,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            -5.3,
-            83.1
+            -5.5,
+            82.4
           ],
-          "winds": 105,
+          "winds": 95,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            -5.7,
-            82.4
+            -6.1,
+            81.7
           ],
           "winds": 105,
           "radiusNm": 107
@@ -57,8 +57,8 @@
         {
           "tau": 60,
           "coords": [
-            -6.3,
-            81.6
+            -6.7,
+            81.1
           ],
           "winds": 110,
           "radiusNm": 124
@@ -66,8 +66,8 @@
         {
           "tau": 72,
           "coords": [
-            -7.0,
-            80.8
+            -7.4,
+            80.4
           ],
           "winds": 110,
           "radiusNm": 140
@@ -75,46 +75,11 @@
         {
           "tau": 84,
           "coords": [
-            -8.0,
-            79.5
+            -8.6,
+            78.9
           ],
           "winds": 110,
           "radiusNm": 157
-        }
-      ]
-    },
-    {
-      "id": "SH-06",
-      "name": "Tropical Storm XAVIER",
-      "shortName": "Xavier",
-      "category": "Tropical Storm (JTWC)",
-      "center": [
-        -10.9,
-        167.3
-      ],
-      "centralPressure": 1005,
-      "maxWinds": 35,
-      "gusts": 44,
-      "movement": "SW at 2 kts",
-      "dangerRadiusNm": 65,
-      "forecastTrack": [
-        {
-          "tau": 12,
-          "coords": [
-            -11.1,
-            167.0
-          ],
-          "winds": 30,
-          "radiusNm": 56
-        },
-        {
-          "tau": 24,
-          "coords": [
-            -11.2,
-            165.3
-          ],
-          "winds": 25,
-          "radiusNm": 73
         }
       ]
     },
@@ -124,20 +89,20 @@
       "shortName": "93I",
       "category": "Tropical Disturbance (Active Invest)",
       "center": [
-        21.7,
-        87.9
+        4.8,
+        83.3
       ],
-      "centralPressure": 1008,
+      "centralPressure": 1006,
       "maxWinds": 25,
       "gusts": 32,
-      "movement": "WSW at 1 kts",
+      "movement": "SW at 1 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            21.6,
-            87.6
+            4.6,
+            83.1
           ],
           "winds": 30,
           "radiusNm": 45
@@ -145,8 +110,8 @@
         {
           "tau": 24,
           "coords": [
-            21.7,
-            87.2
+            4.2,
+            82.7
           ],
           "winds": 35,
           "radiusNm": 60
@@ -154,8 +119,8 @@
         {
           "tau": 36,
           "coords": [
-            21.9,
-            86.9
+            3.8,
+            82.6
           ],
           "winds": 40,
           "radiusNm": 75
@@ -163,8 +128,8 @@
         {
           "tau": 48,
           "coords": [
-            22.3,
-            86.4
+            3.6,
+            82.3
           ],
           "winds": 45,
           "radiusNm": 90
@@ -172,10 +137,72 @@
         {
           "tau": 60,
           "coords": [
-            22.0,
-            84.5
+            3.6,
+            81.9
           ],
           "winds": 50,
+          "radiusNm": 105
+        }
+      ]
+    },
+    {
+      "id": "WP922026",
+      "name": "Invest 92W",
+      "shortName": "92W",
+      "category": "Tropical Disturbance (Active Invest)",
+      "center": [
+        14.9,
+        110.8
+      ],
+      "centralPressure": 1008,
+      "maxWinds": 20,
+      "gusts": 26,
+      "movement": "NNW at 5 kts",
+      "dangerRadiusNm": 65,
+      "forecastTrack": [
+        {
+          "tau": 12,
+          "coords": [
+            15.9,
+            110.5
+          ],
+          "winds": 25,
+          "radiusNm": 45
+        },
+        {
+          "tau": 24,
+          "coords": [
+            16.5,
+            110.3
+          ],
+          "winds": 30,
+          "radiusNm": 60
+        },
+        {
+          "tau": 36,
+          "coords": [
+            17.3,
+            110.2
+          ],
+          "winds": 35,
+          "radiusNm": 75
+        },
+        {
+          "tau": 48,
+          "coords": [
+            18.1,
+            110.2
+          ],
+          "winds": 40,
+          "radiusNm": 90
+        },
+        {
+          "tau": 60,
+          "coords": [
+            19.5,
+            110.3
+          ],
+          "winds": 45,
           "radiusNm": 105
         }
       ]
@@ -190,9 +217,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 3.2,
+      "waveHeight": 3.5,
       "swellPeriod": 8,
-      "swellDir": "SE"
+      "swellDir": "SSE"
     },
     {
       "id": "W2",
@@ -202,61 +229,49 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 4.4,
-      "swellPeriod": 10,
+      "waveHeight": 3.7,
+      "swellPeriod": 9,
       "swellDir": "SW"
     },
     {
       "id": "WS1",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -5.1,
-        84.2
+        -4.8,
+        83.3
       ],
-      "radiusNm": 216,
-      "waveHeight": 5.2,
+      "radiusNm": 228,
+      "waveHeight": 4.3,
       "swellPeriod": 8,
-      "swellDir": "S"
-    },
-    {
-      "id": "WS2",
-      "name": "Xavier Cyclonic Wave Field",
-      "center": [
-        -10.9,
-        167.3
-      ],
-      "radiusNm": 150,
-      "waveHeight": 2.5,
-      "swellPeriod": 8,
-      "swellDir": "E"
+      "swellDir": "SSE"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 968,
+      "value": 965,
       "name": "Hurricane BERTRAND Core Low",
       "coords": [
-        -5.1,
-        84.2
+        -4.8,
+        83.3
       ]
     },
     {
       "type": "L",
-      "value": 1005,
-      "name": "Tropical Storm XAVIER Core Low",
+      "value": 1006,
+      "name": "Invest 93I Core Low",
       "coords": [
-        -10.9,
-        167.3
+        4.8,
+        83.3
       ]
     },
     {
       "type": "L",
       "value": 1008,
-      "name": "Invest 93I Core Low",
+      "name": "Invest 92W Core Low",
       "coords": [
-        21.7,
-        87.9
+        14.9,
+        110.8
       ]
     },
     {
@@ -290,30 +305,30 @@
   "windVectors": [
     {
       "coords": [
-        -4.8,
-        84.5
+        -4.5,
+        83.6
       ],
       "dir": 200,
-      "speed": 90,
-      "label": "90 kts (Bertrand)"
+      "speed": 95,
+      "label": "95 kts (Bertrand)"
     },
     {
       "coords": [
-        -10.6,
-        167.6
-      ],
-      "dir": 200,
-      "speed": 35,
-      "label": "35 kts (Xavier)"
-    },
-    {
-      "coords": [
-        22.0,
-        88.2
+        5.1,
+        83.6
       ],
       "dir": 200,
       "speed": 25,
       "label": "25 kts (93I)"
+    },
+    {
+      "coords": [
+        15.2,
+        111.1
+      ],
+      "dir": 200,
+      "speed": 20,
+      "label": "20 kts (92W)"
     }
   ]
 }
