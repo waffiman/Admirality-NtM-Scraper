@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "2100 UTC",
-  "lastSyncUtc": "2026-12-05T21:15:27.012058+00:00",
+  "synopticCycle": "0300 UTC",
+  "lastSyncUtc": "2026-12-06T03:00:43.519375+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,14 +9,14 @@
       "shortName": "Bertrand",
       "category": "Category 2 Hurricane (JTWC)",
       "center": [
-        -5.2,
-        85.5
+        -5.3,
+        84.8
       ],
-      "centralPressure": 971,
-      "maxWinds": 85,
-      "gusts": 106,
-      "movement": "W at 5 kts",
-      "dangerRadiusNm": 102,
+      "centralPressure": 968,
+      "maxWinds": 90,
+      "gusts": 112,
+      "movement": "W at 1 kts",
+      "dangerRadiusNm": 108,
       "forecastTrack": [
         {
           "tau": 12,
@@ -190,9 +190,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 2.9,
+      "waveHeight": 3.1,
       "swellPeriod": 8,
-      "swellDir": "SSW"
+      "swellDir": "ESE"
     },
     {
       "id": "W2",
@@ -202,21 +202,21 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 6.6,
-      "swellPeriod": 11,
+      "waveHeight": 5.8,
+      "swellPeriod": 10,
       "swellDir": "SW"
     },
     {
       "id": "WS1",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -5.2,
-        85.5
+        -5.3,
+        84.8
       ],
-      "radiusNm": 204,
-      "waveHeight": 3.8,
+      "radiusNm": 216,
+      "waveHeight": 4.9,
       "swellPeriod": 8,
-      "swellDir": "SE"
+      "swellDir": "SSE"
     },
     {
       "id": "WS2",
@@ -227,18 +227,18 @@
       ],
       "radiusNm": 150,
       "waveHeight": 2.5,
-      "swellPeriod": 9,
-      "swellDir": "E"
+      "swellPeriod": 8,
+      "swellDir": "ENE"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 971,
+      "value": 968,
       "name": "Hurricane BERTRAND Core Low",
       "coords": [
-        -5.2,
-        85.5
+        -5.3,
+        84.8
       ]
     },
     {
@@ -290,12 +290,12 @@
   "windVectors": [
     {
       "coords": [
-        -4.9,
-        85.8
+        -5.0,
+        85.1
       ],
       "dir": 200,
-      "speed": 85,
-      "label": "85 kts (Bertrand)"
+      "speed": 90,
+      "label": "90 kts (Bertrand)"
     },
     {
       "coords": [
