@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "1900 UTC",
-  "lastSyncUtc": "2026-12-06T19:56:20.739510+00:00",
+  "synopticCycle": "0100 UTC",
+  "lastSyncUtc": "2026-12-07T01:46:56.498011+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -15,41 +15,41 @@
       "centralPressure": 965,
       "maxWinds": 95,
       "gusts": 119,
-      "movement": "ESE at 1 kts",
+      "movement": "SW at 2 kts",
       "dangerRadiusNm": 114,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -4.9,
-            83.5
+            -5.1,
+            83.0
           ],
-          "winds": 90,
+          "winds": 95,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -5.1,
-            83.0
+            -5.6,
+            82.5
           ],
-          "winds": 90,
+          "winds": 100,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            -5.5,
-            82.4
+            -6.4,
+            81.7
           ],
-          "winds": 95,
+          "winds": 105,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            -6.1,
-            81.7
+            -7.1,
+            81.0
           ],
           "winds": 105,
           "radiusNm": 107
@@ -57,8 +57,8 @@
         {
           "tau": 60,
           "coords": [
-            -6.7,
-            81.1
+            -7.9,
+            80.2
           ],
           "winds": 110,
           "radiusNm": 124
@@ -66,8 +66,8 @@
         {
           "tau": 72,
           "coords": [
-            -7.4,
-            80.4
+            -8.5,
+            79.4
           ],
           "winds": 110,
           "radiusNm": 140
@@ -75,10 +75,10 @@
         {
           "tau": 84,
           "coords": [
-            -8.6,
-            78.9
+            -9.7,
+            77.5
           ],
-          "winds": 110,
+          "winds": 115,
           "radiusNm": 157
         }
       ]
@@ -95,14 +95,14 @@
       "centralPressure": 1006,
       "maxWinds": 25,
       "gusts": 32,
-      "movement": "SW at 1 kts",
+      "movement": "W at 3 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            4.6,
-            83.1
+            4.9,
+            82.7
           ],
           "winds": 30,
           "radiusNm": 45
@@ -110,8 +110,8 @@
         {
           "tau": 24,
           "coords": [
-            4.2,
-            82.7
+            4.6,
+            82.1
           ],
           "winds": 35,
           "radiusNm": 60
@@ -119,8 +119,8 @@
         {
           "tau": 36,
           "coords": [
-            3.8,
-            82.6
+            4.2,
+            81.9
           ],
           "winds": 40,
           "radiusNm": 75
@@ -128,8 +128,8 @@
         {
           "tau": 48,
           "coords": [
-            3.6,
-            82.3
+            3.9,
+            81.7
           ],
           "winds": 45,
           "radiusNm": 90
@@ -137,8 +137,8 @@
         {
           "tau": 60,
           "coords": [
-            3.6,
-            81.9
+            3.5,
+            81.3
           ],
           "winds": 50,
           "radiusNm": 105
@@ -157,14 +157,14 @@
       "centralPressure": 1008,
       "maxWinds": 20,
       "gusts": 26,
-      "movement": "NNW at 5 kts",
+      "movement": "NNW at 9 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            15.9,
-            110.5
+            16.5,
+            110.0
           ],
           "winds": 25,
           "radiusNm": 45
@@ -172,8 +172,8 @@
         {
           "tau": 24,
           "coords": [
-            16.5,
-            110.3
+            17.3,
+            109.9
           ],
           "winds": 30,
           "radiusNm": 60
@@ -181,8 +181,8 @@
         {
           "tau": 36,
           "coords": [
-            17.3,
-            110.2
+            18.0,
+            109.8
           ],
           "winds": 35,
           "radiusNm": 75
@@ -190,20 +190,11 @@
         {
           "tau": 48,
           "coords": [
-            18.1,
-            110.2
+            19.2,
+            109.9
           ],
           "winds": 40,
           "radiusNm": 90
-        },
-        {
-          "tau": 60,
-          "coords": [
-            19.5,
-            110.3
-          ],
-          "winds": 45,
-          "radiusNm": 105
         }
       ]
     }
@@ -217,8 +208,8 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 3.5,
-      "swellPeriod": 8,
+      "waveHeight": 4.2,
+      "swellPeriod": 9,
       "swellDir": "SSE"
     },
     {
@@ -229,7 +220,7 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.7,
+      "waveHeight": 3.3,
       "swellPeriod": 9,
       "swellDir": "SW"
     },
@@ -241,9 +232,9 @@
         83.3
       ],
       "radiusNm": 228,
-      "waveHeight": 4.3,
+      "waveHeight": 5.3,
       "swellPeriod": 8,
-      "swellDir": "SSE"
+      "swellDir": "SE"
     }
   ],
   "pressureCenters": [
