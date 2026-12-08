@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "1200 UTC",
-  "lastSyncUtc": "2026-12-08T12:53:07.780604+00:00",
+  "synopticCycle": "2300 UTC",
+  "lastSyncUtc": "2026-12-08T23:56:38.787652+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,47 +9,47 @@
       "shortName": "Six",
       "category": "Tropical Storm (JTWC)",
       "center": [
-        3.6,
-        80.8
+        3.3,
+        79.6
       ],
-      "centralPressure": 1002,
-      "maxWinds": 35,
-      "gusts": 44,
-      "movement": "WSW at 6 kts",
+      "centralPressure": 996,
+      "maxWinds": 45,
+      "gusts": 56,
+      "movement": "WSW at 5 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            3.0,
-            79.7
+            2.8,
+            78.7
           ],
-          "winds": 45,
+          "winds": 55,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            2.3,
-            79.0
+            2.6,
+            77.5
           ],
-          "winds": 55,
+          "winds": 65,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            1.9,
-            77.9
+            2.7,
+            76.1
           ],
-          "winds": 65,
+          "winds": 70,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            1.9,
-            76.7
+            2.9,
+            74.6
           ],
           "winds": 70,
           "radiusNm": 107
@@ -57,28 +57,28 @@
         {
           "tau": 60,
           "coords": [
-            2.1,
-            75.6
+            3.2,
+            73.1
           ],
-          "winds": 65,
+          "winds": 55,
           "radiusNm": 124
         },
         {
           "tau": 72,
           "coords": [
-            2.3,
-            74.4
+            3.5,
+            71.8
           ],
-          "winds": 60,
+          "winds": 50,
           "radiusNm": 140
         },
         {
           "tau": 84,
           "coords": [
-            2.8,
-            71.8
+            3.9,
+            69.7
           ],
-          "winds": 45,
+          "winds": 40,
           "radiusNm": 157
         }
       ]
@@ -89,20 +89,20 @@
       "shortName": "Bertrand",
       "category": "Category 4 Hurricane (JTWC)",
       "center": [
-        -6.5,
-        81.2
+        -6.9,
+        80.4
       ],
-      "centralPressure": 941,
-      "maxWinds": 120,
-      "gusts": 150,
-      "movement": "WSW at 6 kts",
-      "dangerRadiusNm": 144,
+      "centralPressure": 937,
+      "maxWinds": 125,
+      "gusts": 156,
+      "movement": "SW at 4 kts",
+      "dangerRadiusNm": 150,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -7.0,
-            80.2
+            -7.4,
+            79.7
           ],
           "winds": 120,
           "radiusNm": 56
@@ -110,8 +110,8 @@
         {
           "tau": 24,
           "coords": [
-            -7.6,
-            79.6
+            -7.9,
+            79.0
           ],
           "winds": 115,
           "radiusNm": 73
@@ -119,35 +119,35 @@
         {
           "tau": 36,
           "coords": [
-            -8.2,
-            78.9
+            -8.4,
+            78.1
           ],
-          "winds": 110,
+          "winds": 115,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            -8.8,
-            78.0
+            -9.0,
+            77.0
           ],
-          "winds": 110,
+          "winds": 115,
           "radiusNm": 107
         },
         {
           "tau": 60,
           "coords": [
-            -9.4,
-            76.9
+            -9.8,
+            75.7
           ],
-          "winds": 115,
+          "winds": 120,
           "radiusNm": 124
         },
         {
           "tau": 72,
           "coords": [
-            -10.2,
-            75.6
+            -10.9,
+            74.0
           ],
           "winds": 120,
           "radiusNm": 140
@@ -155,73 +155,11 @@
         {
           "tau": 84,
           "coords": [
-            -12.3,
-            72.5
+            -12.9,
+            70.7
           ],
           "winds": 120,
           "radiusNm": 157
-        }
-      ]
-    },
-    {
-      "id": "IO932026",
-      "name": "Invest 93I",
-      "shortName": "93I",
-      "category": "Tropical Disturbance (Active Invest)",
-      "center": [
-        3.5,
-        82.1
-      ],
-      "centralPressure": 1003,
-      "maxWinds": 30,
-      "gusts": 39,
-      "movement": "SSW at 5 kts",
-      "dangerRadiusNm": 65,
-      "forecastTrack": [
-        {
-          "tau": 12,
-          "coords": [
-            2.6,
-            81.6
-          ],
-          "winds": 35,
-          "radiusNm": 45
-        },
-        {
-          "tau": 24,
-          "coords": [
-            2.3,
-            82.0
-          ],
-          "winds": 40,
-          "radiusNm": 60
-        },
-        {
-          "tau": 36,
-          "coords": [
-            2.3,
-            81.5
-          ],
-          "winds": 45,
-          "radiusNm": 75
-        },
-        {
-          "tau": 48,
-          "coords": [
-            2.4,
-            81.9
-          ],
-          "winds": 50,
-          "radiusNm": 90
-        },
-        {
-          "tau": 60,
-          "coords": [
-            3.0,
-            81.4
-          ],
-          "winds": 55,
-          "radiusNm": 105
         }
       ]
     }
@@ -235,8 +173,8 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 3.3,
-      "swellPeriod": 8,
+      "waveHeight": 4.3,
+      "swellPeriod": 9,
       "swellDir": "SSW"
     },
     {
@@ -247,19 +185,19 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.2,
-      "swellPeriod": 11,
+      "waveHeight": 3.3,
+      "swellPeriod": 9,
       "swellDir": "WSW"
     },
     {
       "id": "WS1",
       "name": "Six Cyclonic Wave Field",
       "center": [
-        3.6,
-        80.8
+        3.3,
+        79.6
       ],
       "radiusNm": 150,
-      "waveHeight": 2.5,
+      "waveHeight": 2.7,
       "swellPeriod": 7,
       "swellDir": "ENE"
     },
@@ -267,53 +205,32 @@
       "id": "WS2",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -6.5,
-        81.2
+        -6.9,
+        80.4
       ],
-      "radiusNm": 288,
-      "waveHeight": 6.0,
-      "swellPeriod": 8,
-      "swellDir": "N"
-    },
-    {
-      "id": "WS3",
-      "name": "93I Cyclonic Wave Field",
-      "center": [
-        3.5,
-        82.1
-      ],
-      "radiusNm": 150,
-      "waveHeight": 2.5,
-      "swellPeriod": 8,
+      "radiusNm": 300,
+      "waveHeight": 7.5,
+      "swellPeriod": 9,
       "swellDir": "S"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 1002,
+      "value": 996,
       "name": "Tropical Storm SIX Core Low",
       "coords": [
-        3.6,
-        80.8
+        3.3,
+        79.6
       ]
     },
     {
       "type": "L",
-      "value": 941,
+      "value": 937,
       "name": "Hurricane BERTRAND Core Low",
       "coords": [
-        -6.5,
-        81.2
-      ]
-    },
-    {
-      "type": "L",
-      "value": 1003,
-      "name": "Invest 93I Core Low",
-      "coords": [
-        3.5,
-        82.1
+        -6.9,
+        80.4
       ]
     },
     {
@@ -347,30 +264,21 @@
   "windVectors": [
     {
       "coords": [
-        3.9,
-        81.1
+        3.6,
+        79.9
       ],
       "dir": 200,
-      "speed": 35,
-      "label": "35 kts (Six)"
+      "speed": 45,
+      "label": "45 kts (Six)"
     },
     {
       "coords": [
-        -6.2,
-        81.5
+        -6.6,
+        80.7
       ],
       "dir": 200,
-      "speed": 120,
-      "label": "120 kts (Bertrand)"
-    },
-    {
-      "coords": [
-        3.8,
-        82.4
-      ],
-      "dir": 200,
-      "speed": 30,
-      "label": "30 kts (93I)"
+      "speed": 125,
+      "label": "125 kts (Bertrand)"
     }
   ]
 }
