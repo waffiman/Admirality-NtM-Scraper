@@ -1,46 +1,46 @@
 {
-  "synopticCycle": "1100 UTC",
-  "lastSyncUtc": "2026-12-07T11:02:48.732059+00:00",
+  "synopticCycle": "0100 UTC",
+  "lastSyncUtc": "2026-12-08T01:24:24.917507+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
       "id": "SH-05",
       "name": "Hurricane BERTRAND",
       "shortName": "Bertrand",
-      "category": "Category 3 Hurricane (JTWC)",
+      "category": "Category 4 Hurricane (JTWC)",
       "center": [
-        -4.6,
-        83.3
+        -5.5,
+        82.8
       ],
-      "centralPressure": 948,
-      "maxWinds": 110,
-      "gusts": 138,
-      "movement": "SW at 4 kts",
-      "dangerRadiusNm": 132,
+      "centralPressure": 940,
+      "maxWinds": 120,
+      "gusts": 150,
+      "movement": "SW at 5 kts",
+      "dangerRadiusNm": 144,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -5.2,
-            82.7
+            -6.1,
+            82.1
           ],
-          "winds": 110,
+          "winds": 120,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -5.9,
-            82.0
+            -6.9,
+            81.2
           ],
-          "winds": 110,
+          "winds": 120,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            -6.6,
-            81.3
+            -7.4,
+            80.6
           ],
           "winds": 115,
           "radiusNm": 90
@@ -48,8 +48,8 @@
         {
           "tau": 48,
           "coords": [
-            -7.3,
-            80.5
+            -8.0,
+            79.9
           ],
           "winds": 115,
           "radiusNm": 107
@@ -57,8 +57,8 @@
         {
           "tau": 60,
           "coords": [
-            -7.8,
-            79.9
+            -8.5,
+            78.9
           ],
           "winds": 115,
           "radiusNm": 124
@@ -66,17 +66,17 @@
         {
           "tau": 72,
           "coords": [
-            -8.3,
-            79.1
+            -9.1,
+            77.9
           ],
-          "winds": 120,
+          "winds": 115,
           "radiusNm": 140
         },
         {
           "tau": 84,
           "coords": [
-            -9.6,
-            76.7
+            -10.8,
+            75.0
           ],
           "winds": 125,
           "radiusNm": 157
@@ -89,19 +89,19 @@
       "shortName": "93I",
       "category": "Tropical Disturbance (Active Invest)",
       "center": [
-        4.1,
-        83.0
+        3.8,
+        82.9
       ],
       "centralPressure": 1005,
       "maxWinds": 25,
       "gusts": 32,
-      "movement": "NW at 6 kts",
+      "movement": "SW at 6 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            4.8,
+            3.0,
             82.0
           ],
           "winds": 30,
@@ -110,8 +110,8 @@
         {
           "tau": 24,
           "coords": [
-            4.6,
-            81.6
+            2.7,
+            81.4
           ],
           "winds": 35,
           "radiusNm": 60
@@ -119,8 +119,8 @@
         {
           "tau": 36,
           "coords": [
-            4.2,
-            80.9
+            2.2,
+            81.0
           ],
           "winds": 40,
           "radiusNm": 75
@@ -128,8 +128,8 @@
         {
           "tau": 48,
           "coords": [
-            3.5,
-            80.4
+            1.7,
+            80.5
           ],
           "winds": 45,
           "radiusNm": 90
@@ -137,64 +137,11 @@
         {
           "tau": 60,
           "coords": [
-            3.2,
-            79.6
+            1.6,
+            78.6
           ],
           "winds": 50,
           "radiusNm": 105
-        }
-      ]
-    },
-    {
-      "id": "WP922026",
-      "name": "Invest 92W",
-      "shortName": "92W",
-      "category": "Tropical Disturbance (Active Invest)",
-      "center": [
-        14.9,
-        110.8
-      ],
-      "centralPressure": 1008,
-      "maxWinds": 20,
-      "gusts": 26,
-      "movement": "NNW at 9 kts",
-      "dangerRadiusNm": 65,
-      "forecastTrack": [
-        {
-          "tau": 12,
-          "coords": [
-            16.5,
-            110.0
-          ],
-          "winds": 25,
-          "radiusNm": 45
-        },
-        {
-          "tau": 24,
-          "coords": [
-            17.3,
-            109.9
-          ],
-          "winds": 30,
-          "radiusNm": 60
-        },
-        {
-          "tau": 36,
-          "coords": [
-            18.0,
-            109.8
-          ],
-          "winds": 35,
-          "radiusNm": 75
-        },
-        {
-          "tau": 48,
-          "coords": [
-            19.2,
-            109.9
-          ],
-          "winds": 40,
-          "radiusNm": 90
         }
       ]
     }
@@ -208,9 +155,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 4.7,
+      "waveHeight": 3.7,
       "swellPeriod": 9,
-      "swellDir": "S"
+      "swellDir": "SSW"
     },
     {
       "id": "W2",
@@ -220,31 +167,31 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.9,
-      "swellPeriod": 8,
-      "swellDir": "WSW"
+      "waveHeight": 3.5,
+      "swellPeriod": 10,
+      "swellDir": "SW"
     },
     {
       "id": "WS1",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -4.6,
-        83.3
+        -5.5,
+        82.8
       ],
-      "radiusNm": 264,
-      "waveHeight": 4.8,
+      "radiusNm": 288,
+      "waveHeight": 4.1,
       "swellPeriod": 8,
-      "swellDir": "SSE"
+      "swellDir": "W"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 948,
+      "value": 940,
       "name": "Hurricane BERTRAND Core Low",
       "coords": [
-        -4.6,
-        83.3
+        -5.5,
+        82.8
       ]
     },
     {
@@ -252,17 +199,8 @@
       "value": 1005,
       "name": "Invest 93I Core Low",
       "coords": [
-        4.1,
-        83.0
-      ]
-    },
-    {
-      "type": "L",
-      "value": 1008,
-      "name": "Invest 92W Core Low",
-      "coords": [
-        14.9,
-        110.8
+        3.8,
+        82.9
       ]
     },
     {
@@ -296,30 +234,21 @@
   "windVectors": [
     {
       "coords": [
-        -4.3,
-        83.6
+        -5.2,
+        83.1
       ],
       "dir": 200,
-      "speed": 110,
-      "label": "110 kts (Bertrand)"
+      "speed": 120,
+      "label": "120 kts (Bertrand)"
     },
     {
       "coords": [
-        4.4,
-        83.3
+        4.1,
+        83.2
       ],
       "dir": 200,
       "speed": 25,
       "label": "25 kts (93I)"
-    },
-    {
-      "coords": [
-        15.2,
-        111.1
-      ],
-      "dir": 200,
-      "speed": 20,
-      "label": "20 kts (92W)"
     }
   ]
 }
