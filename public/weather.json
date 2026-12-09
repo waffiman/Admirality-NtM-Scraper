@@ -1,28 +1,28 @@
 {
-  "synopticCycle": "2300 UTC",
-  "lastSyncUtc": "2026-12-08T23:56:38.787652+00:00",
+  "synopticCycle": "1000 UTC",
+  "lastSyncUtc": "2026-12-09T10:03:21.526026+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
       "id": "IO-06",
-      "name": "Tropical Storm SIX",
-      "shortName": "Six",
+      "name": "Tropical Storm KAANI",
+      "shortName": "Kaani",
       "category": "Tropical Storm (JTWC)",
       "center": [
-        3.3,
-        79.6
+        1.4,
+        78.9
       ],
       "centralPressure": 996,
       "maxWinds": 45,
       "gusts": 56,
-      "movement": "WSW at 5 kts",
+      "movement": "WSW at 6 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            2.8,
-            78.7
+            1.0,
+            77.8
           ],
           "winds": 55,
           "radiusNm": 56
@@ -30,8 +30,8 @@
         {
           "tau": 24,
           "coords": [
-            2.6,
-            77.5
+            1.1,
+            76.2
           ],
           "winds": 65,
           "radiusNm": 73
@@ -39,46 +39,46 @@
         {
           "tau": 36,
           "coords": [
-            2.7,
-            76.1
+            1.3,
+            74.6
           ],
-          "winds": 70,
+          "winds": 65,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            2.9,
-            74.6
+            1.7,
+            72.9
           ],
-          "winds": 70,
+          "winds": 60,
           "radiusNm": 107
         },
         {
           "tau": 60,
           "coords": [
-            3.2,
-            73.1
+            2.1,
+            71.1
           ],
-          "winds": 55,
+          "winds": 50,
           "radiusNm": 124
         },
         {
           "tau": 72,
           "coords": [
-            3.5,
-            71.8
+            2.6,
+            69.3
           ],
-          "winds": 50,
+          "winds": 40,
           "radiusNm": 140
         },
         {
           "tau": 84,
           "coords": [
-            3.9,
-            69.7
+            2.5,
+            66.5
           ],
-          "winds": 40,
+          "winds": 30,
           "radiusNm": 157
         }
       ]
@@ -89,20 +89,20 @@
       "shortName": "Bertrand",
       "category": "Category 4 Hurricane (JTWC)",
       "center": [
-        -6.9,
-        80.4
+        -7.4,
+        79.8
       ],
-      "centralPressure": 937,
-      "maxWinds": 125,
-      "gusts": 156,
+      "centralPressure": 930,
+      "maxWinds": 130,
+      "gusts": 162,
       "movement": "SW at 4 kts",
-      "dangerRadiusNm": 150,
+      "dangerRadiusNm": 156,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -7.4,
-            79.7
+            -7.9,
+            79.2
           ],
           "winds": 120,
           "radiusNm": 56
@@ -110,17 +110,17 @@
         {
           "tau": 24,
           "coords": [
-            -7.9,
-            79.0
+            -8.4,
+            78.4
           ],
-          "winds": 115,
+          "winds": 110,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            -8.4,
-            78.1
+            -9.1,
+            77.3
           ],
           "winds": 115,
           "radiusNm": 90
@@ -128,8 +128,8 @@
         {
           "tau": 48,
           "coords": [
-            -9.0,
-            77.0
+            -9.9,
+            76.0
           ],
           "winds": 115,
           "radiusNm": 107
@@ -137,8 +137,8 @@
         {
           "tau": 60,
           "coords": [
-            -9.8,
-            75.7
+            -11.2,
+            74.4
           ],
           "winds": 120,
           "radiusNm": 124
@@ -146,8 +146,8 @@
         {
           "tau": 72,
           "coords": [
-            -10.9,
-            74.0
+            -12.3,
+            72.8
           ],
           "winds": 120,
           "radiusNm": 140
@@ -155,8 +155,8 @@
         {
           "tau": 84,
           "coords": [
-            -12.9,
-            70.7
+            -14.7,
+            69.5
           ],
           "winds": 120,
           "radiusNm": 157
@@ -173,9 +173,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 4.3,
-      "swellPeriod": 9,
-      "swellDir": "SSW"
+      "waveHeight": 5.4,
+      "swellPeriod": 10,
+      "swellDir": "SW"
     },
     {
       "id": "W2",
@@ -185,52 +185,52 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.3,
+      "waveHeight": 4.0,
       "swellPeriod": 9,
-      "swellDir": "WSW"
+      "swellDir": "SW"
     },
     {
       "id": "WS1",
-      "name": "Six Cyclonic Wave Field",
+      "name": "Kaani Cyclonic Wave Field",
       "center": [
-        3.3,
-        79.6
+        1.4,
+        78.9
       ],
       "radiusNm": 150,
-      "waveHeight": 2.7,
+      "waveHeight": 2.9,
       "swellPeriod": 7,
-      "swellDir": "ENE"
+      "swellDir": "NNW"
     },
     {
       "id": "WS2",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -6.9,
-        80.4
+        -7.4,
+        79.8
       ],
-      "radiusNm": 300,
-      "waveHeight": 7.5,
-      "swellPeriod": 9,
-      "swellDir": "S"
+      "radiusNm": 312,
+      "waveHeight": 7.3,
+      "swellPeriod": 10,
+      "swellDir": "SW"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
       "value": 996,
-      "name": "Tropical Storm SIX Core Low",
+      "name": "Tropical Storm KAANI Core Low",
       "coords": [
-        3.3,
-        79.6
+        1.4,
+        78.9
       ]
     },
     {
       "type": "L",
-      "value": 937,
+      "value": 930,
       "name": "Hurricane BERTRAND Core Low",
       "coords": [
-        -6.9,
-        80.4
+        -7.4,
+        79.8
       ]
     },
     {
@@ -264,21 +264,21 @@
   "windVectors": [
     {
       "coords": [
-        3.6,
-        79.9
+        1.7,
+        79.2
       ],
       "dir": 200,
       "speed": 45,
-      "label": "45 kts (Six)"
+      "label": "45 kts (Kaani)"
     },
     {
       "coords": [
-        -6.6,
-        80.7
+        -7.1,
+        80.1
       ],
       "dir": 200,
-      "speed": 125,
-      "label": "125 kts (Bertrand)"
+      "speed": 130,
+      "label": "130 kts (Bertrand)"
     }
   ]
 }
