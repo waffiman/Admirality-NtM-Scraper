@@ -254,7 +254,7 @@
 
 
 
-  <link rel="stylesheet" href="assets/Auto NtM Plotting/ntm_styles.css?v=5.287" />
+  <link rel="stylesheet" href="assets/Auto NtM Plotting/ntm_styles.css?v=5.288" />
             <style id="setsail-bundled-offline-css">
 /* required styles */
 
@@ -23624,7 +23624,7 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
       }
     } catch (e) {}
   </script>
-  <script src="assets/Auto NtM Plotting/openwaters_chart_layers.js?v=5.287"></script>
+  <script src="assets/Auto NtM Plotting/openwaters_chart_layers.js?v=5.288"></script>
   <script src="assets/Auto NtM Plotting/port_depths.js?v=5.286"></script>
   <script src="assets/Auto NtM Plotting/ais_overlay.js?v=5.286"></script>
   <script src="assets/Auto NtM Plotting/userchart_draw.js?v=5.286"></script>
@@ -24374,7 +24374,7 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
       window.addEventListener('load', () => {
         if (navigator.onLine && 'caches' in window && localStorage.getItem('setsail_sw_v511') !== '1') {
           caches.keys().then(keys => Promise.all(
-            keys.filter(k => k !== 'setsail-cache-v5.287.0' && k !== 'setsail-tiles-cache-v5.287.0').map(k => caches.delete(k))
+            keys.filter(k => k !== 'setsail-cache-v5.288.0' && k !== 'setsail-tiles-cache-v5.288.0').map(k => caches.delete(k))
           )).then(() => localStorage.setItem('setsail_sw_v511', '1')).catch(() => {});
         }
 function showSetSailHardRefreshTip(cacheLabel) {
@@ -24434,7 +24434,7 @@ function showSetSailHardRefreshTip(cacheLabel) {
             try {
               const last = localStorage.getItem('setsail_last_seen_sw') || '';
               if (last && last.indexOf('v5.286') < 0) {
-                setTimeout(function() { showSetSailHardRefreshTip('setsail-cache-v5.287.0'); }, 1200);
+                setTimeout(function() { showSetSailHardRefreshTip('setsail-cache-v5.288.0'); }, 1200);
               }
             } catch (eTip) {}
           })

@@ -1191,66 +1191,194 @@
       .map((k) => byTime[k]);
   }
 
-  function renderWeatherTableHtml(rows, tzCtx, meta) {
+  function wxDayKey(timeIso, tzCtx) {
+    try {
+      return localYmdInTz(new Date(timeIso), tzCtx);
+    } catch (e) {
+      return String(timeIso || "").slice(0, 10);
+    }
+  }
+
+  function groupWxRowsByDay(rows, tzCtx) {
+    const days = [];
+    const byKey = Object.create(null);
+    (rows || []).forEach((r) => {
+      if (!r || !r.time) return;
+      const key = wxDayKey(r.time, tzCtx);
+      if (!byKey[key]) {
+        byKey[key] = { key: key, rows: [] };
+        days.push(byKey[key]);
+      }
+      byKey[key].rows.push(r);
+    });
+    return days;
+  }
+
+  function wxNums(rows, key) {
+    return (rows || [])
+      .map((r) => Number(r[key]))
+      .filter((n) => Number.isFinite(n));
+  }
+
+  function wxRangeLabel(vals, digits, unit) {
+    if (!vals || !vals.length) return "—";
+    const lo = Math.min.apply(null, vals);
+    const hi = Math.max.apply(null, vals);
+    if (Math.abs(hi - lo) < 1e-6) return fmtWxNum(lo, digits) + (unit || "");
+    return fmtWxNum(lo, digits) + "–" + fmtWxNum(hi, digits) + (unit || "");
+  }
+
+  function wxDirArrowHtml(dir) {
+    const n = Number(dir);
+    if (!Number.isFinite(n)) return "";
+    const deg = Math.round(((n % 360) + 360) % 360);
+    return (
+      '<span class="ss-wx-dir" title="' +
+      deg +
+      '°" style="transform:rotate(' +
+      deg +
+      'deg)" aria-hidden="true">↑</span>'
+    );
+  }
+
+  function wxWindClass(kt) {
+    const n = Number(kt);
+    if (!Number.isFinite(n)) return "is-calm";
+    if (n >= 34) return "is-gale";
+    if (n >= 22) return "is-fresh";
+    if (n >= 11) return "is-mod";
+    return "is-light";
+  }
+
+  function wxWaveClass(hs) {
+    const n = Number(hs);
+    if (!Number.isFinite(n)) return "";
+    if (n >= 2.5) return "is-rough";
+    if (n >= 1.25) return "is-mod";
+    return "is-slight";
+  }
+
+  function formatWxDayHeader(ymd, tzCtx) {
+    try {
+      const d = portDayStartUtc(ymd, tzCtx);
+      return formatOwTime(d, { weekday: "short", day: "numeric", month: "short" }, tzCtx);
+    } catch (e) {
+      return ymd;
+    }
+  }
+
+  function formatWxHourLabel(timeIso, tzCtx) {
+    return formatOwTime(timeIso, { hour: "2-digit", minute: "2-digit" }, tzCtx);
+  }
+
+  function sampleWxRowsForPopup(rows) {
+    // Popup stays scannable: 3-hour steps when the day is long; Print keeps every hour.
+    if (!rows || rows.length <= 10) return rows || [];
+    return rows.filter((r, idx) => {
+      const d = new Date(r.time);
+      if (!Number.isFinite(d.getTime())) return idx % 3 === 0;
+      return d.getUTCHours() % 3 === 0;
+    });
+  }
+
+  function renderWxHourRowHtml(r, tzCtx) {
+    const windKt = Number(r.windKt);
+    const waveHs = Number(r.waveHs);
+    return (
+      '<div class="ss-wx-hour ' +
+      wxWindClass(windKt) +
+      " " +
+      wxWaveClass(waveHs) +
+      '">' +
+      '<div class="ss-wx-h-time">' +
+      escHtml(formatWxHourLabel(r.time, tzCtx)) +
+      "</div>" +
+      '<div class="ss-wx-h-wind">' +
+      wxDirArrowHtml(r.windDir) +
+      '<span class="ss-wx-h-val">' +
+      (Number.isFinite(windKt) ? escHtml(fmtWxNum(windKt, 0)) + "<small>kn</small>" : "—") +
+      "</span>" +
+      '<span class="ss-wx-h-sub">G ' +
+      (Number.isFinite(Number(r.gustKt)) ? escHtml(fmtWxNum(r.gustKt, 0)) : "—") +
+      "</span></div>" +
+      '<div class="ss-wx-h-wave">' +
+      wxDirArrowHtml(r.waveDir) +
+      '<span class="ss-wx-h-val">' +
+      (Number.isFinite(waveHs) ? escHtml(fmtWxNum(waveHs, 1)) + "<small>m</small>" : "—") +
+      "</span>" +
+      '<span class="ss-wx-h-sub">' +
+      (Number.isFinite(Number(r.wavePeriod)) ? escHtml(fmtWxNum(r.wavePeriod, 0)) + "s" : "—") +
+      "</span></div>" +
+      '<div class="ss-wx-h-met">' +
+      '<span>' +
+      (Number.isFinite(Number(r.airC)) ? escHtml(fmtWxNum(r.airC, 0)) + "°" : "—") +
+      "</span>" +
+      "<span>" +
+      (Number.isFinite(Number(r.pressureMb)) ? escHtml(fmtWxNum(r.pressureMb, 0)) : "—") +
+      "</span>" +
+      "<span>" +
+      (Number.isFinite(Number(r.sstC)) ? "SST " + escHtml(fmtWxNum(r.sstC, 1)) + "°" : "SST —") +
+      "</span></div></div>"
+    );
+  }
+
+  function renderWeatherPanelHtml(rows, tzCtx, meta) {
     if (!rows || !rows.length) {
       return emptyInfo("Weather for this port was not found (Open-Meteo).");
     }
-    // Keep popup readable: 00/06/12/18 samples; if few hours, show all.
-    const sampled = rows.filter((r, idx) => {
-      if (rows.length <= 24) return true;
-      const d = new Date(r.time);
-      if (!Number.isFinite(d.getTime())) return idx % 6 === 0;
-      return d.getUTCHours() % 6 === 0;
-    });
-    const list = sampled.length ? sampled : rows;
-    const body = list
-      .map((r) => {
-        const wind =
-          Number.isFinite(Number(r.windKt))
-            ? fmtWxNum(r.windKt, 0) + " kn " + fmtWxDir(r.windDir)
-            : "—";
-        const gust = Number.isFinite(Number(r.gustKt)) ? fmtWxNum(r.gustKt, 0) : "—";
-        const air = Number.isFinite(Number(r.airC)) ? fmtWxNum(r.airC, 0) + "°" : "—";
-        const qnh = Number.isFinite(Number(r.pressureMb)) ? fmtWxNum(r.pressureMb, 0) : "—";
-        const waves = Number.isFinite(Number(r.waveHs))
-          ? fmtWxNum(r.waveHs, 1) + " m " + fmtWxDir(r.waveDir)
-          : "—";
-        const sst = Number.isFinite(Number(r.sstC)) ? fmtWxNum(r.sstC, 1) + "°" : "—";
+    const src = (meta && meta.source) || "Open-Meteo";
+    const days = groupWxRowsByDay(rows, tzCtx);
+    const dayHtml = days
+      .map((day) => {
+        const winds = wxNums(day.rows, "windKt");
+        const gusts = wxNums(day.rows, "gustKt");
+        const airs = wxNums(day.rows, "airC");
+        const waves = wxNums(day.rows, "waveHs");
+        const qnhs = wxNums(day.rows, "pressureMb");
+        const preview = sampleWxRowsForPopup(day.rows);
+        const chips =
+          '<div class="ss-wx-chips">' +
+          '<span class="ss-wx-chip"><b>Wind</b> ' +
+          escHtml(wxRangeLabel(winds, 0, " kn")) +
+          (gusts.length ? " · G " + escHtml(wxRangeLabel(gusts, 0, "")) : "") +
+          "</span>" +
+          '<span class="ss-wx-chip"><b>Waves</b> ' +
+          escHtml(wxRangeLabel(waves, 1, " m")) +
+          "</span>" +
+          '<span class="ss-wx-chip"><b>Air</b> ' +
+          escHtml(wxRangeLabel(airs, 0, "°")) +
+          "</span>" +
+          '<span class="ss-wx-chip"><b>QNH</b> ' +
+          escHtml(wxRangeLabel(qnhs, 0, "")) +
+          "</span></div>";
         return (
-          "<tr><td>" +
-          escHtml(
-            formatOwTime(
-              r.time,
-              { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" },
-              tzCtx
-            )
-          ) +
-          "</td><td>" +
-          escHtml(wind) +
-          "</td><td>" +
-          escHtml(gust) +
-          "</td><td>" +
-          escHtml(air) +
-          "</td><td>" +
-          escHtml(qnh) +
-          "</td><td>" +
-          escHtml(waves) +
-          "</td><td>" +
-          escHtml(sst) +
-          "</td></tr>"
+          '<article class="ss-wx-day">' +
+          '<header class="ss-wx-day-h"><span>' +
+          escHtml(formatWxDayHeader(day.key, tzCtx)) +
+          '</span><span class="ss-wx-day-count">' +
+          day.rows.length +
+          " h</span></header>" +
+          chips +
+          '<div class="ss-wx-hours">' +
+          preview.map((r) => renderWxHourRowHtml(r, tzCtx)).join("") +
+          "</div></article>"
         );
       })
       .join("");
-    const src = (meta && meta.source) || "Open-Meteo";
     return (
+      '<div class="ss-wx-panel">' +
       '<div class="ss-port-meta">' +
       escHtml(src) +
-      " · local time · 6 h steps</div>" +
-      '<div class="ss-port-table-wrap ss-port-wx-wrap"><table class="ss-port-table ss-port-wx-table">' +
-      "<thead><tr><th>Time</th><th>Wind</th><th>Gust</th><th>Air</th><th>QNH</th><th>Waves</th><th>SST</th></tr></thead><tbody>" +
-      body +
-      "</tbody></table></div>"
+      " · local time · 3 h preview · Print = full hourly</div>" +
+      '<div class="ss-wx-days">' +
+      dayHtml +
+      "</div></div>"
     );
+  }
+
+  /** @deprecated alias kept for older callers */
+  function renderWeatherTableHtml(rows, tzCtx, meta) {
+    return renderWeatherPanelHtml(rows, tzCtx, meta);
   }
 
   async function fetchPortWeatherOpenMeteo(lat, lon, fromYmd, toYmd) {
@@ -1448,15 +1576,17 @@
       "</div>" +
       '<div class="ss-port-content" data-role="cur-out"><div class="ss-port-loading">…</div></div>' +
       "</div>" +
-            '<div class="ss-port-panel" data-panel="weather">' +
+      '<div class="ss-port-panel" data-panel="weather">' +
       '<div class="ss-port-toolbar">' +
       '<input type="date" class="ss-port-date" data-role="wx-from" value="' + todayStr + '" title="From" onchange="window.ssPortCardLoad(this,\'weather\')">' +
       '<span class="ss-port-dash" aria-hidden="true">–</span>' +
       '<input type="date" class="ss-port-date" data-role="wx-to" value="' + weekEnd + '" title="To" onchange="window.ssPortCardLoad(this,\'weather\')">' +
+      '<button type="button" class="ss-port-print-btn" title="Print hourly weather" aria-label="Print hourly weather" onclick="window.ssPortCardPrint(this,\'weather\')">' +
+      PRINT_ICON_SVG + "<span class=\"ss-port-print-lbl\">Print</span></button>" +
       "</div>" +
       '<div class="ss-port-content" data-role="wx-out"><div class="ss-port-loading">…</div></div>' +
       "</div>" +
-'<div class="ss-port-panel" data-panel="sky">' +
+      '<div class="ss-port-panel" data-panel="sky">' +
       '<div class="ss-sky-widget" data-role="sky-widget">' +
       '<div class="ss-sky-topbar">' +
       '<input type="date" class="ss-port-date" data-role="sky-date" value="' + todayStr + '" onchange="window.ssSkyOnDateChange(this)">' +
@@ -1614,8 +1744,10 @@
         if (fromEl && fromEl.value !== range.fromYmd) fromEl.value = range.fromYmd;
         if (toEl && toEl.value !== range.toYmd) toEl.value = range.toYmd;
         const pack = await fetchPortWeatherOpenMeteo(lat, lon, range.fromYmd, range.toYmd);
-        out.innerHTML = renderWeatherTableHtml(pack.rows, tzCtx, { source: pack.source || "Open-Meteo" });
+        card._wxPack = pack;
+        out.innerHTML = renderWeatherPanelHtml(pack.rows, tzCtx, { source: pack.source || "Open-Meteo" });
       } catch (err) {
+        card._wxPack = null;
         out.innerHTML = emptyInfo("Weather for this port was not found (Open-Meteo).");
       }
       out.dataset.loading = "0";
@@ -2098,6 +2230,139 @@
     return res.json();
   }
 
+  function buildWeatherPrintHtml(meta) {
+    const logo = escHtml(setsailLogoUrl());
+    const titleLine = escHtml(meta.title || "Weather forecast");
+    const subLine = escHtml(meta.subtitle || "");
+    const rangeLine = escHtml(meta.rangeLabel || "");
+    const credit = escHtml(
+      meta.credit ||
+        "Hourly weather via Open-Meteo (land + marine). Not for navigation — verify with official sources."
+    );
+    const days = meta.days || [];
+    const tzCtx = meta.tzCtx || {};
+
+    const dayHtml = days
+      .map(function (day) {
+        const rows = (day.rows || [])
+          .map(function (r) {
+            const wind =
+              Number.isFinite(Number(r.windKt))
+                ? fmtWxNum(r.windKt, 0) + " / " + fmtWxDir(r.windDir)
+                : "—";
+            const gust = Number.isFinite(Number(r.gustKt)) ? fmtWxNum(r.gustKt, 0) : "—";
+            const air = Number.isFinite(Number(r.airC)) ? fmtWxNum(r.airC, 1) : "—";
+            const qnh = Number.isFinite(Number(r.pressureMb)) ? fmtWxNum(r.pressureMb, 0) : "—";
+            const hs = Number.isFinite(Number(r.waveHs))
+              ? fmtWxNum(r.waveHs, 1) + " / " + fmtWxDir(r.waveDir)
+              : "—";
+            const tp = Number.isFinite(Number(r.wavePeriod)) ? fmtWxNum(r.wavePeriod, 0) : "—";
+            const sst = Number.isFinite(Number(r.sstC)) ? fmtWxNum(r.sstC, 1) : "—";
+            return (
+              "<tr>" +
+              "<td>" +
+              escHtml(formatWxHourLabel(r.time, tzCtx)) +
+              "</td>" +
+              "<td>" +
+              escHtml(wind) +
+              "</td>" +
+              "<td>" +
+              escHtml(gust) +
+              "</td>" +
+              "<td>" +
+              escHtml(air) +
+              "</td>" +
+              "<td>" +
+              escHtml(qnh) +
+              "</td>" +
+              "<td>" +
+              escHtml(hs) +
+              "</td>" +
+              "<td>" +
+              escHtml(tp) +
+              "</td>" +
+              "<td>" +
+              escHtml(sst) +
+              "</td></tr>"
+            );
+          })
+          .join("");
+        const winds = wxNums(day.rows, "windKt");
+        const waves = wxNums(day.rows, "waveHs");
+        const airs = wxNums(day.rows, "airC");
+        const summary =
+          "Wind " +
+          wxRangeLabel(winds, 0, " kn") +
+          " · Waves " +
+          wxRangeLabel(waves, 1, " m") +
+          " · Air " +
+          wxRangeLabel(airs, 0, "°");
+        return (
+          '<section class="wx-day">' +
+          '<div class="wx-day-h"><span>' +
+          escHtml(formatWxDayHeader(day.key, tzCtx)) +
+          '</span><span class="wx-day-sum">' +
+          escHtml(summary) +
+          "</span></div>" +
+          '<table class="wx-tbl"><thead><tr>' +
+          "<th>LT</th><th>Wind kn/°</th><th>Gust</th><th>Air °C</th><th>QNH</th>" +
+          "<th>Hs m / °</th><th>Tp s</th><th>SST °C</th>" +
+          "</tr></thead><tbody>" +
+          rows +
+          "</tbody></table></section>"
+        );
+      })
+      .join("");
+
+    return (
+      "<!DOCTYPE html><html><head><meta charset=\"utf-8\"/>" +
+      "<title>" +
+      titleLine +
+      " — Hourly weather</title>" +
+      "<style>" +
+      "@page{size:A4 portrait;margin:9mm}" +
+      "*{box-sizing:border-box}" +
+      "html,body{margin:0;padding:0;background:#fff;color:#0f172a;" +
+      "font-family:'Segoe UI',Calibri,Arial,sans-serif}" +
+      ".wx-wrap{padding:2mm}" +
+      ".wx-head{text-align:center;margin:0 0 5mm;line-height:1.25}" +
+      ".wx-title{font-size:15pt;font-weight:700}" +
+      ".wx-sub{font-size:9.5pt;margin-top:2px;color:#1e293b}" +
+      ".wx-note{font-size:8pt;color:#475569;margin-top:3px}" +
+      ".wx-day{margin:0 0 5mm;page-break-inside:avoid}" +
+      ".wx-day-h{display:flex;justify-content:space-between;gap:8px;align-items:baseline;" +
+      "border:1.25px solid #0f172a;background:#f1f5f9;padding:3px 7px;font-weight:700;font-size:9pt}" +
+      ".wx-day-sum{font-weight:600;font-size:8pt;color:#334155;text-align:right}" +
+      ".wx-tbl{width:100%;border-collapse:collapse;font-size:8pt;" +
+      "font-variant-numeric:tabular-nums}" +
+      ".wx-tbl th,.wx-tbl td{border:1px solid #94a3b8;padding:2px 4px;text-align:center}" +
+      ".wx-tbl th{background:#e2e8f0;font-size:7.5pt;font-weight:700}" +
+      ".wx-tbl td:first-child,.wx-tbl th:first-child{text-align:left;width:3.2em}" +
+      ".wx-tbl tbody tr:nth-child(even){background:#f8fafc}" +
+      ".wx-tbl tbody tr:nth-child(6n){border-bottom:1.5px solid #64748b}" +
+      ".wx-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;" +
+      "margin-top:4mm;padding-top:2mm;border-top:1px solid #94a3b8;font-size:7.5pt;color:#334155}" +
+      ".wx-logo{height:20px;width:auto;max-width:130px;object-fit:contain}" +
+      "@media print{html,body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}" +
+      ".wx-day{break-inside:avoid}}" +
+      "</style></head><body><div class=\"wx-wrap\">" +
+      '<header class="wx-head"><div class="wx-title">' +
+      titleLine +
+      '</div><div class="wx-sub">' +
+      subLine +
+      (rangeLine ? (subLine ? " · " : "") + rangeLine : "") +
+      '</div><div class="wx-note">FULL HOURLY FORECAST (local time) — wind kn / from ° · waves Hs m / from °</div></header>' +
+      dayHtml +
+      '<footer class="wx-foot"><div>' +
+      credit +
+      '</div><img class="wx-logo" src="' +
+      logo +
+      '" alt="SetSail"/></footer></div>' +
+      "<script>window.onload=function(){setTimeout(function(){window.focus();window.print();},180);}<\/script>" +
+      "</body></html>"
+    );
+  }
+
   async function ssPortCardPrint(el, kind) {
     const card = cardRootFromEl(el);
     if (!card) return;
@@ -2125,6 +2390,78 @@
         console.warn("[SetSail] print document write failed", e);
         return false;
       }
+    }
+
+    if (k === "weather") {
+      const lat = Number(card.getAttribute("data-lat"));
+      const lon = Number(card.getAttribute("data-lon"));
+      const tzCtx = cardTzCtx(card);
+      const fromEl = card.querySelector('[data-role="wx-from"]');
+      const toEl = card.querySelector('[data-role="wx-to"]');
+      const fromYmd = (fromEl && fromEl.value) || localYmdInTz(new Date(), tzCtx);
+      const toYmd = (toEl && toEl.value) || fromYmd;
+      if (!Number.isFinite(lat) || !Number.isFinite(lon)) return;
+
+      const btn = el && el.closest ? el.closest(".ss-port-print-btn") || el : el;
+      const prevDisabled = btn && btn.disabled;
+      if (btn) {
+        btn.disabled = true;
+        btn.classList.add("is-busy");
+      }
+
+      const w = openPrintWindow("width=920,height=1100");
+      if (!w) {
+        if (btn) {
+          btn.disabled = !!prevDisabled;
+          btn.classList.remove("is-busy");
+        }
+        if (typeof global.showSetSailToast === "function") {
+          global.showSetSailToast("Allow pop-ups to print the weather forecast.", "info");
+        }
+        return;
+      }
+      writePrintDoc(
+        w,
+        "<!DOCTYPE html><html><head><meta charset=\"utf-8\"/><title>Weather</title></head>" +
+          "<body style=\"font:14px system-ui;padding:32px;color:#334155\">Loading hourly weather…</body></html>"
+      );
+
+      try {
+        const range = clampPortWxDateRange(fromYmd, toYmd);
+        if (fromEl && fromEl.value !== range.fromYmd) fromEl.value = range.fromYmd;
+        if (toEl && toEl.value !== range.toYmd) toEl.value = range.toYmd;
+        const pack = await fetchPortWeatherOpenMeteo(lat, lon, range.fromYmd, range.toYmd);
+        if (w.closed) return;
+        const days = groupWxRowsByDay(pack.rows || [], tzCtx);
+        if (!days.length) throw new Error("empty weather");
+        const coords = formatCoordDms(lat, lon);
+        const html = buildWeatherPrintHtml({
+          title: title,
+          subtitle: coords,
+          rangeLabel: formatRangeLabel(range.fromYmd, range.toYmd),
+          credit:
+            "Hourly weather via Open-Meteo (forecast + marine). Not for navigation — cross-check official met sources.",
+          days: days,
+          tzCtx: tzCtx
+        });
+        writePrintDoc(w, html);
+      } catch (err) {
+        try {
+          writePrintDoc(
+            w,
+            "<!DOCTYPE html><html><head><meta charset=\"utf-8\"/></head><body style=\"font:14px system-ui;padding:32px;color:#b91c1c\">" +
+              "Could not build hourly weather for this range. Try again or shorten the date range." +
+              "</body></html>"
+          );
+        } catch (e2) {}
+        console.warn("[SetSail] weather print failed", err);
+      } finally {
+        if (btn) {
+          btn.disabled = !!prevDisabled;
+          btn.classList.remove("is-busy");
+        }
+      }
+      return;
     }
 
     if (k !== "tides") {
