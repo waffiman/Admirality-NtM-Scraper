@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "0100 UTC",
-  "lastSyncUtc": "2026-12-10T01:19:27.111380+00:00",
+  "synopticCycle": "1600 UTC",
+  "lastSyncUtc": "2026-12-10T16:27:08.714322+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,68 +9,50 @@
       "shortName": "Kaani",
       "category": "Tropical Storm (JTWC)",
       "center": [
-        1.4,
-        77.3
+        1.5,
+        74.3
       ],
-      "centralPressure": 992,
-      "maxWinds": 55,
-      "gusts": 69,
-      "movement": "W at 7 kts",
-      "dangerRadiusNm": 66,
+      "centralPressure": 989,
+      "maxWinds": 60,
+      "gusts": 75,
+      "movement": "W at 9 kts",
+      "dangerRadiusNm": 72,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            1.5,
-            75.9
+            1.7,
+            72.6
           ],
-          "winds": 65,
+          "winds": 50,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            1.7,
-            74.3
+            1.9,
+            71.0
           ],
-          "winds": 70,
+          "winds": 40,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            1.9,
-            72.8
+            2.2,
+            69.5
           ],
-          "winds": 60,
+          "winds": 35,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            2.2,
-            71.1
-          ],
-          "winds": 50,
-          "radiusNm": 107
-        },
-        {
-          "tau": 60,
-          "coords": [
             2.6,
-            69.3
-          ],
-          "winds": 40,
-          "radiusNm": 124
-        },
-        {
-          "tau": 72,
-          "coords": [
-            3.0,
-            67.5
+            68.0
           ],
           "winds": 30,
-          "radiusNm": 140
+          "radiusNm": 107
         }
       ]
     },
@@ -78,58 +60,58 @@
       "id": "SH-05",
       "name": "Hurricane BERTRAND",
       "shortName": "Bertrand",
-      "category": "Category 3 Hurricane (JTWC)",
+      "category": "Category 1 Hurricane (JTWC)",
       "center": [
-        -7.6,
-        79.3
+        -8.3,
+        78.0
       ],
-      "centralPressure": 954,
-      "maxWinds": 105,
-      "gusts": 131,
-      "movement": "SW at 5 kts",
-      "dangerRadiusNm": 126,
+      "centralPressure": 974,
+      "maxWinds": 80,
+      "gusts": 100,
+      "movement": "SW at 9 kts",
+      "dangerRadiusNm": 96,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -8.2,
-            78.4
+            -9.3,
+            76.6
           ],
-          "winds": 100,
+          "winds": 90,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -8.9,
-            77.3
+            -10.3,
+            75.2
           ],
-          "winds": 100,
+          "winds": 105,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            -9.8,
-            75.9
+            -11.4,
+            73.7
           ],
-          "winds": 105,
+          "winds": 115,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            -10.9,
-            74.2
+            -12.6,
+            72.0
           ],
-          "winds": 110,
+          "winds": 115,
           "radiusNm": 107
         },
         {
           "tau": 60,
           "coords": [
-            -12.1,
-            72.6
+            -13.8,
+            70.4
           ],
           "winds": 115,
           "radiusNm": 124
@@ -137,20 +119,82 @@
         {
           "tau": 72,
           "coords": [
-            -13.2,
-            71.0
+            -14.9,
+            69.3
           ],
-          "winds": 120,
+          "winds": 115,
           "radiusNm": 140
         },
         {
           "tau": 84,
           "coords": [
-            -15.6,
-            68.6
+            -17.5,
+            68.0
           ],
-          "winds": 110,
+          "winds": 95,
           "radiusNm": 157
+        }
+      ]
+    },
+    {
+      "id": "SH922026",
+      "name": "Invest 92S",
+      "shortName": "92S",
+      "category": "Tropical Disturbance (Active Invest)",
+      "center": [
+        -9.5,
+        -171.8
+      ],
+      "centralPressure": 1005,
+      "maxWinds": 25,
+      "gusts": 32,
+      "movement": "SW at 3 kts",
+      "dangerRadiusNm": 65,
+      "forecastTrack": [
+        {
+          "tau": 12,
+          "coords": [
+            -9.9,
+            -172.2
+          ],
+          "winds": 30,
+          "radiusNm": 45
+        },
+        {
+          "tau": 24,
+          "coords": [
+            -9.5,
+            -173.2
+          ],
+          "winds": 35,
+          "radiusNm": 60
+        },
+        {
+          "tau": 36,
+          "coords": [
+            -9.5,
+            -172.5
+          ],
+          "winds": 40,
+          "radiusNm": 75
+        },
+        {
+          "tau": 48,
+          "coords": [
+            -8.9,
+            -172.1
+          ],
+          "winds": 45,
+          "radiusNm": 90
+        },
+        {
+          "tau": 60,
+          "coords": [
+            -8.9,
+            -172.9
+          ],
+          "winds": 50,
+          "radiusNm": 105
         }
       ]
     }
@@ -164,8 +208,8 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 3.6,
-      "swellPeriod": 9,
+      "waveHeight": 2.5,
+      "swellPeriod": 8,
       "swellDir": "SW"
     },
     {
@@ -176,7 +220,7 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 4.2,
+      "waveHeight": 3.6,
       "swellPeriod": 10,
       "swellDir": "WSW"
     },
@@ -184,44 +228,53 @@
       "id": "WS1",
       "name": "Kaani Cyclonic Wave Field",
       "center": [
-        1.4,
-        77.3
+        1.5,
+        74.3
       ],
       "radiusNm": 150,
       "waveHeight": 4.0,
       "swellPeriod": 8,
-      "swellDir": "NE"
+      "swellDir": "NNE"
     },
     {
       "id": "WS2",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -7.6,
-        79.3
+        -8.3,
+        78.0
       ],
-      "radiusNm": 252,
-      "waveHeight": 8.7,
-      "swellPeriod": 10,
-      "swellDir": "NNW"
+      "radiusNm": 192,
+      "waveHeight": 8.5,
+      "swellPeriod": 11,
+      "swellDir": "SW"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 992,
+      "value": 989,
       "name": "Tropical Storm KAANI Core Low",
       "coords": [
-        1.4,
-        77.3
+        1.5,
+        74.3
       ]
     },
     {
       "type": "L",
-      "value": 954,
+      "value": 974,
       "name": "Hurricane BERTRAND Core Low",
       "coords": [
-        -7.6,
-        79.3
+        -8.3,
+        78.0
+      ]
+    },
+    {
+      "type": "L",
+      "value": 1005,
+      "name": "Invest 92S Core Low",
+      "coords": [
+        -9.5,
+        -171.8
       ]
     },
     {
@@ -255,21 +308,30 @@
   "windVectors": [
     {
       "coords": [
-        1.7,
-        77.6
+        1.8,
+        74.6
       ],
       "dir": 200,
-      "speed": 55,
-      "label": "55 kts (Kaani)"
+      "speed": 60,
+      "label": "60 kts (Kaani)"
     },
     {
       "coords": [
-        -7.3,
-        79.6
+        -8.0,
+        78.3
       ],
       "dir": 200,
-      "speed": 105,
-      "label": "105 kts (Bertrand)"
+      "speed": 80,
+      "label": "80 kts (Bertrand)"
+    },
+    {
+      "coords": [
+        -9.2,
+        -171.5
+      ],
+      "dir": 160,
+      "speed": 25,
+      "label": "25 kts (92S)"
     }
   ]
 }
