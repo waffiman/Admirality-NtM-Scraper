@@ -30634,3 +30634,29 @@ html body .ss-uc-draw-rail .ss-uc-tool-lbl {
 
 
 /* ── v5.283: precip droplet grid + expanded wx cursor chips ── */
+
+/* v5.287 port popup Weather tab */
+.ss-port-tabs-mini .ss-port-tab {
+  font-size: 0.56rem;
+  padding: 3px 2px;
+  letter-spacing: 0.01em;
+}
+
+.ss-port-wx-wrap {
+  max-height: 220px;
+  overflow: auto;
+}
+
+.ss-port-wx-table th,
+.ss-port-wx-table td {
+  font-size: 0.58rem;
+  white-space: nowrap;
+}
+
+.ss-port-wx-table th:first-child,
+.ss-port-wx-table td:first-child {
+  position: sticky;
+  left: 0;
+  background: rgba(15, 23, 42, 0.96);
+  z-index: 1;
+}

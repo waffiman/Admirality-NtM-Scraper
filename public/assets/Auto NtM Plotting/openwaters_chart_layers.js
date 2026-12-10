@@ -1124,6 +1124,203 @@
     );
   }
 
+
+  /** Clamp YYYY-MM-DD range; max span 16 days (Open-Meteo forecast window). */
+  function clampPortWxDateRange(fromYmd, toYmd) {
+    let a = String(fromYmd || "").slice(0, 10);
+    let b = String(toYmd || "").slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(a)) a = "";
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(b)) b = "";
+    if (!a && !b) {
+      const today = new Date();
+      a = today.toISOString().slice(0, 10);
+      b = new Date(today.getTime() + 6 * 86400000).toISOString().slice(0, 10);
+    } else if (!a) a = b;
+    else if (!b) b = a;
+    if (a > b) {
+      const tmp = a;
+      a = b;
+      b = tmp;
+    }
+    const startMs = Date.parse(a + "T00:00:00Z");
+    const endMs = Date.parse(b + "T00:00:00Z");
+    if (Number.isFinite(startMs) && Number.isFinite(endMs) && endMs - startMs > 15 * 86400000) {
+      b = new Date(startMs + 15 * 86400000).toISOString().slice(0, 10);
+    }
+    return { fromYmd: a, toYmd: b };
+  }
+
+  function fmtWxNum(v, digits) {
+    const n = Number(v);
+    if (!Number.isFinite(n)) return "—";
+    return digits == null ? String(Math.round(n)) : n.toFixed(digits);
+  }
+
+  function fmtWxDir(v) {
+    const n = Number(v);
+    if (!Number.isFinite(n)) return "—";
+    return Math.round(((n % 360) + 360) % 360) + "°";
+  }
+
+  function mergeOpenMeteoHourly(fcHourly, marHourly) {
+    const byTime = Object.create(null);
+    const ingest = (hourly, mapFn) => {
+      if (!hourly || !Array.isArray(hourly.time)) return;
+      for (let i = 0; i < hourly.time.length; i++) {
+        const t = hourly.time[i];
+        if (!t) continue;
+        if (!byTime[t]) byTime[t] = { time: t };
+        mapFn(byTime[t], hourly, i);
+      }
+    };
+    ingest(fcHourly, (row, h, i) => {
+      row.windKt = Array.isArray(h.wind_speed_10m) ? h.wind_speed_10m[i] : null;
+      row.windDir = Array.isArray(h.wind_direction_10m) ? h.wind_direction_10m[i] : null;
+      row.gustKt = Array.isArray(h.wind_gusts_10m) ? h.wind_gusts_10m[i] : null;
+      row.airC = Array.isArray(h.temperature_2m) ? h.temperature_2m[i] : null;
+      row.pressureMb = Array.isArray(h.pressure_msl) ? h.pressure_msl[i] : null;
+    });
+    ingest(marHourly, (row, h, i) => {
+      row.waveHs = Array.isArray(h.wave_height) ? h.wave_height[i] : null;
+      row.waveDir = Array.isArray(h.wave_direction) ? h.wave_direction[i] : null;
+      row.wavePeriod = Array.isArray(h.wave_period) ? h.wave_period[i] : null;
+      row.sstC = Array.isArray(h.sea_surface_temperature) ? h.sea_surface_temperature[i] : null;
+    });
+    return Object.keys(byTime)
+      .sort()
+      .map((k) => byTime[k]);
+  }
+
+  function renderWeatherTableHtml(rows, tzCtx, meta) {
+    if (!rows || !rows.length) {
+      return emptyInfo("Weather for this port was not found (Open-Meteo).");
+    }
+    // Keep popup readable: 00/06/12/18 samples; if few hours, show all.
+    const sampled = rows.filter((r, idx) => {
+      if (rows.length <= 24) return true;
+      const d = new Date(r.time);
+      if (!Number.isFinite(d.getTime())) return idx % 6 === 0;
+      return d.getUTCHours() % 6 === 0;
+    });
+    const list = sampled.length ? sampled : rows;
+    const body = list
+      .map((r) => {
+        const wind =
+          Number.isFinite(Number(r.windKt))
+            ? fmtWxNum(r.windKt, 0) + " kn " + fmtWxDir(r.windDir)
+            : "—";
+        const gust = Number.isFinite(Number(r.gustKt)) ? fmtWxNum(r.gustKt, 0) : "—";
+        const air = Number.isFinite(Number(r.airC)) ? fmtWxNum(r.airC, 0) + "°" : "—";
+        const qnh = Number.isFinite(Number(r.pressureMb)) ? fmtWxNum(r.pressureMb, 0) : "—";
+        const waves = Number.isFinite(Number(r.waveHs))
+          ? fmtWxNum(r.waveHs, 1) + " m " + fmtWxDir(r.waveDir)
+          : "—";
+        const sst = Number.isFinite(Number(r.sstC)) ? fmtWxNum(r.sstC, 1) + "°" : "—";
+        return (
+          "<tr><td>" +
+          escHtml(
+            formatOwTime(
+              r.time,
+              { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" },
+              tzCtx
+            )
+          ) +
+          "</td><td>" +
+          escHtml(wind) +
+          "</td><td>" +
+          escHtml(gust) +
+          "</td><td>" +
+          escHtml(air) +
+          "</td><td>" +
+          escHtml(qnh) +
+          "</td><td>" +
+          escHtml(waves) +
+          "</td><td>" +
+          escHtml(sst) +
+          "</td></tr>"
+        );
+      })
+      .join("");
+    const src = (meta && meta.source) || "Open-Meteo";
+    return (
+      '<div class="ss-port-meta">' +
+      escHtml(src) +
+      " · local time · 6 h steps</div>" +
+      '<div class="ss-port-table-wrap ss-port-wx-wrap"><table class="ss-port-table ss-port-wx-table">' +
+      "<thead><tr><th>Time</th><th>Wind</th><th>Gust</th><th>Air</th><th>QNH</th><th>Waves</th><th>SST</th></tr></thead><tbody>" +
+      body +
+      "</tbody></table></div>"
+    );
+  }
+
+  async function fetchPortWeatherOpenMeteo(lat, lon, fromYmd, toYmd) {
+    const range = clampPortWxDateRange(fromYmd, toYmd);
+    const common =
+      "latitude=" +
+      encodeURIComponent(lat) +
+      "&longitude=" +
+      encodeURIComponent(lon) +
+      "&start_date=" +
+      encodeURIComponent(range.fromYmd) +
+      "&end_date=" +
+      encodeURIComponent(range.toYmd) +
+      "&timezone=GMT";
+    const fcUrl =
+      "https://api.open-meteo.com/v1/forecast?" +
+      common +
+      "&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl,temperature_2m" +
+      "&wind_speed_unit=kn";
+    const marUrl =
+      "https://marine-api.open-meteo.com/v1/marine?" +
+      common +
+      "&hourly=wave_height,wave_direction,wave_period,sea_surface_temperature";
+    const archiveUrl =
+      "https://archive-api.open-meteo.com/v1/archive?" +
+      common +
+      "&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl,temperature_2m" +
+      "&wind_speed_unit=kn";
+
+    let fcHourly = null;
+    let marHourly = null;
+    try {
+      const [fr, mr] = await Promise.all([
+        fetch(fcUrl, { credentials: "omit", cache: "no-store" }),
+        fetch(marUrl, { credentials: "omit", cache: "no-store" })
+      ]);
+      if (fr && fr.ok) {
+        const j = await fr.json();
+        if (j && j.hourly && Array.isArray(j.hourly.time) && j.hourly.time.length) {
+          fcHourly = j.hourly;
+        }
+      }
+      if (mr && mr.ok) {
+        const j = await mr.json();
+        if (j && j.hourly && Array.isArray(j.hourly.time) && j.hourly.time.length) {
+          marHourly = j.hourly;
+        }
+      }
+    } catch (eFc) {}
+
+    // Past range outside forecast window → archive (land met only).
+    if (!fcHourly) {
+      try {
+        const ar = await fetch(archiveUrl, { credentials: "omit", cache: "no-store" });
+        if (ar && ar.ok) {
+          const j = await ar.json();
+          if (j && j.hourly && Array.isArray(j.hourly.time) && j.hourly.time.length) {
+            fcHourly = j.hourly;
+          }
+        }
+      } catch (eAr) {}
+    }
+
+    return {
+      range: range,
+      rows: mergeOpenMeteoHourly(fcHourly, marHourly),
+      source: fcHourly ? "Open-Meteo" : null
+    };
+  }
+
   function loadAlmanac() {
     if (!almanacModPromise) {
       almanacModPromise = import(ALMANAC_ESM).catch((err) => {
@@ -1229,6 +1426,7 @@
       '<div class="ss-port-tabs ss-port-tabs-mini" role="tablist">' +
       '<button type="button" class="ss-port-tab is-active" data-tab="tides" role="tab" aria-selected="true" onclick="window.ssPortCardTab(this)">Tides</button>' +
       '<button type="button" class="ss-port-tab" data-tab="currents" role="tab" aria-selected="false" onclick="window.ssPortCardTab(this)">Currents</button>' +
+      '<button type="button" class="ss-port-tab" data-tab="weather" role="tab" aria-selected="false" onclick="window.ssPortCardTab(this)">Weather</button>' +
       '<button type="button" class="ss-port-tab" data-tab="sky" role="tab" aria-selected="false" onclick="window.ssPortCardTab(this)">Sky</button>' +
       "</div>" +
       '<div class="ss-port-body">' +
@@ -1250,7 +1448,15 @@
       "</div>" +
       '<div class="ss-port-content" data-role="cur-out"><div class="ss-port-loading">…</div></div>' +
       "</div>" +
-      '<div class="ss-port-panel" data-panel="sky">' +
+            '<div class="ss-port-panel" data-panel="weather">' +
+      '<div class="ss-port-toolbar">' +
+      '<input type="date" class="ss-port-date" data-role="wx-from" value="' + todayStr + '" title="From" onchange="window.ssPortCardLoad(this,\'weather\')">' +
+      '<span class="ss-port-dash" aria-hidden="true">–</span>' +
+      '<input type="date" class="ss-port-date" data-role="wx-to" value="' + weekEnd + '" title="To" onchange="window.ssPortCardLoad(this,\'weather\')">' +
+      "</div>" +
+      '<div class="ss-port-content" data-role="wx-out"><div class="ss-port-loading">…</div></div>' +
+      "</div>" +
+'<div class="ss-port-panel" data-panel="sky">' +
       '<div class="ss-sky-widget" data-role="sky-widget">' +
       '<div class="ss-sky-topbar">' +
       '<input type="date" class="ss-port-date" data-role="sky-date" value="' + todayStr + '" onchange="window.ssSkyOnDateChange(this)">' +
@@ -1311,7 +1517,7 @@
     card.querySelectorAll(".ss-port-panel").forEach((p) => {
       p.classList.toggle("is-active", p.getAttribute("data-panel") === tab);
     });
-    if (tab === "tides" || tab === "currents" || tab === "sky") {
+    if (tab === "tides" || tab === "currents" || tab === "weather" || tab === "sky") {
       ssPortCardLoad(btn, tab);
     }
   }
@@ -1387,6 +1593,30 @@
         out.innerHTML = renderCurrentsTableHtml(data, tzCtx);
       } catch (err) {
         out.innerHTML = emptyInfo("Current information for this port was not found in Open Waters.");
+      }
+      out.dataset.loading = "0";
+      return;
+    }
+
+
+    if (kind === "weather") {
+      const out = card.querySelector('[data-role="wx-out"]');
+      const fromEl = card.querySelector('[data-role="wx-from"]');
+      const toEl = card.querySelector('[data-role="wx-to"]');
+      if (!out) return;
+      if (out.dataset.loading === "1") return;
+      out.dataset.loading = "1";
+      out.innerHTML = '<div class="ss-port-loading">Loading…</div>';
+      try {
+        const fromYmd = (fromEl && fromEl.value) || localYmdInTz(new Date(), tzCtx);
+        const toYmd = (toEl && toEl.value) || fromYmd;
+        const range = clampPortWxDateRange(fromYmd, toYmd);
+        if (fromEl && fromEl.value !== range.fromYmd) fromEl.value = range.fromYmd;
+        if (toEl && toEl.value !== range.toYmd) toEl.value = range.toYmd;
+        const pack = await fetchPortWeatherOpenMeteo(lat, lon, range.fromYmd, range.toYmd);
+        out.innerHTML = renderWeatherTableHtml(pack.rows, tzCtx, { source: pack.source || "Open-Meteo" });
+      } catch (err) {
+        out.innerHTML = emptyInfo("Weather for this port was not found (Open-Meteo).");
       }
       out.dataset.loading = "0";
       return;
