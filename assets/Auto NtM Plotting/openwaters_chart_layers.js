@@ -1179,6 +1179,9 @@
       row.gustKt = Array.isArray(h.wind_gusts_10m) ? h.wind_gusts_10m[i] : null;
       row.airC = Array.isArray(h.temperature_2m) ? h.temperature_2m[i] : null;
       row.pressureMb = Array.isArray(h.pressure_msl) ? h.pressure_msl[i] : null;
+      row.precipPct = Array.isArray(h.precipitation_probability) ? h.precipitation_probability[i] : null;
+      row.humidityPct = Array.isArray(h.relative_humidity_2m) ? h.relative_humidity_2m[i] : null;
+      row.wmo = Array.isArray(h.weather_code) ? h.weather_code[i] : null;
     });
     ingest(marHourly, (row, h, i) => {
       row.waveHs = Array.isArray(h.wave_height) ? h.wave_height[i] : null;
@@ -1190,6 +1193,7 @@
       .sort()
       .map((k) => byTime[k]);
   }
+
 
   function wxDayKey(timeIso, tzCtx) {
     try {
@@ -1228,36 +1232,6 @@
     return fmtWxNum(lo, digits) + "–" + fmtWxNum(hi, digits) + (unit || "");
   }
 
-  function wxDirArrowHtml(dir) {
-    const n = Number(dir);
-    if (!Number.isFinite(n)) return "";
-    const deg = Math.round(((n % 360) + 360) % 360);
-    return (
-      '<span class="ss-wx-dir" title="' +
-      deg +
-      '°" style="transform:rotate(' +
-      deg +
-      'deg)" aria-hidden="true">↑</span>'
-    );
-  }
-
-  function wxWindClass(kt) {
-    const n = Number(kt);
-    if (!Number.isFinite(n)) return "is-calm";
-    if (n >= 34) return "is-gale";
-    if (n >= 22) return "is-fresh";
-    if (n >= 11) return "is-mod";
-    return "is-light";
-  }
-
-  function wxWaveClass(hs) {
-    const n = Number(hs);
-    if (!Number.isFinite(n)) return "";
-    if (n >= 2.5) return "is-rough";
-    if (n >= 1.25) return "is-mod";
-    return "is-slight";
-  }
-
   function formatWxDayHeader(ymd, tzCtx) {
     try {
       const d = portDayStartUtc(ymd, tzCtx);
@@ -1271,115 +1245,474 @@
     return formatOwTime(timeIso, { hour: "2-digit", minute: "2-digit" }, tzCtx);
   }
 
-  function sampleWxRowsForPopup(rows) {
-    // Popup stays scannable: 3-hour steps when the day is long; Print keeps every hour.
-    if (!rows || rows.length <= 10) return rows || [];
-    return rows.filter((r, idx) => {
-      const d = new Date(r.time);
-      if (!Number.isFinite(d.getTime())) return idx % 3 === 0;
-      return d.getUTCHours() % 3 === 0;
-    });
+  function formatWxWeekdayShort(ymd, tzCtx) {
+    try {
+      return formatOwTime(portDayStartUtc(ymd, tzCtx), { weekday: "short" }, tzCtx);
+    } catch (e) {
+      return ymd;
+    }
   }
 
-  function renderWxHourRowHtml(r, tzCtx) {
-    const windKt = Number(r.windKt);
-    const waveHs = Number(r.waveHs);
+  function wxWmoInfo(code) {
+    const c = Number(code);
+    if (!Number.isFinite(c)) return { label: "Weather", kind: "cloud" };
+    if (c === 0) return { label: "Clear", kind: "sun" };
+    if (c <= 3) return { label: "Partly cloudy", kind: "suncloud" };
+    if (c <= 48) return { label: "Fog", kind: "fog" };
+    if (c <= 57) return { label: "Drizzle", kind: "rain" };
+    if (c <= 67) return { label: "Rain", kind: "rain" };
+    if (c <= 77) return { label: "Snow", kind: "snow" };
+    if (c <= 82) return { label: "Showers", kind: "rain" };
+    if (c <= 86) return { label: "Snow showers", kind: "snow" };
+    if (c <= 99) return { label: "Thunderstorm", kind: "storm" };
+    return { label: "Weather", kind: "cloud" };
+  }
+
+  function wxIconSvg(kind, size) {
+    const s = size || 42;
+    const common =
+      ' class="ss-gwx-ico" width="' +
+      s +
+      '" height="' +
+      s +
+      '" viewBox="0 0 64 64" aria-hidden="true"';
+    if (kind === "sun") {
+      return (
+        "<svg" +
+        common +
+        '><circle cx="32" cy="32" r="12" fill="#fbbf24"/>' +
+        '<g stroke="#f59e0b" stroke-width="3" stroke-linecap="round">' +
+        '<path d="M32 8v8M32 48v8M8 32h8M48 32h8M14 14l6 6M44 44l6 6M14 50l6-6M44 20l6-6"/></g></svg>'
+      );
+    }
+    if (kind === "suncloud") {
+      return (
+        "<svg" +
+        common +
+        '><circle cx="24" cy="24" r="9" fill="#fbbf24"/>' +
+        '<path d="M22 44h26a10 10 0 0 0 0-20 12 12 0 0 0-23-3A9 9 0 0 0 22 44z" fill="#94a3b8"/></svg>'
+      );
+    }
+    if (kind === "rain") {
+      return (
+        "<svg" +
+        common +
+        '><path d="M18 34h30a10 10 0 0 0 0-20 13 13 0 0 0-25-2A10 10 0 0 0 18 34z" fill="#94a3b8"/>' +
+        '<g stroke="#38bdf8" stroke-width="3" stroke-linecap="round"><path d="M24 40v10M32 42v10M40 40v10"/></g></svg>'
+      );
+    }
+    if (kind === "snow") {
+      return (
+        "<svg" +
+        common +
+        '><path d="M18 34h30a10 10 0 0 0 0-20 13 13 0 0 0-25-2A10 10 0 0 0 18 34z" fill="#94a3b8"/>' +
+        '<g fill="#cbd5e1"><circle cx="26" cy="46" r="2.2"/><circle cx="34" cy="50" r="2.2"/><circle cx="42" cy="46" r="2.2"/></g></svg>'
+      );
+    }
+    if (kind === "storm") {
+      return (
+        "<svg" +
+        common +
+        '><path d="M18 30h30a10 10 0 0 0 0-20 13 13 0 0 0-25-2A10 10 0 0 0 18 30z" fill="#64748b"/>' +
+        '<path d="M30 34l-6 12h8l-4 12 14-16h-8l6-8z" fill="#fbbf24"/></svg>'
+      );
+    }
+    if (kind === "fog") {
+      return (
+        "<svg" +
+        common +
+        '><g stroke="#94a3b8" stroke-width="4" stroke-linecap="round">' +
+        '<path d="M14 28h36M12 38h40M16 48h32"/></g></svg>'
+      );
+    }
     return (
-      '<div class="ss-wx-hour ' +
-      wxWindClass(windKt) +
-      " " +
-      wxWaveClass(waveHs) +
-      '">' +
-      '<div class="ss-wx-h-time">' +
-      escHtml(formatWxHourLabel(r.time, tzCtx)) +
-      "</div>" +
-      '<div class="ss-wx-h-wind">' +
-      wxDirArrowHtml(r.windDir) +
-      '<span class="ss-wx-h-val">' +
-      (Number.isFinite(windKt) ? escHtml(fmtWxNum(windKt, 0)) + "<small>kn</small>" : "—") +
-      "</span>" +
-      '<span class="ss-wx-h-sub">G ' +
-      (Number.isFinite(Number(r.gustKt)) ? escHtml(fmtWxNum(r.gustKt, 0)) : "—") +
-      "</span></div>" +
-      '<div class="ss-wx-h-wave">' +
-      wxDirArrowHtml(r.waveDir) +
-      '<span class="ss-wx-h-val">' +
-      (Number.isFinite(waveHs) ? escHtml(fmtWxNum(waveHs, 1)) + "<small>m</small>" : "—") +
-      "</span>" +
-      '<span class="ss-wx-h-sub">' +
-      (Number.isFinite(Number(r.wavePeriod)) ? escHtml(fmtWxNum(r.wavePeriod, 0)) + "s" : "—") +
-      "</span></div>" +
-      '<div class="ss-wx-h-met">' +
-      '<span>' +
-      (Number.isFinite(Number(r.airC)) ? escHtml(fmtWxNum(r.airC, 0)) + "°" : "—") +
-      "</span>" +
-      "<span>" +
-      (Number.isFinite(Number(r.pressureMb)) ? escHtml(fmtWxNum(r.pressureMb, 0)) : "—") +
-      "</span>" +
-      "<span>" +
-      (Number.isFinite(Number(r.sstC)) ? "SST " + escHtml(fmtWxNum(r.sstC, 1)) + "°" : "SST —") +
-      "</span></div></div>"
+      "<svg" +
+      common +
+      '><path d="M18 40h30a10 10 0 0 0 0-20 13 13 0 0 0-25-2A10 10 0 0 0 18 40z" fill="#94a3b8"/></svg>'
     );
   }
 
-  function renderWeatherPanelHtml(rows, tzCtx, meta) {
-    if (!rows || !rows.length) {
-      return emptyInfo("Weather for this port was not found (Open-Meteo).");
+  function pickWxFocusRow(rows, tzCtx) {
+    if (!rows || !rows.length) return null;
+    const now = Date.now();
+    let best = rows[0];
+    let bestAbs = Infinity;
+    rows.forEach((r) => {
+      const t = new Date(r.time).getTime();
+      if (!Number.isFinite(t)) return;
+      const d = Math.abs(t - now);
+      if (d < bestAbs) {
+        bestAbs = d;
+        best = r;
+      }
+    });
+    // If selected day is not "today", prefer local noon sample.
+    try {
+      const dayKey = wxDayKey(best.time, tzCtx);
+      const todayKey = localYmdInTz(new Date(), tzCtx);
+      if (dayKey !== todayKey) {
+        const noonish = rows.find((r) => {
+          const d = new Date(r.time);
+          return Number.isFinite(d.getTime()) && d.getUTCHours() === 12;
+        });
+        if (noonish) return noonish;
+        return rows[Math.floor(rows.length / 2)] || best;
+      }
+    } catch (e) {}
+    return best;
+  }
+
+  function sampleWxChartRows(rows) {
+    if (!rows || !rows.length) return [];
+    if (rows.length <= 12) return rows.slice();
+    const step = Math.max(1, Math.round(rows.length / 10));
+    const out = [];
+    for (let i = 0; i < rows.length; i += step) out.push(rows[i]);
+    const last = rows[rows.length - 1];
+    if (out[out.length - 1] !== last) out.push(last);
+    return out;
+  }
+
+  function wxMetricValue(row, metric) {
+    if (!row) return null;
+    if (metric === "precip") return Number(row.precipPct);
+    if (metric === "wind") return Number(row.windKt);
+    return Number(row.airC);
+  }
+
+  function wxMetricUnit(metric, useF) {
+    if (metric === "precip") return "%";
+    if (metric === "wind") return "kn";
+    return useF ? "°F" : "°C";
+  }
+
+  function wxTempDisplay(celsius, useF) {
+    const c = Number(celsius);
+    if (!Number.isFinite(c)) return "—";
+    if (useF) return String(Math.round((c * 9) / 5 + 32));
+    return String(Math.round(c));
+  }
+
+  function buildWxChartSvg(rows, metric, tzCtx, useF) {
+    const pts = sampleWxChartRows(rows);
+    if (!pts.length) {
+      return '<div class="ss-gwx-chart-empty">No chart data</div>';
     }
-    const src = (meta && meta.source) || "Open-Meteo";
-    const days = groupWxRowsByDay(rows, tzCtx);
-    const dayHtml = days
-      .map((day) => {
-        const winds = wxNums(day.rows, "windKt");
-        const gusts = wxNums(day.rows, "gustKt");
-        const airs = wxNums(day.rows, "airC");
-        const waves = wxNums(day.rows, "waveHs");
-        const qnhs = wxNums(day.rows, "pressureMb");
-        const preview = sampleWxRowsForPopup(day.rows);
-        const chips =
-          '<div class="ss-wx-chips">' +
-          '<span class="ss-wx-chip"><b>Wind</b> ' +
-          escHtml(wxRangeLabel(winds, 0, " kn")) +
-          (gusts.length ? " · G " + escHtml(wxRangeLabel(gusts, 0, "")) : "") +
-          "</span>" +
-          '<span class="ss-wx-chip"><b>Waves</b> ' +
-          escHtml(wxRangeLabel(waves, 1, " m")) +
-          "</span>" +
-          '<span class="ss-wx-chip"><b>Air</b> ' +
-          escHtml(wxRangeLabel(airs, 0, "°")) +
-          "</span>" +
-          '<span class="ss-wx-chip"><b>QNH</b> ' +
-          escHtml(wxRangeLabel(qnhs, 0, "")) +
-          "</span></div>";
+    const vals = pts.map((r) => {
+      let v = wxMetricValue(r, metric);
+      if (metric === "temp" && useF && Number.isFinite(v)) v = (v * 9) / 5 + 32;
+      return Number.isFinite(v) ? v : null;
+    });
+    const finite = vals.filter((v) => v != null);
+    if (!finite.length) {
+      return '<div class="ss-gwx-chart-empty">No chart data</div>';
+    }
+    let minV = Math.min.apply(null, finite);
+    let maxV = Math.max.apply(null, finite);
+    if (Math.abs(maxV - minV) < 1) {
+      minV -= 1;
+      maxV += 1;
+    }
+    const pad = (maxV - minV) * 0.18;
+    minV -= pad;
+    maxV += pad;
+    const W = 320;
+    const H = 118;
+    const L = 8;
+    const R = 8;
+    const T = 18;
+    const B = 22;
+    const innerW = W - L - R;
+    const innerH = H - T - B;
+    const n = pts.length;
+    const xy = pts.map((r, i) => {
+      const x = L + (n === 1 ? innerW / 2 : (i / (n - 1)) * innerW);
+      const raw = vals[i];
+      const y =
+        raw == null
+          ? null
+          : T + (1 - (raw - minV) / (maxV - minV)) * innerH;
+      return { x: x, y: y, r: r, v: raw };
+    });
+    const linePts = xy.filter((p) => p.y != null);
+    let line = "";
+    let area = "";
+    if (linePts.length) {
+      line = linePts
+        .map((p, i) => (i ? "L" : "M") + p.x.toFixed(1) + " " + p.y.toFixed(1))
+        .join(" ");
+      const first = linePts[0];
+      const last = linePts[linePts.length - 1];
+      area =
+        line +
+        " L" +
+        last.x.toFixed(1) +
+        " " +
+        (T + innerH).toFixed(1) +
+        " L" +
+        first.x.toFixed(1) +
+        " " +
+        (T + innerH).toFixed(1) +
+        " Z";
+    }
+    const stroke =
+      metric === "precip" ? "#3b82f6" : metric === "wind" ? "#0ea5e9" : "#eab308";
+    const fill =
+      metric === "precip"
+        ? "rgba(59,130,246,0.16)"
+        : metric === "wind"
+          ? "rgba(14,165,233,0.14)"
+          : "rgba(234,179,8,0.18)";
+    const labels = xy
+      .map((p) => {
+        if (p.y == null || p.v == null) return "";
+        const txt =
+          metric === "precip"
+            ? Math.round(p.v) + "%"
+            : metric === "wind"
+              ? Math.round(p.v)
+              : Math.round(p.v);
         return (
-          '<article class="ss-wx-day">' +
-          '<header class="ss-wx-day-h"><span>' +
-          escHtml(formatWxDayHeader(day.key, tzCtx)) +
-          '</span><span class="ss-wx-day-count">' +
-          day.rows.length +
-          " h</span></header>" +
-          chips +
-          '<div class="ss-wx-hours">' +
-          preview.map((r) => renderWxHourRowHtml(r, tzCtx)).join("") +
-          "</div></article>"
+          '<text x="' +
+          p.x.toFixed(1) +
+          '" y="' +
+          (p.y - 6).toFixed(1) +
+          '" text-anchor="middle" class="ss-gwx-chart-val">' +
+          escHtml(String(txt)) +
+          "</text>"
+        );
+      })
+      .join("");
+    const times = xy
+      .map((p, i) => {
+        if (i % Math.ceil(xy.length / 5) !== 0 && i !== xy.length - 1) return "";
+        return (
+          '<text x="' +
+          p.x.toFixed(1) +
+          '" y="' +
+          (H - 6) +
+          '" text-anchor="middle" class="ss-gwx-chart-time">' +
+          escHtml(formatWxHourLabel(p.r.time, tzCtx)) +
+          "</text>"
         );
       })
       .join("");
     return (
-      '<div class="ss-wx-panel">' +
-      '<div class="ss-port-meta">' +
-      escHtml(src) +
-      " · local time · 3 h preview · Print = full hourly</div>" +
-      '<div class="ss-wx-days">' +
-      dayHtml +
-      "</div></div>"
+      '<svg class="ss-gwx-chart-svg" viewBox="0 0 ' +
+      W +
+      " " +
+      H +
+      '" preserveAspectRatio="none" role="img" aria-label="Forecast chart">' +
+      (area
+        ? '<path d="' + area + '" fill="' + fill + '" stroke="none"></path>'
+        : "") +
+      (line
+        ? '<path d="' +
+          line +
+          '" fill="none" stroke="' +
+          stroke +
+          '" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>'
+        : "") +
+      labels +
+      times +
+      "</svg>"
     );
+  }
+
+  function renderWeatherPanelHtml(rows, tzCtx, meta, state) {
+    if (!rows || !rows.length) {
+      return emptyInfo("Weather for this port was not found (Open-Meteo).");
+    }
+    const st = state || { dayKey: "", metric: "temp", useF: false };
+    const days = groupWxRowsByDay(rows, tzCtx);
+    if (!days.length) {
+      return emptyInfo("Weather for this port was not found (Open-Meteo).");
+    }
+    let day = days.find((d) => d.key === st.dayKey) || days[0];
+    st.dayKey = day.key;
+    const metric = st.metric === "precip" || st.metric === "wind" ? st.metric : "temp";
+    st.metric = metric;
+    const focus = pickWxFocusRow(day.rows, tzCtx) || day.rows[0];
+    const wmo = wxWmoInfo(focus && focus.wmo);
+    const useF = !!st.useF;
+    const tempTxt = wxTempDisplay(focus && focus.airC, useF);
+    const precip =
+      Number.isFinite(Number(focus && focus.precipPct))
+        ? Math.round(Number(focus.precipPct)) + "%"
+        : "—";
+    const humidity =
+      Number.isFinite(Number(focus && focus.humidityPct))
+        ? Math.round(Number(focus.humidityPct)) + "%"
+        : "—";
+    const wind =
+      Number.isFinite(Number(focus && focus.windKt))
+        ? Math.round(Number(focus.windKt)) + " kn"
+        : "—";
+    const when = focus
+      ? formatOwTime(
+          focus.time,
+          { weekday: "long", hour: "2-digit", minute: "2-digit" },
+          tzCtx
+        )
+      : "";
+    const airs = wxNums(day.rows, "airC");
+    const hi = airs.length ? Math.max.apply(null, airs) : null;
+    const lo = airs.length ? Math.min.apply(null, airs) : null;
+
+    const tabs = [
+      { id: "temp", label: "Temperature" },
+      { id: "precip", label: "Precipitation" },
+      { id: "wind", label: "Wind" }
+    ]
+      .map((t) => {
+        const on = t.id === metric;
+        return (
+          '<button type="button" class="ss-gwx-tab' +
+          (on ? " is-active" : "") +
+          '" data-wx-metric="' +
+          t.id +
+          '" onclick="window.ssPortWxSetMetric(this,\'' +
+          t.id +
+          "')\">" +
+          escHtml(t.label) +
+          "</button>"
+        );
+      })
+      .join("");
+
+    const dayBtns = days
+      .map((d) => {
+        const on = d.key === day.key;
+        const dAirs = wxNums(d.rows, "airC");
+        const dHi = dAirs.length ? Math.max.apply(null, dAirs) : null;
+        const dLo = dAirs.length ? Math.min.apply(null, dAirs) : null;
+        const mid = pickWxFocusRow(d.rows, tzCtx) || d.rows[0];
+        const info = wxWmoInfo(mid && mid.wmo);
+        return (
+          '<button type="button" class="ss-gwx-day' +
+          (on ? " is-active" : "") +
+          '" data-wx-day="' +
+          escHtml(d.key) +
+          '" onclick="window.ssPortWxSetDay(this,\'' +
+          escHtml(d.key) +
+          "')\">" +
+          '<span class="ss-gwx-day-name">' +
+          escHtml(formatWxWeekdayShort(d.key, tzCtx)) +
+          "</span>" +
+          wxIconSvg(info.kind, 22) +
+          '<span class="ss-gwx-day-range">' +
+          escHtml(wxTempDisplay(dHi, useF)) +
+          "° <span>" +
+          escHtml(wxTempDisplay(dLo, useF)) +
+          "°</span></span></button>"
+        );
+      })
+      .join("");
+
+    const portName = escHtml((meta && meta.portName) || "Port");
+    return (
+      '<div class="ss-gwx" data-role="gwx-root">' +
+      '<div class="ss-gwx-loc"><span class="ss-gwx-pin" aria-hidden="true"></span>' +
+      portName +
+      "</div>" +
+      '<div class="ss-gwx-hero">' +
+      '<div class="ss-gwx-hero-main">' +
+      wxIconSvg(wmo.kind, 48) +
+      '<div class="ss-gwx-temp-wrap">' +
+      '<div class="ss-gwx-temp">' +
+      escHtml(tempTxt) +
+      "</div>" +
+      '<div class="ss-gwx-unit">' +
+      '<button type="button" class="ss-gwx-unit-btn' +
+      (!useF ? " is-active" : "") +
+      '" onclick="window.ssPortWxSetUnit(this,false)">°C</button>' +
+      "<span>|</span>" +
+      '<button type="button" class="ss-gwx-unit-btn' +
+      (useF ? " is-active" : "") +
+      '" onclick="window.ssPortWxSetUnit(this,true)">°F</button>' +
+      "</div></div>" +
+      '<div class="ss-gwx-stats">' +
+      "<div>Precipitation: <b>" +
+      escHtml(precip) +
+      "</b></div>" +
+      "<div>Humidity: <b>" +
+      escHtml(humidity) +
+      "</b></div>" +
+      "<div>Wind: <b>" +
+      escHtml(wind) +
+      "</b></div></div></div>" +
+      '<div class="ss-gwx-hero-side">' +
+      '<div class="ss-gwx-kicker">Weather</div>' +
+      '<div class="ss-gwx-when">' +
+      escHtml(when) +
+      "</div>" +
+      '<div class="ss-gwx-cond">' +
+      escHtml(wmo.label) +
+      "</div>" +
+      (hi != null && lo != null
+        ? '<div class="ss-gwx-hl">' +
+          escHtml(wxTempDisplay(hi, useF)) +
+          "° / " +
+          escHtml(wxTempDisplay(lo, useF)) +
+          "°</div>"
+        : "") +
+      "</div></div>" +
+      '<div class="ss-gwx-tabs" role="tablist">' +
+      tabs +
+      "</div>" +
+      '<div class="ss-gwx-chart" data-role="gwx-chart">' +
+      buildWxChartSvg(day.rows, metric, tzCtx, useF) +
+      "</div>" +
+      '<div class="ss-gwx-daystrip" data-role="gwx-days">' +
+      dayBtns +
+      "</div>" +
+      '<div class="ss-gwx-foot">Open-Meteo · local time · Print = full hourly</div>' +
+      "</div>"
+    );
+  }
+
+  function refreshPortWxPanel(card) {
+    if (!card || !card._wxPack) return;
+    const out = card.querySelector('[data-role="wx-out"]');
+    if (!out) return;
+    const tzCtx = cardTzCtx(card);
+    const portName = ((card.querySelector(".ss-port-name") || {}).textContent || "Port").trim();
+    if (!card._wxUi) card._wxUi = { dayKey: "", metric: "temp", useF: false };
+    out.innerHTML = renderWeatherPanelHtml(card._wxPack.rows || [], tzCtx, {
+      source: card._wxPack.source || "Open-Meteo",
+      portName: portName
+    }, card._wxUi);
+  }
+
+  function ssPortWxSetMetric(el, metric) {
+    const card = cardRootFromEl(el);
+    if (!card) return;
+    if (!card._wxUi) card._wxUi = { dayKey: "", metric: "temp", useF: false };
+    card._wxUi.metric = metric === "precip" || metric === "wind" ? metric : "temp";
+    refreshPortWxPanel(card);
+  }
+
+  function ssPortWxSetDay(el, dayKey) {
+    const card = cardRootFromEl(el);
+    if (!card) return;
+    if (!card._wxUi) card._wxUi = { dayKey: "", metric: "temp", useF: false };
+    card._wxUi.dayKey = String(dayKey || "");
+    refreshPortWxPanel(card);
+  }
+
+  function ssPortWxSetUnit(el, useF) {
+    const card = cardRootFromEl(el);
+    if (!card) return;
+    if (!card._wxUi) card._wxUi = { dayKey: "", metric: "temp", useF: false };
+    card._wxUi.useF = !!useF;
+    refreshPortWxPanel(card);
   }
 
   /** @deprecated alias kept for older callers */
   function renderWeatherTableHtml(rows, tzCtx, meta) {
-    return renderWeatherPanelHtml(rows, tzCtx, meta);
+    return renderWeatherPanelHtml(rows, tzCtx, meta, { dayKey: "", metric: "temp", useF: false });
   }
+
 
   async function fetchPortWeatherOpenMeteo(lat, lon, fromYmd, toYmd) {
     const range = clampPortWxDateRange(fromYmd, toYmd);
@@ -1396,7 +1729,7 @@
     const fcUrl =
       "https://api.open-meteo.com/v1/forecast?" +
       common +
-      "&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl,temperature_2m" +
+      "&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl,temperature_2m,precipitation_probability,relative_humidity_2m,weather_code" +
       "&wind_speed_unit=kn";
     const marUrl =
       "https://marine-api.open-meteo.com/v1/marine?" +
@@ -1405,7 +1738,7 @@
     const archiveUrl =
       "https://archive-api.open-meteo.com/v1/archive?" +
       common +
-      "&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl,temperature_2m" +
+      "&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl,temperature_2m,relative_humidity_2m,weather_code" +
       "&wind_speed_unit=kn";
 
     let fcHourly = null;
@@ -1745,7 +2078,12 @@
         if (toEl && toEl.value !== range.toYmd) toEl.value = range.toYmd;
         const pack = await fetchPortWeatherOpenMeteo(lat, lon, range.fromYmd, range.toYmd);
         card._wxPack = pack;
-        out.innerHTML = renderWeatherPanelHtml(pack.rows, tzCtx, { source: pack.source || "Open-Meteo" });
+        const portName = ((card.querySelector(".ss-port-name") || {}).textContent || "Port").trim();
+        if (!card._wxUi) card._wxUi = { dayKey: "", metric: "temp", useF: false };
+        out.innerHTML = renderWeatherPanelHtml(pack.rows, tzCtx, {
+          source: pack.source || "Open-Meteo",
+          portName: portName
+        }, card._wxUi);
       } catch (err) {
         card._wxPack = null;
         out.innerHTML = emptyInfo("Weather for this port was not found (Open-Meteo).");
@@ -2087,17 +2425,26 @@
     return pages;
   }
 
+  const SETSAIL_HERO_LOGO_SVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 862 321\" width=\"862\" height=\"321\" role=\"img\" aria-label=\"SetSail\">\n  <polygon fill=\"#ea4d26\" points=\"84.5,38.8 126.8,38.8 51.2,285.9 8.3,285.9\"/>\n  <path fill=\"#152e56\" d=\"M145.6,38.8 L703.0,38.8 C761.0,38.8 814.8,83.3 814.8,162.3 C814.8,225.0 767.0,285.9 698.0,285.9 L70.1,285.9 Z\"/>\n  <path fill=\"#ffffff\" fill-rule=\"evenodd\" d=\"M222.0,144.5 C215.6,145.7 209.0,146.3 202.5,146.7 C203.7,141.0 205.8,134.0 202.5,129.3 C198.7,127.9 193.7,127.5 190.4,130.0 C185.8,133.5 184.2,140.6 184.3,146.5 C189.7,157.2 206.4,159.0 211.8,169.7 C214.2,174.4 213.4,180.4 212.2,185.5 C210.5,192.9 207.7,200.6 202.4,205.9 C195.3,213.2 183.7,216.3 173.5,216.1 C167.9,216.1 161.8,215.4 157.2,212.4 C153.5,210.0 151.2,205.5 150.4,201.2 C149.3,195.1 151.2,188.6 153.5,182.9 C159.8,181.6 166.5,180.8 172.9,181.5 L170.5,194.3 C170.6,196.2 171.6,197.9 172.7,199.5 C176.9,201.5 183.1,201.2 186.6,198.1 C191.2,194.1 192.5,186.6 191.9,180.5 C185.6,170.6 170.3,168.0 165.1,157.4 C162.8,152.9 163.5,147.2 164.7,142.4 C166.4,135.5 169.0,128.4 173.8,123.3 C180.8,115.9 192.3,112.7 202.5,112.9 C207.8,113.0 213.4,113.8 217.8,116.6 C221.3,118.8 223.9,122.8 224.5,126.9 C225.5,132.7 223.7,138.8 222.0,144.5 Z M417.2,144.5 C410.9,145.7 404.5,146.5 398.1,146.5 C399.2,141.3 400.6,135.6 399.0,130.5 C395.4,127.9 389.2,127.4 385.6,130.1 C383.1,131.9 381.7,135.2 380.7,138.2 C379.7,141.1 379.0,144.5 380.1,147.4 C381.6,151.1 385.8,153.3 389.2,155.3 C395.4,158.8 402.5,162.2 406.3,168.2 C408.9,172.3 408.7,177.7 408.1,182.5 C407.3,189.5 405.0,196.6 400.9,202.3 C398.1,206.2 394.4,209.5 390.3,211.8 C383.8,215.4 375.9,216.3 368.5,216.1 C363.4,216.0 358.0,215.4 353.6,212.9 C350.0,211.0 347.2,207.2 346.3,203.3 C344.9,196.8 346.4,189.8 348.5,183.5 C354.7,180.9 361.8,181.0 368.5,181.4 C366.9,186.9 365.0,193.4 367.5,198.6 L371.5,200.9 C375.0,201.6 379.1,200.5 381.8,198.3 C386.5,194.6 387.9,187.5 387.8,181.5 C383.0,171.0 367.2,169.0 361.5,159.0 C358.9,154.5 358.8,148.6 359.8,143.5 C361.3,136.5 363.9,129.4 368.6,124.1 C375.4,116.3 387.2,112.8 397.5,112.9 C402.6,112.9 408.0,113.5 412.4,116.1 C415.8,118.2 418.8,121.8 419.6,125.8 C420.9,131.9 419.3,138.6 417.2,144.5 Z M243.5,115.2 C252.4,114.2 261.5,114.8 270.5,114.8 C278.2,114.8 285.9,114.1 293.5,115.5 C291.9,120.5 290.9,125.8 288.5,130.4 L259.5,130.5 C255.9,138.1 254.6,146.5 252.3,154.5 C261.3,156.1 270.6,154.4 279.6,155.5 L275.5,170.7 C266.6,171.7 257.5,171.1 248.5,171.2 C246.4,174.8 245.6,179.0 244.5,183.0 L240.5,198.0 L270.7,198.5 C270.5,203.9 268.9,209.4 266.5,214.3 L235.5,214.3 C229.1,214.3 222.5,214.9 216.3,213.5 L243.5,115.2 Z M301.5,115.1 L334.5,114.8 C343.0,114.8 351.7,113.9 360.1,115.5 L355.5,130.8 L336.5,131.2 L313.5,214.1 L294.5,214.1 C294.7,210.5 295.9,206.9 296.9,203.4 L302.7,182.3 L316.8,131.5 C310.4,130.4 303.9,131.3 297.5,130.5 L301.5,115.1 Z M453.5,115.0 L478.5,114.8 C479.2,121.0 478.4,127.3 478.2,133.5 L477.2,163.5 L476.0,190.5 C475.8,198.4 476.1,206.5 474.5,214.2 L455.5,214.1 C454.9,207.2 456.2,200.3 456.7,193.5 C449.5,192.3 441.9,192.5 434.7,193.5 L424.5,214.2 C418.2,214.3 411.9,214.7 405.7,213.5 L453.5,115.0 Z M512.5,114.8 C518.7,114.7 525.1,114.3 531.2,115.5 L504.5,213.4 C498.2,215.2 491.3,214.8 484.8,213.5 L503.0,147.5 L508.8,126.3 C510.0,122.5 510.7,118.4 512.5,114.8 Z M547.5,115.0 C553.9,114.6 560.6,114.2 566.9,115.5 L544.2,197.5 C553.7,199.9 563.9,197.3 573.5,198.8 L569.5,213.9 L541.5,214.2 C534.4,214.2 527.1,215.1 520.1,213.5 L547.5,115.0 Z M461.5,133.0 L442.2,176.5 C447.2,177.5 452.4,177.2 457.5,177.1 L460.4,151.5 C460.9,145.4 462.3,139.1 461.5,133.0 Z\"/>\n  <path fill=\"#ffffff\" d=\"M722.3,65.0 C723.7,62.3 723.8,59.1 725.2,56.4 L734.4,59.2 C741.3,61.2 747.9,64.6 753.9,68.6 C770.6,79.9 785.4,96.5 792.0,115.5 C794.0,121.4 796.1,127.3 797.1,133.5 L798.4,142.3 C795.6,143.9 792.5,145.2 789.6,146.6 L734.5,135.8 L727.6,93.2 L724.1,75.7 L721.9,66.4 L722.3,65.0 Z M624.4,70.5 L638.6,75.9 C646.3,79.2 653.8,83.2 661.1,87.4 L675.1,96.4 L683.2,102.4 C685.3,105.8 686.5,110.0 689.5,112.8 C689.4,120.6 687.3,128.2 686.6,136.0 C682.2,137.9 677.2,138.0 672.4,138.7 L651.1,142.4 C648.1,140.4 644.9,138.7 642.1,136.5 L641.1,125.5 L637.8,107.6 C635.7,98.4 632.2,89.5 628.7,80.8 C627.3,77.3 625.5,74.0 624.4,70.5 Z M789.5,174.9 C792.1,176.6 795.5,176.8 798.1,178.5 L797.4,183.8 L795.4,192.8 C793.2,200.9 791.1,209.8 785.5,216.1 C782.8,213.1 779.8,210.1 776.2,208.3 C771.0,205.7 764.7,204.9 758.9,205.5 C760.3,216.1 761.6,226.9 760.1,237.5 C759.3,243.3 758.1,249.4 754.5,254.0 C749.6,251.4 744.7,248.7 739.3,247.3 L730.5,245.1 C728.8,242.1 727.8,238.7 726.2,235.7 L731.8,204.3 L734.6,185.1 C738.1,183.7 742.0,183.5 745.7,182.9 L760.0,180.4 L778.6,176.6 L787.7,174.5 L789.5,174.9 Z M648.3,178.0 L668.7,181.6 C674.5,182.8 680.8,182.6 686.2,185.0 L689.8,208.0 L692.5,223.8 C693.2,227.7 694.4,231.7 694.3,235.8 C692.5,238.6 691.4,241.9 689.5,244.8 L676.5,246.1 L649.6,251.2 C635.7,254.2 622.0,258.1 608.7,263.2 L589.0,270.5 C593.5,263.9 599.9,258.7 605.0,252.4 C613.0,242.5 620.0,231.7 625.7,220.2 C629.7,212.2 633.1,203.8 635.7,195.2 L639.0,182.5 C641.9,180.7 645.3,179.7 648.3,178.0 Z\"/>\n  <g><polygon fill=\"#ba2519\" points=\"709.8,9.2 740.0,130.1 852.5,160.2 740.0,190.1 709.8,312.2 680.1,190.1 568.5,160.2 680.1,130.1\"/><polygon fill=\"#ea4d26\" points=\"709.8,160.2 709.8,9.2 680.1,130.1\"/><polygon fill=\"#ea4d26\" points=\"709.8,160.2 740.0,130.1 852.5,160.2\"/><polygon fill=\"#ea4d26\" points=\"709.8,160.2 740.0,190.1 709.8,312.2\"/><polygon fill=\"#ea4d26\" points=\"709.8,160.2 680.1,190.1 568.5,160.2\"/></g>\n</svg>\n";
+
   function setsailLogoUrl() {
+    const rel = "assets/SetSail%20LOGOS/setsail_logo_horizontal.svg";
     try {
-      return new URL("assets/SetSail%20LOGOS/setsail_logo_horizontal.svg", global.location.href).href;
+      return new URL(rel, global.location.href).href;
     } catch (e) {
       return "assets/SetSail LOGOS/setsail_logo_horizontal.svg";
     }
   }
 
+  function setsailPrintLogoHtml(extraClass) {
+    const cls = extraClass ? (" " + extraClass) : "";
+    // Inline Hero wordmark so print preview never depends on about:blank relative URLs.
+    return '<div class="ss-print-logo' + cls + '" aria-label="SetSail">' + SETSAIL_HERO_LOGO_SVG + "</div>";
+  }
+
   function buildAdmiraltyTidePrintHtml(meta) {
     const pages = meta.pages || [];
-    const logo = escHtml(setsailLogoUrl());
+    const logoHtml = setsailPrintLogoHtml("tt-logo");
     const titleLine = escHtml(meta.title || "Tide table");
     const subLine = escHtml(meta.subtitle || "");
     const rangeLine = escHtml(meta.rangeLabel || "");
@@ -2164,9 +2511,7 @@
           "<div>" +
           credit +
           "</div></div>" +
-          '<img class="tt-logo" src="' +
-          logo +
-          '" alt="SetSail" />' +
+          logoHtml +
           "</footer></section>"
         );
       })
@@ -2203,7 +2548,7 @@
       ".tt-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;" +
       "margin-top:5mm;padding-top:2mm;border-top:1px solid #94a3b8;font-size:7.5pt;color:#334155}" +
       ".tt-foot-txt{flex:1;min-width:0;line-height:1.35}" +
-      ".tt-logo{height:22px;width:auto;max-width:140px;object-fit:contain;flex-shrink:0}" +
+      ".tt-logo,.ss-print-logo.tt-logo{height:28px;width:auto;max-width:168px;flex-shrink:0}.ss-print-logo svg{height:28px;width:auto;display:block}" +
       "@media print{html,body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}" +
       ".tt-page{min-height:auto;height:auto}}" +
       "</style></head><body>" +
@@ -2231,7 +2576,7 @@
   }
 
   function buildWeatherPrintHtml(meta) {
-    const logo = escHtml(setsailLogoUrl());
+    const logoHtml = setsailPrintLogoHtml("wx-logo");
     const titleLine = escHtml(meta.title || "Weather forecast");
     const subLine = escHtml(meta.subtitle || "");
     const rangeLine = escHtml(meta.rangeLabel || "");
@@ -2342,7 +2687,7 @@
       ".wx-tbl tbody tr:nth-child(6n){border-bottom:1.5px solid #64748b}" +
       ".wx-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;" +
       "margin-top:4mm;padding-top:2mm;border-top:1px solid #94a3b8;font-size:7.5pt;color:#334155}" +
-      ".wx-logo{height:20px;width:auto;max-width:130px;object-fit:contain}" +
+      ".wx-logo,.ss-print-logo.wx-logo{height:34px;width:auto;max-width:190px;flex-shrink:0}.ss-print-logo svg{height:34px;width:auto;display:block}" +
       "@media print{html,body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}" +
       ".wx-day{break-inside:avoid}}" +
       "</style></head><body><div class=\"wx-wrap\">" +
@@ -2355,9 +2700,7 @@
       dayHtml +
       '<footer class="wx-foot"><div>' +
       credit +
-      '</div><img class="wx-logo" src="' +
-      logo +
-      '" alt="SetSail"/></footer></div>' +
+      '</div>' + logoHtml + '</footer></div>' +
       "<script>window.onload=function(){setTimeout(function(){window.focus();window.print();},180);}<\/script>" +
       "</body></html>"
     );
