@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T02:12:53Z",
-  "generatedAt": "2026-12-12T02:12:53Z",
+  "updatedAt": "2026-12-12T17:47:09Z",
+  "generatedAt": "2026-12-12T17:47:09Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -630,6 +630,8 @@
         "US Gulf & Port of Houston"
       ],
       "tags": [
+        "port",
+        "dredging",
         "houston"
       ],
       "coords": [
@@ -639,14 +641,14 @@
       "navarea": "IV",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockskyoftexas-175588.jpeg",
       "summary": "Without the Houston Ship Channel, Houston would be a different city. In Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America, Darren Shelton traces how a shallow bayou became a route for oceangoing ships and how…",
-      "body": "Without the Houston Ship Channel, Houston would be a different city. In Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America, Darren Shelton traces how a shallow bayou became a route for oceangoing ships and how…",
+      "body": "Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America Maritime Activity Reports, Inc. December 11, 2026 © Adobe Stock/skyoftexas Without the Houston Ship Channel, Houston would be a different city. In Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America , Darren Shelton traces how a shallow bayou became a route for oceangoing ships and how the trade they brought helped make Houston a center of American industry. The Kindle edition releases Dec. 15. “You can see what grew up around the channel in the refineries, terminals and docks,” Shelton said. “To see where it began, stand at Allen’s Landing, look down at Buffalo Bayou and picture a shallow ribbon of water winding through coastal prairie beneath the oaks.” “It was a project of immense ambition and vision to bring deepwater ships inland,” he continues. “Without doubt, Houston is the preeminent port and maritime city in America—all because of the decision to build the ship channel.” Shelton says he drew on 30 years’ experience of working in the Houston and Texas maritime industry working with many leading figures, such as Port Houston CEO Charlie Jenkins, to give readers insight into why the channel matters and why it must continue to be invested in. “The vision at the beginning remains the same: Texas needs access to global markets,” Shelton said. “Houston’s Buffalo Bayou had more curves than it had water. But it stretched toward the sea.” Before Houston could bring the ships inland, it had to find the money to dig a channel deep enough for them. Congressman Tom Ball and his allies persuaded the federal government to share the cost with local taxpayers. In 1911, Harris County voters approved $1.25 million in bonds for the local share of dredging. Houston banks, led by Jesse Jones, sold the bonds. In 1914, Houston celebrated the opening of its deep-water channel at the Turning Basin. More than a century later, Houston is still making room for ships. Under Project 11, Port Houston and the U.S. Army Corps of Engineers widened the channel through Galveston Bay from 530 to 700 feet, giving ships traveling in opposite directions more room to pass. Shelton connects that work to a question Houston has faced since the first dredges went to work. What will it take to keep Texas connected to global markets as ships and cargoes change? The book grew out of a talk Shelton was preparing for the Houston Maritime Center & Museum to mark America’s 250th birthday. “After three decades working ships, I wanted to tell Houston’s maritime story and bring it alive,” he said. The Kindle edition is available for preorder on Amazon . Book details and signing dates are available at FreedomNeededAHarbor.com . About the Author Darren Shelton is Vice President at Moran Shipping Agencies in Houston, where he has spent three decades in ship agency. He lives in Alvin, Texas.",
       "takeaways": [
-        "Without the Houston Ship Channel, Houston would be a different city.",
-        "In Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America, Darren Shelton traces how a shallow bayou became a route for oceangoing ships and how…",
-        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+        "Freedom Needed a Harbor: How the Houston Ship Channel Helped Build Modern America Maritime Activity Reports, Inc.",
+        "December 11, 2026 © Adobe Stock/skyoftexas Without the Houston Ship Channel, Houston would be a different city.",
+        "“You can see what grew up around the channel in the refineries, terminals and docks,” Shelton said."
       ],
-      "readingMinutes": 2,
-      "readMinutes": 2
+      "readingMinutes": 3,
+      "readMinutes": 3
     },
     {
       "id": "SN-E78FBFB0AD",
@@ -693,28 +695,26 @@
       "url": "https://www.marinelink.com/news/descartes-systems-releases-global-545000",
       "publishedAt": "2026-12-11T15:19:03Z",
       "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
+      "region": "Global Maritime",
       "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia"
+        "Global Maritime"
       ],
       "tags": [
         "container",
-        "port",
-        "china"
+        "port"
       ],
       "coords": [
-        1.26,
-        103.82
+        25.0,
+        -40.0
       ],
-      "navarea": "XI",
+      "navarea": "GLOBAL",
       "image": "https://images.marinelink.com/images/maritime/w150/figure-2-october-2026-to-175585.png",
       "summary": "Descartes Systems Group released its December Global Shipping Report for logistics and supply chain professionals. November U.S. container imports were 2,407,104 twenty-foot equivalent units (TEUs), the second-highest November volume to date.",
-      "body": "Descartes Systems Releases Global Shipping Report for December Maritime Activity Reports, Inc. December 11, 2026 Figure 1. U.S. Container Import Volume Year-over-Year Comparison. © Descartes Figure 2. October 2026 to November 2026 Comparison of U.S. Import Volumes from Top 10 Countries of Origin. © Descartes Descartes Systems Group released its December Global Shipping Report for logistics and supply chain professionals. November U.S. container imports were 2,407,104 twenty-foot equivalent units (TEUs), the second-highest November volume to date. Imports from China fell 18.5% month-over-month to 804,843 TEUs, ending four consecutive monthly increases and accounting for more than two-thirds of the decline in total U.S. container imports. Across the top 10 West, East and Gulf Coast ports, nine recorded lower month-over-month volumes and seven showed improvements in port transit delays. The December update of the logistics metrics monitored by Descartes continues to reinforce the strength of U.S. maritime imports amid persistent volatility in the global trade landscape. U.S. container imports remained strong in November despite seasonal decline. In November 2026, U.S. containerized imports were 2,407,104 TEUs, down 10.0% from October's all-time high but up 10.3% over November 2025 (see Figure 1). While November's total ended four consecutive months where volumes exceeded 2.5 million TEUs, it was the second-highest November to date, only 0.7% (16,348 TEUs) below November 2021's 2,423,452 TEUs. Through November, imports totaled 26,613,299 TEUs, up 2.9% from the first 11 months of 2025. U.S. container imports from China declined after fourth consecutive monthly increases. China-origin imports dropped 18.5% month-over-month to 804,843 TEUs, the lowest monthly volume since April 2026. The decrease accounted for 68.3% of the total U.S. month-over-month decline. November imports from the top 10 countries of origin (CoQ) fell 12.2% (238,762 TEUs) from October, with China's decrease of 182,962 TEUs representing 76.6% of the group's net decline (see Figure 2).",
+      "body": "Descartes Systems Group released its December Global Shipping Report for logistics and supply chain professionals. November U.S. container imports were 2,407,104 twenty-foot equivalent units (TEUs), the second-highest November volume to date.",
       "takeaways": [
-        "Descartes Systems Releases Global Shipping Report for December Maritime Activity Reports, Inc.",
-        "Container Import Volume Year-over-Year Comparison.",
-        "October 2026 to November 2026 Comparison of U.S."
+        "Descartes Systems Group released its December Global Shipping Report for logistics and supply chain professionals.",
+        "container imports were 2,407,104 twenty-foot equivalent units (TEUs), the second-highest November volume to date.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
