@@ -657,11 +657,32 @@
     updateAisStreamStatusUI();
   }
 
+  function parseAisStreamFixMs(meta, posMsg) {
+    const m = meta || {};
+    const p = posMsg || {};
+    const candidates = [
+      m.time_utc, m.TimeUTC, m.timeUTC, m.Timestamp, m.timestamp,
+      p.Timestamp, p.time_utc, p.TimeUTC
+    ];
+    for (let i = 0; i < candidates.length; i++) {
+      const c = candidates[i];
+      if (c == null || c === "") continue;
+      if (typeof c === "number" && Number.isFinite(c)) {
+        // seconds vs ms
+        return c > 1e12 ? c : (c > 1e9 ? c * 1000 : 0);
+      }
+      const ms = Date.parse(String(c));
+      if (Number.isFinite(ms) && ms > 0) return ms;
+    }
+    return 0;
+  }
+
   function handleAisStreamMessage(msg, feedId) {
     if (!msg) return;
     const meta = msg.MetaData || {};
     const posMsg = (msg.Message && (msg.Message.PositionReport || msg.Message.StandardClassBPositionReport)) || {};
     const staticMsg = (msg.Message && msg.Message.ShipStaticData) || {};
+    const hasPositionReport = !!(msg.Message && (msg.Message.PositionReport || msg.Message.StandardClassBPositionReport));
 
     const mmsi = meta.MMSI || meta.MMSI_String || posMsg.UserID || staticMsg.UserID;
     if (!mmsi) return;
@@ -669,10 +690,11 @@
 
     let lat = Number(meta.latitude != null ? meta.latitude : (meta.Latitude != null ? meta.Latitude : posMsg.Latitude));
     let lon = Number(meta.longitude != null ? meta.longitude : (meta.Longitude != null ? meta.Longitude : posMsg.Longitude));
+    const hasPosInMsg = Number.isFinite(lat) && Number.isFinite(lon);
 
     const prev = aisStreamTargets[mmsiKey] || {};
 
-    if (!Number.isFinite(lat) || !Number.isFinite(lon)) {
+    if (!hasPosInMsg) {
       if (prev.lat != null && prev.lon != null) {
         lat = prev.lat;
         lon = prev.lon;
@@ -694,6 +716,7 @@
     const navStat = posMsg.NavigationalStatus != null ? posMsg.NavigationalStatus : prev.navStat;
     const destination = (staticMsg.Destination || prev.destination || "").trim();
     const shipType = staticMsg.Type != null ? staticMsg.Type : prev.shipType;
+    const fixMs = parseAisStreamFixMs(meta, posMsg);
 
     // One marker per MMSI — later frames overwrite position; static fields fill gaps
     const next = {
@@ -712,16 +735,26 @@
       source: prev.source && prev.source !== sourceLabel
         ? (String(prev.source).indexOf(sourceLabel) >= 0 ? prev.source : prev.source + " + " + sourceLabel)
         : sourceLabel,
-      updatedAt: Date.now(),
+      // Prefer AIS UTC; receive-time must NOT fake a "newer" fix that blocks Open Waters
+      updatedAt: fixMs > 0 ? fixMs : Date.now(),
+      fixTimeSource: fixMs > 0 ? "ais-utc" : "receive",
+      positionFromReport: hasPosInMsg && hasPositionReport,
       liveCoords: true
     };
     aisStreamTargets[mmsiKey] = next;
     rememberAisTarget(next);
 
-    // Live hook: if incoming AIS target matches My Vessel, update position & telemetry instantly
+    // Live hook: only sync My Vessel on real position reports (never static-only / reused coords)
     try {
       const myMmsi = typeof window !== "undefined" && window.userVessel && String(window.userVessel.mmsi || "").trim();
-      if (myMmsi && mmsiKey === myMmsi && Number.isFinite(next.lat) && Number.isFinite(next.lon)) {
+      if (
+        myMmsi &&
+        mmsiKey === myMmsi &&
+        hasPosInMsg &&
+        hasPositionReport &&
+        Number.isFinite(next.lat) &&
+        Number.isFinite(next.lon)
+      ) {
         if (typeof window.syncMyVesselFromLiveAis === "function") {
           window.syncMyVesselFromLiveAis(next);
         }

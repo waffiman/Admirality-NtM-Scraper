@@ -991,6 +991,9 @@ const OWN_AIS_VISUAL_DR_MS = 12 * 1000;
 
 const OWN_AIS_STALE_DR_MS = 60 * 60 * 1000; // 1 h — AIS problem threshold (banner + GPS/DR fallback)
 
+/** Receive-time stamps are not true AIS epochs — only suppress DR briefly. */
+const OWN_AIS_RECEIVE_TRUST_MS = 15 * 60 * 1000; // 15 min
+
 /** CCRP popup stale banner after this age (same as DR stale). */
 
 const OWN_AIS_STALE_BANNER_MS = 60 * 60 * 1000; // 1 h (was 4 h)
@@ -1768,11 +1771,19 @@ function getOwnShipPreferredNav(v) {
 
 function isOwnShipAisFresh(v, maxAgeMs) {
 
-  const age = getOwnShipAisAgeMs(v || userVessel);
+  const vv = v || userVessel;
+
+  const age = getOwnShipAisAgeMs(vv);
 
   if (age == null) return false;
 
-  return age < (Number.isFinite(maxAgeMs) ? maxAgeMs : OWN_AIS_STALE_DR_MS);
+  // Receive-time is not a true AIS epoch — use the short trust window unless caller overrides.
+  let lim = Number.isFinite(maxAgeMs) ? maxAgeMs : OWN_AIS_STALE_DR_MS;
+  if (!Number.isFinite(maxAgeMs) && String((vv && vv.aisFixTimeSource) || "") === "receive") {
+    lim = OWN_AIS_RECEIVE_TRUST_MS;
+  }
+
+  return age < lim;
 
 }
 
@@ -1918,16 +1929,6 @@ async function refreshOwnVesselFromAis(opts) {
     const hasExplicitTs = parsedHitMs > 0;
     const hitMs = hasExplicitTs ? parsedHitMs : getSetSailUtcNowMs();
 
-    // Never rewind My Vessel to an older AIS fix (stale Malacca while ship is in IO).
-
-    if (Number.isFinite(prevFixMs) && prevFixMs > 0 && hitMs + 5000 < prevFixMs) {
-
-      if (getDrActiveRouteId()) applyOwnVesselDeadReckoning({ toast: false, visual: true });
-
-      return;
-
-    }
-
     const anchorLat = isValidVesselLatLon(prev.aisFixLat, prev.aisFixLon)
       ? Number(prev.aisFixLat)
       : Number(prev.aisLastFixLat);
@@ -1937,6 +1938,25 @@ async function refreshOwnVesselFromAis(opts) {
     const hasAnchor = isValidVesselLatLon(anchorLat, anchorLon);
     const ageMs = Math.max(0, getSetSailUtcNowMs() - hitMs);
     const isLive = ageMs < OWN_AIS_STALE_DR_MS;
+    let spatialNm = 0;
+    if (hasAnchor && typeof calculateHaversineDistanceNM === "function") {
+      try {
+        spatialNm = calculateHaversineDistanceNM(anchorLat, anchorLon, Number(hit.lat), Number(hit.lon));
+      } catch (eSp) { spatialNm = 0; }
+    }
+    const prevFixWasReceive = String(prev.aisFixTimeSource || "") === "receive" || !prev.aisFixTimeSource;
+    const incomingFixSource = hasExplicitTs ? "ais-utc" : "receive";
+    const spatialSupersede = spatialNm > 1.5;
+
+    // Never rewind My Vessel to an older AIS fix (stale Malacca while ship is in IO),
+    // but receive-time pollution must not block a spatially newer / AIS-UTC fix.
+    if (Number.isFinite(prevFixMs) && prevFixMs > 0 && hitMs + 5000 < prevFixMs) {
+      if (!(spatialSupersede && (incomingFixSource === "ais-utc" || prevFixWasReceive))) {
+        if (getDrActiveRouteId()) applyOwnVesselDeadReckoning({ toast: false, visual: true });
+        return;
+      }
+    }
+
     const sameAnchor =
       hasAnchor &&
       Math.abs(Number(hit.lat) - anchorLat) < 1e-4 &&
@@ -1946,7 +1966,7 @@ async function refreshOwnVesselFromAis(opts) {
       prevFixMs > 0 &&
       hasAnchor &&
       ((sameAnchor && (!hasExplicitTs || hitMs <= prevFixMs + 2000)) ||
-        (!isLive && hasExplicitTs && hitMs <= prevFixMs))
+        (!isLive && hasExplicitTs && hitMs <= prevFixMs && !spatialSupersede))
     ) {
       if (getDrActiveRouteId()) applyOwnVesselDeadReckoning({ toast: false, visual: true });
       return;
@@ -2009,10 +2029,14 @@ async function refreshOwnVesselFromAis(opts) {
         source: isLive ? "ais" : (feedNow === "gps" ? "gps" : (isDrOnRails ? (prev.source || "ais-dr-rails") : "ais-stale")),
         preferredNav: window._setsailGpsWatchActive ? "gps" : "ais",
         aisLastFixAt: hit.aisSeenAt || new Date(hitMs).toISOString(),
+        aisFixTimeSource: incomingFixSource,
         aisFixLat: Number(hit.lat),
         aisFixLon: Number(hit.lon),
         aisFixCog: hit.cog != null && Number.isFinite(Number(hit.cog)) ? Number(hit.cog) : prev.aisFixCog,
         aisFixSog: Number.isFinite(Number(hit.sog)) && Number(hit.sog) >= 0 ? Number(hit.sog) : prev.aisFixSog,
+        aisDrLastGoodSog: (Number.isFinite(Number(hit.sog)) && Number(hit.sog) >= 0.3)
+          ? Number(hit.sog)
+          : prev.aisDrLastGoodSog,
         aisRefreshedAt: getSetSailUtcNowIso(),
         deadReckoned: isDrOnRails,
         // Fresh AIS becomes the new DR origin once coverage is lost again
@@ -3040,6 +3064,36 @@ function setrouteOffsetByXtd(lat, lon, courseDeg, xtdNm) {
 
  */
 
+/**
+ * Coast SOG for Current-rails DR.
+ * Never park forever on SOG=0 from an alongside AIS sample — fall back to last good,
+ * passage-plan speed, then a sane ocean default.
+ */
+function resolveOwnShipDrCoastSog(v, hasAisFixCoords) {
+  const candidates = [];
+  if (hasAisFixCoords && Number.isFinite(Number(v.aisFixSog))) candidates.push(Number(v.aisFixSog));
+  if (Number.isFinite(Number(v.aisDrLastGoodSog))) candidates.push(Number(v.aisDrLastGoodSog));
+  if (Number.isFinite(Number(v.sog))) candidates.push(Number(v.sog));
+  for (let i = 0; i < candidates.length; i++) {
+    if (candidates[i] >= 0.3 && candidates[i] <= 35) return candidates[i];
+  }
+  try {
+    const route = typeof getDrActiveRoute === "function" ? getDrActiveRoute() : null;
+    const metaSpd = route && route.metadata ? Number(route.metadata.speedKnots) : NaN;
+    if (Number.isFinite(metaSpd) && metaSpd >= 0.3 && metaSpd <= 35) return metaSpd;
+    const wps = route ? (typeof setrouteNormalizeRouteWps === "function" ? setrouteNormalizeRouteWps(route) : (route.waypoints || [])) : [];
+    const seg = Number(v.aisDrSegIdx);
+    if (Number.isInteger(seg) && wps[seg] && Number.isFinite(Number(wps[seg].speedKnots)) && Number(wps[seg].speedKnots) >= 0.3) {
+      return Number(wps[seg].speedKnots);
+    }
+    for (let wi = 0; wi < wps.length; wi++) {
+      const sk = Number(wps[wi] && wps[wi].speedKnots);
+      if (Number.isFinite(sk) && sk >= 0.3 && sk <= 35) return sk;
+    }
+  } catch (eSpd) {}
+  return 14.5;
+}
+
 function applyOwnVesselDeadReckoning(opts) {
 
   opts = opts || {};
@@ -3156,9 +3210,19 @@ function applyOwnVesselDeadReckoning(opts) {
   if (ageMs > OWN_AIS_DR_MAX_AGE_MS) ageMs = OWN_AIS_DR_MAX_AGE_MS;
 
   const isAisOrigin = !!(hasAisFixCoords || v.aisLastFixAt || v.aisSeenAt);
-  const staleThreshMs = isAisOrigin ? OWN_AIS_STALE_DR_MS : OWN_AIS_VISUAL_DR_MS;
-  if ((!opts.force && ageMs < staleThreshMs) || (isAisOrigin && (v.aisLastFixAt || v.aisSeenAt) && ageMs < OWN_AIS_STALE_DR_MS)) {
-    if (v.deadReckoned && isValidVesselLatLon(v.aisFixLat, v.aisFixLon)) {
+  // True AIS-UTC: wait 1h. Receive-time pollution: only a short trust window.
+  const staleThreshMs = !isAisOrigin
+    ? OWN_AIS_VISUAL_DR_MS
+    : (String(v.aisFixTimeSource || "") === "receive"
+      ? OWN_AIS_RECEIVE_TRUST_MS
+      : OWN_AIS_STALE_DR_MS);
+  if (ageMs < staleThreshMs) {
+    // Reclaim icon onto a genuinely fresh AIS-UTC fix (never for receive-time stamps).
+    if (
+      v.deadReckoned &&
+      isValidVesselLatLon(v.aisFixLat, v.aisFixLon) &&
+      String(v.aisFixTimeSource || "") !== "receive"
+    ) {
       const updatedLive = Object.assign({}, v, {
         lat: Number(v.aisFixLat),
         lon: Number(v.aisFixLon),
@@ -3180,19 +3244,7 @@ function applyOwnVesselDeadReckoning(opts) {
 
 
 
-  let sog = (hasAisFixCoords && Number.isFinite(Number(v.aisFixSog)) && Number(v.aisFixSog) >= 0.3)
-    ? Number(v.aisFixSog)
-    : Number(v.sog);
-  if (
-    hasAisFixCoords &&
-    String(v.mmsi || "") === "636024827" &&
-    String(v.aisLastFixAt || "").indexOf("2026-11-09") === 0 &&
-    !Number.isFinite(Number(v.aisFixSog))
-  ) {
-    sog = 15.7;
-  }
-
-  if (!(sog >= 0.3)) sog = 0; // allow snap-to-rails even without SOG
+  let sog = resolveOwnShipDrCoastSog(v, hasAisFixCoords);
 
   // Prefer observed along-track speed from last two AIS fixes when available
 
@@ -3290,7 +3342,10 @@ function applyOwnVesselDeadReckoning(opts) {
 
   if (!target) return;
 
-
+  // Past last WP: stay parked at destination (no invented extension beyond Current rails).
+  if (target.atEnd && !v.aisDrAtEnd && opts.toast && typeof showSetSailToast === "function") {
+    try { showSetSailToast("DR reached end of Current route", "info"); } catch (eEnd) {}
+  }
 
   // Always ride the drawn Web Mercator centerline — never parallel XTD / GC offset
 
@@ -3382,9 +3437,13 @@ function applyOwnVesselDeadReckoning(opts) {
 
     aisDrOnCenterline: onCenter || mode === "rails",
 
+    aisDrAtEnd: !!target.atEnd,
+
     aisDrActivatedAt: v.aisDrActivatedAt || getSetSailUtcNowIso(),
 
     aisDrFixAlongNm: proj.alongNm,
+
+    aisDrLastGoodSog: sog >= 0.3 ? sog : v.aisDrLastGoodSog,
 
     aisLastFixAt: v.aisLastFixAt || fixIso || getSetSailUtcNowIso(),
 
@@ -4357,8 +4416,10 @@ function syncMyVesselFromLiveAis(t) {
 
   const parsedTs = parseOwnAisTimestampMs(rawTs);
 
-  const hasExplicitTs = parsedTs > 0;
-
+  const incomingFixSource = (t.fixTimeSource === "ais-utc" && parsedTs > 0) || parsedTs > 0
+    ? "ais-utc"
+    : "receive";
+  const hasExplicitTs = incomingFixSource === "ais-utc";
   const incomingTs = hasExplicitTs ? parsedTs : Date.now();
 
   const prevFixMs = prev.aisLastFixAt
@@ -4376,13 +4437,20 @@ function syncMyVesselFromLiveAis(t) {
     ? Number(prev.aisFixLon)
     : Number(prev.aisLastFixLon);
   const hasAnchor = isValidVesselLatLon(anchorLat, anchorLon);
+  let spatialNm = 0;
+  if (hasAnchor && typeof calculateHaversineDistanceNM === "function") {
+    try { spatialNm = calculateHaversineDistanceNM(anchorLat, anchorLon, lat, lon); } catch (eSp) { spatialNm = 0; }
+  }
+  const prevFixWasReceive = String(prev.aisFixTimeSource || "") === "receive" || !prev.aisFixTimeSource;
+  const spatialSupersede = spatialNm > 1.5;
 
   if (Number.isFinite(prevFixMs) && prevFixMs > 0) {
 
     if (incomingTs + 8000 < prevFixMs) {
-
-      return; // older feed — ignore
-
+      // Receive-time pollution must not block a spatially newer (or AIS-UTC) fix.
+      if (!(spatialSupersede && (incomingFixSource === "ais-utc" || prevFixWasReceive))) {
+        return; // older feed — ignore
+      }
     }
 
     const sameAnchor =
@@ -4393,7 +4461,7 @@ function syncMyVesselFromLiveAis(t) {
     if (
       hasAnchor &&
       ((sameAnchor && (!hasExplicitTs || incomingTs <= prevFixMs + 2000)) ||
-        (!isLive && hasExplicitTs && incomingTs <= prevFixMs))
+        (!isLive && hasExplicitTs && incomingTs <= prevFixMs && !spatialSupersede))
     ) {
 
       return; // duplicate AIS record without a genuinely newer fix — keep DR smooth
@@ -4467,6 +4535,8 @@ function syncMyVesselFromLiveAis(t) {
 
     aisLastFixAt: new Date(incomingTs).toISOString(),
 
+    aisFixTimeSource: incomingFixSource,
+
     aisFixLat: lat,
 
     aisFixLon: lon,
@@ -4474,6 +4544,10 @@ function syncMyVesselFromLiveAis(t) {
     aisFixCog: t.cog != null && Number.isFinite(Number(t.cog)) ? Number(t.cog) : prev.aisFixCog,
 
     aisFixSog: t.sog != null && Number.isFinite(Number(t.sog)) ? Number(t.sog) : prev.aisFixSog,
+
+    aisDrLastGoodSog: (t.sog != null && Number.isFinite(Number(t.sog)) && Number(t.sog) >= 0.3)
+      ? Number(t.sog)
+      : prev.aisDrLastGoodSog,
 
     aisRefreshedAt: new Date().toISOString(),
 
