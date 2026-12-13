@@ -31043,25 +31043,33 @@ function findMaritimeSeaCorridor(origCoords, destCoords, options) {
       path = await via(startNode, endNode, "CAPE_AGULHAS");
       routeMode = "via_cape";
     } else if (options.viaPanama) {
-      // Prefer explicit Caribbean→Canal→Pacific chain so Dijkstra cannot clip Central America.
-      const panamaChains = [
-        ["YUCATAN_CH", "CARIBBEAN_MID", "PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"],
-        ["CARIBBEAN_MID", "PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"],
-        ["PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"]
-      ];
-      for (let pci = 0; pci < panamaChains.length && !path; pci++) {
-        const keys = panamaChains[pci].filter((k) => MARITIME_SEA_NODES[k]);
-        if (keys.length < 2) continue;
-        const chained = await setroutePathViaChainAsync(startNode, endNode, keys, adj, dOpts);
-        if (chained && chained.length >= 2 && countPathLandHits(chained) === 0) {
-          path = chained;
-          routeMode = "via_panama_chain";
+      // Fast primary: single hub via. Chain repair only if that path still clips land.
+      path = (await via(startNode, endNode, "PANAMA_COLON"))
+        || (await via(startNode, endNode, "PANAMA_BALBOA"));
+      routeMode = "via_panama";
+      if (path && countPathLandHits(path) > 0) {
+        const panamaChains = [
+          ["YUCATAN_CH", "CARIBBEAN_MID", "PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"],
+          ["CARIBBEAN_MID", "PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"]
+        ];
+        for (let pci = 0; pci < panamaChains.length; pci++) {
+          const keys = panamaChains[pci].filter((k) => MARITIME_SEA_NODES[k]);
+          if (keys.length < 2) continue;
+          if (typeof window !== "undefined") {
+            window.SETROUTE_PLAN_PROGRESS = {
+              phase: "panama_chain_repair",
+              chain: pci + 1,
+              stormWeight: stormWeight,
+              speedKnots: speed
+            };
+          }
+          const chained = await setroutePathViaChainAsync(startNode, endNode, keys, adj, dOpts);
+          if (chained && chained.length >= 2 && countPathLandHits(chained) < countPathLandHits(path)) {
+            path = chained;
+            routeMode = "via_panama_chain";
+            if (countPathLandHits(path) === 0) break;
+          }
         }
-      }
-      if (!path) {
-        path = (await via(startNode, endNode, "PANAMA_COLON"))
-          || (await via(startNode, endNode, "PANAMA_BALBOA"));
-        routeMode = "via_panama";
       }
     } else if (options.viaBab) {
       path = (await via(startNode, endNode, "BAB_EL_MANDEB"))
@@ -53462,6 +53470,8 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
 
   const viaPanama = Boolean(options.viaPanama);
 
+  const viaSuez = Boolean(options.viaSuez) && !viaCape && !viaPanama;
+
   const viaPorts = Array.isArray(options.viaPorts) ? options.viaPorts : [];
 
 
@@ -53525,10 +53535,6 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
   const origCoords = pOrig.approachCoords || pOrig.coords;
 
   const destCoords = pDest.approachCoords || pDest.coords;
-
-
-
-  const viaSuez = Boolean(options.viaSuez) && !viaCape && !viaPanama;
 
   const tmpl = (typeof setrouteMatchCorridorTemplate === "function")
 
