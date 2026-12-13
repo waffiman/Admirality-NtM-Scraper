@@ -32366,13 +32366,34 @@ async function generateAlgorithmicMaritimeRoute(pOrig, pDest, origCoords, destCo
   if (typeof setrouteSplitSharpTurns === "function") {
     densified = setrouteSplitSharpTurns(densified, { sharpDeg: 70, maxTurnDeg: 20 });
   }
-  if (typeof setrouteSurgicalRepairWaypoints === "function") {
+    if (typeof setrouteSurgicalRepairWaypoints === "function") {
     const rep = setrouteSurgicalRepairWaypoints(densified, spd, xtd, sailMode);
     densified = rep.waypoints;
     corridorMeta.surgicalRepairs = (corridorMeta.surgicalRepairs || 0) + (rep.repairs || 0);
   }
 
+  // ECHLON-inspired collinear reduction (Core A) — land-safe only; keeps pilot/arrival/chokepoints
+  if (typeof setrouteReduceCollinearWaypoints === "function" && densified.length > 4) {
+    try {
+      const red = setrouteReduceCollinearWaypoints(densified, {
+        minAngleDeg: 10,
+        maxWpt: 90,
+        enabled: routeOpts.reduceCollinear !== false
+      });
+      if (red && Array.isArray(red.waypoints) && red.waypoints.length >= 2) {
+        densified = red.waypoints;
+        corridorMeta.collinearReduced = red.removed || 0;
+        if ((red.removed || 0) > 0 && typeof setrouteSurgicalRepairWaypoints === "function") {
+          const repR = setrouteSurgicalRepairWaypoints(densified, spd, xtd, sailMode);
+          densified = repR.waypoints;
+          corridorMeta.surgicalRepairs = (corridorMeta.surgicalRepairs || 0) + (repR.repairs || 0);
+        }
+      }
+    } catch (eRed) {}
+  }
+
   // Re-score densified track vs forecast (more accurate than graph nodes alone)
+
 
   if (typeof setrouteSimulateWaypointStormTrack === "function" && densified.length >= 2) {
 

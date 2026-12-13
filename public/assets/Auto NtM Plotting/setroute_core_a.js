@@ -13,12 +13,14 @@
  *  - World lateral/cardinal marks (assets/geo/setroute_iala_marks.json) for approaches
  *  - Seed schemes (Singapore / Dover / Gibraltar) until world JSON loads
  *  - Edge cost hooks used by the sea-graph Dijkstra in setsail_core.js
+ *  - Post-pass: collinear waypoint reduction (ECHLON-inspired; land-safe shortcuts only)
+ *  - Soft snap of lat/lon to nearest sea-graph node within maxNm
  * =============================================================================
  */
 (function (global) {
   "use strict";
 
-  const MODULE_VERSION = "5.152.0-core-a";
+  const MODULE_VERSION = "5.290.0-core-a";
   const WORLD_TSS_URL = "assets/geo/setroute_tss_world.json";
   const IALA_MARKS_URL = "assets/geo/setroute_iala_marks.json";
 
@@ -857,6 +859,163 @@
     }
   }
 
+  /* ─── ECHLON-inspired post-pass (safe only; does not replace Dijkstra/TSS) ─── */
+
+  function setrouteInitialBearingDeg(lat1, lon1, lat2, lon2) {
+    const φ1 = (Number(lat1) * Math.PI) / 180;
+    const φ2 = (Number(lat2) * Math.PI) / 180;
+    const Δλ = ((Number(lon2) - Number(lon1)) * Math.PI) / 180;
+    const y = Math.sin(Δλ) * Math.cos(φ2);
+    const x = Math.cos(φ1) * Math.sin(φ2) - Math.sin(φ1) * Math.cos(φ2) * Math.cos(Δλ);
+    return ((Math.atan2(y, x) * 180) / Math.PI + 360) % 360;
+  }
+
+  function setrouteTurnAngleDeg(a, b, c) {
+    if (!a || !b || !c) return 180;
+    const b1 = setrouteInitialBearingDeg(a.lat, a.lon, b.lat, b.lon);
+    const b2 = setrouteInitialBearingDeg(b.lat, b.lon, c.lat, c.lon);
+    let d = Math.abs(b2 - b1);
+    if (d > 180) d = 360 - d;
+    return d;
+  }
+
+  function setrouteWpProtected(wp, idx, n) {
+    if (!wp) return true;
+    if (idx === 0 || idx === n - 1) return true;
+    const name = String(wp.name || "");
+    if (/pilot|arrival|fairway|canal|tss|suez|panama|strait|gate/i.test(name)) return true;
+    if (wp.protect === true || wp.locked === true) return true;
+    return false;
+  }
+
+  /** Shortcut is safe when land-cross test says the chord stays wet (or land API missing). */
+  function setrouteShortcutClearsLand(a, b) {
+    if (!a || !b) return false;
+    if (typeof global.setrouteLegLikelyCrossesLand === "function") {
+      try {
+        return !global.setrouteLegLikelyCrossesLand(a.lat, a.lon, b.lat, b.lon);
+      } catch (e) {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  /**
+   * Reduce nearly-collinear waypoints (from ECHLON reduce_waypoints idea).
+   * Never drops endpoints / pilot-arrival / named chokepoints.
+   * Never shortcuts a leg that would cross land (uses SetSail land mask when ready).
+   */
+  function setrouteReduceCollinearWaypoints(waypoints, opts) {
+    opts = opts || {};
+    const minAngleDeg = Number(opts.minAngleDeg);
+    const angleLim = Number.isFinite(minAngleDeg) ? Math.max(1, minAngleDeg) : 10;
+    const maxWpt = Math.max(4, Number(opts.maxWpt) || 90);
+    const enabled = opts.enabled !== false;
+    if (!enabled || !Array.isArray(waypoints) || waypoints.length <= 3) {
+      return { waypoints: waypoints || [], removed: 0, kept: (waypoints && waypoints.length) || 0 };
+    }
+
+    const raw = waypoints.slice();
+    const n0 = raw.length;
+    const kept = [raw[0]];
+    let i = 1;
+    while (i < n0) {
+      const prev = kept[kept.length - 1];
+      if (i === n0 - 1) {
+        kept.push(raw[i]);
+        break;
+      }
+      const cur = raw[i];
+      const next = raw[i + 1];
+      if (setrouteWpProtected(cur, i, n0)) {
+        kept.push(cur);
+        i += 1;
+        continue;
+      }
+      const turn = setrouteTurnAngleDeg(prev, cur, next);
+      const smallTurn = turn < angleLim;
+      const shortcutOk = setrouteShortcutClearsLand(prev, next);
+      if (!smallTurn || !shortcutOk) kept.push(cur);
+      i += 1;
+    }
+
+    let out = kept;
+    if (out.length > maxWpt) {
+      const kn = out.length;
+      const scored = [];
+      for (let j = 1; j < kn - 1; j++) {
+        if (setrouteWpProtected(out[j], j, kn)) continue;
+        scored.push({ j: j, sharp: setrouteTurnAngleDeg(out[j - 1], out[j], out[j + 1]) });
+      }
+      scored.sort((a, b) => b.sharp - a.sharp);
+      const idx = { 0: true, [kn - 1]: true };
+      for (let j = 1; j < kn - 1; j++) {
+        if (setrouteWpProtected(out[j], j, kn)) idx[j] = true;
+      }
+      const need = Math.max(0, maxWpt - Object.keys(idx).length);
+      for (let s = 0; s < scored.length && s < need; s++) idx[scored[s].j] = true;
+      out = out.filter((_, j) => idx[j]);
+    }
+
+    out.forEach((wp, idx) => {
+      if (!wp) return;
+      wp.wptNo = ("00" + (idx + 1)).slice(-3);
+      wp.id = idx + 1;
+    });
+    return {
+      waypoints: out,
+      removed: Math.max(0, n0 - out.length),
+      kept: out.length,
+      minAngleDeg: angleLim
+    };
+  }
+
+  /**
+   * Soft snap lat/lon to nearest sea-graph node if within maxNm.
+   * Uses SetSail findNearestMaritimeNode when available; otherwise no-op.
+   */
+  function setrouteSnapToNearestSeaNode(lat, lon, maxNm) {
+    const la = Number(lat);
+    const lo = Number(lon);
+    const lim = Number.isFinite(Number(maxNm)) ? Number(maxNm) : 25;
+    const out = {
+      lat: la,
+      lon: lo,
+      snapped: false,
+      nodeKey: null,
+      distNm: null
+    };
+    if (!Number.isFinite(la) || !Number.isFinite(lo)) return out;
+    let key = null;
+    if (typeof global.findNearestMaritimeNode === "function") {
+      try {
+        key = global.findNearestMaritimeNode(la, lo);
+      } catch (e) {
+        key = null;
+      }
+    }
+    if (!key || typeof global.MARITIME_SEA_NODES === "undefined") return out;
+    const node = global.MARITIME_SEA_NODES[key];
+    if (!node || node.length < 2) return out;
+    let dist = null;
+    if (typeof global.calculateHaversineDistanceNM === "function") {
+      dist = global.calculateHaversineDistanceNM(la, lo, node[0], node[1]);
+    } else {
+      const dLat = (node[0] - la) * 60;
+      const dLon = (node[1] - lo) * 60 * Math.cos((la * Math.PI) / 180);
+      dist = Math.sqrt(dLat * dLat + dLon * dLon);
+    }
+    if (!Number.isFinite(dist) || dist > lim) return out;
+    out.lat = Number(node[0]);
+    out.lon = Number(node[1]);
+    out.snapped = true;
+    out.nodeKey = key;
+    out.distNm = Math.round(dist * 10) / 10;
+    out.name = node[2] || key;
+    return out;
+  }
+
   function loadIalaMarks() {
     if (typeof fetch !== "function") return Promise.resolve(false);
     return fetch(IALA_MARKS_URL, { cache: "force-cache" })
@@ -903,7 +1062,9 @@
     loadIalaMarks,
     ialaMarksMeta: function () {
       return _ialaMeta;
-    }
+    },
+    setrouteReduceCollinearWaypoints,
+    setrouteSnapToNearestSeaNode
   };
 
   global.SetRouteCoreA = api;
@@ -915,6 +1076,8 @@
   global.setrouteIalaLegAnalysis = setrouteIalaLegAnalysis;
   global.setrouteIalaEdgePenalty = setrouteIalaEdgePenalty;
   global.setrouteIalaHardBan = setrouteIalaHardBan;
+  global.setrouteReduceCollinearWaypoints = setrouteReduceCollinearWaypoints;
+  global.setrouteSnapToNearestSeaNode = setrouteSnapToNearestSeaNode;
 
   if (typeof console !== "undefined" && console.info) {
     console.info(
