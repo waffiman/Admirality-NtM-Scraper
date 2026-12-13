@@ -29799,7 +29799,63 @@ function setrouteIsUsGulfPort(lat, lon) {
 
 
 
-/** OD-aware alternate corridors when primary Core A path is refused. */
+/**
+ * User-forced ocean corridor from plan options.
+ * When set, soft land-leg recovery must NOT shop alternate basins (Panama→Cape etc.).
+ */
+function setrouteUserForcedCorridor(options) {
+  const o = options || {};
+  if (o.viaPanama) return { kind: "panama", label: "Panama", flags: { viaPanama: true, viaCape: false, viaSuez: false, viaMalacca: false, viaSunda: false, viaBab: false, viaLombok: false } };
+  if (o.viaCape) return { kind: "cape", label: "Cape", flags: { viaCape: true, viaPanama: false, viaSuez: false, viaMalacca: false, viaSunda: false, viaBab: false, viaLombok: false } };
+  if (o.viaSuez) return { kind: "suez", label: "Suez", flags: { viaSuez: true, viaCape: false, viaPanama: false, viaMalacca: false, viaSunda: false, viaBab: false, viaLombok: false } };
+  if (o.viaMalacca) return { kind: "malacca", label: "Malacca", flags: { viaMalacca: true, viaSunda: false, viaCape: false, viaPanama: false, viaSuez: false, viaBab: false, viaLombok: false } };
+  if (o.viaSunda) return { kind: "sunda", label: "Sunda", flags: { viaSunda: true, viaMalacca: false, viaCape: false, viaPanama: false, viaSuez: false, viaBab: false, viaLombok: false } };
+  if (o.viaLombok) return { kind: "lombok", label: "Lombok", flags: { viaLombok: true, viaSunda: false, viaMalacca: false, viaCape: false, viaPanama: false, viaSuez: false, viaBab: false } };
+  if (o.viaBab) return { kind: "bab", label: "Bab el Mandeb", flags: { viaBab: true, viaCape: false, viaPanama: false, viaSuez: false, viaMalacca: false, viaSunda: false, viaLombok: false } };
+  return null;
+}
+
+/** In-family retries only — never escape a user-forced canal/cape to another ocean basin. */
+function setrouteForcedCorridorRetries(forced) {
+  if (!forced || !forced.kind) return [];
+  const base = Object.assign({}, forced.flags || {}, { label: forced.label });
+  const out = [Object.assign({}, base)];
+  if (forced.kind === "panama") {
+    const chains = [
+      ["YUCATAN_CH", "CARIBBEAN_MID", "PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"],
+      ["CARIBBEAN_MID", "PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"],
+      ["PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"],
+      ["PANAMA_BALBOA", "PACIFIC_PANAMA_APP"]
+    ];
+    chains.forEach((chain, i) => {
+      const keys = chain.filter((k) => k && typeof MARITIME_SEA_NODES !== "undefined" && MARITIME_SEA_NODES[k]);
+      if (keys.length < 2) return;
+      out.push(Object.assign({}, base, {
+        label: "Panama chain " + (i + 1),
+        customViaNodes: keys,
+        customRouteMode: "via_panama_chain_" + (i + 1),
+        viaPanama: false
+      }));
+    });
+  } else if (forced.kind === "suez") {
+    out.push(Object.assign({}, base, {
+      label: "Suez via Gibraltar",
+      customViaNodes: ["GIBRALTAR_MID", "SUEZ_CANAL_MID"].filter((k) => MARITIME_SEA_NODES[k]),
+      customRouteMode: "via_suez_chain",
+      viaSuez: false
+    }));
+  } else if (forced.kind === "cape") {
+    out.push(Object.assign({}, base, {
+      label: "Cape via Agulhas",
+      customViaNodes: ["CAPE_AGULHAS", "PORT_ELIZABETH_OFF"].filter((k) => typeof MARITIME_SEA_NODES !== "undefined" && MARITIME_SEA_NODES[k]),
+      customRouteMode: "via_cape_chain",
+      viaCape: false
+    }));
+  }
+  return out.filter((r) => r && r.label);
+}
+
+/** OD-aware alternate corridors when primary Core A path is refused (unforced plans only). */
 
 function setrouteAltCorridorRetries(origCoords, destCoords) {
 
@@ -29862,6 +29918,9 @@ function setrouteAltCorridorRetries(origCoords, destCoords) {
   ];
 
 }
+
+window.setrouteUserForcedCorridor = setrouteUserForcedCorridor;
+window.setrouteForcedCorridorRetries = setrouteForcedCorridorRetries;
 
 
 
@@ -30984,9 +31043,26 @@ function findMaritimeSeaCorridor(origCoords, destCoords, options) {
       path = await via(startNode, endNode, "CAPE_AGULHAS");
       routeMode = "via_cape";
     } else if (options.viaPanama) {
-      path = (await via(startNode, endNode, "PANAMA_COLON"))
-        || (await via(startNode, endNode, "PANAMA_BALBOA"));
-      routeMode = "via_panama";
+      // Prefer explicit Caribbean→Canal→Pacific chain so Dijkstra cannot clip Central America.
+      const panamaChains = [
+        ["YUCATAN_CH", "CARIBBEAN_MID", "PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"],
+        ["CARIBBEAN_MID", "PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"],
+        ["PANAMA_COLON", "PANAMA_BALBOA", "PACIFIC_PANAMA_APP"]
+      ];
+      for (let pci = 0; pci < panamaChains.length && !path; pci++) {
+        const keys = panamaChains[pci].filter((k) => MARITIME_SEA_NODES[k]);
+        if (keys.length < 2) continue;
+        const chained = await setroutePathViaChainAsync(startNode, endNode, keys, adj, dOpts);
+        if (chained && chained.length >= 2 && countPathLandHits(chained) === 0) {
+          path = chained;
+          routeMode = "via_panama_chain";
+        }
+      }
+      if (!path) {
+        path = (await via(startNode, endNode, "PANAMA_COLON"))
+          || (await via(startNode, endNode, "PANAMA_BALBOA"));
+        routeMode = "via_panama";
+      }
     } else if (options.viaBab) {
       path = (await via(startNode, endNode, "BAB_EL_MANDEB"))
         || (await via(startNode, endNode, "GULF_OF_ADEN"))
@@ -53412,7 +53488,11 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
 
       sailMode,
 
-      viaCape
+      viaCape,
+
+      viaSuez,
+
+      viaPanama
 
     }
 
@@ -53558,6 +53638,9 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
 
   const hardRefuse = Boolean(baseRoute.metadata && baseRoute.metadata.coreARefused);
   const softLand = Boolean(auditPre && auditPre.stats && auditPre.stats.landLegs > 0);
+  const userForced = typeof setrouteUserForcedCorridor === "function"
+    ? setrouteUserForcedCorridor({ viaCape: viaCape, viaPanama: viaPanama, viaSuez: viaSuez })
+    : null;
   if (hardRefuse || softLand) {
     const failedPrimaryMode = (baseRoute.metadata && baseRoute.metadata.coreA && baseRoute.metadata.coreA.routeMode) || "shortest_sea";
     failedModes.push(failedPrimaryMode);
@@ -53574,33 +53657,40 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
       }
     }
 
-    const retries = (typeof setrouteAltCorridorRetries === "function")
-      ? setrouteAltCorridorRetries(origCoords, destCoords)
-      : [
-        { viaPanama: true, viaCape: false, viaSuez: false, label: "Panama" },
-        { viaCape: true, viaPanama: false, viaSuez: false, label: "Cape" },
-        { viaSuez: true, viaCape: false, viaPanama: false, label: "Suez" }
-      ];
-    const altLabels = retries.map((r) => r.label).join(" / ");
+    // Forced via: repair inside that corridor only. Never silent Panama→Cape basin hop.
+    const retries = userForced
+      ? (typeof setrouteForcedCorridorRetries === "function" ? setrouteForcedCorridorRetries(userForced) : [])
+      : ((typeof setrouteAltCorridorRetries === "function")
+        ? setrouteAltCorridorRetries(origCoords, destCoords)
+        : [
+          { viaPanama: true, viaCape: false, viaSuez: false, label: "Panama" },
+          { viaCape: true, viaPanama: false, viaSuez: false, label: "Cape" },
+          { viaSuez: true, viaCape: false, viaPanama: false, label: "Suez" }
+        ]);
+    const altLabels = retries.map((r) => r.label).join(" / ") || (userForced ? userForced.label : "alternates");
     live.step(
-      hardRefuse
-        ? `Primary path refused — Brain evaluating ${altLabels} hypotheses…`
-        : `Land-leg warning (${auditPre.stats.landLegs}) — Brain ranking alternate ocean hubs (${altLabels})…`
+      userForced
+        ? (hardRefuse
+          ? `Forced <b>${userForced.label}</b> refused — repairing inside that corridor (${altLabels})…`
+          : `Land-leg warning (${auditPre.stats.landLegs}) on forced <b>${userForced.label}</b> — repairing inside corridor (not switching oceans)…`)
+        : (hardRefuse
+          ? `Primary path refused — Brain evaluating ${altLabels} hypotheses…`
+          : `Land-leg warning (${auditPre.stats.landLegs}) — Brain ranking alternate ocean hubs (${altLabels})…`)
     );
     let recovered = false;
     for (let ri = 0; ri < retries.length; ri++) {
       live.step(`Evaluating hypothesis via <b>${retries[ri].label}</b>…`);
-      EvaluatedHypotheses.push("via_" + retries[ri].label.toLowerCase());
+      EvaluatedHypotheses.push("via_" + String(retries[ri].label || "").toLowerCase().replace(/\s+/g, "_"));
       const altOpts = Object.assign(
-        { templatePath: tmpl && tmpl.nodeKeys, templateId: tmpl && tmpl.id, asyncPlanning: true },
+        { templatePath: tmpl && tmpl.nodeKeys, templateId: tmpl && tmpl.id, asyncPlanning: true, abortToken: workToken },
         retries[ri]
       );
       delete altOpts.label;
       const alt = await generateAlgorithmicMaritimeRoute(
         pOrig, pDest, origCoords, destCoords, speed, xtd, sailMode, altOpts
       );
-      if (alt.metadata && alt.metadata.coreARefused) {
-        failedModes.push("via_" + retries[ri].label.toLowerCase());
+      if (!alt || (alt.metadata && alt.metadata.coreARefused)) {
+        failedModes.push("via_" + String(retries[ri].label || "").toLowerCase().replace(/\s+/g, "_"));
         live.step(`Via ${retries[ri].label}: refused by Core A`);
         continue;
       }
@@ -53620,14 +53710,22 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
         );
         if (recovered) break;
       } else {
-        failedModes.push("via_" + retries[ri].label.toLowerCase());
+        failedModes.push("via_" + String(retries[ri].label || "").toLowerCase().replace(/\s+/g, "_"));
       }
+    }
+
+    if (userForced && softLand && !recovered) {
+      live.step(
+        `Forced <b>${userForced.label}</b> kept with remaining land-leg audit — will not switch to Cape/Suez/Panama against user intent.`
+      );
     }
 
     if (hardRefuse && (baseRoute.metadata && baseRoute.metadata.coreARefused)) {
       live.step("No sea corridor found for this OD pair.");
       appendChatMessage("brain",
-        `<strong>Core A could not build a sea corridor</strong><div style="margin-top:4px;font-size:0.78rem;color:#fca5a5;">No graph path for <b>${pOrig.name}</b> → <b>${pDest.name}</b>. Try named major ports or a regional via (Malacca / Sunda / Cape / Suez / Panama).</div>`
+        userForced
+          ? `<strong>Core A could not build a sea corridor via ${userForced.label}</strong><div style="margin-top:4px;font-size:0.78rem;color:#fca5a5;">Forced <b>${userForced.label}</b> for <b>${pOrig.name}</b> → <b>${pDest.name}</b> has no clear graph path. Fix the corridor graph / draft — SetRoute will not silently switch oceans.</div>`
+          : `<strong>Core A could not build a sea corridor</strong><div style="margin-top:4px;font-size:0.78rem;color:#fca5a5;">No graph path for <b>${pOrig.name}</b> → <b>${pDest.name}</b>. Try named major ports or a regional via (Malacca / Sunda / Cape / Suez / Panama).</div>`
       );
       return null;
     }
@@ -53658,8 +53756,23 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
       : [];
     const recMode = String((llmBrainAdvice && llmBrainAdvice.recommendedCorridor) || "").toLowerCase();
     const curGrade = (auditPre && auditPre.grade) || "A";
+    const llmConflictsForce = Boolean(
+      userForced &&
+      recMode &&
+      recMode !== "keep" &&
+      !(
+        (userForced.kind === "panama" && recMode === "via_panama") ||
+        (userForced.kind === "cape" && recMode === "via_cape") ||
+        (userForced.kind === "suez" && recMode === "via_suez") ||
+        (userForced.kind === "malacca" && recMode === "via_malacca") ||
+        (userForced.kind === "sunda" && recMode === "via_sunda") ||
+        (userForced.kind === "lombok" && recMode === "via_lombok")
+      )
+    );
 
-    if (curGrade !== "A" && (validLlmVias.length > 0 || (recMode && recMode !== "keep"))) {
+    if (llmConflictsForce) {
+      live.step(`LLM suggested <b>${recMode}</b> — ignored (user forced <b>${userForced.label}</b>)`);
+    } else if (curGrade !== "A" && (validLlmVias.length > 0 || (recMode && recMode !== "keep"))) {
       live.step(`Testing LLM Strategist hypothesis (${validLlmVias.length ? validLlmVias.join(" → ") : recMode})…`);
       EvaluatedHypotheses.push("llm_" + (recMode || "chain"));
       const llmOpts = {
@@ -53668,13 +53781,31 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
         abortToken: workToken,
         customViaNodes: validLlmVias.length ? validLlmVias : null,
         customRouteMode: "llm_strategist",
-        viaCape: recMode === "via_cape",
-        viaSuez: recMode === "via_suez",
-        viaPanama: recMode === "via_panama",
-        viaMalacca: recMode === "via_malacca",
-        viaSunda: recMode === "via_sunda",
-        viaLombok: recMode === "via_lombok"
+        viaCape: userForced ? !!userForced.flags.viaCape : (recMode === "via_cape"),
+        viaSuez: userForced ? !!userForced.flags.viaSuez : (recMode === "via_suez"),
+        viaPanama: userForced ? !!userForced.flags.viaPanama : (recMode === "via_panama"),
+        viaMalacca: userForced ? !!userForced.flags.viaMalacca : (recMode === "via_malacca"),
+        viaSunda: userForced ? !!userForced.flags.viaSunda : (recMode === "via_sunda"),
+        viaLombok: userForced ? !!userForced.flags.viaLombok : (recMode === "via_lombok")
       };
+      // When forced, only allow LLM via-chain as in-corridor repair (keep force flags).
+      if (userForced && validLlmVias.length) {
+        llmOpts.viaCape = !!userForced.flags.viaCape;
+        llmOpts.viaSuez = !!userForced.flags.viaSuez;
+        llmOpts.viaPanama = !!userForced.flags.viaPanama;
+        llmOpts.viaMalacca = !!userForced.flags.viaMalacca;
+        llmOpts.viaSunda = !!userForced.flags.viaSunda;
+        llmOpts.viaLombok = !!userForced.flags.viaLombok;
+        // Prefer chain repair; clear exclusive via flags so customViaNodes wins first in Core A
+        if (validLlmVias.length >= 2) {
+          llmOpts.viaCape = false;
+          llmOpts.viaSuez = false;
+          llmOpts.viaPanama = false;
+          llmOpts.viaMalacca = false;
+          llmOpts.viaSunda = false;
+          llmOpts.viaLombok = false;
+        }
+      }
       const llmRoute = await generateAlgorithmicMaritimeRoute(
         pOrig, pDest, origCoords, destCoords, speed, xtd, sailMode, llmOpts
       );
@@ -53688,19 +53819,35 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
         const newG = gMap[(audLlm && audLlm.grade) || "F"] || 1;
         const oldLand = (auditPre && auditPre.stats && auditPre.stats.landLegs) || 0;
         const newLand = (audLlm && audLlm.stats && audLlm.stats.landLegs) || 0;
-        if (newLand < oldLand || (newLand === oldLand && newG > oldG)) {
+        const llmMode = String((llmRoute.metadata && llmRoute.metadata.coreA && llmRoute.metadata.coreA.routeMode) || "");
+        const llmStaysForced = !userForced || (
+          (userForced.kind === "panama" && /panama/i.test(llmMode)) ||
+          (userForced.kind === "cape" && /cape/i.test(llmMode)) ||
+          (userForced.kind === "suez" && /suez/i.test(llmMode)) ||
+          (userForced.kind === "malacca" && /malacca/i.test(llmMode)) ||
+          (userForced.kind === "sunda" && /sunda/i.test(llmMode)) ||
+          (userForced.kind === "lombok" && /lombok/i.test(llmMode)) ||
+          (validLlmVias.length >= 2 && userForced) // chain repair under force
+        );
+        if (llmStaysForced && (newLand < oldLand || (newLand === oldLand && newG > oldG))) {
           baseRoute = llmRoute;
           auditPre = audLlm;
           live.step(`Adopted LLM Strategist corridor (improved audit to Grade <b>${audLlm.grade}</b>)`);
+        } else if (userForced && !llmStaysForced) {
+          live.step(`LLM corridor rejected — would leave forced <b>${userForced.label}</b>`);
         }
       }
     }
   }
 
-  if (viaCape) {
+  if (viaPanama) {
+    baseRoute.name = `${pOrig.name} to ${pDest.name} (Via Panama Canal)`;
+  } else if (viaCape) {
     baseRoute.name = `${pOrig.name} to ${pDest.name} (Via Cape of Good Hope)`;
   } else if (viaSuez) {
     baseRoute.name = `${pOrig.name} to ${pDest.name} (Via Suez Canal)`;
+  } else if (baseRoute.metadata && baseRoute.metadata.coreA && /panama/i.test(baseRoute.metadata.coreA.routeMode || "")) {
+    baseRoute.name = `${pOrig.name} to ${pDest.name} (Via Panama — auto)`;
   } else if (baseRoute.metadata && baseRoute.metadata.coreA && /cape/i.test(baseRoute.metadata.coreA.routeMode || "")) {
     baseRoute.name = `${pOrig.name} to ${pDest.name} (Via Cape — auto)`;
   } else if (baseRoute.metadata && baseRoute.metadata.coreA && /suez/i.test(baseRoute.metadata.coreA.routeMode || "")) {
@@ -53750,6 +53897,24 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
   const legs = baseRoute.legs || [];
   const sa = baseRoute.metadata.stormAvoidance;
   const coreMetaFinal = baseRoute.metadata.coreA || {};
+  const publishedMode = String(coreMetaFinal.routeMode || "");
+  const llmReasonRaw = (llmBrainAdvice && llmBrainAdvice.reasoning) ? String(llmBrainAdvice.reasoning) : "";
+  const llmReasonMismatchesRoute = Boolean(
+    llmReasonRaw && (
+      (/panama/i.test(llmReasonRaw) && /cape/i.test(publishedMode) && !/panama/i.test(publishedMode)) ||
+      (/cape of good hope|via cape/i.test(llmReasonRaw) && /panama/i.test(publishedMode) && !/cape/i.test(publishedMode)) ||
+      (/suez/i.test(llmReasonRaw) && /cape|panama/i.test(publishedMode) && !/suez/i.test(publishedMode))
+    )
+  );
+  const brainReasonTxt = (!llmReasonMismatchesRoute && llmReasonRaw)
+    ? llmReasonRaw
+    : `Evaluated ${EvaluatedHypotheses.length} corridor hypothesis(es) (${EvaluatedHypotheses.join(", ")}); selected ${publishedMode || "shortest_sea"}${coreMetaFinal.recalledFromMemory ? " (recalled from Brain Memory)" : ""}${coreMetaFinal.surgicalRepairs ? ` with ${coreMetaFinal.surgicalRepairs} surgical sea detour(s)` : ""}${userForced ? `; user forced ${userForced.label}` : ""}.`;
+  const latestRuleRaw = (llmBrainAdvice && llmBrainAdvice.learnedRule)
+    ? String(llmBrainAdvice.learnedRule)
+    : "";
+  const latestRuleTxtEarly = (llmReasonMismatchesRoute && latestRuleRaw && /panama|cape|suez/i.test(latestRuleRaw))
+    ? ""
+    : latestRuleRaw;
 
   // Persist experience & reinforcement learning in SetRouteBrainMemory
   if (typeof SetRouteBrainMemory !== "undefined") {
@@ -53758,11 +53923,11 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
     if (finalLandLegs === 0 && (finalGrade === "A" || finalGrade === "B") && Array.isArray(coreMetaFinal.nodePath)) {
       SetRouteBrainMemory.rewardPath(coreMetaFinal.nodePath);
     }
-    const autoRule = (llmBrainAdvice && llmBrainAdvice.learnedRule)
-      ? llmBrainAdvice.learnedRule
+    const autoRule = latestRuleTxtEarly
+      ? latestRuleTxtEarly
       : (coreMetaFinal.surgicalRepairs > 0
         ? `${pOrig.name} → ${pDest.name}: applied ${coreMetaFinal.surgicalRepairs} surgical sea detour(s) to eliminate land/shoal clips`
-        : `${pOrig.name} → ${pDest.name} (draft ${draft}m): optimal mode ${coreMetaFinal.routeMode || "shortest_sea"} (${baseRoute.totalDistanceNM} NM, Grade ${finalGrade})`);
+        : `${pOrig.name} → ${pDest.name} (draft ${draft}m): mode ${coreMetaFinal.routeMode || "shortest_sea"} (${baseRoute.totalDistanceNM} NM, Grade ${finalGrade})${userForced ? `; forced ${userForced.label}` : ""}`);
 
     SetRouteBrainMemory.recordOdOutcome(origCoords, destCoords, depthPol.minDepthM, {
       nodePath: coreMetaFinal.nodePath || [],
@@ -53770,10 +53935,10 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
       grade: finalGrade,
       cost: baseRoute.totalDistanceNM || Infinity,
       failedModes: failedModes,
-      learnedViaNodes: (llmBrainAdvice && Array.isArray(llmBrainAdvice.viaNodeKeys))
+      learnedViaNodes: (!llmReasonMismatchesRoute && llmBrainAdvice && Array.isArray(llmBrainAdvice.viaNodeKeys))
         ? llmBrainAdvice.viaNodeKeys.filter((k) => k && MARITIME_SEA_NODES[k])
         : [],
-      reasoning: (llmBrainAdvice && llmBrainAdvice.reasoning) || "",
+      reasoning: brainReasonTxt || "",
       learnedRule: autoRule,
       odLabel: `${pOrig.name} → ${pDest.name}`
     });
@@ -53818,12 +53983,8 @@ async function executeBrainLegByLegRoutePlan(pOrig, pDest, options = {}) {
   }
 
   const cohereNote = (audit && audit.summary) ? audit.summary : "";
-  const brainReasonTxt = (llmBrainAdvice && llmBrainAdvice.reasoning)
-    ? llmBrainAdvice.reasoning
-    : `Evaluated ${EvaluatedHypotheses.length} corridor hypothesis(es) (${EvaluatedHypotheses.join(", ")}); selected ${coreMetaFinal.routeMode || "shortest_sea"}${coreMetaFinal.recalledFromMemory ? " (recalled from Brain Memory)" : ""}${coreMetaFinal.surgicalRepairs ? ` with ${coreMetaFinal.surgicalRepairs} surgical sea detour(s)` : ""}.`;
-  const latestRuleTxt = (llmBrainAdvice && llmBrainAdvice.learnedRule)
-    ? llmBrainAdvice.learnedRule
-    : ((memSummary.recentRules && memSummary.recentRules[0] && memSummary.recentRules[0].rule) || "");
+  const latestRuleTxt = latestRuleTxtEarly
+    || ((memSummary.recentRules && memSummary.recentRules[0] && memSummary.recentRules[0].rule) || "");
 
   const isEuropeOrMed = p => p.coords[1] >= -15 && p.coords[1] <= 38 && p.coords[0] >= 25;
   const isAsiaOrGulf = p => p.coords[1] >= 48;
@@ -53949,6 +54110,8 @@ async function handleSetRouteUserMessage(rawText) {
 
   const chooseSuez = /via suez|suez canal|through suez/i.test(lower);
 
+  const choosePanama = /via panama|panama canal|through panama/i.test(lower);
+
 
 
   const lastOpts = (window.SETROUTE_LAST_PORTS && window.SETROUTE_LAST_PORTS.opts) || {};
@@ -53971,9 +54134,11 @@ async function handleSetRouteUserMessage(rawText) {
 
     sailMode: parsedSail || lastOpts.sailMode || (document.getElementById("setRouteSailSelect") || {}).value || "HYBRID",
 
-    viaCape: chooseCape,
+    viaCape: chooseCape && !choosePanama,
 
-    viaSuez: chooseSuez && !chooseCape
+    viaSuez: chooseSuez && !chooseCape && !choosePanama,
+
+    viaPanama: choosePanama && !chooseCape
 
   };
 

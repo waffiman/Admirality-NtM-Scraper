@@ -23626,10 +23626,10 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
   </script>
   <script src="assets/Auto NtM Plotting/openwaters_chart_layers.js?v=5.289"></script>
   <script src="assets/Auto NtM Plotting/port_depths.js?v=5.286"></script>
-  <script src="assets/Auto NtM Plotting/ais_overlay.js?v=5.291"></script>
+  <script src="assets/Auto NtM Plotting/ais_overlay.js?v=5.292"></script>
   <script src="assets/Auto NtM Plotting/userchart_draw.js?v=5.286"></script>
   <!-- SetRoute Core A — standalone skills module (TSS/COLREG…). Edit this file; load BEFORE setsail_core.js -->
-  <script src="assets/Auto NtM Plotting/setroute_core_a.js?v=5.291"></script>
+  <script src="assets/Auto NtM Plotting/setroute_core_a.js?v=5.292"></script>
     <script>
     // Bulletproof Fallback Guards for Multi-Overlay & Export functions
     if (typeof window.initCategoryPills !== 'function') {
@@ -23702,7 +23702,7 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
   </script>
     <script src="assets/Auto NtM Plotting/xlsx.full.min.js"></script>
   <script src="assets/Auto NtM Plotting/tesseract.min.js"></script>
-<script src="assets/Auto NtM Plotting/setsail_core.js?v=5.291"></script>
+<script src="assets/Auto NtM Plotting/setsail_core.js?v=5.292"></script>
 <script src="assets/Auto NtM Plotting/setroute_brain_calibration.js?v=5.286"></script>
 <script>if (typeof window.__setsailToggleNtmSidebar === 'function') { window.toggleNtmSidebar = window.__setsailToggleNtmSidebar; }</script>
 <script src="assets/Auto NtM Plotting/setsail_wx_synoptic.js?v=5.286"></script>
@@ -24374,7 +24374,7 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
       window.addEventListener('load', () => {
         if (navigator.onLine && 'caches' in window && localStorage.getItem('setsail_sw_v511') !== '1') {
           caches.keys().then(keys => Promise.all(
-            keys.filter(k => k !== 'setsail-cache-v5.291.0' && k !== 'setsail-tiles-cache-v5.291.0').map(k => caches.delete(k))
+            keys.filter(k => k !== 'setsail-cache-v5.292.0' && k !== 'setsail-tiles-cache-v5.292.0').map(k => caches.delete(k))
           )).then(() => localStorage.setItem('setsail_sw_v511', '1')).catch(() => {});
         }
 function showSetSailHardRefreshTip(cacheLabel) {
