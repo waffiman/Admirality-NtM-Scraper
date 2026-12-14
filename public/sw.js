@@ -4,8 +4,8 @@
  * High-Speed Satellite & Offline Engine — Instant Tile Pre-Warming & Zero API-Key Watermarks
  */
 
-const CACHE_NAME = 'setsail-cache-v5.294.0';
-const TILE_CACHE_NAME = 'setsail-tiles-cache-v5.294.0';
+const CACHE_NAME = 'setsail-cache-v5.295.0';
+const TILE_CACHE_NAME = 'setsail-tiles-cache-v5.295.0';
 
 const OFFLINE_CORE_ASSETS = [
   './',
@@ -45,7 +45,7 @@ const OFFLINE_CORE_ASSETS = [
   'assets/Auto NtM Plotting/ntm_styles.css?v=5.289',
   'assets/Auto NtM Plotting/port_depths.js?v=5.286',
   'assets/Auto NtM Plotting/ntm_module.js?v=5.286',
-  'assets/Auto NtM Plotting/setsail_core.js?v=5.294',
+  'assets/Auto NtM Plotting/setsail_core.js?v=5.295',
   'assets/Auto NtM Plotting/setroute_brain_calibration.js?v=5.286',
   'assets/Auto NtM Plotting/setsail_wx_synoptic.js?v=5.286',
   'assets/Auto NtM Plotting/route_course_labels.js?v=5.286',
@@ -57,7 +57,7 @@ const OFFLINE_CORE_ASSETS = [
   'assets/geo/setroute_passage_knowledge.json',
   'assets/about/mykhailo_byshliaha.jpg',
   'assets/Auto NtM Plotting/openwaters_chart_layers.js?v=5.289',
-  'assets/Auto NtM Plotting/ais_overlay.js?v=5.294',
+  'assets/Auto NtM Plotting/ais_overlay.js?v=5.295',
   'assets/Auto NtM Plotting/userchart_draw.js?v=5.286',
   'assets/Auto NtM Plotting/setroute_core_a.js?v=5.293',
   'assets/authority-logos/noaa.svg',

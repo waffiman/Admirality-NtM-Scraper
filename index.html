@@ -23626,7 +23626,7 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
   </script>
   <script src="assets/Auto NtM Plotting/openwaters_chart_layers.js?v=5.289"></script>
   <script src="assets/Auto NtM Plotting/port_depths.js?v=5.286"></script>
-  <script src="assets/Auto NtM Plotting/ais_overlay.js?v=5.294"></script>
+  <script src="assets/Auto NtM Plotting/ais_overlay.js?v=5.295"></script>
   <script src="assets/Auto NtM Plotting/userchart_draw.js?v=5.286"></script>
   <!-- SetRoute Core A — standalone skills module (TSS/COLREG…). Edit this file; load BEFORE setsail_core.js -->
   <script src="assets/Auto NtM Plotting/setroute_core_a.js?v=5.293"></script>
@@ -23702,7 +23702,7 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
   </script>
     <script src="assets/Auto NtM Plotting/xlsx.full.min.js"></script>
   <script src="assets/Auto NtM Plotting/tesseract.min.js"></script>
-<script src="assets/Auto NtM Plotting/setsail_core.js?v=5.294"></script>
+<script src="assets/Auto NtM Plotting/setsail_core.js?v=5.295"></script>
 <script src="assets/Auto NtM Plotting/setroute_brain_calibration.js?v=5.286"></script>
 <script>if (typeof window.__setsailToggleNtmSidebar === 'function') { window.toggleNtmSidebar = window.__setsailToggleNtmSidebar; }</script>
 <script src="assets/Auto NtM Plotting/setsail_wx_synoptic.js?v=5.286"></script>
@@ -24374,13 +24374,17 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
       window.addEventListener('load', () => {
         if (navigator.onLine && 'caches' in window && localStorage.getItem('setsail_sw_v511') !== '1') {
           caches.keys().then(keys => Promise.all(
-            keys.filter(k => k !== 'setsail-cache-v5.294.0' && k !== 'setsail-tiles-cache-v5.294.0').map(k => caches.delete(k))
+            keys.filter(k => k !== 'setsail-cache-v5.295.0' && k !== 'setsail-tiles-cache-v5.295.0').map(k => caches.delete(k))
           )).then(() => localStorage.setItem('setsail_sw_v511', '1')).catch(() => {});
         }
 window.SETSAIL_WHATS_NEW = window.SETSAIL_WHATS_NEW || {
+          '5.295.0': [
+            'What\'s New Reload is user-only (no automatic page reload)',
+            'Reload uses a cache-busting navigation for the new build'
+          ],
           '5.294.0': [
             'Own-ship AIS stream updates SetChart at full feed rate',
-            'What\'s New toast with one-click Reload (no hard refresh)',
+            'What\'s New toast with one-click Reload',
             'Forced Panama no longer silently hops to Cape'
           ],
           '5.293.0': [
@@ -24405,20 +24409,21 @@ window.SETSAIL_WHATS_NEW = window.SETSAIL_WHATS_NEW || {
           return (keys.length && pack[keys[0]]) || ['New SetSail build is ready.'];
         }
 
-        function setsailCanSoftAutoReload() {
+        function setsailUserReloadNow() {
+          // User-initiated only. Prefer a cache-busting navigation so the new SW shell/assets load.
           try {
-            if (window.SETROUTE_BUSY) return false;
-            if (window._setsailGpsWatchActive) return false;
-            if (window.SETROUTE_PENDING_PLAN) return false;
-            // Avoid mid-voyage SetChart edits: only auto-reload when Home hero is visible.
-            const hero = document.getElementById('homeHeroViewport');
-            if (hero) {
-              const st = window.getComputedStyle(hero);
-              if (st && st.display === 'none') return false;
+            if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) {
+              navigator.serviceWorker.getRegistration().then(function(reg) {
+                if (reg) { try { reg.update(); } catch (eUp) {} }
+              }).catch(function() {});
             }
-            return true;
-          } catch (e) {
-            return false;
+          } catch (eSw) {}
+          try {
+            var u = new URL(window.location.href);
+            u.searchParams.set('_ss', String(Date.now()));
+            window.location.replace(u.toString());
+          } catch (eRel) {
+            try { window.location.reload(); } catch (eRel2) { window.location.href = window.location.href; }
           }
         }
 
@@ -24460,18 +24465,10 @@ window.SETSAIL_WHATS_NEW = window.SETSAIL_WHATS_NEW || {
           if (btnClose) btnClose.addEventListener('click', close);
           if (btnLater) btnLater.addEventListener('click', close);
           if (btnReload) btnReload.addEventListener('click', function() {
-            try { location.reload(); } catch (eRel) { window.location.href = window.location.href; }
+            setsailUserReloadNow();
           });
-          // Soft auto-reload when safe (Home, not planning / GPS watch).
-          if (setsailCanSoftAutoReload()) {
-            setTimeout(function() {
-              if (!document.getElementById('setsailWhatsNewTip')) return;
-              if (!setsailCanSoftAutoReload()) return;
-              try { location.reload(); } catch (eAuto) {}
-            }, 12000);
-          } else {
-            setTimeout(close, 45000);
-          }
+          // Never auto-reload — only when the user presses Reload.
+          setTimeout(close, 45000);
         }
         window.showSetSailWhatsNew = showSetSailWhatsNew;
         // Back-compat for older SW message handlers
@@ -24485,16 +24482,16 @@ window.SETSAIL_WHATS_NEW = window.SETSAIL_WHATS_NEW || {
         navigator.serviceWorker.addEventListener('controllerchange', () => {
           showSetSailWhatsNew('controller-change');
         });
-        navigator.serviceWorker.register('sw.js?v=5.294', { scope: './', updateViaCache: 'none' })
+        navigator.serviceWorker.register('sw.js?v=5.295', { scope: './', updateViaCache: 'none' })
           .then((reg) => {
-            console.log('[SetSail PWA] Service Worker v5.294 registered, scope:', reg.scope);
+            console.log('[SetSail PWA] Service Worker v5.295 registered, scope:', reg.scope);
             if (navigator.onLine) {
               try { reg.update(); } catch (e) {}
             }
             try {
               const last = localStorage.getItem('setsail_last_seen_sw') || '';
-              if (last && last.indexOf('v5.294') < 0) {
-                setTimeout(function() { showSetSailWhatsNew('setsail-cache-v5.294.0'); }, 1200);
+              if (last && last.indexOf('v5.295') < 0) {
+                setTimeout(function() { showSetSailWhatsNew('setsail-cache-v5.295.0'); }, 1200);
               }
             } catch (eTip) {}
           })
