@@ -23626,10 +23626,10 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
   </script>
   <script src="assets/Auto NtM Plotting/openwaters_chart_layers.js?v=5.289"></script>
   <script src="assets/Auto NtM Plotting/port_depths.js?v=5.286"></script>
-  <script src="assets/Auto NtM Plotting/ais_overlay.js?v=5.286"></script>
+  <script src="assets/Auto NtM Plotting/ais_overlay.js?v=5.294"></script>
   <script src="assets/Auto NtM Plotting/userchart_draw.js?v=5.286"></script>
   <!-- SetRoute Core A — standalone skills module (TSS/COLREG…). Edit this file; load BEFORE setsail_core.js -->
-  <script src="assets/Auto NtM Plotting/setroute_core_a.js?v=5.290"></script>
+  <script src="assets/Auto NtM Plotting/setroute_core_a.js?v=5.293"></script>
     <script>
     // Bulletproof Fallback Guards for Multi-Overlay & Export functions
     if (typeof window.initCategoryPills !== 'function') {
@@ -23702,7 +23702,7 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
   </script>
     <script src="assets/Auto NtM Plotting/xlsx.full.min.js"></script>
   <script src="assets/Auto NtM Plotting/tesseract.min.js"></script>
-<script src="assets/Auto NtM Plotting/setsail_core.js?v=5.290"></script>
+<script src="assets/Auto NtM Plotting/setsail_core.js?v=5.294"></script>
 <script src="assets/Auto NtM Plotting/setroute_brain_calibration.js?v=5.286"></script>
 <script>if (typeof window.__setsailToggleNtmSidebar === 'function') { window.toggleNtmSidebar = window.__setsailToggleNtmSidebar; }</script>
 <script src="assets/Auto NtM Plotting/setsail_wx_synoptic.js?v=5.286"></script>
@@ -24374,67 +24374,127 @@ function calculateWMMDeclination(latDeg, lonDeg, dateObj) {
       window.addEventListener('load', () => {
         if (navigator.onLine && 'caches' in window && localStorage.getItem('setsail_sw_v511') !== '1') {
           caches.keys().then(keys => Promise.all(
-            keys.filter(k => k !== 'setsail-cache-v5.290.0' && k !== 'setsail-tiles-cache-v5.290.0').map(k => caches.delete(k))
+            keys.filter(k => k !== 'setsail-cache-v5.294.0' && k !== 'setsail-tiles-cache-v5.294.0').map(k => caches.delete(k))
           )).then(() => localStorage.setItem('setsail_sw_v511', '1')).catch(() => {});
         }
-function showSetSailHardRefreshTip(cacheLabel) {
+window.SETSAIL_WHATS_NEW = window.SETSAIL_WHATS_NEW || {
+          '5.294.0': [
+            'Own-ship AIS stream updates SetChart at full feed rate',
+            'What\'s New toast with one-click Reload (no hard refresh)',
+            'Forced Panama no longer silently hops to Cape'
+          ],
+          '5.293.0': [
+            'SetRoute freeze after Appraisal fixed',
+            'Panama chain repair only when land hits remain'
+          ]
+        };
+
+        function setsailParseCacheVersion(cacheLabel) {
+          const raw = String(cacheLabel || '');
+          const m = raw.match(/(\d+\.\d+(?:\.\d+)?)/);
+          return m ? m[1] : '';
+        }
+
+        function setsailWhatsNewBullets(ver) {
+          const pack = window.SETSAIL_WHATS_NEW || {};
+          const exact = pack[ver] || pack[ver + '.0'] || null;
+          if (exact && exact.length) return exact;
+          const keys = Object.keys(pack).sort(function(a, b) {
+            return String(b).localeCompare(String(a), undefined, { numeric: true });
+          });
+          return (keys.length && pack[keys[0]]) || ['New SetSail build is ready.'];
+        }
+
+        function setsailCanSoftAutoReload() {
+          try {
+            if (window.SETROUTE_BUSY) return false;
+            if (window._setsailGpsWatchActive) return false;
+            if (window.SETROUTE_PENDING_PLAN) return false;
+            // Avoid mid-voyage SetChart edits: only auto-reload when Home hero is visible.
+            const hero = document.getElementById('homeHeroViewport');
+            if (hero) {
+              const st = window.getComputedStyle(hero);
+              if (st && st.display === 'none') return false;
+            }
+            return true;
+          } catch (e) {
+            return false;
+          }
+        }
+
+        function showSetSailWhatsNew(cacheLabel) {
           try {
             const ver = String(cacheLabel || 'setsail');
-            const seenKey = 'setsail_hard_refresh_tip_' + ver;
+            const seenKey = 'setsail_whats_new_' + ver;
             if (sessionStorage.getItem(seenKey)) return;
             sessionStorage.setItem(seenKey, '1');
             localStorage.setItem('setsail_last_seen_sw', ver);
           } catch (e) {}
-          // Desktop-only tip — mobile has no Ctrl+Shift+R, and the banner is noise there.
-          try {
-            const ua = navigator.userAgent || '';
-            const coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
-            const narrow = window.matchMedia && window.matchMedia('(max-width: 768px)').matches;
-            if (coarse || narrow || /Android|iPhone|iPad|iPod|Mobile/i.test(ua)) return;
-          } catch (eMob) {}
-          if (document.getElementById('setsailHardRefreshTip')) return;
-          const raw = String(cacheLabel || '');
-          const verMatch = raw.match(/v?\d+\.\d+(?:\.\d+)?/i);
-          const verLabel = verMatch
-            ? (verMatch[0].charAt(0).toLowerCase() === 'v' ? verMatch[0] : ('v' + verMatch[0]))
-            : 'latest';
+          if (document.getElementById('setsailWhatsNewTip')) return;
+          const verNum = setsailParseCacheVersion(cacheLabel) || 'latest';
+          const verLabel = verNum.charAt(0).toLowerCase() === 'v' ? verNum : ('v' + verNum);
+          const bullets = setsailWhatsNewBullets(verNum.replace(/^v/i, ''));
           const tip = document.createElement('div');
-          tip.id = 'setsailHardRefreshTip';
+          tip.id = 'setsailWhatsNewTip';
           tip.setAttribute('role', 'status');
-          tip.style.cssText = 'position:fixed;right:16px;bottom:16px;z-index:12000;display:flex;align-items:center;gap:10px;max-width:min(320px,92vw);padding:10px 12px 10px 14px;border-radius:10px;background:rgba(8,15,28,0.92);border:1px solid rgba(148,163,184,0.18);box-shadow:0 10px 28px rgba(0,0,0,0.35);color:#e2e8f0;font:500 0.78rem/1.35 Segoe UI,system-ui,sans-serif;backdrop-filter:blur(8px);';
+          tip.style.cssText = 'position:fixed;right:16px;bottom:16px;z-index:12000;display:flex;flex-direction:column;gap:8px;max-width:min(340px,92vw);padding:12px 14px;border-radius:12px;background:rgba(8,15,28,0.94);border:1px solid rgba(56,189,248,0.28);box-shadow:0 12px 32px rgba(0,0,0,0.4);color:#e2e8f0;font:500 0.78rem/1.4 Segoe UI,system-ui,sans-serif;backdrop-filter:blur(10px);';
           tip.innerHTML =
-            '<div style="min-width:0;flex:1;">' +
-              '<div style="color:#94a3b8;font-size:0.68rem;margin-bottom:2px;">Update ' + verLabel + '</div>' +
-              '<div style="color:#f1f5f9;">Ctrl+Shift+R <span style="color:#64748b;font-weight:500;">· Mac ⌘⇧R</span></div>' +
+            '<div style="display:flex;align-items:flex-start;gap:8px;">' +
+              '<div style="min-width:0;flex:1;">' +
+                '<div style="color:#38bdf8;font-size:0.72rem;font-weight:700;letter-spacing:0.02em;">What\'s New · ' + verLabel + '</div>' +
+                '<ul style="margin:6px 0 0;padding:0 0 0 1.1em;color:#cbd5e1;font-size:0.74rem;">' +
+                  bullets.slice(0, 4).map(function(b) { return '<li style="margin:0 0 3px;">' + String(b).replace(/</g, '&lt;') + '</li>'; }).join('') +
+                '</ul>' +
+              '</div>' +
+              '<button type="button" id="setsailWhatsNewClose" aria-label="Dismiss" style="flex:0 0 auto;width:28px;height:28px;border:none;border-radius:8px;background:transparent;color:#94a3b8;cursor:pointer;font-size:1.1rem;line-height:1;">×</button>' +
             '</div>' +
-            '<button type="button" id="setsailHardRefreshTipClose" aria-label="Dismiss" style="flex:0 0 auto;width:28px;height:28px;border:none;border-radius:8px;background:transparent;color:#94a3b8;cursor:pointer;font-size:1.1rem;line-height:1;">×</button>';
+            '<div style="display:flex;gap:8px;justify-content:flex-end;">' +
+              '<button type="button" id="setsailWhatsNewLater" style="border:1px solid rgba(148,163,184,0.25);background:transparent;color:#94a3b8;border-radius:8px;padding:6px 10px;cursor:pointer;font:600 0.72rem Segoe UI,system-ui,sans-serif;">Later</button>' +
+              '<button type="button" id="setsailWhatsNewReload" style="border:none;background:#0ea5e9;color:#0f172a;border-radius:8px;padding:6px 12px;cursor:pointer;font:700 0.72rem Segoe UI,system-ui,sans-serif;">Reload</button>' +
+            '</div>';
           document.body.appendChild(tip);
-          const close = () => { try { tip.remove(); } catch (e) {} };
-          const btn = tip.querySelector('#setsailHardRefreshTipClose');
-          if (btn) btn.addEventListener('click', close);
-          setTimeout(close, 22000);
+          const close = function() { try { tip.remove(); } catch (e) {} };
+          const btnClose = tip.querySelector('#setsailWhatsNewClose');
+          const btnLater = tip.querySelector('#setsailWhatsNewLater');
+          const btnReload = tip.querySelector('#setsailWhatsNewReload');
+          if (btnClose) btnClose.addEventListener('click', close);
+          if (btnLater) btnLater.addEventListener('click', close);
+          if (btnReload) btnReload.addEventListener('click', function() {
+            try { location.reload(); } catch (eRel) { window.location.href = window.location.href; }
+          });
+          // Soft auto-reload when safe (Home, not planning / GPS watch).
+          if (setsailCanSoftAutoReload()) {
+            setTimeout(function() {
+              if (!document.getElementById('setsailWhatsNewTip')) return;
+              if (!setsailCanSoftAutoReload()) return;
+              try { location.reload(); } catch (eAuto) {}
+            }, 12000);
+          } else {
+            setTimeout(close, 45000);
+          }
         }
-        window.showSetSailHardRefreshTip = showSetSailHardRefreshTip;
+        window.showSetSailWhatsNew = showSetSailWhatsNew;
+        // Back-compat for older SW message handlers
+        window.showSetSailHardRefreshTip = showSetSailWhatsNew;
 
         navigator.serviceWorker.addEventListener('message', (ev) => {
           if (ev && ev.data && ev.data.type === 'SETSAIL_SW_UPDATED') {
-            showSetSailHardRefreshTip(ev.data.cache || 'updated');
+            showSetSailWhatsNew(ev.data.cache || 'updated');
           }
         });
         navigator.serviceWorker.addEventListener('controllerchange', () => {
-          showSetSailHardRefreshTip('controller-change');
+          showSetSailWhatsNew('controller-change');
         });
-        navigator.serviceWorker.register('sw.js?v=5.286', { scope: './', updateViaCache: 'none' })
+        navigator.serviceWorker.register('sw.js?v=5.294', { scope: './', updateViaCache: 'none' })
           .then((reg) => {
-            console.log('[SetSail PWA] Service Worker v5.286 registered, scope:', reg.scope);
+            console.log('[SetSail PWA] Service Worker v5.294 registered, scope:', reg.scope);
             if (navigator.onLine) {
               try { reg.update(); } catch (e) {}
             }
-            // If SW cache name advanced since last visit, tip on Home without forcing reload
             try {
               const last = localStorage.getItem('setsail_last_seen_sw') || '';
-              if (last && last.indexOf('v5.286') < 0) {
-                setTimeout(function() { showSetSailHardRefreshTip('setsail-cache-v5.289.0'); }, 1200);
+              if (last && last.indexOf('v5.294') < 0) {
+                setTimeout(function() { showSetSailWhatsNew('setsail-cache-v5.294.0'); }, 1200);
               }
             } catch (eTip) {}
           })

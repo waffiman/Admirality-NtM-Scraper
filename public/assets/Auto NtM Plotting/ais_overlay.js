@@ -756,6 +756,7 @@
         Number.isFinite(next.lon)
       ) {
         if (typeof window.syncMyVesselFromLiveAis === "function") {
+          next.fromLiveStream = true;
           window.syncMyVesselFromLiveAis(next);
         }
       }

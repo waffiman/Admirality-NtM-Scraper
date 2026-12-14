@@ -1929,6 +1929,17 @@ async function refreshOwnVesselFromAis(opts) {
     const hasExplicitTs = parsedHitMs > 0;
     const hitMs = hasExplicitTs ? parsedHitMs : getSetSailUtcNowMs();
 
+    // Live AIS stream owns the icon — do not let a slower HTTP poll rewind/overwrite it.
+    try {
+      const streamAt = Number(window._setsailOwnAisStreamLiveAt) || 0;
+      if (streamAt > 0 && (Date.now() - streamAt) < 90000 && Number.isFinite(prevFixMs) && prevFixMs > 0) {
+        if (hitMs <= prevFixMs + 2000) {
+          if (getDrActiveRouteId()) applyOwnVesselDeadReckoning({ toast: false, visual: true });
+          return;
+        }
+      }
+    } catch (eStreamGuard) {}
+
     const anchorLat = isValidVesselLatLon(prev.aisFixLat, prev.aisFixLon)
       ? Number(prev.aisFixLat)
       : Number(prev.aisLastFixLat);
@@ -3526,6 +3537,14 @@ function isMapWatchingOwnShip() {
 
 function ownShipNetworkPollMs() {
 
+  // While AIS stream is feeding My Vessel, HTTP poll is backup only (avoid fighting live frames).
+  try {
+    const streamAt = Number(window._setsailOwnAisStreamLiveAt) || 0;
+    if (streamAt > 0 && (Date.now() - streamAt) < 90000) {
+      return 120 * 1000;
+    }
+  } catch (eStreamPoll) {}
+
   return isMapWatchingOwnShip() ? OWN_AIS_REFRESH_NEAR_MS : OWN_AIS_REFRESH_MS;
 
 }
@@ -4457,10 +4476,20 @@ function syncMyVesselFromLiveAis(t) {
       hasAnchor &&
       Math.abs(lat - anchorLat) < 1e-4 &&
       Math.abs(lon - anchorLon) < 1e-4;
+    const inCog = t.cog != null && Number.isFinite(Number(t.cog)) ? Number(t.cog) : null;
+    const inHdg = t.heading != null && Number.isFinite(Number(t.heading)) && Number(t.heading) < 360 ? Number(t.heading) : null;
+    const inSog = t.sog != null && Number.isFinite(Number(t.sog)) ? Number(t.sog) : null;
+    const kinematicsChanged = (
+      (inSog != null && (!Number.isFinite(Number(prev.aisFixSog)) || Math.abs(inSog - Number(prev.aisFixSog)) >= 0.05)) ||
+      (inCog != null && (!Number.isFinite(Number(prev.aisFixCog)) || Math.abs((((inCog - Number(prev.aisFixCog)) + 540) % 360) - 180) >= 0.5)) ||
+      (inHdg != null && (!Number.isFinite(Number(prev.heading)) || Math.abs((((inHdg - Number(prev.heading)) + 540) % 360) - 180) >= 0.5))
+    );
+    // Live stream: never drop a PositionReport that only refreshes SOG/COG/HDG on the same cell.
+    const fromLiveStream = !!(t.liveCoords || t.fromLiveStream || t.positionFromReport);
 
     if (
       hasAnchor &&
-      ((sameAnchor && (!hasExplicitTs || incomingTs <= prevFixMs + 2000)) ||
+      ((sameAnchor && (!hasExplicitTs || incomingTs <= prevFixMs + 2000) && !(fromLiveStream && kinematicsChanged)) ||
         (!isLive && hasExplicitTs && incomingTs <= prevFixMs && !spatialSupersede))
     ) {
 
@@ -4504,6 +4533,9 @@ function syncMyVesselFromLiveAis(t) {
   const keepCog = isDrOnRails ? prev.cog : (t.cog != null && Number.isFinite(Number(t.cog)) ? Number(t.cog) : prev.cog);
   const keepHdg = isDrOnRails ? prev.heading : (t.heading != null && Number(t.heading) < 360 ? Number(t.heading) : prev.heading);
   const keepSog = isDrOnRails ? prev.sog : (t.sog != null && Number.isFinite(Number(t.sog)) ? Number(t.sog) : prev.sog);
+  if (t.liveCoords || t.fromLiveStream || t.positionFromReport) {
+    try { window._setsailOwnAisStreamLiveAt = Date.now(); } catch (eLiveAt) {}
+  }
 
   const updated = Object.assign({}, prev, {
 
@@ -4577,7 +4609,15 @@ function syncMyVesselFromLiveAis(t) {
 
   userVessel = updated;
 
-  if (typeof persistUserVessel === "function") persistUserVessel();
+  // Stream can fire every few seconds — plot immediately, persist on a short cadence only.
+  const fromLiveStreamPersist = !!(t.liveCoords || t.fromLiveStream || t.positionFromReport);
+  if (typeof persistUserVessel === "function") {
+    if (fromLiveStreamPersist) {
+      persistUserVessel({ visualDr: true });
+    } else {
+      persistUserVessel();
+    }
+  }
 
 
 
@@ -16288,13 +16328,19 @@ function plotUserVessel(lat, lon, source = "manual", skipFly = false) {
 
   }
 
-  // Avoid writing localStorage on every 2s visual tick — only persist on real fixes / slower cadence
+  // Avoid writing localStorage on every stream/DR tick — plot stays max-rate; durable store is slower.
 
   const isVisualSrc = /dr|ais-dr/i.test(String(source || ""));
+  let streamHot = false;
+  try {
+    const streamAt = Number(window._setsailOwnAisStreamLiveAt) || 0;
+    streamHot = streamAt > 0 && (Date.now() - streamAt) < 90000;
+  } catch (eHot) {}
+  const throttlePersist = isVisualSrc || (streamHot && /^AIS$/i.test(String(source || "")));
 
-  if (!isVisualSrc || !window._setsailOwnShipPersistAt || (Date.now() - window._setsailOwnShipPersistAt > 15000)) {
+  if (!throttlePersist || !window._setsailOwnShipPersistAt || (Date.now() - window._setsailOwnShipPersistAt > 15000)) {
 
-    persistUserVessel({ visualDr: isVisualSrc });
+    persistUserVessel({ visualDr: throttlePersist });
 
     window._setsailOwnShipPersistAt = Date.now();
 
