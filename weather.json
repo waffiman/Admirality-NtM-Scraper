@@ -1,76 +1,58 @@
 {
-  "synopticCycle": "1200 UTC",
-  "lastSyncUtc": "2026-12-14T12:44:21.604021+00:00",
+  "synopticCycle": "1000 UTC",
+  "lastSyncUtc": "2026-12-15T10:35:49.372279+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
       "id": "SH-05",
       "name": "Hurricane BERTRAND",
       "shortName": "Bertrand",
-      "category": "Category 3 Hurricane (JTWC)",
+      "category": "Category 2 Hurricane (JTWC)",
       "center": [
-        -16.2,
-        67.5
+        -19.9,
+        67.6
       ],
-      "centralPressure": 961,
-      "maxWinds": 100,
-      "gusts": 125,
-      "movement": "S at 5 kts",
-      "dangerRadiusNm": 120,
+      "centralPressure": 977,
+      "maxWinds": 90,
+      "gusts": 112,
+      "movement": "SSE at 4 kts",
+      "dangerRadiusNm": 108,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -17.2,
-            67.5
+            -20.6,
+            67.9
           ],
-          "winds": 95,
+          "winds": 75,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -18.9,
-            67.4
+            -21.7,
+            68.4
           ],
-          "winds": 90,
+          "winds": 60,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            -20.8,
-            67.8
+            -22.2,
+            69.2
           ],
-          "winds": 75,
+          "winds": 45,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            -22.0,
-            68.4
+            -22.2,
+            70.3
           ],
-          "winds": 60,
+          "winds": 35,
           "radiusNm": 107
-        },
-        {
-          "tau": 60,
-          "coords": [
-            -22.8,
-            69.4
-          ],
-          "winds": 50,
-          "radiusNm": 124
-        },
-        {
-          "tau": 72,
-          "coords": [
-            -23.0,
-            70.7
-          ],
-          "winds": 40,
-          "radiusNm": 140
         }
       ]
     },
@@ -78,79 +60,52 @@
       "id": "SH-07",
       "name": "Hurricane YANI",
       "shortName": "Yani",
-      "category": "Category 2 Hurricane (JTWC)",
+      "category": "Category 1 Hurricane (JTWC)",
       "center": [
-        -10.5,
-        -165.4
+        -11.3,
+        -165.8
       ],
-      "centralPressure": 970,
-      "maxWinds": 85,
-      "gusts": 106,
-      "movement": "S at 3 kts",
-      "dangerRadiusNm": 102,
+      "centralPressure": 980,
+      "maxWinds": 70,
+      "gusts": 88,
+      "movement": "SSE at 2 kts",
+      "dangerRadiusNm": 84,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -11.0,
-            -165.3
+            -11.6,
+            -165.7
           ],
-          "winds": 80,
+          "winds": 60,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
             -11.5,
-            -165.3
+            -165.5
           ],
-          "winds": 80,
+          "winds": 50,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            -11.9,
+            -11.3,
             -165.4
           ],
-          "winds": 85,
+          "winds": 40,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            -12.2,
-            -165.4
-          ],
-          "winds": 80,
-          "radiusNm": 107
-        },
-        {
-          "tau": 60,
-          "coords": [
-            -12.3,
+            -11.1,
             -165.5
           ],
-          "winds": 70,
-          "radiusNm": 124
-        },
-        {
-          "tau": 72,
-          "coords": [
-            -12.3,
-            -165.6
-          ],
-          "winds": 55,
-          "radiusNm": 140
-        },
-        {
-          "tau": 84,
-          "coords": [
-            -12.0,
-            -166.1
-          ],
-          "winds": 40,
-          "radiusNm": 157
+          "winds": 30,
+          "radiusNm": 107
         }
       ]
     }
@@ -164,9 +119,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 7.8,
-      "swellPeriod": 13,
-      "swellDir": "WSW"
+      "waveHeight": 5.3,
+      "swellPeriod": 11,
+      "swellDir": "W"
     },
     {
       "id": "W2",
@@ -176,31 +131,31 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 2.8,
-      "swellPeriod": 9,
-      "swellDir": "SSW"
+      "waveHeight": 2.5,
+      "swellPeriod": 8,
+      "swellDir": "WSW"
     },
     {
       "id": "WS1",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -16.2,
-        67.5
+        -19.9,
+        67.6
       ],
-      "radiusNm": 240,
-      "waveHeight": 5.4,
+      "radiusNm": 216,
+      "waveHeight": 5.8,
       "swellPeriod": 9,
-      "swellDir": "NNW"
+      "swellDir": "N"
     },
     {
       "id": "WS2",
       "name": "Yani Cyclonic Wave Field",
       "center": [
-        -10.5,
-        -165.4
+        -11.3,
+        -165.8
       ],
-      "radiusNm": 204,
-      "waveHeight": 5.2,
+      "radiusNm": 168,
+      "waveHeight": 4.8,
       "swellPeriod": 8,
       "swellDir": "N"
     }
@@ -208,20 +163,20 @@
   "pressureCenters": [
     {
       "type": "L",
-      "value": 961,
+      "value": 977,
       "name": "Hurricane BERTRAND Core Low",
       "coords": [
-        -16.2,
-        67.5
+        -19.9,
+        67.6
       ]
     },
     {
       "type": "L",
-      "value": 970,
+      "value": 980,
       "name": "Hurricane YANI Core Low",
       "coords": [
-        -10.5,
-        -165.4
+        -11.3,
+        -165.8
       ]
     },
     {
@@ -255,21 +210,21 @@
   "windVectors": [
     {
       "coords": [
-        -15.9,
-        67.8
+        -19.6,
+        67.9
       ],
       "dir": 200,
-      "speed": 100,
-      "label": "100 kts (Bertrand)"
+      "speed": 90,
+      "label": "90 kts (Bertrand)"
     },
     {
       "coords": [
-        -10.2,
-        -165.1
+        -11.0,
+        -165.5
       ],
       "dir": 160,
-      "speed": 85,
-      "label": "85 kts (Yani)"
+      "speed": 70,
+      "label": "70 kts (Yani)"
     }
   ]
 }
