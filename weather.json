@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "1500 UTC",
-  "lastSyncUtc": "2026-12-16T15:52:39.163899+00:00",
+  "synopticCycle": "2200 UTC",
+  "lastSyncUtc": "2026-12-16T22:55:48.815748+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,13 +9,13 @@
       "shortName": "Bertrand",
       "category": "Tropical Storm (JTWC)",
       "center": [
-        -21.4,
-        68.0
+        -21.1,
+        68.4
       ],
-      "centralPressure": 996,
+      "centralPressure": 1003,
       "maxWinds": 45,
       "gusts": 56,
-      "movement": "ENE at 3 kts",
+      "movement": "E at 1 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
@@ -44,41 +44,23 @@
       "shortName": "Yani",
       "category": "Tropical Storm (JTWC)",
       "center": [
-        -11.0,
-        -165.2
+        -10.5,
+        -165.7
       ],
-      "centralPressure": 999,
-      "maxWinds": 55,
-      "gusts": 69,
-      "movement": "ENE at 1 kts",
-      "dangerRadiusNm": 66,
+      "centralPressure": 1000,
+      "maxWinds": 35,
+      "gusts": 44,
+      "movement": "NW at 1 kts",
+      "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -10.9,
-            -165.0
-          ],
-          "winds": 45,
-          "radiusNm": 56
-        },
-        {
-          "tau": 24,
-          "coords": [
-            -10.6,
-            -164.9
-          ],
-          "winds": 35,
-          "radiusNm": 73
-        },
-        {
-          "tau": 36,
-          "coords": [
             -10.3,
-            -164.9
+            -165.9
           ],
-          "winds": 30,
-          "radiusNm": 90
+          "winds": 25,
+          "radiusNm": 56
         }
       ]
     }
@@ -92,7 +74,7 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 5.3,
+      "waveHeight": 6.4,
       "swellPeriod": 10,
       "swellDir": "W"
     },
@@ -105,51 +87,51 @@
       ],
       "radiusNm": 300,
       "waveHeight": 3.2,
-      "swellPeriod": 11,
+      "swellPeriod": 10,
       "swellDir": "W"
     },
     {
       "id": "WS1",
       "name": "Bertrand Cyclonic Wave Field",
       "center": [
-        -21.4,
-        68.0
+        -21.1,
+        68.4
       ],
       "radiusNm": 150,
       "waveHeight": 2.5,
       "swellPeriod": 8,
-      "swellDir": "SSE"
+      "swellDir": "WSW"
     },
     {
       "id": "WS2",
       "name": "Yani Cyclonic Wave Field",
       "center": [
-        -11.0,
-        -165.2
+        -10.5,
+        -165.7
       ],
       "radiusNm": 150,
-      "waveHeight": 3.1,
-      "swellPeriod": 9,
-      "swellDir": "ESE"
+      "waveHeight": 2.8,
+      "swellPeriod": 10,
+      "swellDir": "SE"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 996,
+      "value": 1003,
       "name": "Tropical Storm BERTRAND Core Low",
       "coords": [
-        -21.4,
-        68.0
+        -21.1,
+        68.4
       ]
     },
     {
       "type": "L",
-      "value": 999,
+      "value": 1000,
       "name": "Tropical Storm YANI Core Low",
       "coords": [
-        -11.0,
-        -165.2
+        -10.5,
+        -165.7
       ]
     },
     {
@@ -183,8 +165,8 @@
   "windVectors": [
     {
       "coords": [
-        -21.1,
-        68.3
+        -20.8,
+        68.7
       ],
       "dir": 200,
       "speed": 45,
@@ -192,12 +174,12 @@
     },
     {
       "coords": [
-        -10.7,
-        -164.9
+        -10.2,
+        -165.4
       ],
       "dir": 160,
-      "speed": 55,
-      "label": "55 kts (Yani)"
+      "speed": 35,
+      "label": "35 kts (Yani)"
     }
   ]
 }
