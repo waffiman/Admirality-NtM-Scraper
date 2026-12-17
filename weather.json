@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "0300 UTC",
-  "lastSyncUtc": "2026-12-17T03:03:29.795277+00:00",
+  "synopticCycle": "1000 UTC",
+  "lastSyncUtc": "2026-12-17T10:48:53.953662+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -37,32 +37,6 @@
           "radiusNm": 73
         }
       ]
-    },
-    {
-      "id": "SH-07",
-      "name": "Tropical Storm YANI",
-      "shortName": "Yani",
-      "category": "Tropical Storm (JTWC)",
-      "center": [
-        -10.5,
-        -165.7
-      ],
-      "centralPressure": 1000,
-      "maxWinds": 35,
-      "gusts": 44,
-      "movement": "NW at 1 kts",
-      "dangerRadiusNm": 65,
-      "forecastTrack": [
-        {
-          "tau": 12,
-          "coords": [
-            -10.3,
-            -165.9
-          ],
-          "winds": 25,
-          "radiusNm": 56
-        }
-      ]
     }
   ],
   "waves": [
@@ -74,9 +48,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 7.2,
-      "swellPeriod": 10,
-      "swellDir": "W"
+      "waveHeight": 7.0,
+      "swellPeriod": 11,
+      "swellDir": "WNW"
     },
     {
       "id": "W2",
@@ -86,9 +60,9 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.2,
-      "swellPeriod": 10,
-      "swellDir": "W"
+      "waveHeight": 3.1,
+      "swellPeriod": 9,
+      "swellDir": "WNW"
     },
     {
       "id": "WS1",
@@ -98,21 +72,9 @@
         68.4
       ],
       "radiusNm": 150,
-      "waveHeight": 2.5,
-      "swellPeriod": 9,
+      "waveHeight": 2.6,
+      "swellPeriod": 11,
       "swellDir": "S"
-    },
-    {
-      "id": "WS2",
-      "name": "Yani Cyclonic Wave Field",
-      "center": [
-        -10.5,
-        -165.7
-      ],
-      "radiusNm": 150,
-      "waveHeight": 2.9,
-      "swellPeriod": 10,
-      "swellDir": "SE"
     }
   ],
   "pressureCenters": [
@@ -123,15 +85,6 @@
       "coords": [
         -21.1,
         68.4
-      ]
-    },
-    {
-      "type": "L",
-      "value": 1000,
-      "name": "Tropical Storm YANI Core Low",
-      "coords": [
-        -10.5,
-        -165.7
       ]
     },
     {
@@ -171,15 +124,6 @@
       "dir": 200,
       "speed": 45,
       "label": "45 kts (Bertrand)"
-    },
-    {
-      "coords": [
-        -10.2,
-        -165.4
-      ],
-      "dir": 160,
-      "speed": 35,
-      "label": "35 kts (Yani)"
     }
   ]
 }
