@@ -1,44 +1,8 @@
 {
-  "synopticCycle": "1000 UTC",
-  "lastSyncUtc": "2026-12-17T10:48:53.953662+00:00",
+  "synopticCycle": "1700 UTC",
+  "lastSyncUtc": "2026-12-17T17:06:23.109449+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
-  "storms": [
-    {
-      "id": "SH-05",
-      "name": "Tropical Storm BERTRAND",
-      "shortName": "Bertrand",
-      "category": "Tropical Storm (JTWC)",
-      "center": [
-        -21.1,
-        68.4
-      ],
-      "centralPressure": 1003,
-      "maxWinds": 45,
-      "gusts": 56,
-      "movement": "E at 1 kts",
-      "dangerRadiusNm": 65,
-      "forecastTrack": [
-        {
-          "tau": 12,
-          "coords": [
-            -21.1,
-            68.5
-          ],
-          "winds": 35,
-          "radiusNm": 56
-        },
-        {
-          "tau": 24,
-          "coords": [
-            -20.7,
-            68.9
-          ],
-          "winds": 30,
-          "radiusNm": 73
-        }
-      ]
-    }
-  ],
+  "storms": [],
   "waves": [
     {
       "id": "W1",
@@ -48,7 +12,7 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 7.0,
+      "waveHeight": 5.7,
       "swellPeriod": 11,
       "swellDir": "WNW"
     },
@@ -60,33 +24,12 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.1,
+      "waveHeight": 2.9,
       "swellPeriod": 9,
       "swellDir": "WNW"
-    },
-    {
-      "id": "WS1",
-      "name": "Bertrand Cyclonic Wave Field",
-      "center": [
-        -21.1,
-        68.4
-      ],
-      "radiusNm": 150,
-      "waveHeight": 2.6,
-      "swellPeriod": 11,
-      "swellDir": "S"
     }
   ],
   "pressureCenters": [
-    {
-      "type": "L",
-      "value": 1003,
-      "name": "Tropical Storm BERTRAND Core Low",
-      "coords": [
-        -21.1,
-        68.4
-      ]
-    },
     {
       "type": "H",
       "value": 1026,
@@ -115,15 +58,5 @@
       ]
     }
   ],
-  "windVectors": [
-    {
-      "coords": [
-        -20.8,
-        68.7
-      ],
-      "dir": 200,
-      "speed": 45,
-      "label": "45 kts (Bertrand)"
-    }
-  ]
+  "windVectors": []
 }
