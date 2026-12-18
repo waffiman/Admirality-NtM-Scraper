@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T01:15:27Z",
-  "generatedAt": "2026-12-18T01:15:27Z",
+  "updatedAt": "2026-12-18T07:48:50Z",
+  "generatedAt": "2026-12-18T07:48:50Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -11,8 +11,554 @@
     "Hellenic Shipping News",
     "Container News"
   ],
-  "totalArticles": 50,
+  "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-8378BD1D7B",
+      "title": "Container fires dominate safety forum meeting",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/containers/container-fires-dominate-safety-forum-meeting",
+      "publishedAt": "2026-12-18T07:25:40Z",
+      "category": "Navigation & Safety",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "container",
+        "safety"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt3587c8042e70936a/6922e826fb8255006449a1e6/ONE-Henry-Hudson-fire-1-Credit-LA-Fire-Department.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Container ships must be prepared for a sustained cargo-fire response at sea, the Container Ship Safety Forum (CSSF) hears",
+      "body": "Container ships must be prepared for a sustained cargo-fire response at sea, the Container Ship Safety Forum (CSSF) hears",
+      "takeaways": [
+        "Container ships must be prepared for a sustained cargo-fire response at sea, the Container Ship Safety Forum (CSSF) hears",
+        "Operational Area: Global Maritime.",
+        "Watchkeepers transiting affected waters should cross-check active NAVAREA & UKMTO advisories on SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-8F96E3BA0E",
+      "title": "2026: The year shipping monetised mayhem",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
+      "publishedAt": "2026-12-18T07:21:00Z",
+      "category": "Weather & Cyclones",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Suez Canal & Eastern Med",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "container",
+        "port",
+        "hormuz",
+        "suez"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Picture-of-the-year-2026-300x169.jpg",
+      "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s accession to the World Trade Organization in December...",
+      "body": "Containers Contributions Dry Cargo Environment Gas Operations Ports and Logistics Regulatory Shipyards Tankers Tech 2026: The year shipping monetised mayhem Sam Chambers December 18, 2026 0 398 6 minutes read Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s accession to the World Trade Organization in December 2001. The collapse of Lehman Brothers in September 2008. The arrival of covid in March 2020. Russia’s invasion of Ukraine in February 2022. I would argue that February 28, 2026 deserves a place alongside them. The US and Israeli attacks on Iran, followed by the effective closure of the Strait of Hormuz, changed the economics of shipping almost overnight. What followed was a freight market beyond the wildest dreams of most shipowners. In October, the ClarkSea Index reached $84,951 a day, roughly 68% above its previous historical peak, recorded at the height of the Chinese supercycle in 2007. We witnessed tanker earnings assessments requiring seven digits. Clarksons valued a five-year-old VLCC at $215m, against $131m for a newbuilding. Even a 15-year-old VLCC was assessed at $160m. I never thought I would see numbers like these. What makes the current boom so remarkable is that it has not been driven by spectacular global economic growth. Quite the opposite. The great shipping supercycle of the 2000s was built on globalisation. The extraordinary shipping markets of the 2020s have increasingly been built on the fragmentation of globalisation. And 2026 has been the most extreme manifestation of that. Shipping is essentially selling distance, and the world has become a much bigger place. Cargoes are travelling further, vessels are waiting longer, trading routes are being redrawn and enormous amounts of capacity are being absorbed by geopolitical disruption. Shipping is monetising inefficiency on an industrial scale. Hats off to Ga-Hyun Chung and Gianluigi Aponte, the heads of Sinokor and MSC, respectively, for their inspired timing in the VLCC and container markets. But what happens when some of this geopolitical disruption eventually disappears? What happens if Hormuz returns to normal, Suez becomes the default route again and the Black Sea enjoys something approaching peace? Shipping has a habit of mistaking a favourable market for individual business genius. That often leads to ships being ordered at precisely the wrong moment. And, my goodness, have owners been ordering. The containership orderbook now stands at half the existing fleet. More than 6m teu is scheduled for delivery in 2028 alone. Tanker ordering is running at levels not witnessed in decades, while China’s shipyards are expanding at a quite extraordinary pace with Hengli’s expansion in Dalian being one of the stories of the year. At our Maritime CEO Forum in Monaco , Star Bulk’s Milena Pappas described the return of dormant Chinese shipyards as zombies coming back from the dead. Some new yards are apparently asking owners to source their own engines. Clarksons is tracking around 225 shipyard expansion projects worldwide, more than three-quarters of them in China. Anyone who lived through 2008 should be experiencing at least a mild sense of déjà vu. The difference this time is that so much of today’s vessel demand is predicated on a dislocated world. We are building ships for a particular geopolitical moment. The question is whether that moment will still exist when they deliver. Even more extraordinary is that this shipbuilding boom is happening alongside the longest sustained ship recycling depression in more than half a century. Nearly 20% of the global merchant fleet is now aged 20 or older, compared with just 12% in 2021. Less than 0.5% of global tonnage has been scrapped annually for five consecutive years. Never has it been so lucrative to own a ship while being so perilous to work on one We spend endless hours discussing the futuristic ships of 2050 while paying insufficient attention to the condition of the ships built in 2005 that are still trading today. It is a subject with enormous ramifications for safety, insurance, crewing, classification and environmental performance. Another feature of 2026 that fascinates me is the way the global merchant fleet is ceasing to operate as one truly global fleet. At Splash Singapore, Norden boss Jan Rindbo described how shipping is fragmenting into smaller pools of tonnage. Sanctions, environmental regulations, geopolitical allegiances, ship age restrictions and charterer requirements increasingly determine which vessels are eligible to carry which cargoes. We might have enough ships globally on paper, but that does not necessarily mean we have enough suitable ships for a particular trade. It is a profound change that challenges some of the most basic assumptions underpinning traditional shipping market forecasts. Yet amid all the war-related headlines, one of the most significant developments of the year has been taking place thousands of miles from the Middle East. Guinea is rapidly becoming a dry bulk superpower. The Simandou iron ore project, which started exporting late last year, has transformed the country’s place in maritime trade. In October, Guinea overtook South Africa to become the world’s third-largest seaborne iron ore exporter. Guinea accounted for just 3% of global iron ore cargo volumes that month but 6% of tonne-mile demand. The voyage from Guinea to China is more than three times the distance of the equivalent trade from Western Australia. With Simandou ultimately targeting annual production of 120m tonnes, this is a genuinely structural change in shipping geography. There is an interesting geopolitical dimension too. China is not simply buying the iron ore. Chinese companies are involved in the mines, railways, ports, financing and ships needed to transport it. On the environmental front, 2026 has been something of a lost year. The failure to adopt the IMO’s Net-Zero Framework has left shipowners facing some enormously expensive investment decisions without a clear regulatory roadmap. Technology, by contrast, is advancing at a breathtaking pace. Artificial intelligence, robotics, autonomous navigation and near-ubiquitous connectivity are beginning to change the economics of running ships. I have become much more convinced of AI’s practical significance over the past year. Not so long ago, much of the maritime AI conversation struck me as marketing. Today, through our own experience at Splash and the developments we cover at SplashTech , it is becoming clear that established working practices are being rewritten. I suspect AI will transform shipping offices long before it eliminates crews at sea. For us at Splash , 2026 has been a transformational year too. We have expanded our editorial coverage with SplashTech , Splash Ports , Splash Cruise and Splash Crew , alongside the main site, while launching Splash Singapore and continuing to develop Geneva Dry . We’ve already welcomed more than a million extra visitors to Splash compared to the full year total in 2025, no mean achievement in an era where AI is sorely hitting viewing figures at many news organisations around the world. Of all the contributions we published this year, one stands out. Captain Mohit Kohli’s Master under fire: Inside a merchant ship trapped in the Gulf war zone was a powerful first-hand account of a master attempting to keep his crew safe as missiles and drones turned a commercial shipping route into a battlefield. It brought home the enormous disparity between the fortunes of those who own ships and the experiences of those who work on them. One of the industry’s great contradictions is that shipping’s financial prosperity has not translated into anything resembling a golden age for seafaring. There’s a demographic timebomb waiting out at sea. So where does all this leave us heading into 2027? I was amused by BRS’s latest tanker market report, aptly titled Forecasting the unforecastable . The shipbroker presented three scenarios for average VLCC earnings on the Gulf of Oman-China route next year: $30,000, $260,000 and $800,000 a day. When your lowest and highest projections for the same ship differ by a factor of nearly 27, perhaps it is time to put away the Excel spreadsheet and start studying international relations. I would love to play a game of stick the tail on the donkey with shipping analysts at the moment. Shipping is monetising inefficiency on an industrial scale I began my career just as China was joining the WTO. I subsequently witnessed the greatest shipping supercycle in history, its spectacular collapse, a lost decade and the pandemic’s quite bonkers freight markets. This year feels every bit as significant as any of those periods. What makes the 2020s different is that several assumptions underpinning modern merchant shipping are being challenged simultaneously: freedom of navigation, globalisation, the availability of cheap marine fuels, the political neutrality of merchant ships and even the nature of the global fleet itself. I remain enormously optimistic about shipping’s long-term relevance. The industry has an extraordinary ability to adapt to whatever the world throws at it. I am considerably less optimistic about the world in which shipping is operating. The industry’s greatest commercial challenge now is working out how much of its prosperity is structural and how much is simply a war premium. I would rather be reporting on a freight market driven by prosperity than one driven by missiles. Never has it been so lucrative to own a ship while being so perilous to work on one. Splash journalists will continue to update all sites through to the end of the year, with regular newsletters now taking a short holiday through to the start of 2027. And with that, the final thoughts go to our cartoonist, The Freaky Wave . Sam Chambers December 18, 2026 0 398 6 minutes read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "When maritime historians eventually look back at the first quarter of this century, certain dates will stand out.",
+        "China’s accession to the World Trade Organization in December 2001.",
+        "The collapse of Lehman Brothers in September 2008."
+      ],
+      "readingMinutes": 9,
+      "readMinutes": 9
+    },
+    {
+      "id": "SN-9E47E47DD5",
+      "title": "Germany threatens shadow fleet boardings",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/germany-threatens-shadow-fleet-boardings/",
+      "publishedAt": "2026-12-18T07:20:49Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "port"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://splash247.com/wp-content/uploads/2025/02/Risk-Greenpeace-300x176.jpg",
+      "summary": "Germany has signalled its willingness to board uncooperative Russian shadow fleet vessels as European countries weigh measures to slow Moscow’s maritime trade through the Baltic Sea, while uncertainty surrounds whether planned Christmas ceasefires between Russia and Ukraine will extend to shipping in the Black Sea....",
+      "body": "Europe Operations Tankers Germany threatens shadow fleet boardings Sam Chambers December 18, 2026 0 37 2 minutes read Greenpeace Greenpeace Germany has signalled its willingness to board uncooperative Russian shadow fleet vessels as European countries weigh measures to slow Moscow’s maritime trade through the Baltic Sea, while uncertainty surrounds whether planned Christmas ceasefires between Russia and Ukraine will extend to shipping in the Black Sea. German interior minister Alexander Dobrindt said yesterday that boarding operations could form part of a tougher approach towards vessels refusing to cooperate with European authorities. The warning came as interior ministers from Nordic and Baltic countries, Germany and Poland met in Tallinn to discuss a coordinated response to suspected Russian sabotage and other hostile activities. Dobrindt said Germany had already turned away vessels over questionable flag status, documentation and insurance, with all ships complying with instructions to leave German coastal waters to date. Germany is also looking to tighten its maritime legislation, including making sailing without a valid flag a criminal offence. European countries have seized more than a dozen suspected shadow fleet tankers since the start of the year. Estonian interior minister Igor Taro told Reuters that European countries were considering measures to slow Russian shipping through the Baltic, increasing the cost of Moscow’s maritime exports. Russia has repeatedly denied Western accusations of sabotage. Meanwhile, in the Black Sea, the Kremlin yesterday indicated it was prepared to extend planned ceasefires over Christmas and New Year to maritime operations, provided Ukraine refrained from attacks at sea. The Black Sea was not explicitly included in Moscow’s initial ceasefire announcement. The continued absence of a broader maritime ceasefire remains a concern for merchant shipping, with commercial vessels increasingly exposed to attacks well beyond Ukrainian territorial waters. Ukraine has continued its campaign against Russia’s oil industry, with its military yesterday reporting damage to two primary crude processing units at the Ryazan refinery, which has an annual design capacity of 17.1m tonnes. Kyiv also provided an updated assessment of damage inflicted on Lukoil’s Perm refinery earlier this week. Russia’s defence ministry also claimed a fresh strike on a dry cargo ship off Odesa, alleging the vessel was carrying weapons. Neither the identity of the ship nor the nature of its cargo has been independently established. Adding to the pressure on Russian maritime exports, the European Union yesterday formally adopted its 22nd sanctions package, adding another 74 vessels to its shadow fleet blacklist and introducing a ban on services to Russian-insured oil and gas tankers. Two Russian ports and two refineries have also been targeted, while restrictions on Georgia’s Kulevi refinery have been lifted after the facility diversified away from Russian crude. Elsewhere, Belarusian president Alexander Lukashenko revealed yesterday that Washington had proposed establishing a humanitarian corridor through Belarus for Ukrainian grain exports, potentially providing an alternative outlet for the country’s agricultural commodities while its principal Black Sea gateways remain effectively closed to large merchant ships. Tags Estonia Germany Russia Ukraine Sam Chambers December 18, 2026 0 37 2 minutes read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "German interior minister Alexander Dobrindt said yesterday that boarding operations could form part of a tougher approach towards vessels refusing to cooperate with European authorities.",
+        "The warning came as interior ministers from Nordic and Baltic countries, Germany and Poland met in Tallinn to discuss a coordinated response to suspected Russian sabotage and other hostile activities.",
+        "Dobrindt said Germany had already turned away vessels over questionable flag status, documentation and insurance, with all ships complying with instructions to leave German coastal waters to date."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-A8B995CE81",
+      "title": "Eight tankers hit as Iran escalates Hormuz campaign",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/",
+      "publishedAt": "2026-12-18T07:17:56Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Rotterdam & North Sea"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "hormuz",
+        "singapore",
+        "imo"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://splash247.com/wp-content/uploads/2026/06/Hormuz-IMO-300x180.jpg",
+      "summary": "Merchant shipping is enduring its darkest period since the outbreak of the war with Iran in February, with maritime security sources reporting strikes on at least eight oil tankers across the Middle East in the space of 24 hours. Iran’s Islamic Revolutionary Guard Corps (IRGC) yesterday announced a new phase in its...",
+      "body": "Middle East Operations Tankers Eight tankers hit as Iran escalates Hormuz campaign Sam Chambers December 18, 2026 0 61 1 minute read IMO IMO Merchant shipping is enduring its darkest period since the outbreak of the war with Iran in February, with maritime security sources reporting strikes on at least eight oil tankers across the Middle East in the space of 24 hours. Iran’s Islamic Revolutionary Guard Corps (IRGC) yesterday announced a new phase in its efforts to control maritime traffic through the Strait of Hormuz, claiming further tanker strikes and accusing vessels of failing to comply with its transit restrictions. Iranian state media also showed how the country is busy mining the strait. The Revolutionary Guards claimed two tankers had caught fire following explosions during ship-to-ship crude oil transfers east of Hormuz. Neither vessel has been identified, with the Iranian claims yet to be independently verified. Separately, UK Maritime Trade Operations (UKMTO) confirmed another tanker strike in the strait yesterday. Maritime security specialist Vanguard Tech identified the vessel as the Liberia-flagged Diamond Shine. A fire was reported in the accommodation block, with no injuries or pollution reported. The tanker was continuing its voyage. The Singapore-flagged Navig8 Prestige JKB has also been identified by maritime security sources as another victim of this week’s attacks, suffering an engine room fire. Further details have emerged of Wednesday’s attacks elsewhere in the region. Three crewmembers were reported missing from the Hong Kong-flagged VLCC Mulberry following a fire in its engine room. Off Fujairah, the Antigua and Barbuda-flagged tanker Mooni was reportedly damaged, while two VLCCs linked to South Korean tanker giant Sinokor, Ocean Loyalty and Plata Singapore, were also reportedly hit. Iran’s Persian Gulf Strait Authority has blacklisted Sinokor’s entire fleet over alleged violations of its transit regulations. The mounting human toll comes just days after the United Nations established a Seafarers Coordination Group, bringing together its maritime, labour and human rights agencies to accelerate assistance to civilian maritime workers caught up in armed conflicts. The agencies have also called for seafarers to be protected against dismissal, loss of wages and blacklisting for legitimate decisions regarding employment in high-risk areas. Tags Iran UAE Sam Chambers December 18, 2026 0 61 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "Iranian state media also showed how the country is busy mining the strait.",
+        "The Revolutionary Guards claimed two tankers had caught fire following explosions during ship-to-ship crude oil transfers east of Hormuz.",
+        "Neither vessel has been identified, with the Iranian claims yet to be independently verified."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-81D96B9FE6",
+      "title": "HD Hyundai expands into commercial shipbuilding in Peru",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/hd-hyundai-expands-into-commercial-shipbuilding-in-peru/",
+      "publishedAt": "2026-12-18T07:14:07Z",
+      "category": "Weather & Cyclones",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Japan & Korea"
+      ],
+      "tags": [
+        "port",
+        "imo",
+        "shipyard"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2024/04/Hyundai-300x192.jpg",
+      "summary": "South Korea’s HD Hyundai Heavy Industries is expanding its shipbuilding ambitions in Latin America, signing an agreement to develop commercial vessel construction in Peru alongside an extension of its naval cooperation with state-owned shipbuilder SIMA. The agreements were signed yesterday at SIMA’s Callao shipyard...",
+      "body": "Americas Asia Shipyards HD Hyundai expands into commercial shipbuilding in Peru Sam Chambers December 18, 2026 0 57 1 minute read South Korea’s HD Hyundai Heavy Industries is expanding its shipbuilding ambitions in Latin America, signing an agreement to develop commercial vessel construction in Peru alongside an extension of its naval cooperation with state-owned shipbuilder SIMA. The agreements were signed yesterday at SIMA’s Callao shipyard during a ceremony attended by South Korean president Lee Jae-myung and Peruvian president Keiko Fujimori. Under the commercial shipbuilding memorandum of understanding, HD Hyundai and SIMA will explore jointly constructing merchant vessels in Peru, drawing on the production model already established through their naval partnership. The companies will also cooperate on developing local supply chains, transferring technology and training skilled shipbuilding workers. The expansion follows the delivery on December 14 of two landing support ships, Chimbote and Talara, the first vessels completed under a $462.9m contract signed in April 2024. That agreement covers four naval vessels, including an offshore patrol vessel and a frigate. HD Hyundai supplied the designs, equipment and technical expertise, while SIMA handled block fabrication, assembly, outfitting and sea trials at Callao. The companies have also extended their cooperation on Peru’s planned acquisition of two next-generation submarines, with preparations underway for a construction programme potentially launching in 2027. HD Hyundai chairman Chung Kisun said the partnership would expand beyond naval construction into merchant shipping, supporting the development of both countries’ maritime industries. With shipbuilding interests stretching from Vietnam and the Philippines to Saudi Arabia, alongside its push into the US, the South Korean giant is assembling an increasingly international production network. Tags Peru South Korea Sam Chambers December 18, 2026 0 57 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The agreements were signed yesterday at SIMA’s Callao shipyard during a ceremony attended by South Korean president Lee Jae-myung and Peruvian president Keiko Fujimori.",
+        "The companies will also cooperate on developing local supply chains, transferring technology and training skilled shipbuilding workers.",
+        "The expansion follows the delivery on December 14 of two landing support ships, Chimbote and Talara, the first vessels completed under a $462.9m contract signed in April 2024."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-27AC50FCEB",
+      "title": "EU-India trade deal: Which cargo flows could reshape container shipping demand?",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/eu-india-trade-deal-which-cargo-flows-could-reshape-container-shipping-demand/",
+      "publishedAt": "2026-12-18T07:00:02Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "Singapore & Malacca Strait",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "suez",
+        "imo"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/Λιμάνι-ΕΕ–Ινδίας-στο-ηλιοβασίλεμα-cleaned-300x169.png",
+      "summary": "The signing of the European Union–India Free Trade Agreement (FTA) on 16 December 2026 opens a new chapter in bilateral trade relations. However, for the container shipping industry, the significance of the agreement extends beyond the prospect of higher trade volumes. According to the European Commission,...",
+      "body": "The signing of the European Union–India Free Trade Agreement (FTA) on 16 December 2026 opens a new chapter in bilateral trade relations. However, for the container shipping industry, the significance of the agreement extends beyond the prospect of higher trade volumes. According to the European Commission , provisional application of the agreement is targeted for around the summer of 2027, subject to parliamentary consent and the completion of the necessary internal procedures. The composition of cargo, the timing of tariff reductions and the different transport requirements of European and Indian exporters could gradually reshape the container shipping market between the two economies. Rather than generating uniform growth across both directions, the agreement could create different periods of demand expansion, with implications for vessel utilisation, equipment availability, freight rates and inland logistics. A €119 billion trade relationship According to the European Commission , bilateral goods trade reached approximately €119 billion in 2025, following an increase of 83.7% over the previous decade. However, the distribution of trade remains uneven. Trade direction 2025 trade value Approximate share India to EU €70 billion 58.9% EU to India €48.9 billion 41.1% Total €118.9 billion 100% Source: European Commission – Container News calculations based on rounded official figures. European imports from India were approximately 43% higher in value than exports in the opposite direction. This does not necessarily translate into an equivalent imbalance in container volumes. Cargo density, product value, transport mode and equipment requirements can produce substantially different patterns in physical trade. Nevertheless, the existing commercial relationship provides an important starting point for assessing how tariff liberalisation could influence future shipping demand. Europe to India: Industrial cargo at the centre of growth The European Commission’s FTA factsheet indicates that tariffs affecting 96.6% of European goods exports to India will be reduced or eliminated. Six selected categories are particularly relevant to containerised transport, although their products are also carried through other transport modes. Product category EU exports in 2025 Existing tariffs Main liberalisation periods Machinery and electrical equipment €17.7bn Up to 44% 5–7 years Optical, medical and surgical equipment €3.6bn Up to 27.5% Entry into force, 5 or 7 years Chemicals €3.1bn Up to 22% Entry into force Plastics €2.0bn Up to 16.5% 7 years Pharmaceuticals €1.5bn 11% 5 or 7 years Iron and steel €1.4bn Up to 22% Entry into force, 5 or 7 years Total €29.3bn — — Source: European Commission. The periods shown represent the principal tariff reduction schedules. Certain products have transition periods extending to ten years. Together, these six categories accounted for approximately 59.9% of EU goods exports to India in 2025. Machinery and electrical equipment alone represented 36.2% of total European goods exports to the country. The concentration of export value within industrial sectors suggests that manufacturing supply chains could become an important source of additional shipping demand as the agreement is implemented. For container carriers, however, the opportunity extends beyond conventional dry cargo. Industrial components can generate demand for standard containers, while oversized machinery may require flat racks or open-top equipment. Chemical products can require tank containers, and certain pharmaceutical shipments depend on temperature-controlled transport. Consequently, growth in European exports could create a more diversified equipment profile rather than simply increasing demand for standard container capacity. India to Europe: Opportunities for consumer and manufactured goods The Indian export market presents a different picture. The Indian Ministry of Commerce and Industry has identified several sectors that could benefit from improved access to the European market. Many of these have direct relevance to maritime container transport. Export sector Potential container shipping implications Textiles and apparel Standard dry containers Leather and footwear Standard dry containers Marine products Refrigerated containers Engineering products Dry and specialised containers Pharmaceuticals Temperature-controlled and dry equipment Agricultural and processed food products Dry and refrigerated containers Source: Indian Ministry of Commerce and Industry – Container News assessment of potential equipment requirements. Textiles and apparel are particularly important because of the competitive structure of European sourcing markets. In a parliamentary response issued in February 2026 , the Indian government identified existing textile and apparel tariffs of up to 12% as a competitive disadvantage relative to countries benefiting from preferential European market access. Removing these barriers could encourage European importers to reconsider their sourcing strategies. For container shipping, this creates two potential sources of demand: additional consumption supplied by Indian manufacturers and the redistribution of existing orders from competing production markets. The second mechanism is particularly significant. Container volumes originating in India could increase even without equivalent growth in overall European import demand. EU-India bilateral goods trade in 2025, selected cargo sectors and indicative container equipment requirements. Sources: European Commission, Indian Ministry of Commerce and Industry, Container News analysis. Two trade directions, different growth timelines One of the most important features of the agreement is the timing of tariff liberalisation. Several major European industrial categories face transition periods of five to seven years, with some extending to ten years. Meanwhile, Indian exporters in sectors benefiting from earlier tariff elimination could gain a competitive advantage sooner. This could result in different commercial responses during the initial years. Indian manufacturers may be able to benefit relatively quickly from improved price competitiveness in eligible product categories. European industrial exporters, meanwhile, could experience more gradual expansion as duties decline and commercial relationships develop. The distinction is not absolute. Some European chemical and industrial products are also scheduled for early liberalisation. Furthermore, tariff reductions do not automatically generate additional orders. Production capacity, consumer demand, contractual commitments, regulatory compliance and rules of origin will influence the pace of growth. Nevertheless, differences in the timing of liberalisation introduce a potential asymmetry that container carriers will need to consider when planning capacity and equipment deployment. Could the agreement improve the trade imbalance? Container News examined three hypothetical growth scenarios using the 2025 bilateral goods trade baseline. The objective is to illustrate how different rates of export expansion could influence the commercial balance between the two economies. Scenario EU exports to India Indian exports to EU EU trade deficit 2025 baseline €48.9bn €70.0bn €21.1bn Equal growth: both +20% €58.7bn €84.0bn €25.3bn Faster European growth: EU +30%, India +10% €63.6bn €77.0bn €13.4bn Faster Indian growth: EU +10%, India +30% €53.8bn €91.0bn €37.2bn Source: Container News scenario analysis based on rounded European Commission figures. Growth assumptions are illustrative and do not represent forecasts. The scenarios highlight an important distinction between trade expansion and trade rebalancing. If exports increase at the same percentage rate in both directions, the existing relative imbalance remains unchanged, while the absolute European trade deficit increases. Even under a scenario in which European exports grow three times faster in percentage terms than Indian exports, the trade relationship remains uneven in value. Based on the 2025 figures, European exports would need to increase by approximately 43.1% to match Indian exports, assuming the latter remained unchanged. However, these calculations cannot establish whether the container trade would become more balanced. That requires separate information on loaded TEU, cargo weight, container types and transport modes. Equipment availability could become as important as vessel capacity The differences between European and Indian export profiles have operational implications. Indian apparel and footwear shipments are generally compatible with conventional dry equipment. By contrast, European industrial exports can require a wider range of container specifications. Even within the dry container segment, the requirements can differ. Consumer goods may favour high-cube containers because of their volume, whereas heavier industrial cargo may be more suitable for 20-foot equipment, depending on payload and inland transport restrictions. This creates a potential equipment mismatch. A carrier receiving additional volumes of consumer goods in Europe may not necessarily have the right equipment available for machinery, chemicals or other industrial shipments moving towards India. Refrigerated and tank containers introduce further complexity because they require specialised infrastructure and cannot always be substituted with conventional equipment. As a result, stronger trade in both directions does not automatically eliminate empty container repositioning. The commercial opportunity will depend partly on how effectively carriers and logistics providers can match the equipment arriving in each market with the requirements of outbound cargo. Implications for carrier networks and freight rates If the agreement generates sustained cargo growth, shipping lines could reconsider how they allocate capacity between India and European markets. Initially, additional demand could be accommodated through existing services, subject to available capacity. More substantial and sustained growth could support increased port coverage, additional sailings or changes in vessel deployment. Direct services may also become more attractive where cargo volumes justify the associated operating costs. However, the introduction of new capacity will depend on broader network economics, including vessel availability, port productivity and competition from other trade lanes. Freight rate developments will similarly depend on the relationship between cargo demand and available capacity. If India-to-Europe volumes increase faster than the capacity allocated to that direction, rates could face upward pressure. Stronger European exports could improve vessel utilisation on the opposite leg, but they could also increase competition for equipment and space. The outcome is therefore unlikely to be uniform across both directions or across different container types. The landside dimension The agreement could also have implications beyond maritime transport. Industrial cargo requires efficient connections between manufacturing centres, inland terminals and seaports. Temperature-sensitive products depend on reliable cold-chain infrastructure, while heavier shipments can face road and rail restrictions. In India, the ability to consolidate export cargo efficiently and connect manufacturing regions with maritime gateways will influence the competitiveness of suppliers. European logistics providers may face corresponding requirements for distribution facilities, refrigerated storage and specialised cargo handling. The agreement also includes provisions intended to improve customs procedures and market access for services. These measures could support logistics efficiency, although their practical impact will depend on implementation. For ports and terminal operators, the opportunity will therefore involve more than attracting additional vessel calls. The ability to provide appropriate equipment handling, inland connectivity and reliable cargo processing could become increasingly important as the composition of trade evolves. Changes in cargo volumes and equipment requirements could also affect inland container depots, truck appointment systems, terminal gate operations and regional haulage demand. The relationship with IMEC The FTA also adds a commercial dimension to discussions surrounding the India–Middle East–Europe Economic Corridor (IMEC). As explored in Container News’ analysis of seven Mediterranean ports and their potential roles within IMEC , the corridor’s commercial viability will depend on infrastructure capacity, maritime connectivity and efficient inland transport. While IMEC focuses on transport infrastructure and alternative connectivity, the trade agreement addresses the economic conditions that could generate additional cargo demand. The two initiatives are complementary, but their development is not necessarily synchronised. The FTA does not depend on IMEC becoming operational. Additional bilateral trade can move through existing maritime networks, including services using the Suez Canal when operating conditions permit. Similarly, the emergence of additional trade does not guarantee that cargo will shift to a multimodal corridor. Transport costs, transit times, reliability and the additional handling requirements of intermodal routes will ultimately determine their commercial attractiveness. What the container shipping industry should monitor The first meaningful indicators of the agreement’s impact will emerge from physical cargo flows rather than headline trade values alone. Indicator Commercial significance Loaded TEU by direction Measures actual container demand Cargo volumes by commodity Identifies sectors generating physical growth 20-foot and 40-foot equipment demand Reveals potential equipment mismatches Reefer and tank container utilisation Measures specialised cargo opportunities Deployed vessel capacity Shows carrier responses to demand Directional freight rates Indicates changes in market balance Empty container movements Reveals equipment repositioning requirements Inland transport and terminal dwell times Identifies potential landside bottlenecks Monitoring these indicators alongside the tariff implementation schedule could help distinguish the effects of the agreement from wider shipping market developments. Beyond higher trade volumes The EU-India trade agreement has the potential to reshape the composition, direction and timing of container shipping demand between the two economies. Its most significant impact may not be an immediate increase in vessel capacity. Instead, it could emerge through changing sourcing decisions, industrial export growth and a more diversified demand for container equipment. Differences in tariff reduction schedules could initially favour certain export sectors, while other commercial opportunities develop over a longer period. For container carriers and logistics providers, the challenge will be to anticipate not only how much additional cargo enters the market, but also what type of cargo it is, where it originates and what equipment it requires. Although the agreement has been signed, its commercial effects depend on the completion of the necessary procedures and the subsequent implementation of its provisions. Ultimately, the success of the shipping industry in capturing these opportunities will depend on its ability to adapt capacity, equipment and inland logistics to the changing structure of bilateral trade.",
+      "takeaways": [
+        "The signing of the European Union–India Free Trade Agreement (FTA) on 16 December 2026 opens a new chapter in bilateral trade relations.",
+        "However, for the container shipping industry, the significance of the agreement extends beyond the prospect of higher trade volumes.",
+        "According to the European Commission , provisional application of the agreement is targeted for around the summer of 2027, subject to parliamentary consent and the completion of the necessary internal procedures."
+      ],
+      "readingMinutes": 11,
+      "readMinutes": 11
+    },
+    {
+      "id": "SN-FFA002CF0F",
+      "title": "CMA CGM announces peak season surcharge from China to East Africa",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/cma-cgm-announces-peak-season-surcharge-from-china-to-east-africa/",
+      "publishedAt": "2026-12-18T06:03:50Z",
+      "category": "Ports & Terminals",
+      "region": "China & East Asia",
+      "regions": [
+        "China & East Asia"
+      ],
+      "tags": [
+        "china"
+      ],
+      "coords": [
+        30.6,
+        122.1
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2025/12/1766047989423-300x200.jpg",
+      "summary": "CMA CGM has announced a Peak Season Surcharge (PSS) for shipments from China to Tanzania, Kenya and Mozambique, effective from 1 January 2027. The surcharge will amount to US$250 per TEU and will apply to all cargo types across the three destination markets. The charge will be determined by the cargo loading date and...",
+      "body": "CMA CGM has announced a Peak Season Surcharge (PSS) for shipments from China to Tanzania, Kenya and Mozambique, effective from 1 January 2027. The surcharge will amount to US$250 per TEU and will apply to all cargo types across the three destination markets. The charge will be determined by the cargo loading date and will remain in effect until further notice. The announcement follows previous peak season surcharge adjustments by CMA CGM across its China–East Africa trades.",
+      "takeaways": [
+        "CMA CGM has announced a Peak Season Surcharge (PSS) for shipments from China to Tanzania, Kenya and Mozambique, effective from 1 January 2027.",
+        "The surcharge will amount to US$250 per TEU and will apply to all cargo types across the three destination markets.",
+        "The charge will be determined by the cargo loading date and will remain in effect until further notice."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-DFFAA84F7C",
+      "title": "Kuehne+Nagel to acquire FREJA to strengthen Nordic logistics network",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/kuehnenagel-to-acquire-freja-to-strengthen-nordic-logistics-network/",
+      "publishedAt": "2026-12-18T04:24:49Z",
+      "category": "Ports & Terminals",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port",
+        "china"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/1920_trucks-on-the-bridge-300x163.jpg",
+      "summary": "Kuehne+Nagel has entered into an agreement to acquire 100% of FREJA Transport & Logistics Holding A/S, a Danish logistics group, strengthening its European road logistics network and expanding its presence across the Nordic markets. Announced on 17 December 2026, the transaction is expected to close gaps in...",
+      "body": "Kuehne+Nagel has entered into an agreement to acquire 100% of FREJA Transport & Logistics Holding A/S, a Danish logistics group, strengthening its European road logistics network and expanding its presence across the Nordic markets. Announced on 17 December 2026, the transaction is expected to close gaps in Kuehne+Nagel’s European road logistics network and establish a scalable platform for less-than-truckload (LTL) and full-truckload (FTL) roundtrip operations. The acquisition is also expected to generate growth opportunities through cross-selling, improved network efficiency and operational synergies. “FREJA reflects Kuehne+Nagel’s disciplined approach to value-creating acquisitions, which prioritises strategic fit, financial performance and sustainable long-term shareholder value. This investment underlines our capital allocation priorities and is fully aligned with our strategy of growing ahead of the market while maintaining financial discipline,” said Stefan Paul, CEO, Kuehne+Nagel International AG. Strengthening European road logistics capabilities Founded in 1985, FREJA employs approximately 1,200 people across seven countries, with operations in the Nordic region, Poland, China and the Netherlands. The company generated turnover of CHF 715 million during its financial year from May 2025 to April 2026. Its core business comprises road logistics, including LTL, FTL and groupage services, complemented by contract logistics, air freight, sea freight and project forwarding. “FREJA fills key network gaps, especially in the Nordics, and adds complementary FTL/LTL roundtrip capabilities, a segment with strong potential for long-term profitable growth. Together with FREJA, we can improve our network efficiency and offer customers better connectivity across Europe, a broader range of end-to-end logistics solutions and access to our global network,” said Søren Schmidt, Executive Vice President Road Logistics, Kuehne+Nagel International AG. Acquisition overview Details Acquirer Kuehne+Nagel Target FREJA Transport & Logistics Holding A/S Ownership stake 100% Annual turnover CHF 715 million Employees Approximately 1,200 Geographical presence Seven countries Core activities Road logistics, LTL, FTL and groupage Current ownership USTC Transaction status Agreement signed, pending completion FREJA’s next phase of growth FREJA is part of United Shipping & Trading Company (USTC), a Danish family-owned group with activities across shipping, logistics and energy, owned and operated by the Østergaard family. “I am proud of what we have achieved with FREJA and, above all, of the strong business its people have built. As the logistics industry becomes increasingly driven by scale and global reach, we believe Kuehne+Nagel is the right owner to support FREJA’s next phase of growth. FREJA’s deep market knowledge, strong capabilities and unique Nordic position will, in my view, complement Kuehne+Nagel extremely well,” said Torben Østergaard-Nielsen, Co-owner and Chairman of the Board of USTC and Chairman of the Board of SDK FREJA. According to Kuehne+Nagel, the acquisition is immediately earnings-accretive. Completion of the transaction remains subject to customary closing conditions, including the relevant regulatory approvals. The financial terms of the acquisition were not disclosed.",
+      "takeaways": [
+        "The acquisition is also expected to generate growth opportunities through cross-selling, improved network efficiency and operational synergies.",
+        "“FREJA reflects Kuehne+Nagel’s disciplined approach to value-creating acquisitions, which prioritises strategic fit, financial performance and sustainable long-term shareholder value.",
+        "Strengthening European road logistics capabilities Founded in 1985, FREJA employs approximately 1,200 people across seven countries, with operations in the Nordic region, Poland, China and the Netherlands."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-C9A1BAC676",
+      "title": "Are we becoming accustomed to the deaths of civilian seafarers?",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/crewing/are-we-becoming-accustomed-to-the-deaths-of-civilian-seafarers-",
+      "publishedAt": "2026-12-18T04:24:20Z",
+      "category": "Shipping & Tankers",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "shipping",
+        "global"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt84b539d9acbac8aa/6b24b7ab27dc7230b940b85d/Tim_Hill_MBE.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Over 100 seafarers have been killed or are missing during in the last a shocking figure that attracts less attention than it deserves",
+      "body": "Over 100 seafarers have been killed or are missing during in the last a shocking figure that attracts less attention than it deserves",
+      "takeaways": [
+        "Over 100 seafarers have been killed or are missing during in the last a shocking figure that attracts less attention than it deserves",
+        "Operational Area: Global Maritime.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-71DE394AFE",
+      "title": "CMA CGM and Fenix Marine plan $500m Port of LA terminal upgrade",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/ports-logistics/cma-cgm-and-fenix-marine-plan-500m-port-of-la-terminal-upgrade",
+      "publishedAt": "2026-12-18T03:31:10Z",
+      "category": "Ports & Terminals",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt99c67ae90e77ce85/6b24aaa1148e9b0395a96a4b/CMA_CGM-piee-300.jpeg?width=720&quality=80&disable=upscale",
+      "summary": "Proposals include a new berth and a fully electric cargo handling facility increasing capacity of Pier 300 by 30%",
+      "body": "Proposals include a new berth and a fully electric cargo handling facility increasing capacity of Pier 300 by 30%",
+      "takeaways": [
+        "Proposals include a new berth and a fully electric cargo handling facility increasing capacity of Pier 300 by 30%",
+        "Operational Area: Global Maritime.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-EDA0B11FFA",
+      "title": "ExxonMobil gives go-ahead to $13.85bn Papua New Guinea LNG project",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/exxonmobil-gives-go-ahead-to-13-85bn-papua-new-guinea-lng-project/",
+      "publishedAt": "2026-12-18T02:40:00Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Australia & Pilbara",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "lng",
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2024/10/ExxonMobil-worker-300x179.jpg",
+      "summary": "ExxonMobil and its partners have given the green light to the $13.85bn Papua LNG project, which will send condensate through a new offshore pipeline to a floating storage and offloading vessel in the Gulf of Papua. Australian partner Santos said the 10-inch line would run for 65 km onshore and a further 90 km...",
+      "body": "Americas Offshore ExxonMobil gives go-ahead to $13.85bn Papua New Guinea LNG project Bojan Lepic December 18, 2026 0 70 1 minute read ExxonMobil ExxonMobil ExxonMobil and its partners have given the green light to the $13.85bn Papua LNG project, which will send condensate through a new offshore pipeline to a floating storage and offloading vessel in the Gulf of Papua. Australian partner Santos said the 10-inch line would run for 65 km onshore and a further 90 km offshore to an FSO shared with the existing PNG LNG project. Malaysia’s MISC secured a 15-year charter from ExxonMobil’s PNG arm in February to provide the country’s first FSO at the Kumul Marine Terminal. The unit, due for deployment in the first half of 2028, will store at least 800,000 barrels of crude and condensate. Papua LNG will tap the onshore Elk and Antelope fields, which hold an estimated 6 trillion cu ft of gas. A separate pipeline will carry gas some 320 km to Caution Bay near Port Moresby. Three new electrically driven trains will provide 4m tonnes a year of liquefaction capacity, with PNG LNG making another 2m tonnes available at its existing plant. France’s TotalEnergies, which handed operatorship to ExxonMobil earlier this year, expects first gas in late 2031 and average LNG output of 5.6m tonnes a year. Santos expects to close project financing in the first half of 2027. Tags Papua New Guinea United States Bojan Lepic December 18, 2026 0 70 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "Australian partner Santos said the 10-inch line would run for 65 km onshore and a further 90 km offshore to an FSO shared with the existing PNG LNG project.",
+        "Malaysia’s MISC secured a 15-year charter from ExxonMobil’s PNG arm in February to provide the country’s first FSO at the Kumul Marine Terminal.",
+        "The unit, due for deployment in the first half of 2028, will store at least 800,000 barrels of crude and condensate."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-ECAFD00751",
+      "title": "Subsea 7 lines up 2028 campaign for North Sea oil and gas project",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/subsea-7-lines-up-2028-campaign-for-north-sea-oil-and-gas-project/",
+      "publishedAt": "2026-12-18T02:30:00Z",
+      "category": "Ports & Terminals",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://splash247.com/wp-content/uploads/2025/03/Normand_Subsea-Subsea7-300x180.jpg",
+      "summary": "Offshore contractor Subsea 7 has landed a contract worth between $50m and $150m from Ithaca Energy to tie its Fotla oil and gas discovery back to the Britannia hub in the UK North Sea. The Oslo-listed company will engineer, procure, build and install a 14 km pipe-in-pipe production line and a gas lift pipeline for …",
+      "body": "Europe Offshore Subsea 7 lines up 2028 campaign for North Sea oil and gas project Bojan Lepic December 18, 2026 0 57 1 minute read Subsea7 Subsea7 Offshore contractor Subsea 7 has landed a contract worth between $50m and $150m from Ithaca Energy to tie its Fotla oil and gas discovery back to the Britannia hub in the UK North Sea. The Oslo-listed company will engineer, procure, build and install a 14 km pipe-in-pipe production line and a gas lift pipeline for the project, some 180 km east of Aberdeen in 130 m of water. The deal also covers a control umbilical and the transport and installation of a subsea manifold and a riser base structure. Subsea7 has already started engineering and project management work in Aberdeen, with the offshore campaign set to kick off in 2028. Ithaca plans to drill two production wells at Fotla and route the output through facilities currently handling production from the Alder field. Britannia will also supply lift gas to the wells. Britannia operator Harbour Energy took a 45% stake in Fotla in the third quarter, leaving Ithaca with 55% and operatorship. Ithaca said in November it had also secured the subsea production system, an installation vessel and a drilling rig for the development. Tags Norway United Kingdom Bojan Lepic December 18, 2026 0 57 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The Oslo-listed company will engineer, procure, build and install a 14 km pipe-in-pipe production line and a gas lift pipeline for the project, some 180 km east of Aberdeen in 130 m of water.",
+        "The deal also covers a control umbilical and the transport and installation of a subsea manifold and a riser base structure.",
+        "Subsea7 has already started engineering and project management work in Aberdeen, with the offshore campaign set to kick off in 2028."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-3A0322D5D6",
+      "title": "Energy Drilling bags $130m in new offshore rig work",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/energy-drilling-bags-130m-in-new-offshore-rig-work/",
+      "publishedAt": "2026-12-18T02:20:00Z",
+      "category": "Shipping & Tankers",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "singapore"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2025/07/EDrill-2-Energy-Drilling-SED-Holding-300x180.jpg",
+      "summary": "Singapore-based Energy Drilling, a subsidiary of SED Energy Holdings, has secured a letter of award and a letter of intent for two offshore drilling campaigns worth a combined $130m, excluding extension options. The first award covers a 10-month drilling programme scheduled to begin in mid-second quarter 2027, with a...",
+      "body": "Asia Offshore Energy Drilling bags $130m in new offshore rig work Bojan Lepic December 18, 2026 0 41 1 minute read Energy Drilling Energy Drilling Singapore-based Energy Drilling, a subsidiary of SED Energy Holdings, has secured a letter of award and a letter of intent for two offshore drilling campaigns worth a combined $130m, excluding extension options. The first award covers a 10-month drilling programme scheduled to begin in mid-second quarter 2027, with a firm contract value of approximately $45m, including mobilisation fees. The contract also includes options for a further 10 months of employment. The second agreement, currently at the letter of intent stage, covers a 25-month drilling campaign expected to commence in mid-fourth quarter 2027. The proposed contract is valued at approximately $85m, including mobilisation and demobilisation fees, with options for another 12 months. The award remains subject to governmental approvals and finalisation of a definitive contract. Energy Drilling did not disclose the clients or rig names for the two campaigns. The latest awards follow an $87m contract secured in October for the tender-assist rig T-16 with Carigali-PTTEPI Operating Company in the Malaysia-Thailand Joint Development Area. That 30-month campaign is scheduled to begin in the third quarter of 2027, keeping the rig employed into 2030. Together, the three awards represent approximately $220m in new contract value over the past two months. Energy Holdings chief executive Kurt Waldeland said the awards demonstrated continued demand for tender-assist drilling rigs and strengthened the group’s earnings and cash flow visibility. Tags Singapore Bojan Lepic December 18, 2026 0 41 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The first award covers a 10-month drilling programme scheduled to begin in mid-second quarter 2027, with a firm contract value of approximately $45m, including mobilisation fees.",
+        "The contract also includes options for a further 10 months of employment.",
+        "The second agreement, currently at the letter of intent stage, covers a 25-month drilling campaign expected to commence in mid-fourth quarter 2027."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-3E7FA582FC",
+      "title": "Ocean Winds agrees to take half of PGE’s 1.3 GW Baltic wind project",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/ocean-winds-agrees-to-take-half-of-pges-1-3-gw-baltic-wind-project/",
+      "publishedAt": "2026-12-18T02:10:00Z",
+      "category": "Ports & Terminals",
+      "region": "Baltic Sea & Northern Europe",
+      "regions": [
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        57.5,
+        19.5
+      ],
+      "navarea": "I",
+      "image": "https://splash247.com/wp-content/uploads/2020/12/Ocean-Winds-300x186.jpg",
+      "summary": "Polish utility PGE has lined up Ocean Winds as a 50% partner in its 1.3 GW Baltica 9+ offshore wind development. PGE subsidiaries have signed an investment agreement and a preliminary deal to sell half of the project company to the joint venture between France’s Engie and Portugal’s EDP Renewables. Financial terms...",
+      "body": "Europe Offshore Renewables Ocean Winds agrees to take half of PGE’s 1.3 GW Baltic wind project Bojan Lepic December 18, 2026 0 41 1 minute read Ocean Winds Ocean Winds Polish utility PGE has lined up Ocean Winds as a 50% partner in its 1.3 GW Baltica 9+ offshore wind development. PGE subsidiaries have signed an investment agreement and a preliminary deal to sell half of the project company to the joint venture between France’s Engie and Portugal’s EDP Renewables. Financial terms were not disclosed. The deal still needs clearance from Poland’s competition watchdog, among other conditions. The partners plan to develop, build and operate two neighbouring sites as a single fixed-bottom wind farm some 48 km off the Polish coast. The larger site, Baltica 9, accounts for around 1 GW. PGE bought the neighbouring F.E.W. Baltic II project from Germany’s RWE in March and renamed it Baltica +. Both projects secured contracts for difference in Poland’s first offshore wind auction in December 2025. Preliminary geophysical and geotechnical surveys have already taken place across the 162 sq km development area. The partners are targeting at least 45% local content over the project’s life. PGE expects to take a final investment decision in 2029 and bring the wind farm online in 2032. Ocean Winds is already building the 390 MW BC-Wind project off Poland. Tags Offshore Wind Poland Spain Bojan Lepic December 18, 2026 0 41 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "PGE subsidiaries have signed an investment agreement and a preliminary deal to sell half of the project company to the joint venture between France’s Engie and Portugal’s EDP Renewables.",
+        "Financial terms were not disclosed.",
+        "The deal still needs clearance from Poland’s competition watchdog, among other conditions."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-A4A05BF94F",
+      "title": "GEODIS and sennder launch electric freight corridor between Belgium and Germany",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/geodis-and-sennder-launch-electric-freight-corridor-between-belgium-and-germany/",
+      "publishedAt": "2026-12-18T02:00:43Z",
+      "category": "Weather & Cyclones",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/c0412066-8eea-0ee2-ef2a-6ee9c052331f-300x212.png",
+      "summary": "GEODIS and sennder have partnered to launch a fully electric road freight corridor for Castrol, connecting warehouse facilities in Ghent and Evergem in Belgium with Elsdorf in Germany. Announced on 16 December, the initiative represents Castrol’s first fully electrified logistics route in Europe, replacing...",
+      "body": "GEODIS and sennder have partnered to launch a fully electric road freight corridor for Castrol, connecting warehouse facilities in Ghent and Evergem in Belgium with Elsdorf in Germany. Announced on 16 December, the initiative represents Castrol’s first fully electrified logistics route in Europe, replacing conventional diesel-powered vehicles with heavy-duty electric trucks. The corridor operates multiple times each working day, covering approximately 2,400 kilometres daily. Initially launched with two electric trucks, the project is now expanding to a fleet of four vehicles with a gross vehicle weight of up to 42 tonnes, including trailers and cargo. Vehicle charging is synchronised with drivers’ mandatory rest periods to support operational efficiency. The phased deployment enables the partners to evaluate vehicle performance, charging requirements and route planning under real-world operating conditions. Integrating electric trucks into cross-border supply chains As Castrol’s strategic logistics partner, GEODIS coordinates transport operations, ensuring that the solution meets the project’s operational schedules and emission reduction requirements. Meanwhile, sennder manages electric fleet deployment through data-driven planning, optimising vehicle utilisation, scheduling and charging availability. Castrol is using the project to assess the potential for integrating heavy-duty electric vehicles into its broader distribution network. “At GEODIS, we are proud to turn our ambitious decarbonization goals into operational reality,” said Vojkan Antic, Procurement Contract Manager, GEODIS. “As a 4PL provider, we leveraged our procurement expertise and operational excellence to coordinate this complex, multi-stakeholder project. This initiative demonstrates the power of close collaboration between procurement, operations, and innovative suppliers like sennder, enabling us to deliver seamless transport with zero tailpipe emissions without compromising on reliability or service quality. We are proving that electrification of heavy-duty transport is viable on this corridor today.” “Our EV trucks have been covering 600 kms on a single day of operations. With our joint approach we have been able to unlock economically and operationally competitive EVs with zero tailpipe emissions. The keys are combining the technology, the operations and the network,” said Otto Gussenhoven, Head of Commercial of Green Business and eMobility, sennder. Estimated emissions savings reach 123 tonnes of CO₂e According to calculations provided by sennder, the operation avoided an estimated 123 tonnes of CO₂ equivalent (CO₂e) between 17 July and 3 November 2026, compared with equivalent diesel-powered truck operations on the same route. The calculation methodology estimates conventional diesel consumption based on journey distance, cargo weight and vehicle type, including empty journeys. These emissions are then compared with those associated with the electric trucks’ electricity consumption, taking into account the electricity mix of the departure country. The methodology is aligned with the Global Logistics Emissions Council (GLEC) Framework, developed by the Smart Freight Centre. Operational indicator Details Corridor Ghent – Elsdorf – Evergem Countries Belgium and Germany Customer Castrol Initial fleet Two electric trucks Fleet expansion Four electric trucks Gross vehicle weight Up to 42 tonnes Daily corridor distance Approximately 2,400 km Reported daily vehicle distance 600 km Estimated avoided emissions 123 tonnes of CO₂e Emissions assessment period 17 July – 3 November 2026 The project provides a basis for GEODIS, sennder and Castrol to assess further opportunities for heavy-duty road freight electrification across Europe.",
+      "takeaways": [
+        "GEODIS and sennder have partnered to launch a fully electric road freight corridor for Castrol, connecting warehouse facilities in Ghent and Evergem in Belgium with Elsdorf in Germany.",
+        "Announced on 16 December, the initiative represents Castrol’s first fully electrified logistics route in Europe, replacing conventional diesel-powered vehicles with heavy-duty electric trucks.",
+        "The corridor operates multiple times each working day, covering approximately 2,400 kilometres daily."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-6E8EE9F106",
+      "title": "Tariff turmoil and cyber risks cloud 2027 transpacific outlook",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/ports-logistics/tariff-turmoil-and-cyber-risks-cloud-2027-transpacific-outlook",
+      "publishedAt": "2026-12-18T01:58:50Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "US West Coast & Pacific",
+      "regions": [
+        "US West Coast & Pacific"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        33.73,
+        -118.26
+      ],
+      "navarea": "XII",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt829e83ee7816b3ae/6b2494c00cc9e11d49810708/ONE_container_ship_Port_of_Los_Angeles_credit_POLA.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Economist sees White House tariff uncertainty persisting as Port of Los Angeles rides record cargo momentum into Lunar New Year",
+      "body": "Economist sees White House tariff uncertainty persisting as Port of Los Angeles rides record cargo momentum into Lunar New Year",
+      "takeaways": [
+        "Economist sees White House tariff uncertainty persisting as Port of Los Angeles rides record cargo momentum into Lunar New Year",
+        "Operational Area: US West Coast & Pacific.",
+        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-1750197362",
       "title": "Port of Amsterdam’s transition fund awards for biogas facility improvement",
@@ -43,6 +589,71 @@
         "At its facility in the port of Amsterdam, Renewi plans to upgrade the buffer tanks used to store digestate, the residual material left over from the anaerobic digestion of organic waste, and biogas.",
         "The improvements will make biogas processing more efficient and reduce emissions of methane, a greenhouse gas that contributes to global warming, as well as CO₂.",
         "Renewi will receive €275,000 from Port of Amsterdam’s Transition Fund, which allows the work to be carried out as early as 2027."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-E31D3EDE81",
+      "title": "Canada overhauls port investment and governance rules",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/canada-overhauls-port-investment-and-governance-rules/",
+      "publishedAt": "2026-12-18T00:09:00Z",
+      "category": "Ports & Terminals",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://splash247.com/wp-content/uploads/2021/04/Port-of-Montreal-300x180.jpg",
+      "summary": "Canada has enacted legislation that will give port authorities greater financial and commercial flexibility while significantly expanding government oversight of port-related acquisitions and investments. The Building Canada Strong Act received royal assent on December 16, introducing amendments to the Canada Marine...",
+      "body": "Port of Montreal Canada has enacted legislation that will give port authorities greater financial and commercial flexibility while significantly expanding government oversight of port-related acquisitions and investments. The Building Canada Strong Act received royal assent on December 16, introducing amendments to the Canada Marine Act and Canada Transportation Act. The changes will enable port authorities to access more flexible borrowing arrangements, pursue new commercial activities and strengthen cooperation with other transport infrastructure operators. The government has also lowered the threshold for reviewing transportation investments, mergers and acquisitions from C$93m ($64.4m) to C$10m ($6.9m), with transactions involving port facilities covered by the new requirements. A new Transportation Project Office will coordinate federal permitting and consultations for eligible infrastructure developments. The legislation also introduces changes to federal labour regulations, including a special mediation process aimed at resolving industrial disputes before strikes or lockouts commence. The investment review provisions have taken immediate effect, while several changes affecting port authorities will be implemented through additional regulatory measures from 2027. Splash Ports December 18, 2026 0 6 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The Building Canada Strong Act received royal assent on December 16, introducing amendments to the Canada Marine Act and Canada Transportation Act.",
+        "The changes will enable port authorities to access more flexible borrowing arrangements, pursue new commercial activities and strengthen cooperation with other transport infrastructure operators.",
+        "A new Transportation Project Office will coordinate federal permitting and consultations for eligible infrastructure developments."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-9108BA5E4C",
+      "title": "Port Hedland completes $32m shipping channel development",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/port-hedland-completes-32m-shipping-channel-development/",
+      "publishedAt": "2026-12-18T00:08:00Z",
+      "category": "Ports & Terminals",
+      "region": "Australia & Pilbara",
+      "regions": [
+        "Australia & Pilbara"
+      ],
+      "tags": [
+        "port",
+        "dredging"
+      ],
+      "coords": [
+        -20.31,
+        118.58
+      ],
+      "navarea": "X",
+      "image": "https://splash247.com/wp-content/uploads/2023/01/Port-Hedland-300x180.jpg",
+      "summary": "Australia’s Port Hedland has completed dredging of a new 14 km bypass channel designed to reduce the risk of disruptions to shipping movements at one of the world’s largest bulk export ports. Belgian marine contractor Jan De Nul delivered the A$50m ($32m) project on behalf of Pilbara Ports. The new channel enables...",
+      "body": "Oceania Marine Energy Australia’s Port Hedland has completed dredging of a new 14 km bypass channel designed to reduce the risk of disruptions to shipping movements at one of the world’s largest bulk export ports. Belgian marine contractor Jan De Nul delivered the A$50m ($32m) project on behalf of Pilbara Ports. The new channel enables vessels with shallower draughts to navigate around Zone 5, one of the narrowest sections of Port Hedland’s 42 km shipping channel. The alternative route will allow eligible vessels to continue moving through the port when the main channel is unavailable. Port Hedland’s shipping operations are heavily dependent on tidal conditions, with large iron ore carriers frequently moving in convoy during limited navigational windows. The development complements existing passing lanes and refuge areas, providing greater flexibility in managing vessel movements. Splash Ports December 18, 2026 0 6 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "Oceania Marine Energy Australia’s Port Hedland has completed dredging of a new 14 km bypass channel designed to reduce the risk of disruptions to shipping movements at one of the world’s largest bulk export ports.",
+        "Belgian marine contractor Jan De Nul delivered the A$50m ($32m) project on behalf of Pilbara Ports.",
+        "The new channel enables vessels with shallower draughts to navigate around Zone 5, one of the narrowest sections of Port Hedland’s 42 km shipping channel."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -603,11 +1214,11 @@
       "navarea": "I",
       "image": "https://container-news.com/wp-content/uploads/2026/12/𝗪𝗘𝗖-𝗱𝗲-𝗞𝗼𝗼𝗻𝗶𝗻𝗴-1.jpg",
       "summary": "WEC Lines has welcomed WEC de Kooning as the latest addition to its container vessel fleet, further supporting its European short-sea shipping operations. The vessel made its first port call under WEC Lines’ branding at the Baltic Container Terminal (BCT) in Gdynia, Poland. The containership is undertaking a...",
-      "body": "News Sticky News WEC Lines adds WEC de Kooning to its fleet December 17, 2026 Facebook X WhatsApp Linkedin Email WEC Lines has welcomed WEC de Kooning as the latest addition to its container vessel fleet, further supporting its European short-sea shipping operations. The vessel made its first port call under WEC Lines’ branding at the Baltic Container Terminal (BCT) in Gdynia, Poland. The containership is undertaking a positioning voyage ahead of its deployment on the NWC CAI service, connecting North West Europe, the Iberian Peninsula and the Canary Islands. According to WEC Lines’ official fleet specifications, WEC de Kooning has a nominal container capacity of 1,084 TEU and is equipped with 250 reefer plugs. Vessel specifications Specification Details Vessel name WEC de Kooning IMO number 9474395 Length 158 metres Beam 23.5 metres Gross tonnage 12,514 GT Nominal capacity 1,084 TEU Reefer plugs 250 Home port Madeira Planned deployment NWC CAI service The vessel will support WEC Lines’ regional container shipping network, which provides maritime connections between Northern Europe, Spain, Portugal and the Canary Islands. TAGS WEC Lines Facebook X WhatsApp Linkedin Email Previous article Maersk announces blank sailing on Dragon service Next article BIMCO warns of significant container shipping oversupply in 2027 and 2028 Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "body": "WEC Lines has welcomed WEC de Kooning as the latest addition to its container vessel fleet, further supporting its European short-sea shipping operations. The vessel made its first port call under WEC Lines’ branding at the Baltic Container Terminal (BCT) in Gdynia, Poland. The containership is undertaking a positioning voyage ahead of its deployment on the NWC CAI service, connecting North West Europe, the Iberian Peninsula and the Canary Islands. According to WEC Lines’ official fleet specifications, WEC de Kooning has a nominal container capacity of 1,084 TEU and is equipped with 250 reefer plugs. Vessel specifications Specification Details Vessel name WEC de Kooning IMO number 9474395 Length 158 metres Beam 23.5 metres Gross tonnage 12,514 GT Nominal capacity 1,084 TEU Reefer plugs 250 Home port Madeira Planned deployment NWC CAI service The vessel will support WEC Lines’ regional container shipping network, which provides maritime connections between Northern Europe, Spain, Portugal and the Canary Islands.",
       "takeaways": [
+        "WEC Lines has welcomed WEC de Kooning as the latest addition to its container vessel fleet, further supporting its European short-sea shipping operations.",
         "The vessel made its first port call under WEC Lines’ branding at the Baltic Container Terminal (BCT) in Gdynia, Poland.",
-        "The containership is undertaking a positioning voyage ahead of its deployment on the NWC CAI service, connecting North West Europe, the Iberian Peninsula and the Canary Islands.",
-        "According to WEC Lines’ official fleet specifications, WEC de Kooning has a nominal container capacity of 1,084 TEU and is equipped with 250 reefer plugs."
+        "The containership is undertaking a positioning voyage ahead of its deployment on the NWC CAI service, connecting North West Europe, the Iberian Peninsula and the Canary Islands."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -982,11 +1593,11 @@
       "navarea": "III",
       "image": "https://container-news.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-29-at-10.58.53-1-300x200.jpeg",
       "summary": "CMA CGM has announced an increase in its Freight All Kinds (FAK) rates for shipments from Asia to the Mediterranean, Black Sea and North Africa, effective from 1 to 14 January 2027. The revised rates will apply to shipments originating from all main Asian ports and cover dry cargo, refrigerated cargo, out-of-gauge...",
-      "body": "CMA CGM has announced an increase in its Freight All Kinds (FAK) rates for shipments from Asia to the Mediterranean, Black Sea and North Africa, effective from 1 to 14 January 2027. The revised rates will apply to shipments originating from all main Asian ports and cover dry cargo, refrigerated cargo, out-of-gauge (OOG) shipments and paying empty containers. The new FAK rates are as follows: Destination 20-foot 40-foot / HC Western Mediterranean US$6,900 US$8,600 Adriatic US$6,900 US$8,600 Eastern Mediterranean US$7,000 US$8,700 Black Sea US$7,100 US$8,800 North Africa US$7,700 US$10,600 North Africa continues to record the highest published freight rates among the listed destinations, reaching US$10,600 per 40-foot container. Compared with the rates applicable from 15 to 31 December 2026, North Africa freight rates will increase by US$700 per 20-foot container and US$1,000 per 40-foot container.",
+      "body": "Rates & Surcharges Top Right CMA CGM raises Asia–Mediterranean freight rates for January December 17, 2026 Facebook X WhatsApp Linkedin Email CMA CGM SEINE CMA CGM has announced an increase in its Freight All Kinds (FAK) rates for shipments from Asia to the Mediterranean, Black Sea and North Africa, effective from 1 to 14 January 2027. The revised rates will apply to shipments originating from all main Asian ports and cover dry cargo, refrigerated cargo, out-of-gauge (OOG) shipments and paying empty containers. The new FAK rates are as follows: Destination 20-foot 40-foot / HC Western Mediterranean US$6,900 US$8,600 Adriatic US$6,900 US$8,600 Eastern Mediterranean US$7,000 US$8,700 Black Sea US$7,100 US$8,800 North Africa US$7,700 US$10,600 North Africa continues to record the highest published freight rates among the listed destinations, reaching US$10,600 per 40-foot container. Compared with the rates applicable from 15 to 31 December 2026, North Africa freight rates will increase by US$700 per 20-foot container and US$1,000 per 40-foot container. TAGS CMA CGM Facebook X WhatsApp Linkedin Email Previous article MPC Container Ships takes delivery of first vessel in four-ship acquisition Next article Maersk lowers trucking fuel surcharge in Greece Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
       "takeaways": [
-        "CMA CGM has announced an increase in its Freight All Kinds (FAK) rates for shipments from Asia to the Mediterranean, Black Sea and North Africa, effective from 1 to 14 January 2027.",
         "The revised rates will apply to shipments originating from all main Asian ports and cover dry cargo, refrigerated cargo, out-of-gauge (OOG) shipments and paying empty containers.",
-        "Compared with the rates applicable from 15 to 31 December 2026, North Africa freight rates will increase by US$700 per 20-foot container and US$1,000 per 40-foot container."
+        "Compared with the rates applicable from 15 to 31 December 2026, North Africa freight rates will increase by US$700 per 20-foot container and US$1,000 per 40-foot container.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1143,39 +1754,6 @@
       "readMinutes": 4
     },
     {
-      "id": "SN-E9C13C6550",
-      "title": "MPC Container Ships takes delivery of first vessel in four-ship acquisition",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/mpc-container-ships-takes-delivery-of-first-vessel-in-four-ship-acquisition/",
-      "publishedAt": "2026-12-17T16:00:33Z",
-      "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/MPC-AS-Estelle-1.jpg",
-      "summary": "MPC Container Ships (MPCC) has taken delivery of AS Estelle, the first of four 7,000 TEU containerships acquired as part of its fleet expansion and modernisation programme. The vessel, formerly named EA Cetus, was delivered to the Norwegian containership owner on 11 December 2026 and officially renamed AS Estelle on...",
-      "body": "MPC Container Ships (MPCC) has taken delivery of AS Estelle, the first of four 7,000 TEU containerships acquired as part of its fleet expansion and modernisation programme. The vessel, formerly named EA Cetus, was delivered to the Norwegian containership owner on 11 December 2026 and officially renamed AS Estelle on 12 December. The acquisition forms part of an agreement announced in June 2026 for the purchase of four modern eco-design containerships built between 2023 and 2024, for an initially announced aggregate purchase price of US$343.4 million. All four vessels are secured on three-year fixed-rate time charters with a major global liner operator. The transaction will add a combined capacity of 28,000 TEU to MPCC’s fleet, expanding its presence in the larger containership segment. The vessels were originally scheduled for delivery between October and November 2026. However, in its third-quarter financial update, MPCC revised the delivery timeline to December 2026 and January 2027. The remaining three vessels are expected to join the company’s fleet by the end of January 2027, according to its latest reported delivery schedule.",
-      "takeaways": [
-        "MPC Container Ships (MPCC) has taken delivery of AS Estelle, the first of four 7,000 TEU containerships acquired as part of its fleet expansion and modernisation programme.",
-        "The vessel, formerly named EA Cetus, was delivered to the Norwegian containership owner on 11 December 2026 and officially renamed AS Estelle on 12 December.",
-        "All four vessels are secured on three-year fixed-rate time charters with a major global liner operator."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-443FA2D747",
       "title": "Kate Fineske Named President and CEO of the National Museum of the Great Lakes",
       "source": "MarineLink",
@@ -1250,61 +1828,25 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/mitsubishi-shipbuilding-receives-orders-545179",
       "publishedAt": "2026-12-17T15:35:55Z",
-      "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "lng",
-        "port",
-        "safety"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://images.marinelink.com/images/maritime/w150/mitsubishi-heavy-industries-175715.jpg",
-      "summary": "Mitsubishi Shipbuilding Co., Ltd., a part of Mitsubishi Heavy Industries (MHI) Group, has achieved a cumulative total of 30 orders for its marine high-pressure LNG Fuel Gas Supply System (FGSS) for vessels being built by Imabari Shipbuilding Co., Ltd.",
-      "body": "Mitsubishi Shipbuilding Receives 30 Orders for LNG Fuel Supply System for Imabari Vessels Maritime Activity Reports, Inc. December 17, 2026 © Mitsubishi Heavy Industries Mitsubishi Shipbuilding Co., Ltd., a part of Mitsubishi Heavy Industries (MHI) Group, has achieved a cumulative total of 30 orders for its marine high-pressure LNG Fuel Gas Supply System (FGSS) for vessels being built by Imabari Shipbuilding Co., Ltd. The total comprises 24 units for car carriers and 6 units for bulk carriers. Mitsubishi Shipbuilding provides optimized FGSS solutions and LNG fuel tank technologies tailored to individual vessel types and operational conditions. The company's FGSS features a space-saving modular design with maintainability, contributing to the optimization of onboard layouts and greater efficiency in shipbuilding processes. Furthermore, customized control systems are designed to meet each customer's specific requirements and to achieve both excellent operability and a high level of safety. The LNG-fueled car carriers currently under construction at Imabari Shipbuilding are equipped with LNG fuel tanks being manufactured at its Nishi-Tadotsu Division. Mitsubishi Shipbuilding is also supporting Imabari Shipbuilding in the manufacture of those LNG fuel tanks. 20 vessels built by Imabari Shipbuilding and equipped with Mitsubishi Shipbuilding's FGSS, comprising 15 car carriers and 5 bulk carriers, are currently in operation. As part of the Mitsubishi Heavy Industries Group's strategic effort to support the energy transition, Mitsubishi Shipbuilding will continue to provide FGSS solutions to customers involved in the construction of LNG-fueled vessels, helping to enhance vessel value and competitiveness. Through the wider adoption of LNG-fueled ships, the company aims to contribute to the reduction of greenhouse gas (GHG) emissions, promote decarbonization across the maritime industry, support the realization of a carbon-neutral society, and help reduce environmental impact on a global scale.",
-      "takeaways": [
-        "Mitsubishi Shipbuilding Receives 30 Orders for LNG Fuel Supply System for Imabari Vessels Maritime Activity Reports, Inc.",
-        "The total comprises 24 units for car carriers and 6 units for bulk carriers.",
-        "Mitsubishi Shipbuilding provides optimized FGSS solutions and LNG fuel tank technologies tailored to individual vessel types and operational conditions."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-05F1BE1877",
-      "title": "The security calculus facing Sudan’s revived national carrier",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/the-security-calculus-facing-sudans-revived-national-carrier/",
-      "publishedAt": "2026-12-17T15:00:19Z",
       "category": "Shipping & Tankers",
       "region": "Global Maritime",
       "regions": [
         "Global Maritime"
       ],
       "tags": [
-        "shipping",
-        "global"
+        "lng"
       ],
       "coords": [
         25.0,
         -40.0
       ],
       "navarea": "GLOBAL",
-      "image": "https://container-news.com/wp-content/uploads/2021/09/Port-Sudan-e1632812004640-300x153.jpg",
-      "summary": "Sudan has put its flag back on a ship, but the waters that ship must work in are shaped by two wars. Each one threatens the plan differently.",
-      "body": "Sudan has put its flag back on a ship, but the waters that ship must work in are shaped by two wars. Each one threatens the plan differently. This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register",
+      "image": "https://images.marinelink.com/images/maritime/w150/mitsubishi-heavy-industries-175715.jpg",
+      "summary": "Mitsubishi Shipbuilding Co., Ltd., a part of Mitsubishi Heavy Industries (MHI) Group, has achieved a cumulative total of 30 orders for its marine high-pressure LNG Fuel Gas Supply System (FGSS) for vessels being built by Imabari Shipbuilding Co., Ltd.",
+      "body": "Mitsubishi Shipbuilding Co., Ltd., a part of Mitsubishi Heavy Industries (MHI) Group, has achieved a cumulative total of 30 orders for its marine high-pressure LNG Fuel Gas Supply System (FGSS) for vessels being built by Imabari Shipbuilding Co., Ltd.",
       "takeaways": [
-        "Sudan has put its flag back on a ship, but the waters that ship must work in are shaped by two wars.",
-        "Each one threatens the plan differently.",
-        "This content is locked Select a CN Premium Subscription Package To Unlock The Content!"
+        "Operational Area: Global Maritime.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1381,77 +1923,6 @@
       "readMinutes": 4
     },
     {
-      "id": "SN-76E7D7494C",
-      "title": "Interview with Christoforos Tsolis, Head of Product at HarborLab: The hidden cost of manual port cost management",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/interview-with-christoforos-tsolis-head-of-product-at-harborlab-the-hidden-cost-of-manual-port-cost-management/",
-      "publishedAt": "2026-12-17T14:00:53Z",
-      "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "container",
-        "port"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/Interviews-Cover-300x169.jpg",
-      "summary": "The shipping industry has made significant progress in digitalising voyage planning, fuel management and emissions monitoring. Yet the management of one of its largest operating expenses, port costs, continues to rely heavily on spreadsheets, emails and manual calculations. In the latest episode of CN Talks, Antonia...",
-      "body": "The shipping industry has made significant progress in digitalising voyage planning, fuel management and emissions monitoring. Yet the management of one of its largest operating expenses, port costs, continues to rely heavily on spreadsheets, emails and manual calculations. In the latest episode of CN Talks, Antonia Saratsopoulou, Managing Editor of Container News, spoke with Christoforos Tsolis, Head of Product at HarborLab, about the financial risks of traditional disbursement accounting, the role of artificial intelligence and the growing importance of cost transparency. Why port cost management has fallen behind According to Tsolis, one of the biggest obstacles to digitalisation is the lack of structured and standardised data. A single voyage can generate hundreds of documents from different port agents. These often follow different formats, naming conventions and calculation methods, making it difficult for shipping companies to consolidate information and gain meaningful insights into their expenditure. Outsourcing disbursement accounting has helped companies reduce their administrative workload. However, Tsolis believes it does not necessarily address the underlying inefficiencies. “Outsourcing as a model is like taking a pile of documents and transferring it from desk A to desk B,” said Tsolis. While an external provider takes responsibility for reviewing documents and validating charges, the process can remain largely manual. Shipping companies may also have less visibility into how individual expenses are checked and verified. Small discrepancies, significant financial consequences The repetitive nature of traditional disbursement accounting creates both financial and operational risks. Even when a vessel regularly visits the same port, operators may repeatedly perform the same calculations. This increases the likelihood of human error and places additional pressure on operational teams. Keeping track of changing port tariffs presents another challenge. Tariffs can vary between ports and terminals, according to vessel characteristics and the services required. As a result, some operators rely on historical expenditure and previous assumptions rather than the latest applicable tariffs. Tsolis warned that this approach can allow inaccurate charges to go unnoticed. Although individual discrepancies may appear insignificant, their cumulative financial impact across an entire fleet and over several years can become substantial. Accurate data as the foundation of digitalisation For Tsolis, access to accurate and up-to-date tariff information is a prerequisite for effective digital port cost management. Structured tariff data allows operators to reuse calculations, validate expenses against applicable charges and improve the accuracy of future cost estimates. According to Tsolis, HarborLab currently maintains up-to-date tariff information covering approximately 1,500 ports for the dry bulk and tanker sectors. The company combines technological tools, artificial intelligence and human expertise to extract information and monitor tariff changes. However, collecting data is only part of the challenge. Shipping companies must also be able to interpret and apply it consistently across their operations. Where AI meets human expertise Disbursement accounting involves large volumes of repetitive, document-heavy tasks, making it particularly suitable for AI-assisted validation. Artificial intelligence can support the review of both pro forma and final disbursement accounts. It can also help identify discrepancies that require further investigation. This allows experienced professionals to spend less time on routine calculations and focus instead on exceptions, supplier scrutiny and commercial decisions. Tsolis emphasised the importance of keeping human expertise and oversight central in the process. He stressed that experienced operators remain essential when dealing with unusual charges or circumstances that cannot be adequately represented within a digital system. The objective, therefore, is not to replace maritime expertise but to make better use of it. From administrative efficiency to commercial advantage Beyond reducing paperwork, digital port cost management can strengthen a shipping company’s financial control and negotiating position. By validating expenses against current tariffs and comparing negotiable charges with structured historical data, operators can identify discrepancies more effectively. They can also gain a better understanding of charges that are commercially negotiable rather than governed by official tariffs. Drawing on HarborLab’s experience with its clients, Tsolis reported average savings of approximately $700 per port call through more accurate tariff validation and the identification of negotiable charges. He also highlighted the operational benefits of digitalisation, including examples of DA teams tripling their processing capacity, allowing them to handle greater volumes without a corresponding increase in administrative workload. The benefits, he explained, extend beyond direct financial savings. Greater processing capacity can reduce document backlogs and help teams maintain a more manageable workload. A new measure of operational maturity Looking ahead, Tsolis expects port cost management to move increasingly from reactive verification towards proactive decision-making. He believes digitally mature shipping companies should apply the same standards of data structure and validation to disbursement accounting as they do to fuel management, emissions and other critical operational activities. This would allow companies to compare costs across vessels and ports, improve expenditure forecasts and reduce unexpected charges. Tsolis stressed that “disbursement accounting should no longer be treated simply as a back-office function,” but held to the same standards as other critical operational activities. Over the next five years, he expects wider technology adoption to support greater transparency, visibility and trust between shipping companies and their service providers. For an industry increasingly focused on operational efficiency and cost predictability, port cost management could become an important measure of digital maturity in its own right. Watch the full CN Talks interview with Christoforos Tsolis, Head of Product at HarborLab, for further insights into port cost management, artificial intelligence and the future of disbursement accounting.",
-      "takeaways": [
-        "The shipping industry has made significant progress in digitalising voyage planning, fuel management and emissions monitoring.",
-        "Yet the management of one of its largest operating expenses, port costs, continues to rely heavily on spreadsheets, emails and manual calculations.",
-        "Why port cost management has fallen behind According to Tsolis, one of the biggest obstacles to digitalisation is the lack of structured and standardised data."
-      ],
-      "readingMinutes": 5,
-      "readMinutes": 5
-    },
-    {
-      "id": "SN-DF45D5A15C",
-      "title": "Suez Canal revenues double as vessel traffic surges in first half of December",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/suez-canal-revenues-double-as-vessel-traffic-surges-in-first-half-of-december/",
-      "publishedAt": "2026-12-17T13:00:16Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "red sea",
-        "suez"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2022/05/suez-canal-300x199.jpg",
-      "summary": "The Suez Canal recorded a significant year-on-year increase in vessel traffic and revenues during the first half of December 2026, amid the gradual return of major shipping lines to the Egyptian waterway. Speaking at the General Assembly of the Arab Federation of Chambers of Navigation on 15 December, Suez Canal...",
-      "body": "The Suez Canal recorded a significant year-on-year increase in vessel traffic and revenues during the first half of December 2026, amid the gradual return of major shipping lines to the Egyptian waterway. Speaking at the General Assembly of the Arab Federation of Chambers of Navigation on 15 December, Suez Canal Authority (SCA) Chairman Osama Rabie revealed that canal revenues reached US$373 million, compared with US$186 million during the corresponding period in 2025. According to Ahram, the figures represent a year-on-year revenue increase of approximately 100.5%. During the same period, 726 vessels transited the canal, up from 531 a year earlier, representing an increase of 36.7%. Total net tonnage reached 45.6 million, compared with 23.2 million in the corresponding period of 2025, an increase of approximately 96.6%. Indicator First half of December 2025 First half of December 2026 YoY change Vessel transits 531 726 +36.7% Revenues US$186 million US$373 million +100.5% Net tonnage 23.2 million 45.6 million +96.6% Suez Canal prepares for wider return of shipping lines According to the Egyptian Gazette, Rabie reiterated that the authority had maintained its services throughout the period of regional maritime disruption and remained ready to accommodate the full return of shipping companies. The latest figures also show that net tonnage increased considerably faster than vessel transits, indicating a rise in the average net tonnage of vessels using the canal. However, the published figures cover all vessel categories and do not provide a separate breakdown for containerships. While the improving traffic indicators point to a recovery in canal activity, they do not yet establish a full-scale return of container shipping networks to the Suez Canal and Red Sea corridor. Container carriers prepare for 2027 network adjustments The latest traffic figures come as major container carriers are preparing to restore services through the waterway in 2027. As previously reported by Container News , HMM and Yang Ming have incorporated planned Suez Canal transits into their updated East-West service networks, scheduled for progressive implementation in April and May 2027. Ocean Network Express (ONE) and the Suez Canal Authority have also agreed on the gradual resumption of shipping services through the waterway. Nevertheless, the implementation of the revised carrier networks remains dependent on maritime security conditions in the Red Sea and the Bab al-Mandab Strait.",
-      "takeaways": [
-        "The Suez Canal recorded a significant year-on-year increase in vessel traffic and revenues during the first half of December 2026, amid the gradual return of major shipping lines to the Egyptian waterway.",
-        "According to Ahram, the figures represent a year-on-year revenue increase of approximately 100.5%.",
-        "During the same period, 726 vessels transited the canal, up from 531 a year earlier, representing an increase of 36.7%."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-2C9F982AC5",
       "title": "World's first wind-assisted methanol dual-fuel ore carrier delivered",
       "source": "Seatrade Maritime",
@@ -1478,265 +1949,6 @@
       "body": "The Shandong Shipping vessels utlises wind and fuel in tandem to set an efficiency benchmark",
       "takeaways": [
         "The Shandong Shipping vessels utlises wind and fuel in tandem to set an efficiency benchmark",
-        "Operational Area: Global Maritime.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-319834C753",
-      "title": "Global container volumes on course to top 200m teu",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/containers/global-container-volumes-on-course-to-top-200m-teu",
-      "publishedAt": "2026-12-17T07:32:20Z",
-      "category": "Ports & Terminals",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "container"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt2452a5b2fc660b51/6b1760c2b390ad1a76c680d5/Generic_container_ship_credit_Port_Houston_Authority.jpg?width=720&quality=80&disable=upscale",
-      "summary": "In what has been a turbulent year trading has continued to grow and could reach record levels for the year according to Container trade Statistics (CTS)",
-      "body": "In what has been a turbulent year trading has continued to grow and could reach record levels for the year according to Container trade Statistics (CTS)",
-      "takeaways": [
-        "In what has been a turbulent year trading has continued to grow and could reach record levels for the year according to Container trade Statistics (CTS)",
-        "Operational Area: Global Maritime.",
-        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-0BC3D06075",
-      "title": "Unpredictable attacks and uncertainty - Iran's maritime strategy",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/security/unpredictable-attacks-and-uncertainty-iran-s-maritime-strategy",
-      "publishedAt": "2026-12-17T06:56:48Z",
-      "category": "Shipping & Tankers",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "shipping",
-        "strait"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltfd27bf1f9b6843d8/6b239846aeb99898ad17ee87/Maritime-Crossroads-2-article-image.jpeg?width=720&quality=80&disable=upscale",
-      "summary": "Iran’s maritime campaign is intensifying—and its impact on commercial shipping reaches far beyond the number of vessels attacked",
-      "body": "Iran’s maritime campaign is intensifying—and its impact on commercial shipping reaches far beyond the number of vessels attacked",
-      "takeaways": [
-        "Iran’s maritime campaign is intensifying—and its impact on commercial shipping reaches far beyond the number of vessels attacked",
-        "Operational Area: Strait of Hormuz & Persian Gulf, Singapore & Malacca Strait.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-5B79E3CADD",
-      "title": "Saudi operated tanker struck in attack off Djibouti",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/security/saudi-operated-tanker-sunk-in-attack-off-djibouti",
-      "publishedAt": "2026-12-17T01:11:23Z",
-      "category": "Shipping & Tankers",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb"
-      ],
-      "tags": [
-        "tanker"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltcfcebf5329a6edf7/6b233a43400993218d95aa13/Lilac-UKMTO.jpg?width=720&quality=80&disable=upscale",
-      "summary": "Four of 23 crew are missing and others injured are Dominica-flagged vessel struck by unknown projectile",
-      "body": "Four of 23 crew are missing and others injured are Dominica-flagged vessel struck by unknown projectile",
-      "takeaways": [
-        "Four of 23 crew are missing and others injured are Dominica-flagged vessel struck by unknown projectile",
-        "Operational Area: Red Sea & Bab el-Mandeb.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-D978CF1044",
-      "title": "Tanker boom leads surge in ship values in 2026",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/tankers/tanker-boom-leads-surge-in-ship-values-in-2026",
-      "publishedAt": "2026-12-16T20:49:15Z",
-      "category": "Weather & Cyclones",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "tanker"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt164a58830c4eb1be/6a7179ab013d0c4ea0b9558f/VLCC-Donoussa-credit-CMB.TECH.jpg?width=720&quality=80&disable=upscale",
-      "summary": "Strong ship values and a swelling orderbook leave shipping markets exposed to a normalisation of Middle East trades in 2027.",
-      "body": "Strong ship values and a swelling orderbook leave shipping markets exposed to a normalisation of Middle East trades in 2027.",
-      "takeaways": [
-        "Strong ship values and a swelling orderbook leave shipping markets exposed to a normalisation of Middle East trades in 2027.",
-        "Operational Area: Global Maritime.",
-        "Cross-check live NOAA NHC / JMA / JTWC tropical cyclone cones and ECMWF wave heights on SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-9A9154F766",
-      "title": "Three crew missing in attack on VLCC, drone hits tanker off Basrah",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/security/drone-hits-tanker-off-basrah-iraq",
-      "publishedAt": "2026-12-16T08:59:07Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf"
-      ],
-      "tags": [
-        "tanker"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt429a8edafc0d3a74/69a793492722c41d2707e505/Arabian-Gulf-from-space-credit-NASA-via-Wikimedia-Commons.jpg?width=720&quality=80&disable=upscale",
-      "summary": "The latest attacks on a commercial vessels in the Middle East took place inside the Arabian Gulf",
-      "body": "The latest attacks on a commercial vessels in the Middle East took place inside the Arabian Gulf",
-      "takeaways": [
-        "The latest attacks on a commercial vessels in the Middle East took place inside the Arabian Gulf",
-        "Operational Area: Strait of Hormuz & Persian Gulf.",
-        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-10CDC3B60A",
-      "title": "IMO calls on seafarers to share experiences of harassment at sea",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/crewing/imo-calls-on-seafarers-to-share-experiences-of-harassment-at-sea",
-      "publishedAt": "2026-12-16T08:01:22Z",
-      "category": "Shipping & Tankers",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "imo"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt1410d4b4bae4316d/66f6e93b2f38d145dffdc11e/IMO-HQ-Seafarer-Credit-IMO.jpg?width=720&quality=80&disable=upscale",
-      "summary": "An anonymous global survey will inform efforts to tackle bullying, violence and harassment under the €2m Safe Horizons project.",
-      "body": "An anonymous global survey will inform efforts to tackle bullying, violence and harassment under the €2m Safe Horizons project.",
-      "takeaways": [
-        "An anonymous global survey will inform efforts to tackle bullying, violence and harassment under the €2m Safe Horizons project.",
-        "Operational Area: Global Maritime.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-0488F345B4",
-      "title": "Madrid political transition could test FMC’s Spain sanctions push",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/regulations/madrid-political-transition-could-test-fmc-s-spain-sanctions-push",
-      "publishedAt": "2026-12-16T07:14:36Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "geopolitics",
-        "global"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltbdb28bed530bb95d/6b223bcc054c81257b6c5579/Sofie_Maersk_credit_USCG.jpg?width=720&quality=80&disable=upscale",
-      "summary": "Government seeks comment extension as shippers, hawks clash over vessel fees and cargo restrictions",
-      "body": "Government seeks comment extension as shippers, hawks clash over vessel fees and cargo restrictions",
-      "takeaways": [
-        "Government seeks comment extension as shippers, hawks clash over vessel fees and cargo restrictions",
-        "Operational Area: Global Maritime.",
-        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-93B753D38E",
-      "title": "Grimaldi adds five more PCTCs at Jinling Shipyard",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/shipyards/grimaldi-adds-five-more-pctcs-at-jinling-shipyard",
-      "publishedAt": "2026-12-16T03:08:13Z",
-      "category": "Shipping & Tankers",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "shipyard"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltaa61d1b7e5d14ba9/6b22023805416fd93e14a90e/Grimaldi_PCTC.jpg?width=720&quality=80&disable=upscale",
-      "summary": "The new vessels will bring the total number of ammonia-ready PCTCs ordered by the Grimaldi Group to 27",
-      "body": "The new vessels will bring the total number of ammonia-ready PCTCs ordered by the Grimaldi Group to 27",
-      "takeaways": [
-        "The new vessels will bring the total number of ammonia-ready PCTCs ordered by the Grimaldi Group to 27",
         "Operational Area: Global Maritime.",
         "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
