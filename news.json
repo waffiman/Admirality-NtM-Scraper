@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T19:32:13Z",
-  "generatedAt": "2026-12-18T19:32:13Z",
+  "updatedAt": "2026-12-18T23:23:25Z",
+  "generatedAt": "2026-12-18T23:23:25Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,499 @@
   ],
   "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-CA504C8176",
+      "title": "Yusen Logistics establishes Ukraine reconstruction support desk in Poland",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/yusen-logistics-establishes-ukraine-reconstruction-support-desk-in-poland/",
+      "publishedAt": "2026-12-18T22:35:46Z",
+      "category": "Weather & Cyclones",
+      "region": "Baltic Sea & Northern Europe",
+      "regions": [
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait",
+        "Japan & Korea"
+      ],
+      "tags": [
+        "port",
+        "imo"
+      ],
+      "coords": [
+        57.5,
+        19.5
+      ],
+      "navarea": "I",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/Βιομηχανικός-Κόμβος-Μεταφορών-και-Ανασυγκρότησης-cleaned-300x169.png",
+      "summary": "Yusen Logistics has established a Ukraine Reconstruction Support Desk in Warsaw, Poland, to provide logistics assistance to companies considering participation in Ukraine’s recovery and reconstruction projects. Announced on 17 December 2026, the Support Desk was established in early November at the Warsaw office of...",
+      "body": "Yusen Logistics has established a Ukraine Reconstruction Support Desk in Warsaw, Poland, to provide logistics assistance to companies considering participation in Ukraine’s recovery and reconstruction projects. Announced on 17 December 2026, the Support Desk was established in early November at the Warsaw office of Yusen Logistics (Polska). The initiative brings together the company’s Japanese and European operations, combining customer relationships, regional logistics networks and operational expertise. The Support Desk will serve as a central point of contact for logistics enquiries related to reconstruction projects, including transportation options and local logistics arrangements. Ukraine’s reconstruction is expected to involve a broad range of sectors, including transport infrastructure, energy, housing and industrial development. Yusen Logistics aims to support companies seeking to participate in these projects by helping them address transportation and supply chain challenges. Strengthening multimodal logistics connections with Ukraine As part of the initiative, Yusen Logistics (Polska) will strengthen its collaboration with Global Ocean Link Group (GOL), its existing ocean freight agent in Ukraine. The initial focus will be on land and ocean freight transportation, drawing on GOL’s local market expertise and operational capabilities. The collaboration will cover: Rail and road freight transportation between Poland and Ukraine. Ocean freight transportation. Customs clearance. Bonded storage. Domestic distribution within Ukraine. For air freight, Yusen Logistics will continue working with its existing agent in Ukraine, assessing suitable transportation arrangements according to individual project requirements, operating conditions and customer needs. Connecting Japanese businesses with European logistics networks Yusen Logistics has also joined the Japan-Ukraine Platform on the Infrastructure Technology for Recovery and Reconstruction (JUPITeR). The public-private initiative, for which Japan’s Ministry of Land, Infrastructure, Transport and Tourism serves as the secretariat, promotes information sharing, identifies potential reconstruction projects and supports Japanese companies seeking to participate in Ukraine’s reconstruction. Yusen Logistics will utilise the platform’s information and networks to support customer enquiries and facilitate access to logistics services. “We sincerely hope that peace will return to Ukraine as soon as possible. As a global supply chain logistics company, Yusen Logistics will build on the collaboration between Japan and Europe, drawing on the Group’s extensive network and the logistics knowledge and expertise we have developed over the years to help Japanese companies address the logistics challenges they may encounter when participating in reconstruction projects. Through the newly established Support Desk, we will provide steady support to customers involved in reconstruction efforts,” said Hidenori Hara, President, Yusen Logistics Co., Ltd. “As a country bordering Ukraine, Poland plays an important role in logistics supporting Ukraine’s recovery and reconstruction. By bringing together the logistics networks and local expertise of YLPL and our other European operations with customer needs identified through our relationships in Japan, we will help address the various logistics challenges related to reconstruction projects. Building on the collaboration between Japan and Europe that led to this initiative, the Yusen Logistics Group will continue working alongside customers involved in reconstruction efforts,” said Minoru Futonaka, Managing Director, Yusen Logistics Global Management (Europe) N.V.",
+      "takeaways": [
+        "Yusen Logistics has established a Ukraine Reconstruction Support Desk in Warsaw, Poland, to provide logistics assistance to companies considering participation in Ukraine’s recovery and reconstruction projects.",
+        "Announced on 17 December 2026, the Support Desk was established in early November at the Warsaw office of Yusen Logistics (Polska).",
+        "The initiative brings together the company’s Japanese and European operations, combining customer relationships, regional logistics networks and operational expertise."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-54EA39B45F",
+      "title": "Bunker fuel demand, supply constraints to support Asian HSFO",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/bunker-fuel-demand-supply-constraints-to-support-asian-hsfo/",
+      "publishedAt": "2026-12-18T22:00:59Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "lng",
+        "port",
+        "hormuz",
+        "singapore",
+        "imo"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "summary": "The Asian high sulfur fuel oil market in 2027 is expected to draw support from structurally tight supply from the Middle East and Russia, alongside steady downstream bunker fuel demand, thanks to a persistent rise in the scrubber-equipped fleet of vessels. Rising crude availability and steep HSFO refining margins,...",
+      "body": "Bunker fuel demand, supply constraints to support Asian HSFO in International Shipping News 19/12/2026 The Asian high sulfur fuel oil market in 2027 is expected to draw support from structurally tight supply from the Middle East and Russia, alongside steady downstream bunker fuel demand, thanks to a persistent rise in the scrubber-equipped fleet of vessels. Rising crude availability and steep HSFO refining margins, however, would likely pose headwinds to feedstock demand for the residual fuel grade, while its consumption in the region’s power generation sector continues to compete with alternatives such as coal, LNG and nuclear, multiple trading sources told Platts, part of S&P Global Energy. Asia’s HSFO market has seen a recovery in arrivals from Saudi Arabia, the UAE and Oman in recent weeks, which has pressured the cargo cash differentials down to multimonth lows. However, there are lingering concerns over future supply certainty as continued attacks on ships in the Middle East weigh on ship-to-ship oil transfers near the Gulf of Oman and direct exports through the Strait of Hormuz. “The [HSFO] market should continue to benefit from recovering Middle Eastern refinery operations and improving crude availability, with HSFO exports from the region estimated to increase by about 30,000-35,000 barrels/day year over year in 2027,” said Himi Srivastava, principal analyst, Asia Fuels & Refining at S&P Global Energy CERA. “However, a full normalization to pre-conflict conditions remains unlikely as lingering geopolitical and maritime security risks around the Strait of Hormuz, refinery repair and maintenance backlogs, prioritization of higher-margin transport fuels over residual fuel production, continued fuel oil burn in Middle Eastern power generation, and elevated freight costs may all constrain the pace of supply recovery,” Srivastava said. Renewed attacks on Russia’s energy infrastructure have also dampened upcoming exports from late December onward, traders said. Russian supply to Singapore has been patchy in recent months — no Russian imports were received for the bulk of July to October, according to data from Enterprise Singapore. Trading sources said they were not expecting a resolution between Russia and Ukraine anytime soon. “More supplies have been coming from the Middle East. But volumes from Russia have also dropped because the recent attacks have been aggravated … So now, there are more doubts about Russian barrels [in future] and that’s also what some people are relying on,” said one Singapore-based trader. “It has been challenging to trade in the HSFO markets, as it has been very event-driven, with the market guessing whether the oil will flow or not. Hence, there is less impetus to take a position,” said another trader. “In essence, HSFO could see spikes if tensions flare up, else it is likely that the market will move sideways in 2027,” he added. HSFO bunkering demand Downstream bunker fuel demand in Singapore, the world’s largest bunkering hub, remains stable, although some traders said this activity had not really seen any big seasonal boost ahead of the year-end holidays. The ongoing trend of HSFO bunker sales garnering strength from a rising number of scrubber-fitted vessels should continue in 2027 as the Hi-5 spread — the spread between 0.5%S and 3.5%S fuel oil — has been wide enough to incentivize adoption, trading sources said. Singapore’s delivered Hi-5 spread averaged $147.84/metric ton so far in 2026 until Dec. 10, compared with the 2025 average of $75.42/mt, Platts data showed. “The Hi-5 spread has been very favorable for scrubber usage this year,” a shipping source said, noting that the lowered capital cost of installing scrubbers in recent years had added to HSFO’s refueling incentives. “Already, 42% of the market for Singapore bunkers is HSFO,” a trader said. The proportion of HSFO bunkers delivered out of the total monthly bunker sales reached a record high in August at 44.1%, since the International Maritime Organization imposed the 0.5% sulfur content limit in fuel oil used on board ships in 2020, data from the Maritime and Port Authority of Singapore showed. “We are seeing that even next year the number of scrubber-fitted vessels is going to be increasing. So with the continued scrubber uptake, I think it’s still going to be the trend of increasing HSFO bunker sales [in 2027],” said one trader, adding that part of the growth in HSFO sales would likely come at the cost of lower low sulfur fuel oil sales. Source: Platts 2026-12-19 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Asia’s HSFO market has seen a recovery in arrivals from Saudi Arabia, the UAE and Oman in recent weeks, which has pressured the cargo cash differentials down to multimonth lows.",
+        "Renewed attacks on Russia’s energy infrastructure have also dampened upcoming exports from late December onward, traders said.",
+        "Russian supply to Singapore has been patchy in recent months — no Russian imports were received for the bulk of July to October, according to data from Enterprise Singapore."
+      ],
+      "readingMinutes": 4,
+      "readMinutes": 4
+    },
+    {
+      "id": "SN-94093526BC",
+      "title": "Tanker Market Down in November",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/tanker-market-down-in-november/",
+      "publishedAt": "2026-12-18T22:00:59Z",
+      "category": "Ports & Terminals",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "Panama Canal & Caribbean",
+        "US East Coast & New York"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "suez",
+        "singapore"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80",
+      "summary": "The tanker market has retreated during the month of November, OPEC said in its latest monthly report. Dirty tanker spot freight rates declined in November following a spike to record levels the month before. Tanker demand was slowed by rates reaching unprecedented levels in October, making some long-haul routes...",
+      "body": "Tanker Market Down in November in Hellenic Shipping News 19/12/2026 T he tanker market has retreated during the month of November, OPEC said in its latest monthly report. Dirty tanker spot freight rates declined in November following a spike to record levels the month before. Tanker demand was slowed by rates reaching unprecedented levels in October, making some long-haul routes uneconomical, allowing availability to build. On the Middle East-to-East route, VLCC spot freight rates declined by 8%, m-o-m, in November, while rates on the West Africa-to-East route fell 41%, m-o-m. Suezmax rates saw a sharper decline, as some of the cascading demand from the VLCC market eased. On the USGC-to-Europe route, Suezmax rates dropped by 56%, m-o-m, but remained more than twice the level as the same month last year. Aframax spot freight rates experience a similar dynamic with rates correcting from a prolonged high. The decline was stronger West of Suez, with rates around the Mediterranean falling 54%. In contrast, rates on the Indonesia-to-East route declined by a more measured 35%. Clean tanker rates were also lowered by a softening balance but were still above the 5-year range. Rates on the Singapore-to-East route fell 22%, m-o-m, while rates around the Mediterranean declined by 9%, m-o-m. Dirty tanker freight rates Very large crude carriers (VLCC) VLCC spot freight rates were once again the key driver of the tanker market, although this time contributing to a decline across all monitored routes and classes. On average, VLCC spot freight rates in November fell by 17%, m-o-m, as the market imbalance eased. However, spot rates remained at elevated levels that were more than six times higher than in the same month last year. On the Middle East-to-East route, spot freight rates averaged WS1114 in November. This represents a m-o-m decline of 8%, but this is still more than nine times higher than the same month last year. On the Middle East-to-West route, spot freight rates also fell 8%, m-o-m, to average WS505. Rates were still about seven times higher compared to the year-ago level. Rates on the West Africa-to-East route experienced a stronger decline in November, erasing the previous month’s gain. The market imbalance eased as charterers were able to pace cargoes and access smaller vessels to defuse the pressure on VLCC rates. Rates fell 41%, m-o-m, to stand at WS384. Compared to the previous year, rates were about three times higher. Suezmax Suezmax rates showed a sharper decline as the spillover from record-high VLCC spot freight rates retracted, and historically high rates slowed activity. On average, Suez spot freight rates declined by 56%, m-o-m. Compared with the same month last year, Suezmax rates were still about two-and-a-half times higher. On the West Africa-to-USGC route, spot freight rates averaged WS378 in November, representing a decline of 55%, m-o-m. Compared with year-ago levels, rates were more than twice as high. Rates on the USGC-toEurope route averaged WS326, reflecting a 56% decline from the previous month. Y-o-y, rates were more than twice as high. Aframax Aframax spot freight rates lost about half their value in November, as easing pressure from unprecedented VLCC rates resulted in a price correction. On average, spot rates declined by 45%, m-o-m. Compared with the same month in 2025, Aframax rates were still about twice as high. Spot freight rates on the Indonesia-to-East route fell by 35%, m-o-m, to average WS481. Y-o-y, rates on the route were close to three times higher. Rates on the Caribbean-to-US East Coast (USEC) route saw a similar decline, down 36%, m-o-m, to average W521. Compared with the same month last year, rates were up by 147%. Aframax rates exhibited sharper declines around the Mediterranean. Cross-Med rates fell by 54%, m-o-m, to average WS349 in November. Rates on the Med-to-Northwest Europe (NWE) route were down by 57%, m-o-m, to average WS309. Compared with the same month in 2025, rates were up by 75% and 56%, respectively. Clean tanker freight rates Spot freight rates in the clean tanker market also declined in November as availability improved. Rates were down about 9% on average, m-o-m, both East and West of Suez. Compared to the same month last year, however, East of Suez rates were still over four times higher, while West of Suez rates were less than twice as high – which in the current volatile environment could be considered as relatively low. Rates on the Middle East-to-East route were assessed at WS974, representing a drop of just 2%, m-o-m. Compared with November 2025, rates were more than six times higher. Clean spot freight rates on the Singapore-to-East route declined by 22%, m-o-m, to average WS427. Y-o-y, rates on the route were about three times higher. Rates on the NWE-to-USEC route fell by 10%, m-o-m, to average WS189. This represents a 36% gain from the same month last year. Rates on the Cross-Med and Med-to-NWE routes fell by 9%, m-o-m, on both routes to average WS397 and WS407, respectively. Y-o-y, spot freight rates on both routes were about two times higher. Nikos Roussanoglou, Hellenic Shipping News Worldwide Tops 2026-12-19 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Tanker Market Down in November in Hellenic Shipping News 19/12/2026 T he tanker market has retreated during the month of November, OPEC said in its latest monthly report.",
+        "Dirty tanker spot freight rates declined in November following a spike to record levels the month before.",
+        "Tanker demand was slowed by rates reaching unprecedented levels in October, making some long-haul routes uneconomical, allowing availability to build."
+      ],
+      "readingMinutes": 4,
+      "readMinutes": 4
+    },
+    {
+      "id": "SN-49FB041905",
+      "title": "Beyond the Pipeline: Fujairah’s Observed Crude Loadings Reach 4–5 Times Pipeline Capacity",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/beyond-the-pipeline-fujairahs-observed-crude-loadings-reach-4-5-times-pipeline-capacity/",
+      "publishedAt": "2026-12-18T22:00:58Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "hormuz",
+        "red sea",
+        "suez"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "summary": "Observed crude loadings at Fujairah reached 237.2 million barrels in November, almost six times the year-earlier level, after peaking at 286.6 million barrels in October. Monthly volumes rose more than sixfold between February (45.2 million barrels) and October, while January–November loadings totalled 1.62 billion...",
+      "body": "Beyond the Pipeline: Fujairah’s Observed Crude Loadings Reach 4–5 Times Pipeline Capacity in International Shipping News 19/12/2026 O bserved crude loadings at Fujairah reached 237.2 million barrels in November, almost six times the year-earlier level, after peaking at 286.6 million barrels in October. Monthly volumes rose more than sixfold between February (45.2 million barrels) and October, while January–November loadings totalled 1.62 billion barrels, up 277% year-on-year. November loadings averaged 7.9 million b/d, around 15% below October’s daily average but approximately four to five times the existing Habshan–Fujairah pipeline’s design and reported maximum capacity of 1.5–1.8 million b/d. Recent tanker attacks off the UAE’s eastern coast have extended security concerns beyond the Strait of Hormuz, putting offshore STS operations at risk. JMIC recorded five attacks on tankers in the Gulf of Oman in early December, followed by a further security incident reported by UKMTO at Fujairah anchorage on 16 December. Despite these developments, Signal Ocean data show that Fujairah’s crude loadings reached 140.2 million barrels in the first 16 days of December, averaging 8.8 million b/d, 11% above November’s daily average but still below October’s level. Chart 1. Fujairah observed crude loadings, January 2025–16 December 2026, in million barrels per day, compared with existing pipeline capacity. Source: Signal Ocean Cargo Flows, 17 December 2026 extract. The comparison refers to observed loading activity, not pipeline throughput. Pipeline benchmark: IEA, March 2026. Security sources: JMIC Advisory Update 120 (6 December); UKMTO Warning 249-26 (16 December). Saudi Crude Loadings | Red Sea Remains the Dominant Loading Origin Saudi Red Sea crude loadings reached 69.7 million barrels in November, down 19.5% month-on-month but up 231% year-on-year. Arabian Gulf loadings fell 56.5% on the month and 91.1% on the year to 16.2 million barrels. The Red Sea accounted for 81% of combined observed volumes, compared with 70% in October and 10% a year earlier. After peaking at 4.0 million b/d in June, Red Sea loadings ranged between 2.2 and 2.8 million b/d from August to November, before easing to 2.0 million b/d in the first 16 days of December, approximately 15% below November’s daily average. Combined observed Saudi crude loadings from the Arabian Gulf and Red Sea reached 85.9 million barrels in November, down 58% from 202.7 million barrels a year earlier. Chart 2. Signal Ocean Cargo Flows, 17 December extracts. December covers 1–16 December for the Red Sea. Origin shares are calculated for months with observations for both regions. Arabian Gulf volumes reflect AIS-observed cargoes and may be understated. Figures are The September East–West pipeline disruption and December Fujairah attacks highlight the limits of export diversification. Additional pipeline capacity could reduce reliance on shuttle tankers and STS transfers, but regional security risks persist. Freight: VLCC Rates Retreat Further in the First Half of December from the October Peak Middle East Gulf–China (TD3C) averaged WS 925 in the first half of December, down 14% from November and 26% from October’s average of WS 1,255. US Gulf–China (TD22) recorded a steeper decline, with voyage assessments averaging $31.2 million, on a lump-sum basis, down 25% from November and 52% from October’s average of $65.5 million. Despite the correction, TD3C and TD22 remained 12.6 and 3.4 times their respective 2025 annual averages of WS 73 and $9.2 million. Chart 3. Monthly average TD3C Worldscale and TD22 lump-sum assessments, 2025–2026. Open markers denote 1–15 December 2026. Source: Baltic Exchange benchmark assessments accessed via Signal Ocean. Averages are based on published daily assessments. On a TCE basis, Middle East Gulf–China (TD3C) earnings averaged $981,000/day in the first half of December, down 15% from November, while US Gulf–China (TD22) earnings fell 28% to $226,000/day. The correction accelerated towards mid-month, with TD3C falling to $744,000/day on 15 December, down 28.6% from a week earlier, compared with a 5.6% decline in TD22 to $210,000/day. Although the average daily TD3C/TD22 earnings ratio increased to 4.33 in the first half of December from 3.84 in November, it narrowed from 4.68 on 8 December to 3.54 on 15 December, remaining above its trailing 12-month average of 3.08. The ratio compares TCE earnings in the same unit rather than overall route profitability. Gulf of Oman–China (TD34) averaged WS 300 in the first half of December, down 26% from November, before reaching WS 278.63 on 15 December, an 8.3% weekly decline. The TD3C/TD34 Worldscale ratio averaged 3.08, compared with 2.82 in November, but narrowed from 3.23 on 8 December to 2.55 on 15 December. This comparison reflects quoted Worldscale assessments rather than TCE earnings. The Baltic Dirty Tanker Index stood at 4,689 on 15 December, down 9.9% week-on-week. TD15 fell 13.4% to WS 230.71 and TD20 eased 0.8% to WS 409.44, while TD6 recorded a weekly increase of 4.5% to WS 494.44. Chart 4. TD3C and TD22 TCE assessments in USD per day, and their same-unit ratio, 1 September–15 December 2026.Source: Baltic Exchange benchmark assessments accessed via Signal Ocean; TCE derived from Signal Ocean TD3C–TD22 data. Ratio is of two TCE series in USD/day. Fleet Positioning VLCCs. The eastern fleet increased from 630 vessels in mid-November to 654 on 13 December, while the western fleet declined from 140 to 120. The East accounted for approximately 84% of the observed fleet, well above the typical share of 75%. Meanwhile, active ballasters increased from 39 to 59, with 50 originating in the Far East. South Africa became the leading declared AIS destination, accounting for 16 vessels and overtaking Brazil and the US Gulf. Suezmaxes. Active ballasters nearly doubled from 42 on 14 November to 81 on 13 December, with West Africa (29), the Caribbean (19) and Brazil (17) emerging as the leading destinations. The western fleet increased from 362 to 379 vessels, while the eastern fleet declined from 264 to 253, bringing the West’s share to approximately 60%. Aframaxes. Transatlantic ballast departures slowed to 15 vessels in Week 49, compared with 20 in Week 48 and 23 in Week 47. Active ballasters stood at 53, with 33 heading towards the US Gulf. Despite fewer transatlantic ballast departures, the US Gulf tonnage list recovered from eight vessels in late November to 32 on 13 December, driven predominantly by local tonnage. The LR2 clean/dirty distribution remained stable at 123 clean and 423 dirty vessels, with limited switching over the preceding four weeks. Chart 5. Active westbound and repositioning ballasters by segment, mid-November versus 13 December, and leading declared destinations on 13 December. 13 December snapshot. Declared ballast destinations do not necessarily represent final loading ports. Key Takeaway | The Changing Dynamics of Gulf Oil Trade The retreat in freight rates during December, despite renewed attacks in the Gulf of Oman, may reflect a gradual adjustment in market expectations as geopolitical risk becomes a more persistent feature of regional trade. The prospect of a global oil supply surplus in 2027, estimated by the IEA at 2.5 million b/d, may also be tempering freight sentiment. The more lasting change, however, lies in the development of alternative export infrastructure. Goldman Sachs projects that pipeline capacity bypassing Hormuz could expand by nearly 4 million b/d annually in 2027 and 2028, requiring an estimated $25 billion in investment. By the end of 2028, this capacity could accommodate the equivalent of 80% of pre-war Gulf oil exports. For the tanker market, the significance of these investments extends beyond supply security. In 2027, the pace of recovery in Gulf exports and the expansion of pipeline capacity bypassing Hormuz will be key factors shaping seaborne crude flows and tanker demand. Source: By Maria Bertzeletou, Senior Market Analyst, LinkedIn, Signal Group, https://www.thesignalgroup.com/weekly-market-monitor/weekly-tanker-market-monitor-weeks-49-51-2026 Tops 2026-12-19 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Monthly volumes rose more than sixfold between February (45.2 million barrels) and October, while January–November loadings totalled 1.62 billion barrels, up 277% year-on-year.",
+        "Recent tanker attacks off the UAE’s eastern coast have extended security concerns beyond the Strait of Hormuz, putting offshore STS operations at risk.",
+        "JMIC recorded five attacks on tankers in the Gulf of Oman in early December, followed by a further security incident reported by UKMTO at Fujairah anchorage on 16 December."
+      ],
+      "readingMinutes": 7,
+      "readMinutes": 7
+    },
+    {
+      "id": "SN-6175F37C71",
+      "title": "Baltic Dry Index at Over 2-Week Low",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/baltic-dry-index-at-over-2-week-low-3/",
+      "publishedAt": "2026-12-18T22:00:57Z",
+      "category": "Ports & Terminals",
+      "region": "Panama Canal & Caribbean",
+      "regions": [
+        "Panama Canal & Caribbean",
+        "Baltic Sea & Northern Europe"
+      ],
+      "tags": [
+        "port",
+        "panama"
+      ],
+      "coords": [
+        9.08,
+        -79.68
+      ],
+      "navarea": "IV",
+      "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80",
+      "summary": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, continued to ease for the seventh consecutive session on Friday, shedding 1 point to 3,172 points, a fresh low since December 2. The panamax index, which tracks vessels generally used to transport...",
+      "body": "Baltic Dry Index at Over 2-Week Low in Dry Bulk Market 19/12/2026 The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, continued to ease for the seventh consecutive session on Friday, shedding 1 point to 3,172 points, a fresh low since December 2. The panamax index, which tracks vessels generally used to transport 60,000 to 70,000 tons of coal or grain, fell further by 0.8% to a new low since November 26 at 2,289 points; and the supramax index decreased by 1.1% to its lowest since December 8 at 1,908 points. Meanwhile, the capesize index, reflecting rates for vessels that typically carry around 150,000-ton cargoes, including iron ore and coal, rebounded by 0.7% to 5,045 points. For the week, the benchmark index dropped by 2.1%, marking the second successive weekly decline. Source: Trading Economics 2026-12-19 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Meanwhile, the capesize index, reflecting rates for vessels that typically carry around 150,000-ton cargoes, including iron ore and coal, rebounded by 0.7% to 5,045 points.",
+        "For the week, the benchmark index dropped by 2.1%, marking the second successive weekly decline.",
+        "Source: Trading Economics 2026-12-19 hellenicshippingnews..."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-88051DADFD",
+      "title": "Global economy faces AI reality check",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/global-economy-faces-ai-reality-check/",
+      "publishedAt": "2026-12-18T22:00:57Z",
+      "category": "Weather & Cyclones",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port",
+        "china"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=900&q=80",
+      "summary": "The global economy is heading for a transition in 2027 as the tailwinds from falling energy prices and artificial intelligence investment begin to fade, prompting slower growth, lower inflation and ultimately a shift towards monetary easing across much of the world, according to Capital Economics. In its latest...",
+      "body": "Global economy faces AI reality check in International Shipping News 19/12/2026 T he global economy is heading for a transition in 2027 as the tailwinds from falling energy prices and artificial intelligence investment begin to fade, prompting slower growth, lower inflation and ultimately a shift towards monetary easing across much of the world, according to Capital Economics. In its latest global outlook, the consultancy argues that financial markets are underestimating both the scale of the coming slowdown and the speed at which inflationary pressures will recede. While the year is expected to begin with solid momentum, particularly in the US, Capital Economics believes the second half of 2027 will look markedly different. “We expect 2027 to mark a turning point for the global economy,” the report says. “Growth should remain resilient initially, supported by strong AI investment and fading energy pressures. But we think markets are underestimating the extent of the subsequent slowdown, how quickly inflation will return to central banks’ targets and the scope for interest rate cuts.” The firm expects the global economy to expand by 3.1% in 2027 before slowing to 2.8% in 2028. Advanced economies are forecast to grow by 1.7% next year, down from 1.8% in 2026, while growth across emerging economies eases to 3.8%. AI worries A key component of the outlook is the anticipated unwinding of the AI investment boom that has underpinned growth in recent years. Capital Economics argues that technology companies’ revenues are unlikely to justify current levels of capital expenditure indefinitely. “The tailwind from the AI investment boom also looks set to dissipate as the year goes on,” the report says. “Hyperscalers’ revenues are likely to disappoint high expectations, warranting further falls in technology stocks.” Although committed projects will continue to support activity through much of the year, the consultancy expects investment to slow sharply by the end of 2027, reducing demand for AI-related imports and weighing on economies that have benefited most from the technology cycle. The US is forecast to remain the strongest major advanced economy, but its lead is expected to narrow as AI-related investment cools and equity markets correct. GDP growth is projected to slow from 2.5% in 2027 to 1.8% in 2028. Capital Economics expects slower AI spending and a fall in the S&P 500 to dampen consumption and investment, reducing economic momentum in the second half of the year. “The economy will carry plenty of momentum into 2027,” the report notes. “We expect AI investment to slow as the year progresses, however, while our forecasts incorporate an equity market correction by the end of 2027.” Despite this slowdown, the consultancy does not foresee a recession. “We would frame our forecasts as a drop back in investment to a still-high level, rather than a bust,” it says. The changing growth outlook also underpins its monetary policy forecasts. The consultancy expects the Federal Reserve to raise rates twice in early 2027 before beginning to cut later in the year as inflation falls and growth moderates. Europe outlook A similar pattern is expected in Europe. Capital Economics forecasts euro-zone growth of around 1.2% in 2027 before easing to 1.0% in 2028. Germany, Europe’s largest economy, is projected to grow by 1.0% in both 2027 and 2028. According to the report, lower energy costs will provide some support to households and businesses, but structural weaknesses and declining industrial competitiveness will continue to constrain activity. “Europe will be particularly vulnerable to these competitive pressures, compounding its existing structural weaknesses,” it says. While inflation is expected to rise modestly in the near term, Capital Economics argues that fears of a renewed inflation spiral are overstated. “There has been no obvious impact of higher energy costs on core inflation so far,” the report says. Consequently, it expects the European Central Bank to reverse some of its recent policy tightening. “The ECB has raised interest rates this year to guard against the risk of second-round effects that we doubt will materialise,” Capital Economics says. “So, there’s a good chance that those hikes will be reversed.” The United Kingdom faces a similar trajectory. Capital Economics forecasts UK GDP growth slowing from 1.6% in 2026 to 1.0% in 2027 before recovering modestly to 1.4% in 2028. The consultancy expects higher household energy bills and weaker AI-related investment to restrain economic activity. “We still think real GDP growth will slow in 2027,” the report says. “The largest increases in utility bills will take place in early 2027, when CPI inflation is likely to peak.” China wobbles China remains one of the biggest concerns in the global outlook. Capital Economics continues to hold a significantly more pessimistic view than consensus forecasts, projecting growth of only 2.5% in 2027 and 2.3% in 2028 based on its China Activity Proxy measure. The consultancy argues that China’s recent export strength has been driven disproportionately by AI and green technology products, but it expects those tailwinds to weaken as global AI investment cools. “China’s export boom will lose its shine next year as global AI investment slows and more trade barriers are erected,” the report says. Domestic demand is not expected to compensate for weaker exports, creating further challenges for policymakers. “Without major demand-side stimulus, domestic manufacturing supply will outstrip demand for some time,” Capital Economics warns. “Chinese firms will continue to cut prices where they can to support their sales abroad.” The result, it says, will be a deepening of what it describes as “China Shock 2.0”, with excess industrial capacity fuelling aggressive export competition and putting renewed pressure on manufacturers in Europe and other industrial economies. Elsewhere, the outlook is mixed. India is expected to remain one of the strongest major economies, with growth of around 7% in 2027. Gulf economies are forecast to benefit from a sharp rebound in activity, with GDP growth across the Middle East and North Africa region reaching 7% next year. Sub-Saharan Africa is also expected to enjoy its strongest run of growth since the early 2010s, expanding by 4.9% in 2027 and 5.0% in 2028. Capital Economics nevertheless warns that risks remain firmly skewed to the downside. Beyond slower AI spending, it highlights the possibility of an AI-driven financial shock, escalating trade tensions and growing fiscal vulnerabilities. “There is an outside chance that the turn in the AI cycle will morph into a systemic financial crisis,” the report warns. Source: Baltic Exchange Tops 2026-12-19 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "In its latest global outlook, the consultancy argues that financial markets are underestimating both the scale of the coming slowdown and the speed at which inflationary pressures will recede.",
+        "While the year is expected to begin with solid momentum, particularly in the US, Capital Economics believes the second half of 2027 will look markedly different.",
+        "“We expect 2027 to mark a turning point for the global economy,” the report says."
+      ],
+      "readingMinutes": 6,
+      "readMinutes": 6
+    },
+    {
+      "id": "SN-0D0AC3A0C9",
+      "title": "IMO MSC 112: Regulatory clarity for gas as cargo and fuel",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/imo-msc-112-regulatory-clarity-for-gas-as-cargo-and-fuel/",
+      "publishedAt": "2026-12-18T22:00:55Z",
+      "category": "Weather & Cyclones",
+      "region": "Brazil & South Atlantic",
+      "regions": [
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "tanker",
+        "container",
+        "port",
+        "safety",
+        "imo"
+      ],
+      "coords": [
+        -23.96,
+        -46.33
+      ],
+      "navarea": "V",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
+      "summary": "The 112th session of the IMO Maritime Safety Committee (MSC 112) was held from 14 to 18 December 2026. Key outcomes include amendments clarifying requirements for gas carriers and ships using gaseous fuels, a framework for an autonomous ships experience-building phase, and guidelines for implementing next-generation...",
+      "body": "IMO MSC 112: Regulatory clarity for gas as cargo and fuel in International Shipping News 19/12/2026 The 112th session of the IMO Maritime Safety Committee (MSC 112) was held from 14 to 18 December 2026. Key outcomes include amendments clarifying requirements for gas carriers and ships using gaseous fuels, a framework for an autonomous ships experience-building phase, and guidelines for implementing next-generation electronic navigational systems (ECDIS S-100). Amendments to mandatory instruments SOLAS Chapter II-1 and the IGF Code – ships using gaseous fuels MSC 112 adopted amendments to SOLAS Chapter II-1 to clarify that the International Code of Safety for Ships using Gases or other Low-flashpoint Fuels (IGF Code) applies to ships using gaseous fuels, whether they are low-flashpoint or not. A new definition of “gaseous fuels” was introduced accordingly. MSC 112 also adopted amendments to SOLAS Regulation II-1/56 to reinforce the “one ship, one code” approach by clarifying that the IGF Code is not applicable to gas carriers. Consequential amendments were adopted to the IGF Code, including draft amendments to the definition of “low-flashpoint fuels”. The amendments will enter into force on 1 July 2028. IGC Code – ships carrying liquefied gases in bulk MSC 112 adopted amendments to the IGC Code to incorporate a large number of existing Unified Interpretations (UIs). The primary objective of the draft amendments is to remove ambiguity and promote the consistent implementation of the IGC Code requirements. Key technical amendments include: Cargo containment and piping: updated requirements for cargo tank valves, piping materials, pressure relief arrangements and tank protection. Cargo tank filling limits: revised requirements allowing greater operational flexibility, including increased filling limits under specified conditions. Safety systems: strengthened requirements for cargo level monitoring, emergency shutdown, gas detection and fire protection. Carriage of liquefied CO₂: clarified requirements for CO₂ carriers, including toxicity, corrosion considerations and applicable safety measures. Application provisions have also been updated to reinforce the “one ship, one code” approach, i.e. that a ship should be subject to only one safety code for gases or low-flashpoint liquids; either the IGC or the IGF Code. The IGC Code will continue to apply to IGC Code ships when using products listed in Chapter 19 of the IGC Code, i.e. the gases and other products covered by the code, as fuel. This applies even when the product is used as a dedicated fuel and is not carried as cargo. For gases or low-flashpoint fuels not included in Chapter 19, ships subject to the IGC Code should take into account guidelines to be developed by the IMO for such cases. The draft amendments will enter into force on 1 July 2028, with voluntarily early application by individual flag states. SOLAS Chapter V – Long-Range Identification and Tracking (LRIT) of ships MSC 112 adopted amendments to SOLAS Regulation V/19-1 to introduce the free-of-charge policy for the provision of LRIT information to entitled coastal states. A revision of the “Performance standards and functional requirements for the long-range identification and tracking of ships” (Resolution MSC.263(84)/Rev.1) was adopted accordingly. The amendments are scheduled to enter into force on 1 July 2028. The amendments were adopted despite objections from several flag states, with some reserving the right to submit formal objections under Article VIII of the SOLAS Convention. Means of access to the cargo hold of single-side skin bulk carriers MSC 112 adopted amendments to the “Technical provisions for means of access for inspections” (Resolution MSC.133(76), as amended by Resolution MSC.158(78)) to align the provisions regarding the use of portable ladders with the requirements of the 2011 ESP Code. The amendments will enter into force on 1 July 2028. Application provisions of amendments to the LSA Code MSC 112 approved an MSC circular listing historic amendments of the LSA Code with their application dates. The circular is purely for information. Goal-based new ship construction standards Goal-based standards (GBS) for new ship construction of bulk carriers and oil tankers are, conceptually, the IMO’s rules for class rules. Under the GBS, IMO auditors use guidelines to verify that construction rules for bulk carriers and oil tankers of class societies acting as Recognized Organizations meet the goals and functional requirements as defined by the IMO. MSC 112 approved a new circular that formalizes the reporting format for rule developers to document rule changes. The new circular, “Format for goal-based ship construction rule change communication and guidance on its use”, intends to make submissions more consistent, transparent and easier for IMO auditors to assess. MSC 112 also adopted “Revised guidelines for verification of conformity with goal-based ship construction standards for bulk carriers and oil tankers” (Resolution MSC.454(100)/Rev.1). The amendments clarify the consolidation of reporting tables for the three-year maintenance audit and provide greater flexibility in reporting purely editorial amendments. Maritime Autonomous Surface Ships (MASS) In 2025, MSC 111 finalized and adopted a new non-mandatory International Code for Safety for Maritime Autonomous Surface Ships (MASS Code), establishing a global regulatory framework for ships operating with remote control and autonomous functions. The code took effect on 1 July 2026 and is intended to form the basis for the development of a mandatory code, currently planned to enter into force on 1 January 2032, following an experience-building phase (EBP). Experience-building phase (EBP) MSC 112 agreed on a framework for the EBP, aimed at collecting and evaluating experience with MASS operations and the application of the non-mandatory code. The objective is to identify regulatory gaps, operational challenges and areas requiring further development before the code becomes mandatory. A template for reporting experience gained from MASS operations or the application of the non-mandatory MASS Code was agreed. All stakeholders, including academia and research institutes, may submit reports to a MASS EBP web portal, provided it is approved by an IMO member state or organization. It is envisaged that the World Maritime University (WMU) will host the data collection, analyse the data collected, and report relevant findings to the IMO. Further development of the MASS Code In parallel, MSC 112 agreed to revisit issues raised during the development of the non-mandatory MASS Code that had been deferred for consideration during the EBP. Several Sub-Committees – including those on Human Element, Training and Watchkeeping (HTW); Navigation, Communications, Search and Rescue (NCSR); and Implementation of IMO Instruments (III) – will be invited to review those parts of the non-mandatory MASS Code falling within their respective areas of responsibility. Key considerations include: Human element (HTW): develop training, certification and watchkeeping provisions for remote operators, consider additional requirements for seafarers on board MASS, and review the need for provisions on living and working conditions in the MASS Code. Navigation and communications (NCSR): assess autonomous navigation systems, communication and connectivity towards remote operation centres and interaction with other ships, and the application of search and rescue obligations to MASS, particularly without persons on board. Implementation and regulatory oversight (III): review requirements for the management, certification and identification of remote operation centres, including arrangements for surveys and Port State Control of MASS. A Correspondence Group will develop instructions for the remaining Sub-Committees and review and update the MASS Action Plan in parallel with the EBP. The Correspondence group will report to MSC 113 (June 2027). New technologies and alternative fuels MSC has considered potential alternative fuels and new technologies, which may support the reduction of greenhouse (GHG) emissions from ships, from a safety perspective. Recommendations to support the possible safe use of these new fuels and technologies have been assigned to the relevant Sub-Committees and work plans have been developed accordingly. Sub-Committee on Ship Systems and Equipment (SSE) MSC 112 endorsed the work plan from SSE 12 to support the safe use of new fuels and technologies. The work plan addresses: Ships using methyl/ethyl alcohol as fuel Draft amendments to the FSS Code to include test provisions for alcohol fires in relation to ships using methyl/ethyl alcohol as fuel. Any draft amendments are targeting entry into force on 1 January 2032. Fischer-Topsch (FT) diesel fuel Draft amendments to SOLAS Chapter II-2 and the “Guidelines for measures to prevent fires in engine-rooms and cargo pump-rooms” (MSC.1/Circ.1321) to include safety provisions addressing the risk posed by Fischer-Topsch (FT) diesel fuel. Any draft amendments are targeting entry into force on 1 January 2036. Advanced waste heat recovery systems Development of interim guidelines on safety requirements for advanced waste heat recovery systems. Any interim guidelines are targeting approval by 2030. Sub-Committee on Carriage of Cargoes and Containers (CCC) MSC 112 agreed to re-establish in 2027 the intersessional working group on the development of technical provisions for the safety of ships using alternative fuels, with terms of references concerning: Revision of the “Interim guidelines for the safety of ships using fuel cell power installations” (MSC.1/Circ.1647) “Interim guidelines for the safety of ships using low-flashpoint oil fuels” Ship systems and equipment Gaskets in gas fire-extinguishing systems Paragraph 2.1.2.5 of Chapter 5 of the FSS Code requires all discharge piping components, including gaskets, to withstand 925°C. However, other IMO instruments for other types of fire extinguishing systems explicitly exempt gaskets from such requirements. MSC 112 agreed on draft amendments to paragraph 2.1.2.5 of Chapter 5 of the FSS Code to exclude gaskets from the requirement to be constructed of materials having a melting temperature exceeding 925°C. The draft amendments will be applicable to both new and existing ships. The draft amendments are expected to enter into force on 1 January 2032, subject to adoption at a future MSC session. Room temperature conditions during testing of life-saving appliances (LSA) MSC 112 agreed to draft amendments to the relevant revised standardized LSA evaluation and test report forms to reflect the room temperature conditions during the testing of LSA, specifically to MSC.1/Circ.1628/Rev.4, MSC.1/Circ.1629, MSC.1/Circ.1630/Rev.3 and MSC.1/Circ.1633. Firefighting foams containing PFOS and fluorinated substances on MODUs MSC 107 adopted amendments to SOLAS Chapter II-2 and the HSC Codes (1994 and 2000) to prohibit the use of firefighting foams containing perfluorooctane sulfonic acid (PFOS). The requirements entered into force on 1 January 2026, and existing ships are required to comply with the new requirement no later than the first survey after this date. A Correspondence Group under SSE is currently also considering prohibiting the use of firefighting foams containing fluorinated substances (PFAS), in addition to PFOS, for firefighting on board ships. MSC 112 agreed that, subject to the outcome of that work, the consideration of consequential amendments should also include the MODU Codes to ensure alignment with SOLAS and the HSC Codes. Navigation, communications, search and rescue IMO positions on the 2027 World Radio Conference MSC 112 approved the draft IMO position on ITU WRC-27 agenda items relating to maritime services, seeking to ensure that regulatory amendments do not impose constraints on GMDSS and other maritime safety services, and that safety-critical communications are preserved. The draft IMO positions will be sent to NCSR 14 for finalization and to MSC 113 (June 2027) for approval and submission to ITU WRC-27. EPIRB using two-way communication via SAR / Galileo Return Link MSC 112 approved amendments to the “Performance standards for float-free Emergency Position-Indicating Radio Beacons (EPIRBs) operating on 406 MHz” (Resolution MSC.471(101)). The amendments introduce the two-way communication service offered by the Galileo Return Link as an optional functionality. Guidance for global ECDIS S-100 data connectivity The next-generation Electronic Chart Display and Information System (ECDIS), ECDIS S-100, is intended to support safe navigation by providing the real-time display of electronic charts combined with regularly updated digital information from maritime information services. To support the safe implementation of ECDIS S-100, MSC 112 approved MSC circulars on: Guidance to establish a framework for data distribution and global IP-based connectivity for shore-based facilities and ships supporting ECDIS S-100 products Operational guidance for digital route exchange The approval of the guidance circulars follows the adoption of a revised version of the ECDIS Performance Standards (Resolution MSC.530(106)) in 2022, which enables the next technical generation of electronic navigational charts. The revised performance standards will apply to ECDIS equipment installed on or after 1 January 2029. During the transitional period from 1 January 2026 to 1 January 2029, ECDIS equipment may comply with either the current standards (Resolution MSC.232(82)) or the new performance standards. Transition scheme for digital VHF voice communications MSC 112 approved a scheme for a stepwise shift from analogue to digital VHF voice communications. The transition scheme includes a gradual introduction of digital channels, where the existing analogue channels 06, 13, 16, 75 and 76, as well as the existing assignments of channels 70 (DSC), AIS 1 (AIS-SART) and AIS 2 (AIS-SART), will be maintained for safety and to prevent disruption of the GMDSS distress, urgency and safety communications. The indicative timeline can be summarized as follows: 2025–2028: development of the transition scheme 2028–2031: development of the regulatory framework and standards 2032–2045: gradual implementation and replacement of equipment Ranging mode (R-mode) in radionavigation receivers MSC 112 adopted performance standards for shipborne R-mode receiver equipment. The performance standards set the minimum requirements for shipboard receivers that provide positioning independent of the Global Navigation Satellite System (GNSS), i.e. a backup system intended to ensure that ships can still navigate safely using terrestrial signals if satellite systems are disrupted. Implmentation of IMO instruments Casualty investigations and lessons learned MSC 112 endorsed the following draft circulars addressing casualty analysis and lessons learned: 3/Circ.16 on “Lessons learned from marine casualties” 3/Circ.17 on “Analysis of incidents of ruptured high-pressure cylinders 3/Circ.18 on “Casualty analysis and statistics – observations on the quality of marine safety investigation reports” The circulars will be forwarded to MEPC for concurrent approval. List of certificates and documents to be carried on board ships MSC 112 approved a FAL-MEPC-MSC-LEG circular containing a list of certificates and documents required to be carried on board ships, intended to ensure statutory documentation requirements remain aligned with recent amendments to IMO instruments. The existing circular FAL.2/Circ.133,-MEPC.1/Circ.902-MSC.1/Circ.1646-LEG.2/Circ.4 was revoked accordingly. The circular will be submitted to FAL, MEPC and LEG for concurrent approval. Port State Control (PSC) database MSC 112 noted the progress in developing an overarching database for sharing PSC information and endorsed its development and implementation as part of the modernization of IMO’s Global Integrated Shipping Information System (GISIS), an online platform for sharing maritime information. Carriage of cargoes and containers Cargo Transport Units Code MSC 112 approved a revised IMO/ILO/UNECE Code of Practice Cargo Transport Units Code (CTU Code). The content of the existing MSC.1/Circ.1498 has been included in the revised CTU Code and will be revoked accordingly. Work programme MSC 112 agreed on the following new work items: Sub-Committee on Navigation, Communications, Search and Rescue Information for marine casualty investigations (VDR, inclinometers) MSC 112 agreed to revise SOLAS Regulations V/19 and 20 and Resolution MSC.333(90), as amended, to mandate the carriage of electronic inclinometers on all SOLAS ships of 3,000 GT and above and to reduce the carriage requirement threshold for voyage data recorders (VDR) to 500 GT. The intention is also to require VDRs on new ships of 3,000 GT and above to record sound from the engine control room and date from the electronic inclinometer, in accordance with the technical requirements of Resolution MSC.363(92). Implementation of S-100-capable ECDIS MSC 112 agreed to address the development of measures to support the harmonized implementation of S-100-capable ECDIS and the associated IP-based maritime connectivity. The work may include the development of performance standards for ship-side IP connectivity equipment and the associated on-board digital connectivity infrastructure as well as guidance on maritime digital identity management, federated trust relationships, service discovery and registry interoperability with the associated cybersecurity governance. Guidelines for the use of electronic record books MSC 112 agreed to develop guidelines for the use of electronic record books under SOLAS Regulation V/28, with a view to promoting the standardized use of such record books on board ships and addressing potential safety risks. Performance standards for terrestrial radionavigation systems MSC 112 agreed to develop performance standards for terrestrial radionavigation systems to provide an alternative to satellite-based positioning, navigation and timing systems for maritime navigation. Sub-Committee on Ship Systems and Equipment Vertical ducts in ventilation systems on passenger ships MSC 112 agreed to expand the scope of the existing output of “Review and update SOLAS regulation II-2/9 on containment of fire to incorporate existing guidance and clarify requirements” to clarify the insulation requirements of vertical ducts on passenger ships carrying more than 36 passengers. Any other business 2012 Cape Town Agreement MSC 112 noted the upcoming entry into force of the Cape Town Agreement on 24 February 2027, and the need for a coordinated review to identify and update outdated technical requirements. Member states were encouraged to submit proposals for a new output to facilitate this work. Consultation process for IACS Unified Interpretations (UIs) MSC 112 noted that IACS has established a new consultation process that allows stakeholders to review and comment on draft IACS UIs before they are adopted by IACS and presented to the IMO. Recommendations MSC 112 adopted several amendments for entry into force on 1 July 2028, applying the provisions for adoption under extraordinary circumstances. In accordance with the four-year cycle for entry into force of amendments, future amendments to SOLAS and related mandatory codes will be considered for entry into force from 1 January 2032. It should also be noted that many proposals for new work items were not considered due to time constraints. DNV recommends that our customers monitor the outcome of future MSC sessions for information on new regulatory initiatives. MSC 113 will take place in June 2027. DNV class customers are encouraged to visit the Compliance Planner to monitor how upcoming statutory requirements will affect their ships. Source: DNV 2026-12-19 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "IMO MSC 112: Regulatory clarity for gas as cargo and fuel in International Shipping News 19/12/2026 The 112th session of the IMO Maritime Safety Committee (MSC 112) was held from 14 to 18 December 2026.",
+        "A new definition of “gaseous fuels” was introduced accordingly.",
+        "MSC 112 also adopted amendments to SOLAS Regulation II-1/56 to reinforce the “one ship, one code” approach by clarifying that the IGF Code is not applicable to gas carriers."
+      ],
+      "readingMinutes": 15,
+      "readMinutes": 15
+    },
+    {
+      "id": "SN-C4692B7918",
+      "title": "VHBS New ConTex Container Ship Time Charter Assessment Index Week 51",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/vhbs-new-contex-container-ship-time-charter-assessment-index-week-51-3/",
+      "publishedAt": "2026-12-18T22:00:54Z",
+      "category": "Ports & Terminals",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
+      "summary": "Despite early 2026 forecasts of oversupply and softer freight, the conflict in the Gulf, port congestion, and a freight rebound created another Source: Verband Hamburger und Bremer Schiffsmakler e.V",
+      "body": "VHBS New ConTex Container Ship Time Charter Assessment Index Week 51 in Weekly Container Reports Index 19/12/2026 Despite early 2026 forecasts of oversupply and softer freight, the conflict in the Gulf, port congestion, and a freight rebound created another Download PDF Source: Verband Hamburger und Bremer Schiffsmakler e.V 2026-12-19 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Operational Area: Rotterdam & North Sea.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-840AF9669B",
+      "title": "OFAC Sanctions the Greek Shipbrokers Who Arranged Charters for Already-Listed Tankers",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/ofac-sanctions-the-greek-shipbrokers-who-arranged-charters-for-already-listed-tankers/",
+      "publishedAt": "2026-12-18T22:00:53Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Suez Canal & Eastern Med",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "hormuz",
+        "suez",
+        "safety"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
+      "summary": "A shipbrokerage does not own ships and does not carry cargo. The brokerage’s tanker desk sits between the two, matching a cargo that needs moving against a vessel that is available to move it, and taking a commission on the fixture it arranges. That position has historically kept brokers at arm’s length from...",
+      "body": "OFAC Sanctions the Greek Shipbrokers Who Arranged Charters for Already-Listed Tankers in International Shipping News 19/12/2026 A shipbrokerage does not own ships and does not carry cargo. The brokerage’s tanker desk sits between the two, matching a cargo that needs moving against a vessel that is available to move it, and taking a commission on the fixture it arranges. That position has historically kept brokers at arm’s length from sanctions exposure. The vessel can be listed, the owner can be listed, and the broker who introduced them has generally been treated as a service provider rather than a participant. Compliance programs have been built accordingly, with vessel and counterparty screening sitting at the center and the intermediaries around the edges. The December 8 action changes that assumption. OFAC Reached Past the Owners to the Broker On December 8, OFAC designated Greece-based Allied Chartering S.A. along with four of its tanker broker staff, two MR tankers, and the owners of those tankers. MR, for medium range, is the product tanker class that typically carries refined cargoes rather than crude. Treasury states that the firm is supporting what they describe as a front company for the Iranian Armed Forces General Staff. Treasury also says the network sought to break the U.S. blockade of the Strait of Hormuz through deceptive shipping practices, and that one of the brokers worked with IRGC elements to arrange safe passage for a vessel through the Strait. The part that matters structurally is what Treasury tied the broker desk to. Four tankers, all of them already on the list: two very large crude carriers, a Suezmax and an Aframax. OFAC had listed the Suezmax and the 1985-built VLCC back on February 7. So this is not a designation of newly discovered tonnage. It is a designation of the people who kept arranging work for tonnage that was already designated. The Fleet Rearranged Itself After February What happened to those vessels after their February listing is visible in ownership data, and it follows a recognizable shape. The Suezmax had held a single owner since January 2024. It changed owners two days after the February 7 listing, and changed again on April 28. The 1985-built VLCC changed ownership on July 30. Both ships landed with new single-ship companies, the standard structure in which a corporate entity exists to hold one hull and nothing else. Both of those companies are registered at the same address in Apia, Samoa. Both vessels also switched their MMSI numbers to Equatorial Guinea in April and August, respectively. An MMSI is the identity a vessel broadcasts over AIS, and it is issued by the flag state, so changing it changes how the ship presents itself in every screening system reading that signal. A ship manager based in Baku took on technical management of the Suezmax in April and the VLCC in July. Technical management covers crewing, maintenance and safety compliance, which means the manager has operational control of the vessel even though it owns nothing. Windward ownership data shows that the manager now runs six crude tankers. All six are already sanctioned, and four of them transmit Equatorial Guinea MMSI numbers. Two owner changes, new single-ship holding companies at a shared address, a new flag identity, and a new technical manager. Each step is individually unremarkable in a market where vessels change hands constantly. Taken together and timed against a designation date, they describe a fleet absorbing a sanction rather than being stopped by one. Windward Data Found a Link Treasury Did Not Name The Aframax in the group is owned by a single-ship company in the Seychelles. That company shares a registered address in Mahé with the company that owned the Suezmax before February. Treasury’s connection between those two vessels runs through the shipbroker’s chartering desk. Windward’s runs through the corporate record, and it holds independently of Treasury’s account. A second finding sits outside the designated set entirely. The Shanghai ship manager that took on one of the designated MR tankers in June also manages a Gambia-flagged MR tanker that carries no sanctions listing at all. Windward has rated that vessel high risk since May 23. It is one management relationship away from a fleet that was designated three weeks later. That is the exposure a vessel-by-vessel screen does not surface. The hull is clean on every list. Its manager is not. Arranging Fixtures on Listed Tonnage Is Now a Personal Risk The designation of a shipbrokerage has consequences well beyond this one firm, because it demonstrates a willingness to reach past shell owners to the individuals arranging the fixtures. Four named members of staff were designated alongside the company. That converts handling listed tonnage from a corporate compliance question into a personal one for the brokers involved. A desk that takes the commercial risk of working sanctioned tonnage is no longer risking only the firm. This also arrives alongside a widening of the underlying blockade. On November 18, the CENTCOM-based Joint Maritime Information Center updated its guidance to say that a ship receiving cargo by ship-to-ship transfer from a vessel subject to the blockade may be considered to be evading it, even if that ship has never called in Iran. Such vessels may be stopped, boarded, diverted, captured, or directed to the Iranian port where the cargo originated. Liability now reaches the receiving vessel, not only the origin. Read together, the two moves point in the same direction. Pressure is being applied to everyone who touches the movement of Iranian cargo, not just to the owners of the hulls carrying it. What This Changes for Screening Three practical implications follow. A clean vessel list is not a clean counterparty. The Gambia-flagged MR tanker illustrates the gap. Screening the hull returns nothing. Screening the manager returns a relationship with a fleet designated weeks later. Ownership change velocity is itself a signal. A vessel that held one owner for two years and then changed twice in three months has told you something, and the trigger date is the listing date. Change that clusters around a designation is worth more attention than change that doesn’t. Intermediaries now need to be screened too. If OFAC is prepared to designate the people arranging fixtures, then brokers, managers and operators need the same scrutiny that owners have always received. The entities that own nothing are frequently the ones holding the relationships. Windward Maps the Managers Behind Every Vessel OFAC’s action shows that screening has to reach beyond a vessel’s owner. Windward’s ownership data covers seven roles for each vessel, across more than 120,000 commercial vessels and 100,000 companies. These run from the beneficial and registered owner to the commercial manager, technical manager, operator, commercial controller, and ISM manager. Ultimate beneficial owner data adds the corporate hierarchy and shareholding behind each company. That lets a compliance team screen the companies that manage and operate a vessel as well as those that own it. In this case, that includes the technical manager in Baku that took on both the Suezmax and the VLCC. Windward’s Visual Link Analysis shows a vessel and its connected companies in a single network graph. Expanding a ship manager shows every vessel it manages. An analyst could start from a designated MR tanker, open its Shanghai manager, and find the unlisted Gambia-flagged tanker in the same fleet. MAI Expert™, Windward’s generative AI agent, summarizes the ownership structure, lists ownership changes across the graph over the previous 90 days, and flags connections to sanctioned parent or sister companies. For banks, lenders, and other financial institutions investigating management structures, it brings order to what is often a chaotic web of connections. Disclaimer: This article is published for general informational purposes only. It is based on information attributed to publicly available sources, including OFAC and Windward. The views and assessments presented should not be construed as definitive findings or independent verification of the information referenced. The article does not make any legal determinations, allegations of wrongdoing beyond those expressly attributed to the relevant sources, or recommendations concerning commercial or compliance decisions. Readers are encouraged to consult original sources for further information. Source: Windward 2026-12-19 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "OFAC Sanctions the Greek Shipbrokers Who Arranged Charters for Already-Listed Tankers in International Shipping News 19/12/2026 A shipbrokerage does not own ships and does not carry cargo.",
+        "The brokerage’s tanker desk sits between the two, matching a cargo that needs moving against a vessel that is available to move it, and taking a commission on the fixture it arranges.",
+        "That position has historically kept brokers at arm’s length from sanctions exposure."
+      ],
+      "readingMinutes": 7,
+      "readMinutes": 7
+    },
+    {
+      "id": "SN-62E2C9B62B",
+      "title": "Recap 2026: Gasoil rally and full EU ETS narrowed B100’s gap with LSMGO in Rotterdam",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/recap-2026-gasoil-rally-and-full-eu-ets-narrowed-b100s-gap-with-lsmgo-in-rotterdam/",
+      "publishedAt": "2026-12-18T22:00:51Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Rotterdam & North Sea"
+      ],
+      "tags": [
+        "port",
+        "hormuz",
+        "bunker"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "summary": "A gasoil rally that began with Middle East tensions in March and a fully phased-in EU ETS narrowed Rotterdam B100’s energy-adjusted cost premium over LSMGO in 2026, even before FuelEU Maritime surplus was counted. Counting FuelEU Maritime and EU ETS costs, B100 has been cheaper than LSMGO in Rotterdam in every month...",
+      "body": "Recap 2026: Gasoil rally and full EU ETS narrowed B100’s gap with LSMGO in Rotterdam in International Shipping News 19/12/2026 A gasoil rally that began with Middle East tensions in March and a fully phased-in EU ETS narrowed Rotterdam B100’s energy-adjusted cost premium over LSMGO in 2026, even before FuelEU Maritime surplus was counted. Counting FuelEU Maritime and EU ETS costs, B100 has been cheaper than LSMGO in Rotterdam in every month since FuelEU took effect at the start of 2025, for ships sailing between EU ports. In 2026 its advantage grew wider than ever in ENGINE’s records, which start in January 2025. It peaked at $1,012/mt on 10 September. A gasoil rally and the final phase-in of the EU ETS did most of the work, while the value of B100’s FuelEU surplus slid. Rotterdam’s B100 is pure marine biodiesel made from advanced feedstocks like palm oil mill effluent (POME). It carries about 13% less energy per mt, so a ship needs approximately 1.15 mt of it to replace 1 mt of LSMGO. All B100 prices, premiums and discounts here are on that energy-adjusted basis. On fuel price alone, B100’s average premium over LSMGO halved, from $654/mt in 2025 to $332/mt in 2026. LSMGO rose 54% between 2 January and 14 December, while B100 gained 16%. The rally began in March, when LSMGO nearly doubled in a month, from $720/mt on 27 February to $1,413/mt on 31 March, as Middle East tensions disrupted shipping through the Strait of Hormuz. On 8 September, B100 cost $28/mt less than LSMGO on fuel price alone, a first in ENGINE’s records. Two days later the gap reached $236/mt, as Dutch ZRE A ticket prices jumped and LSMGO climbed towards its peak of $1,492/mt on 15 September. B100 was the cheaper fuel again on 16 weekdays between 9 October and 6 November. LSMGO tracked a rally in crude and gasoil futures, while B100 fell $185/mt during October as Prima Markets’ ARA POMEME feedstock price eased and Dutch ZRE A ticket prices rose. The gap has reopened since, with the fuel-price premium back at $435/mt on 14 December as gasoil eased. LSMGO’s EU ETS bill rises Shipping was brought into the EU ETS in 2024, with the cost phased in over three years. Ships paid for 40% of their covered emissions in 2024 and 70% in 2025. This year, for the first time, they must pay for all of them. From 2026, methane and nitrous oxide are also counted alongside CO2. The EU ETS covers all emissions from voyages between EU ports and from ships at berth in EU ports, and half the emissions from voyages into or out of the EU. The figures here are for voyages between EU ports. B100’s CO2 counts as zero under the EU ETS if the fuel meets the EU’s sustainability and greenhouse gas saving criteria, so the cost falls almost entirely on fossil fuels. B100 pays only for its methane and nitrous oxide, $5/mt on average this year. The EU ETS cost of burning 1 mt of LSMGO averaged $301/mt this year, up from $190/mt in 2025. LSMGO also misses FuelEU Maritime’s greenhouse gas target, and a ship burning it faces a penalty of $45/mt. With that added, LSMGO’s EU emissions bill averaged $347/mt this year, up from $235/mt in 2025. Most ships met last year’s target through pools, where ships short of it take surplus from others, and only 3% paid the penalty, DNV found. At OceanScore’s pool prices, buying surplus to cover LSMGO’s shortfall would have cost $11/mt on average this year, and $5/mt by December. With EU ETS costs added to both fuels, B100’s premium fell to just $36/mt in 2026, from $464/mt last year. B100 was cheaper than LSMGO on 109 of 248 weekdays this year even before FuelEU was counted, against none in 2025. FuelEU surplus loses value B100 also earns FuelEU Maritime surplus, which ships can sell to others through pooling. That surplus has been the main reason B100 came out cheaper overall, but it has lost much of its value this year. FuelEU Maritime took effect in January 2025, and the market for pooling surplus was still taking shape in its first year. OceanScore launched its pool price index in September 2025, with prices going back to June 2025. ENGINE’s figures for January to May 2025 use its own estimate of the surplus value. OceanScore’s price for 2025 surplus held fairly steady at €188-230/mtCO2e ($222-265/mtCO2e) until early April 2026, and its price for 2026 surplus started at a similar level. In its last reading on 17 April, shortly before pooling for 2025 closed at the end of April, the 2025 price jumped to €296/mtCO2e ($349/mtCO2e). Then the price of 2026 surplus slid. From €225/mtCO2e ($263/mtCO2e) on 1 May, OceanScore’s price fell to €76/mtCO2e ($82/mtCO2e) on 11 December, a drop of about two-thirds. That cut into B100’s overall edge late in the year. Counting fuel, EU ETS and FuelEU together, B100 was $1,012/mt cheaper than LSMGO at its widest on 10 September, but only $151/mt cheaper on 14 December. That’s less than a third of its advantage of $512/mt a year earlier. FuelEU surplus trading platform BetterSea pointed to cheaper biofuel and high conventional fuel prices in its November market commentary. “Favourable surplus-generation economics continued to weigh on valuations, reinforced by discounted marine biofuel supply associated with, for example, Germany’s THG quota framework,” BetterSea said. ENGINE reported in November that B100 bunkering had surged in German ports amid a loophole in the country’s THG quota climate rules, under which marine biofuel can first be taxed as road fuel, with the tax refunded once the fuel is declared for use in shipping. A market source told ENGINE the loophole cuts B100 prices by roughly $600-700/mt. Source: By Nachiket Tekawade, ENGINE, https://www.engine.online/news/ 2026-12-19 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Counting FuelEU Maritime and EU ETS costs, B100 has been cheaper than LSMGO in Rotterdam in every month since FuelEU took effect at the start of 2025, for ships sailing between EU ports.",
+        "In 2026 its advantage grew wider than ever in ENGINE’s records, which start in January 2025.",
+        "It peaked at $1,012/mt on 10 September."
+      ],
+      "readingMinutes": 5,
+      "readMinutes": 5
+    },
+    {
+      "id": "SN-00E366A3C8",
+      "title": "Advanced Shipping & Trading – WEEKLY SHIPPING MARKET REPORT WEEK 51 2026",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/advanced-shipping-trading-weekly-shipping-market-report-week-51-2026/",
+      "publishedAt": "2026-12-18T22:00:50Z",
+      "category": "Ports & Terminals",
+      "region": "Japan & Korea",
+      "regions": [
+        "Japan & Korea"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        35.1,
+        129.04
+      ],
+      "navarea": "XI",
+      "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80",
+      "summary": "Kasuga Shipping have committed their Kamsarmax “Jal Kalp” 82/2021 Shin Kurushima, Japan (SS 06/2031, DD 11/2029) to undisclosed interests Source: Advanced Shipping & Trading S.A.",
+      "body": "Advanced Shipping & Trading – WEEKLY SHIPPING MARKET REPORT WEEK 51 2026 in Weekly Shipbrokers Reports 19/12/2026 Kasuga Shipping have committed their Kamsarmax “Jal Kalp” 82/2021 Shin Kurushima, Japan (SS 06/2031, DD 11/2029) to undisclosed interests Download PDF Source: Advanced Shipping & Trading S.A. 2026-12-19 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Operational Area: Japan & Korea.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-FA2C23FC80",
+      "title": "Deciphering Maersk’s positioning",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/deciphering-maersks-positioning/",
+      "publishedAt": "2026-12-18T21:00:44Z",
+      "category": "Shipping & Tankers",
+      "region": "India & Indian Ocean",
+      "regions": [
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "shipping",
+        "india"
+      ],
+      "coords": [
+        13.08,
+        80.29
+      ],
+      "navarea": "VIII",
+      "image": "https://container-news.com/wp-content/uploads/2026/09/7c8a240e-28e8-4ecb-b4b7-91ca54957fff-300x169.webp",
+      "summary": "Why Maersk’s bigger US-flag ships on the India–Middle East–US route are about fees, subsidies and positioning, not just capacity.",
+      "body": "Why Maersk’s bigger US-flag ships on the India–Middle East–US route are about fees, subsidies and positioning, not just capacity. This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register",
+      "takeaways": [
+        "Why Maersk’s bigger US-flag ships on the India–Middle East–US route are about fees, subsidies and positioning, not just capacity.",
+        "This content is locked Select a CN Premium Subscription Package To Unlock The Content!",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-BEC873572A",
+      "title": "CEVA Logistics expands Latin American vehicle logistics network with three acquisitions in Chile",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/ceva-logistics-expands-latin-american-vehicle-logistics-network-with-three-acquisitions-in-chile/",
+      "publishedAt": "2026-12-18T20:00:43Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/Λιμενική-Μεταφορά-Αυτοκινήτων-στο-Ηλιοβασίλεμα-cleaned-300x169.png",
+      "summary": "CEVA Logistics has completed three acquisitions in Chile, strengthening its finished vehicle logistics (FVL) capabilities and expanding its inland transportation and vehicle storage operations in Latin America. The CMA CGM Group subsidiary has acquired the remaining 50% stake in Transauto BSM Logística Ltda. (TBSM),...",
+      "body": "CEVA Logistics has completed three acquisitions in Chile, strengthening its finished vehicle logistics (FVL) capabilities and expanding its inland transportation and vehicle storage operations in Latin America. The CMA CGM Group subsidiary has acquired the remaining 50% stake in Transauto BSM Logística Ltda. (TBSM), a joint venture previously held jointly with members of Chile’s Ovalle family. CEVA has also completed the acquisition of two additional companies previously wholly owned by the Ovalle family: Transportes Transauto Ltda. (TTL) and Transporte y Logística Automotriz SpA (TLA). The three transactions will add approximately 120 employees to CEVA’s operations in Chile. Through the acquisition of the remaining stake in TBSM, CEVA gains full control of finished vehicle storage facilities capable of accommodating nearly 10,000 vehicles. The acquisition of the two transportation companies also provides CEVA with additional inland transport assets, including trucks and vehicle transport trailers. Connecting maritime and inland vehicle logistics The acquisitions support CEVA’s strategy of expanding its direct control over transportation assets and vehicle storage compounds across Central and South America. The logistics provider combines road and rail transportation with maritime services through pure car and truck carriers (PCTCs) and its Cars in Containers solution. These services enable CEVA to adapt vehicle transportation arrangements according to shipment volumes, delivery schedules and destination markets. The expanded inland capabilities in Chile will complement CEVA’s growing global PCTC capacity, providing automotive manufacturers with additional options for transferring vehicles from maritime transport into domestic distribution networks or directly to dealerships. Strengthening CEVA’s Latin American presence The transactions form part of CEVA’s long-term strategy to expand its regional footprint and strengthen its end-to-end automotive logistics services. Headquartered in Marseille, France, CEVA Logistics operates across 170 countries, employing approximately 120,000 people at more than 1,700 facilities worldwide. The company, which forms part of the CMA CGM Group, generated revenue of US$18.3 billion in 2025.",
+      "takeaways": [
+        "CEVA Logistics has completed three acquisitions in Chile, strengthening its finished vehicle logistics (FVL) capabilities and expanding its inland transportation and vehicle storage operations in Latin America.",
+        "The CMA CGM Group subsidiary has acquired the remaining 50% stake in Transauto BSM Logística Ltda.",
+        "(TBSM), a joint venture previously held jointly with members of Chile’s Ovalle family."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-69AC70F56C",
+      "title": "COSCO Approves Construction of Nine Giant Car Carriers",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/cosco-approves-construction-of-nine-giant-car-carriers/",
+      "publishedAt": "2026-12-18T19:04:22Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "China & East Asia",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "lng",
+        "container",
+        "port",
+        "china",
+        "shipyard"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
+      "summary": "COSCO Shipping Specialized Carriers has approved plans to build nine LNG dual-fuel car carriers, each capable of transporting 11,000 vehicles, in an investment of up to 8.1 billion yuan. Guangzhou...",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network COSCO Shipping Specialized Carriers has approved plans to build nine LNG dual-fuel car carriers, each capable of transporting 11,000 vehicles, in an investment of up to 8.1 billion yuan. Guangzhou Shipyard International would build six ships and Xiamen Shipbuilding Industry three, with deliveries scheduled for 2029 and 2030. The company’s disclosure caps the price at 900 million yuan per vessel, including tax. The investment would be undertaken through its wholly owned Guangzhou Yuanhai Specialized Transport subsidiary or an affiliated company. COSCO said the expansion would support Chinese automakers’ overseas growth and provide capacity for longer-term partnerships with manufacturers. The company’s forecast projects an internal rate of return of approximately 6.2% and a simple payback period of about 14 years. The board-approved investment does not require shareholder approval, according to the disclosure. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! COSCO Shipping has named its first 24,168-TEU methanol dual-fuel containership, marking a significant step in the deployment of alternative fuels aboard the world’s largest class of container vessels. The COSCO SHIPPING... China Oilfield Services Limited (COSL) has signed contracts worth approximately $1.64 billion to build 59 offshore support vessels at three Chinese shipyards, marking a major investment in the country’s offshore... China has further cemented its dominance of global shipbuilding, capturing nearly three-quarters of new orders over the past year as the industry’s order book approaches record levels, according to new... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Guangzhou Shipyard International would build six ships and Xiamen Shipbuilding Industry three, with deliveries scheduled for 2029 and 2030.",
+        "The company’s disclosure caps the price at 900 million yuan per vessel, including tax."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-498350EF74",
       "title": "IAG Cargo doubles Australian services with new daily Melbourne route",
@@ -47,6 +540,41 @@
       ],
       "readingMinutes": 2,
       "readMinutes": 2
+    },
+    {
+      "id": "SN-C7EF9DEA69",
+      "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
+      "publishedAt": "2026-12-18T18:59:29Z",
+      "category": "Ports & Terminals",
+      "region": "US East Coast & New York",
+      "regions": [
+        "US East Coast & New York",
+        "Rotterdam & North Sea",
+        "Baltic Sea & Northern Europe"
+      ],
+      "tags": [
+        "tanker",
+        "port"
+      ],
+      "coords": [
+        40.5,
+        -73.95
+      ],
+      "navarea": "IV",
+      "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80",
+      "summary": "Greek shipmanager Interunity Management Company was fined $2 million and placed on four years’ probation Thursday after pleading guilty to concealing oily waste discharges from the tanker Symi, the U.S. Justice...",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Oleksandr Kalinichenko / Shutterstock Greek shipmanager Interunity Management Company was fined $2 million and placed on four years’ probation Thursday after pleading guilty to concealing oily waste discharges from the tanker Symi , the U.S. Justice Department said. The company pleaded guilty in the Eastern District of Pennsylvania to one count of violating the Act to Prevent Pollution from Ships, covering conduct from May through early July 2026. According to prosecutors, senior engineering officers ordered crew members to use portable pumps and hoses to move oily bilge water into the ship’s sewage holding tank. Oily waste from another tank was transferred in a similar operation before the contaminated contents were discharged overboard. The arrangement bypassed the vessel’s oily water separator, equipment designed to prevent discharges containing more than 15 parts per million of oil. Officers failed to record the transfers and discharges in the ship’s oil record book. When the tanker arrived at Marcus Hook Anchorage near Philadelphia in July, its crew presented the false record book to the Coast Guard. “When a shipper illegally discharges pollutants and cooks its books to conceal the crime, that company must be held accountable,” said U.S. Attorney David Metcalf for the Eastern District of Pennsylvania. “We will continue to prosecute those who flout our nation’s laws for their own financial gain.” The Coast Guard Investigative Service and Sector Delaware Bay investigated. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S.... V.Ships Norway A.S. has pleaded guilty to violating the Act to Prevent Pollution from Ships and will pay a $2 million fine after admitting to illegal discharges of oily bilge... Finland’s groundbreaking ban on sewage and open-circuit scrubber wastewater discharges in its territorial waters takes effect today, making it the first nation globally to implement such comprehensive wastewater regulations for... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "The company pleaded guilty in the Eastern District of Pennsylvania to one count of violating the Act to Prevent Pollution from Ships, covering conduct from May through early July 2026.",
+        "According to prosecutors, senior engineering officers ordered crew members to use portable pumps and hoses to move oily bilge water into the ship’s sewage holding tank."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
     },
     {
       "id": "SN-5871DBB2D5",
@@ -84,144 +612,6 @@
       "readMinutes": 3
     },
     {
-      "id": "SN-D53A836CDC",
-      "title": "PPA S.A. – COSCO SHIPPING: “Building Bridges of Friendship in the Mediterranean”",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/ppa-s-a-cosco-shipping-building-bridges-of-friendship-in-the-mediterranean-2/",
-      "publishedAt": "2026-12-18T18:00:59Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "port",
-        "china"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
-      "summary": "With a focus on strengthening bonds of friendship and cooperation, supporting the younger generation and promoting social contribution, the event “PPA S.A.-COSCO SHIPPING Open Day – Building Bridges of Friendship in the Mediterranean” was held at the premises of the Port of Piraeus. Supporting the younger generation...",
-      "body": "PPA S.A. – COSCO SHIPPING: “Building Bridges of Friendship in the Mediterranean” in Hellenic Shipping News 18/12/2026 With a focus on strengthening bonds of friendship and cooperation, supporting the younger generation and promoting social contribution, the event “PPA S.A.-COSCO SHIPPING Open Day – Building Bridges of Friendship in the Mediterranean” was held at the premises of the Port of Piraeus. Supporting the younger generation and creating meaningful opportunities for the future remain key priorities for PPA S.A. In this context, the “PPA S.A.–COSCO SHIPPING Kunpeng Scholarship” program is being implemented for the second consecutive year. This important Corporate Social Responsibility initiative aims to reward academic excellence and provide tangible support to young people as they take their first steps in higher education. As part of the program, ten (10) first-year students enrolled at Greek universities, all graduates of schools in the Municipalities neighboring the Port of Piraeus, received scholarships of EUR 3,000 each, amounting to a total of EUR 30,000. The event was attended by Ms. Domna Michailidou, Minister of Social Cohesion and Family Affairs, Mr. Konstantinos Katsafados, Deputy Minister of Climate Crisis and Civil Protection, Mr Jason Fotilas, Deputy Minister of Culture, his Excellency the Ambassador of the People’s Republic of China in Greece Mr Fang Qiu the Mayors of Piraeus, Mr. Ioannis Moralis, of Perama, Mr. Ioannis Lagoudakos, of Keratsini–Drapetsona, Mr. Christos Vrettakos and of Salamina, Mr. Giorgos Panagopoulos, as well as, Mr. Ioannis Tragakis, Member of Parliament for Piraeus B’ and President of the Greece-China Parliamentary Friendship Group. All the speakers who addressed the event spoke about the importance of such social initiatives and praised the Corporate Social Responsibility actions of PPA S.A. In addition, ahead of the holiday season, PPA S.A., for yet another year, donated more than 5,000 gift vouchers to the children of families from the neighboring Municipalities and charitable organizations. This initiative is another tangible expression of solidarity and social responsibility, reaffirming the Company’s ongoing commitment to the well-being of local communities. With a consistent commitment to Corporate Social Responsibility, PPA S.A. continue to support initiatives that promote knowledge, strengthen social cohesion and create positive prospects for the future, while maintaining strong ties with the community of Piraeus and the wider surrounding area. Mr. Han Chao, Chairman of PPA S.A., noted: “Investing in the younger generation and in education means investing in the future of our society. Through the “PPA S.A.–COSCO SHIPPING Kunpeng Scholarship” program, we recognize the effort and academic excellence of young people and provide meaningful support as they embark on an important new chapter in their lives. At the same time, through our social contribution initiatives, we seek to stand alongside families and local communities in Piraeus and the neighboring Municipalities. For PPA S.A., the development of the port is inextricably linked to the progress and well-being of society. Source: Piraeus Port Authority 2026-12-18 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "Supporting the younger generation and creating meaningful opportunities for the future remain key priorities for PPA S.A.",
-        "In this context, the “PPA S.A.–COSCO SHIPPING Kunpeng Scholarship” program is being implemented for the second consecutive year.",
-        "This important Corporate Social Responsibility initiative aims to reward academic excellence and provide tangible support to young people as they take their first steps in higher education."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
-      "id": "SN-B8520B6524",
-      "title": "Nord Gas Solutions selected to supply LNG Cargo Handling and Fuel Gas Supply systems for a new 12k LNG bunkering vessel",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/nord-gas-solutions-selected-to-supply-lng-cargo-handling-and-fuel-gas-supply-systems-for-a-new-12k-lng-bunkering-vessel/",
-      "publishedAt": "2026-12-18T18:00:57Z",
-      "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia",
-        "US West Coast & Pacific"
-      ],
-      "tags": [
-        "lng",
-        "china",
-        "bunker",
-        "shipyard"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
-      "summary": "Nord Gas Solutions has been selected to supply its Cargo Handling and Fuel Gas Supply systems for a new 12k LNG bunkering vessel (LNG BV) being built at Nantong CIMC Sinopacific Offshore & Engineering in China for a Chinese shipowner. The order was booked in Nord Gas Solutions orderbook, Q4 2026. The contract...",
-      "body": "Nord Gas Solutions selected to supply LNG Cargo Handling and Fuel Gas Supply systems for a new 12k LNG bunkering vessel in International Shipping News 18/12/2026 Nord Gas Solutions has been selected to supply its Cargo Handling and Fuel Gas Supply systems for a new 12k LNG bunkering vessel (LNG BV) being built at Nantong CIMC Sinopacific Offshore & Engineering in China for a Chinese shipowner. The order was booked in Nord Gas Solutions orderbook, Q4 2026. The contract continues Nord Gas Solutions’ established cooperation with the Nantong CIMC Sinopacific Offshore & Engineering shipyard, where the company has previously supplied gas handling solutions for several projects. The full scope of supply includes the LNG Cargo Handling System, Fuel Gas Supply System, system engineering and design, as well as integrated control and monitoring of the complete LNG cargo handling operation. “We are very pleased to continue our cooperation with Nantong CIMC Sinopacific Offshore & Engineering. Our experience with LNG bunkering vessel applications, combined with our proven Cargo Handling and Fuel Gas Supply technologies, enables us to provide reliable and efficient solutions for these demanding operations. We look forward to working closely with Nantong CIMC Sinopacific Offshore & Engineering to make this project a success,” said Barry Yang, Sales Manager, Nord Gas Solutions, China. The Nord Gas Solutions equipment is scheduled for delivery August 2027. Source: Nord Gas Solutions 2026-12-18 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "The order was booked in Nord Gas Solutions orderbook, Q4 2026.",
-        "The contract continues Nord Gas Solutions’ established cooperation with the Nantong CIMC Sinopacific Offshore & Engineering shipyard, where the company has previously supplied gas handling solutions for several projects.",
-        "The full scope of supply includes the LNG Cargo Handling System, Fuel Gas Supply System, system engineering and design, as well as integrated control and monitoring of the complete LNG cargo handling operation."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-DB17AA7622",
-      "title": "Columbia Group strengthens presence in Vietnam through strategic agreement with Tan Cang Offshore Services",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/columbia-group-strengthens-presence-in-vietnam-through-strategic-agreement-with-tan-cang-offshore-services/",
-      "publishedAt": "2026-12-18T18:00:55Z",
-      "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
-      "summary": "Columbia Group has signed a memorandum of understanding (MoU) with Tan Cang Offshore Services Corporation Joint stock company (TCO) to explore opportunities across shipmanagement, crewing and specialist maritime services in Vietnam, as the Group continues to strengthen its presence across Asia. Signed in Ho Chi Minh...",
-      "body": "Columbia Group strengthens presence in Vietnam through strategic agreement with Tan Cang Offshore Services in International Shipping News 18/12/2026 Columbia Group has signed a memorandum of understanding (MoU) with Tan Cang Offshore Services Corporation Joint stock company (TCO) to explore opportunities across shipmanagement, crewing and specialist maritime services in Vietnam, as the Group continues to strengthen its presence across Asia. Signed in Ho Chi Minh City this month, the agreement brings together Columbia Group’s international shipmanagement and integrated maritime services expertise with Tan Cang Offshore Services Corporation’ established regional presence and extensive offshore operational experience. The collaboration will initially focus on opportunities in shipmanagement and crewing, with both companies exploring how their complementary capabilities can support the evolving needs of Vietnam’s maritime and offshore sectors. The agreement also provides a framework for identifying wider areas of cooperation, enhancing service capabilities and developing new business opportunities. With its strategic location, established maritime infrastructure and offshore energy activities, Vietnam represents an important market for the development of specialist maritime services. As vessel operations become increasingly sophisticated, access to international technical expertise, highly trained seafarers and integrated operational support will be critical to supporting the sector’s continued development. Demetris Chrysostomou, Deputy CEO of Columbia Group, said: “Asia continues to play an increasingly important role in shaping the future of the global maritime industry, and Vietnam presents exciting opportunities for collaboration and growth. We see considerable value in combining international expertise with established local knowledge and operational capabilities. “Tan Cang Offshore Services Corporation has built extensive experience across the offshore, subsea and towage sectors. By bringing together our respective strengths, we believe there is significant potential to enhance service capabilities, support increasingly complex vessel operations and explore new opportunities both within Vietnam and across the wider region.” Mr. Nguyen Phung Hung, CEO of Tan Cang Offshore Services Corporation added: “Building on our extensive experience in the oil and gas sector in Vietnam and across the region, we are committed to raising the quality of our maritime services. Through collaboration with Columbia Group, we aim to strengthen our crew manning and development capabilities, expand our expertise across other maritime services, and enhance operational reliability. “Our goal is to raise the standard of maritime services in Vietnam to a level comparable with leading international markets.” “We look forward to building on our shared capabilities and identifying opportunities that deliver long-term value for both organisations.” Both parties have identified key areas of potential cooperation and will continue working together to explore opportunities for implementation. Source: Columbia Group 2026-12-18 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "The agreement also provides a framework for identifying wider areas of cooperation, enhancing service capabilities and developing new business opportunities.",
-        "With its strategic location, established maritime infrastructure and offshore energy activities, Vietnam represents an important market for the development of specialist maritime services.",
-        "We see considerable value in combining international expertise with established local knowledge and operational capabilities."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-6EEDE5B9E5",
-      "title": "New safety framework expands testing for innovative prototype vessels",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/new-safety-framework-expands-testing-for-innovative-prototype-vessels/",
-      "publishedAt": "2026-12-18T18:00:53Z",
-      "category": "Weather & Cyclones",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port",
-        "safety"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
-      "summary": "The safe development of innovative prototype vessels in the UK has been expanded by new guidance supporting more testing on the water, published today (18 December 2026) by the Maritime and Coastguard Agency (MCA). The framework in Marine Guidance Note (MGN) 720 (M+F) enables controlled trials to be proposed in...",
-      "body": "New safety framework expands testing for innovative prototype vessels in International Shipping News 18/12/2026 The safe development of innovative prototype vessels in the UK has been expanded by new guidance supporting more testing on the water, published today (18 December 2026) by the Maritime and Coastguard Agency (MCA). The framework in Marine Guidance Note (MGN) 720 (M+F) enables controlled trials to be proposed in suitable locations for a range of marine technologies that do not fully align with current statutory certification arrangements. Through collaboration between the MCA, harbour authorities and industry, the approach sets out to expand the opportunities and available areas for prototype vessel trials, promoting both innovation and safe testing. This new progression follows a scheme in Plymouth where designated areas have been established for testing innovative prototype vessels, in a partnership between the MCA, King’s Harbour Master and local bodies. MGN 720 introduces two types of trials areas: Confined Trials Zones (CTZs), which are within Statutory Harbour Authority areas, and larger Extended Trials Zones (ETZs) outside those areas. Prototypes must have undertaken trials in a CTZ or categorised waters before being tested in an ETZ. The kinds of prototype technology for which designated testing areas could be enabled by MGN 720 include: Autonomy Remote operation Alternative fuels Propulsion Control systems Advanced sensors and navigation MCA HQ Consultant Surveyor Sarah Lawlor said: “The safety of vessels on the water is a priority for the MCA, whether they are traditional craft or next-generation prototypes. “The new MGN 720 expands testing capacity to support the development of new technology, with all its scientific and economic benefits, while upholding the welfare of mariners and the public.” Source: UK Maritime and Coastguard Agency (MCA) 2026-12-18 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "Through collaboration between the MCA, harbour authorities and industry, the approach sets out to expand the opportunities and available areas for prototype vessel trials, promoting both innovation and safe testing.",
-        "This new progression follows a scheme in Plymouth where designated areas have been established for testing innovative prototype vessels, in a partnership between the MCA, King’s Harbour Master and local bodies.",
-        "MGN 720 introduces two types of trials areas: Confined Trials Zones (CTZs), which are within Statutory Harbour Authority areas, and larger Extended Trials Zones (ETZs) outside those areas."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-023F5B18E0",
       "title": "Sea-Intelligence: Oct 2026 Asia Reliability Improves to 34.3%",
       "source": "Container News",
@@ -252,204 +642,6 @@
         "The average delay for late vessel arrivals also declined to 6.21 days.",
         "Source: Sea-Intelligence.com, Sunday Spotlight, issue 795 Figure 1 shows the country‑level schedule reliability for September and October 2026, along with the Y/Y changes.",
         "Despite the regional uptick, reliability declined M/M in six of the ten countries in October, showing concentrated recovery across a handful of high‑volume hubs."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-3144ECD9AE",
-      "title": "BW LPG Limited announces acquisition of Gas Gabriela",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/bw-lpg-limited-announces-acquisition-of-gas-gabriela/",
-      "publishedAt": "2026-12-18T18:00:51Z",
-      "category": "Ports & Terminals",
-      "region": "Panama Canal & Caribbean",
-      "regions": [
-        "Panama Canal & Caribbean"
-      ],
-      "tags": [
-        "lpg",
-        "panama"
-      ],
-      "coords": [
-        9.08,
-        -79.68
-      ],
-      "navarea": "IV",
-      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
-      "summary": "BW LPG Limited is pleased to announce the acquisition of Gas Gabriela, an 84,000 cbm Panamax VLGC built in 2021 at Hyundai Heavy Industries, for US$74 million from KSS Line Ltd through the exercise of a purchase option held by BW Product Services, BW LPG’s trading arm, under its existing time charter of the vessel. ...",
-      "body": "BW LPG Limited announces acquisition of Gas Gabriela in International Shipping News 18/12/2026 BW LPG Limited is pleased to announce the acquisition of Gas Gabriela, an 84,000 cbm Panamax VLGC built in 2021 at Hyundai Heavy Industries, for US$74 million from KSS Line Ltd through the exercise of a purchase option held by BW Product Services, BW LPG’s trading arm, under its existing time charter of the vessel. Upon delivery in January 2027, the vessel will be transferred to BW LPG and renamed BW Gabriela. The acquisition will be financed using the proceeds from our recent vessel sales and draw down of our RCF facilities. Kristian Sørensen, CEO of BW LPG, comments: “We are very pleased to announce this transaction. Selling the 2015-built BW Mistral, announced in November, at a price around US$104 million, while investing in 2021-built tonnage at US$74 million is a clear example of how we unlock significant shareholder value while advancing our fleet renewal program.” Source: BW LPG 2026-12-18 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "Upon delivery in January 2027, the vessel will be transferred to BW LPG and renamed BW Gabriela.",
-        "The acquisition will be financed using the proceeds from our recent vessel sales and draw down of our RCF facilities.",
-        "Kristian Sørensen, CEO of BW LPG, comments: “We are very pleased to announce this transaction."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-9AD1B3391A",
-      "title": "Navigator Gas Announces Signing of $137.76 Million Senior Secured Term Loan",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/navigator-gas-announces-signing-of-137-76-million-senior-secured-term-loan/",
-      "publishedAt": "2026-12-18T18:00:49Z",
-      "category": "Ports & Terminals",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80",
-      "summary": "Navigator Gas plc (“Navigator Gas” or the “Company”) NVGS, the owner and operator of the world’s largest fleet of handysize liquefied gas carriers, is pleased to announce that today, its subsidiaries Navigator Galaxy L.L.C., Navigator Genesis L.L.C., Navigator Grace L.L.C., Navigator Gusto L.L.C., Navigator Glory...",
-      "body": "Navigator Gas Announces Signing of $137.76 Million Senior Secured Term Loan in International Shipping News 18/12/2026 Navigator Gas plc (“Navigator Gas” or the “Company”) NVGS, the owner and operator of the world’s largest fleet of handysize liquefied gas carriers, is pleased to announce that today, its subsidiaries Navigator Galaxy L.L.C., Navigator Genesis L.L.C., Navigator Grace L.L.C., Navigator Gusto L.L.C., Navigator Glory L.L.C., Navigator Galaxy Ltd, Navigator Genesis Ltd, Navigator Grace Ltd, Navigator Gusto Ltd, Navigator Glory Ltd, Navigator Atlantic Ltd and Navigator Balearic Ltd (together, the “Borrowers”) have entered into a senior secured term loan facility agreement (the “Facility Agreement”) with Danmarks Skibskredit A/S (“Danish Ship Finance”), as lender and facility agent, to refinance seven liquefied gas carriers set out below, subject to the terms and conditions of the Facility Agreement. Pursuant to the Facility Agreement, Danish Ship Finance has agreed to make available to the Borrowers up to $137,760,000, to be drawn simultaneously in seven tranches, one for each of the vessels Navigator Galaxy, Navigator Genesis, Navigator Grace, Navigator Gusto, Navigator Glory, Navigator Atlantic and Navigator Balearic (the “Vessels”), with each tranche not exceeding 65% of the fair market value of the relevant Vessel. The Facility Agreement will bear interest at 1.35% per annum over Term SOFR, with interest payable quarterly, and with the option to agree a fixed interest rate for all or part of the facility. The facility is secured by mortgages over the Vessels and other customary security arrangements. Obligations under the Facility Agreement are guaranteed by the Company, Navigator Gas (UK) Ltd and Navigator Gas L.L.C. The Facility Agreement also contains certain conditions, covenants and events of default. The proceeds of the Facility Agreement are expected to be used to refinance in full the Company’s existing term loan facility dated March 20, 2023, originally in an amount of up to $200 million, with a current outstanding principal amount of up to $75 million, with Nordea Bank Abp NUF as agent, and for general corporate purposes. The Facility Agreement also accommodates the transfer of five of the Vessels from Marshall Islands subsidiaries to UK subsidiaries as part of the Company’s previously announced redomiciliation to England, subject to its terms and conditions. Gary Chapman, Chief Financial Officer, commented: “We appreciate Danish Ship Finance’s continuing support and confidence in Navigator Gas. This transaction supports the refinancing of seven of our vessels on very attractive terms while providing flexibility for our corporate structure and future capital allocation. We remain focused on maintaining a strong balance sheet and delivering long-term shareholder value, and this is another step forward for us in that direction.” Source: Navigator Gas 2026-12-18 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "The Facility Agreement will bear interest at 1.35% per annum over Term SOFR, with interest payable quarterly, and with the option to agree a fixed interest rate for all or part of the facility.",
-        "The facility is secured by mortgages over the Vessels and other customary security arrangements.",
-        "Obligations under the Facility Agreement are guaranteed by the Company, Navigator Gas (UK) Ltd and Navigator Gas L.L.C."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-17DF4071D6",
-      "title": "Imported iron ore margin returns to loss as rumours keep market cautious – Shanghai Metals Market (SMM)",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/imported-iron-ore-margin-returns-to-loss-as-rumours-keep-market-cautious-shanghai-metals-market-smm/",
-      "publishedAt": "2026-12-18T18:00:47Z",
-      "category": "Ports & Terminals",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
-      "summary": "The average imported iron ore margin fell from 0.95 yuan/mt to -2.39 yuan/mt over the period, returning to a loss. The decline came mainly from lower spot prices. The market has been repeatedly disrupted by rumours recently. With bullish and bearish views mixed, futures lacked a clear direction and most participants...",
-      "body": "Imported iron ore margin returns to loss as rumours keep market cautious – Shanghai Metals Market (SMM) in Commodity News 18/12/2026 The average imported iron ore margin fell from 0.95 yuan/mt to -2.39 yuan/mt over the period, returning to a loss. The decline came mainly from lower spot prices. The market has been repeatedly disrupted by rumours recently. With bullish and bearish views mixed, futures lacked a clear direction and most participants stayed on the sidelines. Hot metal output has stabilised at a yearly low, and mills’ buying for immediate needs offers some support to prices. However, long-term contract negotiations have yet to conclude and buying volumes have not picked up, leaving prices without enough upward momentum. IRON ORE PRICES are likely to trade in a narrow range in the short term. Market participants should watch progress in the long-term contract negotiations and changes in spot trading. The average imported iron ore margin is expected to fluctuate slightly around breakeven. Source: SMM 2026-12-18 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "The decline came mainly from lower spot prices.",
-        "The market has been repeatedly disrupted by rumours recently.",
-        "With bullish and bearish views mixed, futures lacked a clear direction and most participants stayed on the sidelines."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-2DB4403C2F",
-      "title": "ECB rate hike possible in 2027, Kocher says",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/ecb-rate-hike-possible-in-2027-kocher-says/",
-      "publishedAt": "2026-12-18T18:00:45Z",
-      "category": "Shipping & Tankers",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "shipping",
-        "global"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://images.unsplash.com/photo-1605281317010-fe5ffe798166?auto=format&fit=crop&w=900&q=80",
-      "summary": "A European Central Bank policymaker said Friday that another interest rate increase could be needed next year if current ECB forecasts hold, though much will depend on how energy prices develop and whether they push up other prices more broadly. “There’s room in the model for another rate move at some point in the...",
-      "body": "ECB rate hike possible in 2027, Kocher says in World Economy News 18/12/2026 A European Central Bank policymaker said Friday that another interest rate increase could be needed next year if current ECB forecasts hold, though much will depend on how energy prices develop and whether they push up other prices more broadly. “There’s room in the model for another rate move at some point in the coming year, yes,” ECB Governing Council member Martin Kocher said at a press conference. He stressed that no path had been set in advance, and that while some second-round effects from energy prices were visible, they had not spread widely. Source: Investing.com 2026-12-18 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "“There’s room in the model for another rate move at some point in the coming year, yes,” ECB Governing Council member Martin Kocher said at a press conference.",
-        "He stressed that no path had been set in advance, and that while some second-round effects from energy prices were visible, they had not spread widely.",
-        "Source: Investing.com 2026-12-18 hellenicshippingnews..."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-0DD1457C70",
-      "title": "Production in construction down by 0.4% in both the euro area and the EU",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/production-in-construction-down-by-0-4-in-both-the-euro-area-and-the-eu/",
-      "publishedAt": "2026-12-18T18:00:43Z",
-      "category": "Shipping & Tankers",
-      "region": "Baltic Sea & Northern Europe",
-      "regions": [
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "shipping",
-        "baltic"
-      ],
-      "coords": [
-        57.5,
-        19.5
-      ],
-      "navarea": "I",
-      "image": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=crop&w=900&q=80",
-      "summary": "In October 2026, compared with September 2026, seasonally adjusted production in construction decreased by 0.4% in both the euro area and the EU, according to first estimates from Eurostat, the statistical office of the European Union. In September 2026, production in construction grew by 0.6% in the euro area and...",
-      "body": "Production in construction down by 0.4% in both the euro area and the EU in World Economy News 18/12/2026 In October 2026, compared with September 2026, seasonally adjusted production in construction decreased by 0.4% in both the euro area and the EU, according to first estimates from Eurostat, the statistical office of the European Union. In September 2026, production in construction grew by 0.6% in the euro area and fell by 0.2% in the EU. In October 2026, compared with October 2025, production in construction decreased by 2.9% in the euro area and by 2.7% in the EU. Monthly comparison by construction sector and by Member State In the euro area in October 2026, compared with September 2026, production in construction • remained stable for construction of buildings, • increased by 0.5% for civil engineering, • decreased by 0.4% for specialised construction activities. In the EU, production in construction • increased by 0.3% for construction of buildings, • increased by 1.1% for civil engineering, • decreased by 0.4% for specialised construction activities. Among Member States for which data are available, the largest monthly decreases in production in construction were recorded in Romania (-9.8%), Spain (-2.5%) and Slovenia (-2.2%). The highest increases were observed in Hungary (+9.1%), Slovakia (+3.0%) and Czechia (+2.5%). Annual comparison by construction sector and by Member State In the euro area in October 2026, compared with October 2025, production in construction • decreased by 4.8% for construction of buildings, • decreased by 1.4% for civil engineering, • decreased by 2.2% for specialised construction activities. In the EU, production in construction • decreased by 5.0% for construction of buildings, • decreased by 1.9% for civil engineering, • decreased by 1.9% for specialised construction activities. Among Member States for which data are available, the largest annual decreases in production in construction were recorded in Spain (-17.2%), Poland (-7.4%) and Slovenia (-6.4%). The highest increases were observed in Finland (+14.5%), Czechia (+5.5%) and Slovakia (+5.1%). Source: Eurostat 2026-12-18 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "In September 2026, production in construction grew by 0.6% in the euro area and fell by 0.2% in the EU.",
-        "In October 2026, compared with October 2025, production in construction decreased by 2.9% in the euro area and by 2.7% in the EU.",
-        "In the EU, production in construction • increased by 0.3% for construction of buildings, • increased by 1.1% for civil engineering, • decreased by 0.4% for specialised construction activities."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-328238323F",
-      "title": "US Current Account Deficit Widens in Q3",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/us-current-account-deficit-widens-in-q3/",
-      "publishedAt": "2026-12-18T18:00:41Z",
-      "category": "Ports & Terminals",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80",
-      "summary": "The US current account deficit widened 39% quarter-on-quarter to $361.4 billion in the third quarter of 2026, exceeding expectations of a $325 billion gap. The second-quarter deficit was revised down to $260 billion. The $101.4 billion widening mostly reflected a larger goods deficit. Exports of goods and services...",
-      "body": "US Current Account Deficit Widens in Q3 in World Economy News 18/12/2026 The US current account deficit widened 39% quarter-on-quarter to $361.4 billion in the third quarter of 2026, exceeding expectations of a $325 billion gap. The second-quarter deficit was revised down to $260 billion. The $101.4 billion widening mostly reflected a larger goods deficit. Exports of goods and services and income received from abroad decreased $9.6 billion to $1.44 trillion, as a drop in goods exports was partly offset by increases in primary income receipts and services exports. Imports of goods and services and income paid to foreign residents increased $91.9 billion to $1.80 trillion, reflecting higher goods imports and primary income payments. The deficit was 4.4% of GDP, up from 3.2% in the second quarter. Source: Trading Economics 2026-12-18 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "The second-quarter deficit was revised down to $260 billion.",
-        "The $101.4 billion widening mostly reflected a larger goods deficit.",
-        "Exports of goods and services and income received from abroad decreased $9.6 billion to $1.44 trillion, as a drop in goods exports was partly offset by increases in primary income receipts and services exports."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -609,27 +801,24 @@
       "url": "https://container-news.com/explainer-italys-node-capture-strategy/",
       "publishedAt": "2026-12-18T17:00:51Z",
       "category": "Ports & Terminals",
-      "region": "India & Indian Ocean",
+      "region": "Global Maritime",
       "regions": [
-        "India & Indian Ocean"
+        "Global Maritime"
       ],
       "tags": [
-        "container",
-        "port",
-        "imo",
-        "shipyard"
+        "port"
       ],
       "coords": [
-        13.08,
-        80.29
+        25.0,
+        -40.0
       ],
-      "navarea": "VIII",
+      "navarea": "GLOBAL",
       "image": "https://container-news.com/wp-content/uploads/2026/12/cleaned_Λιμάνι-στο-Ηλιοβασίλεμα-με-Ιταλική-Σημαία-300x169.png",
       "summary": "How Rome is fusing ports, nuclear energy and shipbuilding to make itself indispensable to a logistics system still under construction.",
-      "body": "CN Premium Articles Top Right Explainer: Italy’s node-capture strategy December 18, 2026 Facebook X WhatsApp Linkedin Email How Rome is fusing ports, nuclear energy and shipbuilding to make itself indispensable to a logistics system still under construction. This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register TAGS Fincantieri India-Middle East-Europe Economic Corridor (IMEC) Italy nuclear power shipyards Facebook X WhatsApp Linkedin Email Previous article Maersk revises peak season surcharge from Far East Asia to Oman Next article Sea-Intelligence: Oct 2026 Asia Reliability Improves to 34.3% Alexandros Itimoudis https://container-news.com/ Shipping Analyst Linkedin Mail",
+      "body": "How Rome is fusing ports, nuclear energy and shipbuilding to make itself indispensable to a logistics system still under construction. This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register",
       "takeaways": [
+        "How Rome is fusing ports, nuclear energy and shipbuilding to make itself indispensable to a logistics system still under construction.",
         "This content is locked Select a CN Premium Subscription Package To Unlock The Content!",
-        "Operational Area: India & Indian Ocean.",
         "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
       ],
       "readingMinutes": 2,
@@ -682,24 +871,24 @@
       "url": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
       "publishedAt": "2026-12-18T16:22:31Z",
       "category": "Geopolitics & Chokepoints",
-      "region": "US East Coast & New York",
+      "region": "Singapore & Malacca Strait",
       "regions": [
-        "US East Coast & New York",
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
+        "Singapore & Malacca Strait",
+        "Japan & Korea",
+        "India & Indian Ocean"
       ],
       "tags": [
         "port",
         "shipyard"
       ],
       "coords": [
-        40.5,
-        -73.95
+        1.26,
+        103.82
       ],
-      "navarea": "IV",
+      "navarea": "XI",
       "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
       "summary": "Fincantieri Marine Group has won a contract worth approximately $1.2 billion to build four landing ships for the U.S. Navy, securing the lead shipyard role in a program that could...",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Artist’s rendering of the U.S. Navy’s planned Medium Landing Ship (LSM), designed to transport Marines, equipment and supplies in support of expeditionary operations. (Image: U.S. Navy) Fincantieri Marine Group has won a contract worth approximately $1.2 billion to build four landing ships for the U.S. Navy, securing the lead shipyard role in a program that could grow to 35 vessels. The agreement with TOTE Services, the program’s vessel construction manager, covers four McClung-class Landing Ship Medium (LSM) vessels and includes options for three more. Exercising those options would bring the total contract value to more than $2 billion, Fincantieri said Friday. Construction is expected to begin in spring 2027 after the production design is finalized. TOTE said delivery of the first vessel is expected in 2030. The work will be spread across Fincantieri’s three Wisconsin shipyards, led by Marinette Marine, with support from Bay Shipbuilding in Sturgeon Bay and ACE Marine in Green Bay. Fincantieri said the arrangement will allow work to proceed simultaneously across the facilities to support serial production. Marinette Marine will build the first ship and establish the production baseline for the class. Its responsibilities include developing the construction approach, supporting procurement and establishing a fleetwide testing program, according to TOTE’s announcement . The construction award follows a $30 million contract Fincantieri received earlier this year for long-lead materials and engineering work on the first four ships. “The LSM program provides a strong foundation from which to further develop this partnership, combining advanced infrastructure, a highly skilled workforce and the flexibility to build multiple classes of vessels in parallel,” said Pierroberto Folgiero, Fincantieri’s CEO and managing director. TOTE selected Fincantieri following an evaluation of its response to a request for proposals issued in July. The company cited the shipbuilder’s available workforce and ability to build several vessels at once. Fincantieri is the second shipbuilder to receive a contract under the program, following Hanwha Defense USA in October. TOTE said discussions continue with Bollinger Shipyards, which is designated as a directed shipyard under its vessel construction management contract. Under that model, TOTE coordinates between the government and participating yards, using a common ship configuration and bulk purchasing to help control costs and schedules. The company previously used the approach for the Maritime Administration’s five-ship National Security Multi-Mission Vessel program. Fincantieri said it has invested nearly $1 billion in its U.S. operations since 2008. Its U.S. subsidiary employs approximately 3,000 workers. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! A U.S. Navy Military Sealift Command vessel has completed maintenance and repair work at an Indian shipyard, marking another milestone in Washington’s efforts to expand its naval maintenance network across... Carnival Corporation has signed a contract with Italian shipbuilding giant Fincantieri for two next-generation cruise ships, marking a shift toward smaller vessels designed to reach more destinations. The agreement, valued... Hanwha Philly Shipyard has named shipbuilding veteran Hyuk Kim as its new president, effective November 2, as the Philadelphia yard moves ahead with plans to expand into U.S. Navy shipbuilding... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Artist’s rendering of the U.S. Navy’s planned Medium Landing Ship (LSM), designed to transport Marines, equipment and supplies in support of expeditionary operations. (Image: U.S. Navy) Fincantieri Marine Group has won a contract worth approximately $1.2 billion to build four landing ships for the U.S. Navy, securing the lead shipyard role in a program that could grow to 35 vessels. The agreement with TOTE Services, the program’s vessel construction manager, covers four McClung-class Landing Ship Medium (LSM) vessels and includes options for three more. Exercising those options would bring the total contract value to more than $2 billion, Fincantieri said Friday. Construction is expected to begin in spring 2027 after the production design is finalized. TOTE said delivery of the first vessel is expected in 2030. The work will be spread across Fincantieri’s three Wisconsin shipyards, led by Marinette Marine, with support from Bay Shipbuilding in Sturgeon Bay and ACE Marine in Green Bay. Fincantieri said the arrangement will allow work to proceed simultaneously across the facilities to support serial production. Marinette Marine will build the first ship and establish the production baseline for the class. Its responsibilities include developing the construction approach, supporting procurement and establishing a fleetwide testing program, according to TOTE’s announcement . The construction award follows a $30 million contract Fincantieri received earlier this year for long-lead materials and engineering work on the first four ships. “The LSM program provides a strong foundation from which to further develop this partnership, combining advanced infrastructure, a highly skilled workforce and the flexibility to build multiple classes of vessels in parallel,” said Pierroberto Folgiero, Fincantieri’s CEO and managing director. TOTE selected Fincantieri following an evaluation of its response to a request for proposals issued in July. The company cited the shipbuilder’s available workforce and ability to build several vessels at once. Fincantieri is the second shipbuilder to receive a contract under the program, following Hanwha Defense USA in October. TOTE said discussions continue with Bollinger Shipyards, which is designated as a directed shipyard under its vessel construction management contract. Under that model, TOTE coordinates between the government and participating yards, using a common ship configuration and bulk purchasing to help control costs and schedules. The company previously used the approach for the Maritime Administration’s five-ship National Security Multi-Mission Vessel program. Fincantieri said it has invested nearly $1 billion in its U.S. operations since 2008. Its U.S. subsidiary employs approximately 3,000 workers. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! American Rheinmetall and Port Tampa Bay announced an agreement Friday to pursue a new Florida shipyard for GMF140 frigates, with development dependent on procurement decisions and the design’s selection by... A U.S. Navy Military Sealift Command vessel has completed maintenance and repair work at an Indian shipyard, marking another milestone in Washington’s efforts to expand its naval maintenance network across... Carnival Corporation has signed a contract with Italian shipbuilding giant Fincantieri for two next-generation cruise ships, marking a shift toward smaller vessels designed to reach more destinations. The agreement, valued... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
       "takeaways": [
         "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
         "Join the leading maritime news network Artist’s rendering of the U.S.",
@@ -956,39 +1145,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-3E20B9C898",
-      "title": "CMA CGM expands shipping network to Afungi in Mozambique",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/cma-cgm-expands-shipping-network-to-afungi-in-mozambique/",
-      "publishedAt": "2026-12-18T13:00:04Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med"
-      ],
-      "tags": [
-        "lng",
-        "port"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://container-news.com/wp-content/uploads/2026/07/CMA-CGM-Notre-Dame-300x200.jpg",
-      "summary": "CMA CGM has announced the expansion of its shipping network to Afungi, Mozambique, through two dedicated regional services supporting the development of the area’s liquefied natural gas (LNG) project. Effective December 2026, Afungi is integrated into the carrier’s global shipping network through its regional hubs in...",
-      "body": "CMA CGM has announced the expansion of its shipping network to Afungi, Mozambique, through two dedicated regional services supporting the development of the area’s liquefied natural gas (LNG) project. Effective December 2026, Afungi is integrated into the carrier’s global shipping network through its regional hubs in Nacala and Mombasa. The two services provide the following port connections: Service Port connections Mozambique–Afungi Maputo – Nacala – Pemba – Afungi Kenya–Afungi Mombasa – Afungi Through these connections, CMA CGM offers cargo transportation to and from Afungi across its international network, covering Asia, the Middle East, Europe, the Mediterranean and the Americas. The services support the transportation of construction materials, machinery, industrial equipment and spare parts required for the development of the Afungi LNG project. CMA CGM will also accommodate out-of-gauge (OOG) shipments upon request through its project cargo operations. The network expansion strengthens the carrier’s regional connectivity in East Africa while supporting the logistics requirements of Mozambique’s LNG industry.",
-      "takeaways": [
-        "CMA CGM has announced the expansion of its shipping network to Afungi, Mozambique, through two dedicated regional services supporting the development of the area’s liquefied natural gas (LNG) project.",
-        "Effective December 2026, Afungi is integrated into the carrier’s global shipping network through its regional hubs in Nacala and Mombasa.",
-        "The services support the transportation of construction materials, machinery, industrial equipment and spare parts required for the development of the Afungi LNG project."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-125C9E7B4A",
       "title": "Italian Navy Taps Fincantieri-Leonardo JV for New AGS Vessel",
       "source": "MarineLink",
@@ -1051,39 +1207,6 @@
         "Fincantieri Bags $1.2B Deal for Four US Navy Landing Ships Maritime Activity Reports, Inc.",
         "December 18, 2026 (Credit: Fincantieri) Italian shipbuilding group Fincantieri has secured a contract worth approximately $1.2 billion to build four McClung-class Landing Ship Medium (LSM) vessels for the U.S.",
         "Navy, with options for three additional ships that could lift the total value above $2 billion."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-431AA4B19D",
-      "title": "Maersk reintroduces temporary adjustments to Qilin service",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/maersk-reintroduces-temporary-adjustments-to-qilin-service/",
-      "publishedAt": "2026-12-18T12:00:03Z",
-      "category": "Ports & Terminals",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia",
-        "Australia & Pilbara"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2026/08/blue-maersk-container-being-moved-by-a-crane-in-a-terminal_1024x576-300x169.webp",
-      "summary": "Maersk has announced temporary operational adjustments to its Qilin service connecting Asia and Australia, affecting four consecutive sailings due to prolonged vessel waiting times in the Shanghai area. The contingency measures will begin with GSL Elizabeth voyage 651S, scheduled to arrive in Shanghai on 18 December...",
-      "body": "Maersk has announced temporary operational adjustments to its Qilin service connecting Asia and Australia, affecting four consecutive sailings due to prolonged vessel waiting times in the Shanghai area. The contingency measures will begin with GSL Elizabeth voyage 651S, scheduled to arrive in Shanghai on 18 December 2026. Under the revised arrangement, the service will operate on the following rotation: Shanghai – Hong Kong – Melbourne/Sydney Melbourne and Sydney will be served on alternating sailings, while Hong Kong will be included as a connection port. Maersk will maintain cargo coverage through connections between its Qilin and Dragon services via Hong Kong where required. Revised sailing schedule Vessel Voyage Shanghai ETA Hong Kong ETA Melbourne ETA Sydney ETA GSL Elizabeth 651S 18 Dec 22 Dec – 9 Jan Maersk Neston 652S 25 Dec 29 Dec 13 Jan – AS Camellia 653S 1 Jan 5 Jan – 23 Jan JPO Aquarius 701S 8 Jan 12 Jan 27 Jan – All arrival dates are based on the carrier’s proforma schedule. The latest adjustment follows Maersk’s announcement in November 2026 that it would restore the original Qilin rotation, providing direct calls at both Sydney and Melbourne on every sailing. The carrier said it would continue to monitor operational conditions and provide further updates as necessary.",
-      "takeaways": [
-        "Maersk has announced temporary operational adjustments to its Qilin service connecting Asia and Australia, affecting four consecutive sailings due to prolonged vessel waiting times in the Shanghai area.",
-        "The contingency measures will begin with GSL Elizabeth voyage 651S, scheduled to arrive in Shanghai on 18 December 2026.",
-        "Maersk will maintain cargo coverage through connections between its Qilin and Dragon services via Hong Kong where required."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1155,42 +1278,6 @@
         "COSCO Shipping’s Unit Set to Order Nine LNG Dual-Fuel Car Carriers Maritime Activity Reports, Inc.",
         "Under the plan, Guangzhou Shipyard International (GSI) will construct six vessels, while Xiamen Shipbuilding Industry (XSI) will build the remaining three.",
         "The contract price for each vessel will not exceed $135 million (900 million yuan), including tax, placing the maximum combined investment at around $1.2 billion (8.1 billion yuan)."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-BD715974F4",
-      "title": "CMC expands reefer services in Dallas as US cold chain investments accelerate",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/cmc-expands-reefer-services-in-dallas-as-us-cold-chain-investments-accelerate/",
-      "publishedAt": "2026-12-18T11:00:01Z",
-      "category": "Ports & Terminals",
-      "region": "US Gulf & Port of Houston",
-      "regions": [
-        "US Gulf & Port of Houston",
-        "US East Coast & New York",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "houston"
-      ],
-      "coords": [
-        29.35,
-        -94.78
-      ],
-      "navarea": "IV",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/CMC_Dallas-Reefer-Services-photo-1-258x300.jpeg",
-      "summary": "CMC has expanded its refrigerated container maintenance and repair (M&R) services in Dallas–Fort Worth, strengthening its refrigerated equipment business across key US port and inland intermodal markets. At its Hutchins depot in Texas, the company’s trained technicians now provide on-site refrigerated container...",
-      "body": "CMC has expanded its refrigerated container maintenance and repair (M&R) services in Dallas–Fort Worth, strengthening its refrigerated equipment business across key US port and inland intermodal markets. At its Hutchins depot in Texas, the company’s trained technicians now provide on-site refrigerated container pre-trip inspections (PTIs), diagnostics and routine repairs to support equipment availability for temperature-controlled cargo. According to industry reports cited by CMC, global containerised refrigerated trade is growing at an average annual rate of 2.6%, while equipment availability remains a challenge despite continued fleet investment. The company is investing in refrigerated equipment, specialised technical services and depot infrastructure to reduce equipment downtime and improve fleet utilisation. “We see significant growth opportunities for our refrigerated equipment business in the Dallas–Fort Worth market, and the introduction of these capabilities at our Hutchins facility is an important step in that direction,” said Davey Miller, Chief Operating Officer, CMC. “Dallas is the latest example of our broader commitment to growing this segment of our business. Every port and inland intermodal market has its own operating dynamics, and our investments are guided by those dynamics, market opportunities and the specific needs of our customers. We expect refrigerated equipment services to be an increasingly important component of CMC’s growth strategy.” Houston depot expansion and refrigerated equipment investments The Dallas initiative builds on a series of investments across CMC’s national intermodal network. At Port Houston, the company is expanding its depot footprint by 60%, from 25 to 40 acres, while increasing reefer plug capacity from 30 to 70. CMC is also adding generator sets (gensets) for on-site power and leasing. The planned yard improvements are intended to increase capacity, improve traffic flow and reduce truck turnaround times. At the Port of New York and New Jersey, CMC introduced its Genset Express service, featuring new Tier 4 underslung gensets pre-mounted to upgraded chassis. The ready-to-use equipment enables motor carriers to transport refrigerated cargo without having to coordinate separate chassis and genset assets. Genset Express is available across eight US markets: Boston, Charleston, Elizabeth, Houston, Mobile, Norfolk, Savannah and Wilmington. The company offers clip-on and underslung configurations tailored to local operational requirements. Strengthening cold chain infrastructure Growing demand for temperature-controlled transportation of food, pharmaceuticals and other commodities is supporting CMC’s plans to expand refrigerated equipment services across its national maintenance and repair network. Maintaining existing reefer containers in operational condition and improving equipment availability remain central to the company’s growth strategy. Operating across 15 US states, CMC provides integrated intermodal solutions, including depot services, container sales, drayage, equipment refurbishment, refrigerated services and maintenance and repair.",
-      "takeaways": [
-        "CMC has expanded its refrigerated container maintenance and repair (M&R) services in Dallas–Fort Worth, strengthening its refrigerated equipment business across key US port and inland intermodal markets.",
-        "According to industry reports cited by CMC, global containerised refrigerated trade is growing at an average annual rate of 2.6%, while equipment availability remains a challenge despite continued fleet investment.",
-        "The company is investing in refrigerated equipment, specialised technical services and depot infrastructure to reduce equipment downtime and improve fleet utilisation."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1783,42 +1870,6 @@
       "readMinutes": 4
     },
     {
-      "id": "SN-E440909E32",
-      "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles/",
-      "publishedAt": "2026-12-17T21:17:05Z",
-      "category": "Ports & Terminals",
-      "region": "US East Coast & New York",
-      "regions": [
-        "US East Coast & New York",
-        "Singapore & Malacca Strait",
-        "US West Coast & Pacific"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "dredging"
-      ],
-      "coords": [
-        40.5,
-        -73.95
-      ],
-      "navarea": "IV",
-      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
-      "summary": "CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new...",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network CMA CGM containerships alongside Fenix Marine Services’ Pier 300 terminal at the Port of Los Angeles, where a proposed $1 billion modernization would increase annual container capacity by about 30%. Photo courtesy CMA CGM. CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new berth and increase annual container capacity by approximately 30%. The project, called Pier 300: NextGen, would be supported by planned investments of $500 million each from CMA CGM and the port, according to the companies. It would add about 600,000 twenty-foot equivalent units of annual capacity and remains subject to public review, environmental review and approvals. Plans submitted to the port call for developing 40 acres of unused terminal land into a fully electric cargo-handling facility serving the new berth. The proposal also includes up to eight new ship-to-shore cranes, five of which the companies said would be ordered shortly, and a new equipment maintenance facility. The new berth would be the terminal’s fifth and would accommodate the largest vessels operating in the trans-Pacific trade, according to the release. Work would also include reinforcing the existing wharf and dredging to accommodate larger ships. Fenix said the new facilities would complement its existing cargo-handling operations, which would remain unchanged, and that terminal operations would continue uninterrupted during development. “We welcome this long-term commitment and look forward to advancing the proposed project through our public review, environmental and approval processes,” Port of Los Angeles Executive Director Gene Seroka said in the announcement. The expansion would also use the port’s ongoing on-dock rail improvements at Pier 300 to move more cargo by rail and reduce truck trips, the companies said. In September 2024, the Harbor Commission approved a lease amendment for a separate $52 million rail project designed to add five loading and unloading tracks at the terminal. An economic study by maritime expert John Martin, cited in the release, estimates the modernization would support up to 8,000 new industry jobs and 3,600 construction jobs while generating $2.2 billion in additional annual economic value in California. The same study estimates that existing Fenix operations support nearly 18,000 jobs and generate $4.7 billion annually for the state. Fenix is part of United Ports LLC, the U.S.-based terminal investment venture formed by CMA CGM and Stonepeak earlier this year . CMA CGM holds a 75% stake and retains full operational control. The portfolio also includes the Port Liberty terminals in New York and Bayonne, along with terminals in South America, Europe and Asia. Subject to approvals, Fenix expects construction to begin in 2028, with cargo operations starting after completion of the new berth in early 2030. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! The Port of Los Angeles surpassed 10 million TEUs in just 11 months for the first time, as a record November capped the busiest six-month stretch in its history and... Responders removed a container involved in a methyl bromide release from the Maersk Yosemite at the Port of Los Angeles Monday, moving it to a secure location for further mitigation, the U.S.... By Brendan Murray and Laura Curtis Dec 13, 2026 (Bloomberg) –Global merchandise trade, which started 2026 with a weak outlook, is ending the year smashing records and straining freight networks that... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "The project, called Pier 300: NextGen, would be supported by planned investments of $500 million each from CMA CGM and the port, according to the companies.",
-        "It would add about 600,000 twenty-foot equivalent units of annual capacity and remains subject to public review, environmental review and approvals."
-      ],
-      "readingMinutes": 4,
-      "readMinutes": 4
-    },
-    {
       "id": "SN-ADEDC5C036",
       "title": "DOF Group Awarded Offshore Installation Vessel Contract",
       "source": "MarineLink",
@@ -1858,15 +1909,15 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/germany-board-uncooperative-russian-545189",
       "publishedAt": "2026-12-17T20:02:25Z",
-      "category": "Geopolitics & Chokepoints",
+      "category": "Shipping & Tankers",
       "region": "Baltic Sea & Northern Europe",
       "regions": [
         "Baltic Sea & Northern Europe",
         "Brazil & South Atlantic"
       ],
       "tags": [
-        "tanker",
-        "port"
+        "shipping",
+        "baltic"
       ],
       "coords": [
         57.5,
@@ -1875,11 +1926,10 @@
       "navarea": "I",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockyaroslav-175724.jpeg",
       "summary": "Germany could start boarding uncooperative vessels as part of efforts with Western allies to step up action against Russia's shadow fleet, Interior Minister Alexander Dobrindt said on Thursday.Western allies are considering stepping up boarding operations and inspections at sea to disrupt the shadow",
-      "body": "Germany Might Board Uncooperative Russian Shadow Fleet Vessels Maritime Activity Reports, Inc. December 17, 2026 © Adobe Stock/Yaroslav Germany could start boarding uncooperative vessels as part of efforts with Western allies to step up action against Russia's shadow fleet, Interior Minister Alexander Dobrindt said on Thursday. Western allies are considering stepping up boarding operations and inspections at sea to disrupt the shadow fleet, which ships oil and gas to circumvent Western sanctions, Reuters reported earlier this month. European countries have seized more than a dozen suspected shadow fleet tankers since the start of 2026. \"If vessels fail to cooperate, we would resort to more robust measures, including boarding them,” Dobrindt told the Welt TV broadcaster on Thursday on the sidelines of a meeting of Baltic Sea region interior ministers, adding that this counterparts agreed on this approach. So far, however, all shadow fleet vessels denied passage through Germany's coastal waters have cooperated and left, he said. Such decisions followed inspections, typically triggered by unclear flag status, missing or questionable documentation, or missing proof of insurance, he added. \"We agree on the need to significantly step up measures against the shadow fleet, including by expanding inspections and turning away more vessels from coastal waters,\" Dobrindt said. (Reuters)",
+      "body": "Germany could start boarding uncooperative vessels as part of efforts with Western allies to step up action against Russia's shadow fleet, Interior Minister Alexander Dobrindt said on Thursday.Western allies are considering stepping up boarding operations and inspections at sea to disrupt the shadow",
       "takeaways": [
-        "Germany Might Board Uncooperative Russian Shadow Fleet Vessels Maritime Activity Reports, Inc.",
-        "Western allies are considering stepping up boarding operations and inspections at sea to disrupt the shadow fleet, which ships oil and gas to circumvent Western sanctions, Reuters reported earlier this month.",
-        "European countries have seized more than a dozen suspected shadow fleet tankers since the start of 2026."
+        "Operational Area: Baltic Sea & Northern Europe, Brazil & South Atlantic.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1893,67 +1943,28 @@
       "url": "https://www.marinelink.com/news/sanctions-georgian-oil-refinery-lifted-545188",
       "publishedAt": "2026-12-17T19:24:46Z",
       "category": "Geopolitics & Chokepoints",
-      "region": "Suez Canal & Eastern Med",
+      "region": "Baltic Sea & Northern Europe",
       "regions": [
-        "Suez Canal & Eastern Med",
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
+        "Baltic Sea & Northern Europe"
       ],
       "tags": [
-        "port"
+        "geopolitics",
+        "baltic"
       ],
       "coords": [
-        30.58,
-        32.34
+        57.5,
+        19.5
       ],
-      "navarea": "III",
+      "navarea": "I",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stock-175723.jpeg",
       "summary": "The EU removed a transaction ban from Georgia's Kulevi oil refinery in its 22nd sanctions package on Thursday on the grounds the facility had successfully diversified away from Russian crude.Brussels imposed the measures on Kulevi in July as…",
-      "body": "Sanctions on Georgian Oil Refinery Lifted After Diversifying Away From Russian Crude Maritime Activity Reports, Inc. December 17, 2026 © Adobe Stock/Наталья Добровольска The EU removed a transaction ban from Georgia's Kulevi oil refinery in its 22nd sanctions package on Thursday on the grounds the facility had successfully diversified away from Russian crude. Brussels imposed the measures on Kulevi in July as part of its previous sanctions package against Russia over its war in Ukraine, saying the ban would take effect in six months if Black Sea Petroleum (BSP), which owns and operates Kulevi, continued imports from Russia. The EU said the decision was made \"on the basis of the progress achieved in stopping the circumventing behaviour that led to its listing.\" Located in western Georgia on the Black Sea coast, Kulevi came under scrutiny last October when Reuters reported that Russian company Russneft had begun shipping crude to the refinery. After the restrictions were announced, BSP began importing Kazakh crude and since the end of August has imported only from Libya in four shipments totalling approximately 352,000 tons, a company spokeswoman said. Kulevi started operations in October 2025 with an initial processing capacity of 1.2 million metric tons (mmt) a year. BSP says it aims to supply EU customers with more than 100,000 tons of petroleum products per month. Georgia and Russia have had no formal diplomatic ties since their brief 2008 war. But Tbilisi has drawn closer to Moscow under the ruling Georgian Dream party, government critics say, and resumed direct dialogue with Moscow at a meeting in Minsk last month. (Reuters)",
+      "body": "The EU removed a transaction ban from Georgia's Kulevi oil refinery in its 22nd sanctions package on Thursday on the grounds the facility had successfully diversified away from Russian crude.Brussels imposed the measures on Kulevi in July as…",
       "takeaways": [
-        "Sanctions on Georgian Oil Refinery Lifted After Diversifying Away From Russian Crude Maritime Activity Reports, Inc.",
-        "After the restrictions were announced, BSP began importing Kazakh crude and since the end of August has imported only from Libya in four shipments totalling approximately 352,000 tons, a company spokeswoman said.",
-        "Kulevi started operations in October 2025 with an initial processing capacity of 1.2 million metric tons (mmt) a year."
+        "Operational Area: Baltic Sea & Northern Europe.",
+        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
-    },
-    {
-      "id": "SN-31508B36E0",
-      "title": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/american-heritage-crew-member-sues-her-employer-after-new-orleans-tanker-collision/",
-      "publishedAt": "2026-12-17T19:03:05Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "US Gulf & Port of Houston",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "port",
-        "red sea",
-        "safety"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
-      "summary": "An American Heritage crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner...",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network The river cruise vessel American Heritage lies capsized and partially submerged along the Mississippi River near the Crescent City Connection bridge in New Orleans after being struck by the tanker Atlantic Asphalt on November 13, 2026. An American Heritage crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner and operator. Gabriella Nicole Frausto’s lawsuit names American Cruise Lines, Thome Ship Management and Nave Shipping. Filed Monday, December 14, in Orleans Parish Civil District Court, it alleges negligence by both vessels’ operators, NBC News reported . Frausto alleges American Cruise Lines failed to maintain a proper lookout, adequately moor the riverboat or warn personnel in time. Beyond those safety allegations, she accuses her employer of improperly denying “maintenance and cure.” Those maritime benefits generally cover an injured seaman’s basic living costs and medical treatment during recovery. “People like our client live and work on the water, and they depend on others to keep that environment safe. When they’re hurt, maritime law gives them a way to seek accountability,” said Kurt Arnold, an attorney representing Frausto. Frausto’s attorneys at Arnold & Itkin told NBC she is receiving treatment for physical and psychological injuries, including injuries to her neck and back. The suit seeks damages without specifying an amount. “Surviving a collision like this doesn’t mean walking away unharmed. Passengers and crews can carry physical and emotional injuries long after, and they deserve a chance to recover,” said her attorney Jason Itkin. NBC said representatives for the defendants did not immediately respond to its requests for comment Tuesday. The allegations have not been established in court. Frausto’s case joins a growing wave of litigation arising from the collision, including claims by passengers, other crew members, two responding police officers and the Port of New Orleans. Nave Shipping and Thome Ship Management have separately asked a federal court to exonerate them or limit their liability to $24.5 million. That request does not establish a final cap on compensation. The court has set March 23, 2027, as the deadline to file claims and answers in the limitation proceeding. The November 13 collision occurred as the Atlantic Asphalt was heading upriver on the Mississippi through New Orleans. The tanker struck the American Heritage at Thalia Street Wharf, where the riverboat was moored with 140 passengers and 48 crew members aboard. According to the NTSB’s preliminary report , the tanker’s rudder stopped responding to steering commands about two minutes before impact. Its pilot ordered the anchors dropped and the engine reversed, sounded a warning and alerted nearby vessels over the radio. The tanker nevertheless struck the riverboat at approximately six knots. The impact breached the American Heritage ’s hull, knocked out electrical power and caused extensive flooding. The vessel capsized about 22 minutes later. Thirty-one people aboard were injured, along with two police officers involved in the response. No fatalities were reported. As gCaptain previously reported , investigators are examining an electrical component removed from the tanker’s steering gear control circuit. The steering and autopilot systems tested satisfactorily after it was replaced with an identical spare. That finding has not established what caused the failure. The NTSB’s investigation also covers the riverboat’s design, evacuation, crew training and both companies’ operating procedures. Its findings remain preliminary, and probable cause has not been determined. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Federal investigators are examining an electrical component in the steering gear control system of the asphalt tanker Atlantic Asphalt following last month’s collision with a docked river cruise ship on the Mississippi... The U.S. Maritime Administration (MARAD) on Thursday awarded Captain Leonard Stewart the U.S. Merchant Marine Meritorious Service Medal for his extraordinary leadership during the November 13 sinking of the American-flagged... Nearly three decades before a tanker slammed into a docked river cruise ship in New Orleans, the National Transportation Safety Board warned that passenger vessels along the Mississippi River waterfront... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "An American Heritage crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner and operator.",
-        "Gabriella Nicole Frausto’s lawsuit names American Cruise Lines, Thome Ship Management and Nave Shipping."
-      ],
-      "readingMinutes": 4,
-      "readMinutes": 4
     }
   ]
 }
