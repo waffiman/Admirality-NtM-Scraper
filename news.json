@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T19:33:31Z",
-  "generatedAt": "2026-12-19T19:33:31Z",
+  "updatedAt": "2026-12-19T22:49:00Z",
+  "generatedAt": "2026-12-19T22:49:00Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,41 @@
   ],
   "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-2672636152",
+      "title": "SITC opens China’s first fully automated off-dock container depot",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/sitc-opens-chinas-first-fully-automated-off-dock-container-depot/",
+      "publishedAt": "2026-12-19T21:00:03Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "China & East Asia"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "china"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/2026121849718385-300x200.jpg",
+      "summary": "SITC has officially inaugurated its Smart Depot in Qingdao, marking the commencement of operations at what the company describes as China’s first fully automated off-dock container depot. The facility, located within the Qingdao Area of the China (Shandong) Pilot Free Trade Zone, began operations on 15 December 2026...",
+      "body": "SITC has officially inaugurated its Smart Depot in Qingdao, marking the commencement of operations at what the company describes as China’s first fully automated off-dock container depot. The facility, located within the Qingdao Area of the China (Shandong) Pilot Free Trade Zone, began operations on 15 December 2026 with the arrival of its first container trucks. The opening ceremony was attended by SITC Chairman Yang Xianxiang, SITC Logistics President Lai Zhiyong and representatives of local government and transport authorities. Automated container handling operations According to information published by the Qingdao West Coast New Area administration, the project represents a total investment of RMB240 million and covers a building area of approximately 21,000 square metres. The facility stands 41 metres high and incorporates two operational units supported by four automated storage systems. All container handling equipment is electrically powered, enabling continuous operations around the clock. A proprietary intelligent depot management system coordinates the entire container handling process, including gate-in, unloading, storage allocation, retrieval, truck loading and gate-out. The system automatically determines operational routes, storage positions and container retrieval locations, reducing reliance on manually operated equipment. Operational efficiency The local authorities reported that trucks using the facility completed the process from entry to exit in an average of less than three minutes during the opening day. The depot is designed to achieve a handling rate of up to 23 containers per hour per operating position, with overall operational efficiency reported to be 2.5 times that of conventional arrangements. Facility specification Details Total investment RMB240 million Building area Approximately 21,000 m² Building height 41 metres Automated storage systems Four Operational units Two Equipment power source Electricity Operating capability 24 hours per day Handling rate Up to 23 containers per hour per operating position Opening-day average truck turnaround Under three minutes Opening date 15 December 2026 The facility took approximately two and a half years to develop, encompassing planning, construction and equipment integration. The opening represents a further step in SITC’s investment in automated landside logistics, supporting the modernisation of container storage and handling operations beyond traditional port terminals.",
+      "takeaways": [
+        "SITC has officially inaugurated its Smart Depot in Qingdao, marking the commencement of operations at what the company describes as China’s first fully automated off-dock container depot.",
+        "The facility, located within the Qingdao Area of the China (Shandong) Pilot Free Trade Zone, began operations on 15 December 2026 with the arrival of its first container trucks.",
+        "The opening ceremony was attended by SITC Chairman Yang Xianxiang, SITC Logistics President Lai Zhiyong and representatives of local government and transport authorities."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-A1C4577AF7",
       "title": "CMA CGM sets new world record for biomethanol bunkering in Shanghai",
@@ -399,42 +434,6 @@
       ],
       "readingMinutes": 5,
       "readMinutes": 5
-    },
-    {
-      "id": "SN-27DFCF87A4",
-      "title": "ZPMC begins production of 22 new cranes for La Spezia Container Terminal",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/zpmc-begins-production-of-22-new-cranes-for-la-spezia-container-terminal/",
-      "publishedAt": "2026-12-19T00:30:42Z",
-      "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "china",
-        "safety"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/The-2-teams-during-the-kickoff-at-ZPMC-300x225.jpg",
-      "summary": "La Spezia Container Terminal (LSCT) has announced the start of production of 22 new container handling cranes at ZPMC’s manufacturing facilities in China, marking a further milestone in the development of the Ravano quay project. The equipment supply contract represents an investment of approximately €90 million,...",
-      "body": "La Spezia Container Terminal (LSCT) has announced the start of production of 22 new container handling cranes at ZPMC’s manufacturing facilities in China, marking a further milestone in the development of the Ravano quay project. The equipment supply contract represents an investment of approximately €90 million, with the implementation phase officially commencing following a kick-off meeting at the Chinese manufacturer’s facilities. The investment includes four ship-to-shore (STS) cranes and 18 rubber-tyred gantry (RTG) cranes, designed to support the terminal’s expansion and future operational requirements. The new RTGs will feature a cabinless configuration, while the STS cranes will be designed to accommodate future automation. The equipment production and delivery programme will span 48 months. Supporting Ravano Terminal development The kick-off meeting brought together technical and operational representatives from both companies to establish a coordination framework for the different stages of the equipment supply programme. LSCT’s delegation comprised members of its Operations and Technical teams, led by Chief Operating Officer Giovanni Strina. “The Ravano project represents an important milestone in LSCT’s growth. The start of production is a significant achievement, translating our investment plan into concrete action and bringing us closer to delivering a terminal increasingly capable of meeting future traffic requirements. The meeting with the ZPMC team in China provided an opportunity to explore the technical and operational aspects of the supply in greater detail and strengthen a partnership that will support us over the coming years,” said Giovanni Strina, Chief Operating Officer, LSCT. The delegation also visited ZPMC’s manufacturing facilities and construction sites to review industrial processes and examine technological and organisational solutions for container terminal development. The equipment investment forms part of LSCT’s wider Ravano Terminal development programme, aimed at expanding its container handling capabilities and improving operational efficiency, safety and competitiveness.",
-      "takeaways": [
-        "The equipment supply contract represents an investment of approximately €90 million, with the implementation phase officially commencing following a kick-off meeting at the Chinese manufacturer’s facilities.",
-        "The investment includes four ship-to-shore (STS) cranes and 18 rubber-tyred gantry (RTG) cranes, designed to support the terminal’s expansion and future operational requirements.",
-        "The new RTGs will feature a cabinless configuration, while the STS cranes will be designed to accommodate future automation."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
     },
     {
       "id": "SN-54EA39B45F",
@@ -1262,28 +1261,26 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/island-offshores-hybrid-subsea-545209",
       "publishedAt": "2026-12-18T11:59:39Z",
-      "category": "Ports & Terminals",
-      "region": "Rotterdam & North Sea",
+      "category": "Shipping & Tankers",
+      "region": "Global Maritime",
       "regions": [
-        "Rotterdam & North Sea",
-        "Brazil & South Atlantic"
+        "Global Maritime"
       ],
       "tags": [
-        "port",
-        "shipyard"
+        "shipping",
+        "global"
       ],
       "coords": [
-        51.95,
-        4.14
+        25.0,
+        -40.0
       ],
-      "navarea": "I",
+      "navarea": "GLOBAL",
       "image": "https://images.marinelink.com/images/maritime/w150/island-evolution-at-vard-langsten-175737.jpg",
       "summary": "Norwegian shipbuilder VARD has held the naming ceremony for Island Evolution, a hybrid ocean energy construction vessel (OECV) being built for Island Offshore, ahead of its planned delivery in January 2027.The vessel, designated VARD newbuild 977…",
-      "body": "Island Offshore's Hybrid Subsea Construction Vessel Gets Its Name Maritime Activity Reports, Inc. December 18, 2026 Island Evolution at Vard Langsten (Credit: VARD/Tone Molnes) Norwegian shipbuilder VARD has held the naming ceremony for Island Evolution, a hybrid ocean energy construction vessel (OECV) being built for Island Offshore, ahead of its planned delivery in January 2027. The vessel, designated VARD newbuild 977, was christened on December 16 at Vard Langsten in Tomrefjorden, Norway, with Olivia U.B. Riise serving as godmother. Island Evolution is one of two OECVs ordered by Island Offshore from VARD under contracts signed in 2024. The vessel's hull was built at Vard Shipyards Romania – Braila, departing Romania at the end of June 2026 before arriving at Vard Langsten on July 29 for final outfitting, completion and testing. Built to VARD's 3 25 design, the 120-metre-long, 25-metre-wide vessel is equipped for subsea construction, inspection, maintenance and repair (IMR), pipelaying and the installation of subsea infrastructure. It is also prepared for offshore wind commissioning and maintenance activities, as well as subsea cable laying and repair. The vessel features a 250-tonne active heave-compensated offshore crane, DP2 positioning capability and two launch and recovery systems for remotely operated vehicles. Its hybrid propulsion arrangement incorporates a 1.7 MWh energy storage system, while the engine installation is prepared for alternative low-emission fuels. Island Evolution can accommodate 120 people and is equipped with an energy-efficient heat recovery system. VARD is responsible for the vessel's design, hull, equipment, outfitting and testing. Its subsidiary Vard Electro is supplying SeaQ power, bridge, communications and control systems, while Vard Interiors is providing interior solutions and an energy-efficient HVAC R system. The vessel has been developed in cooperation between VARD and Island Offshore, continuing a shipbuilding relationship that has involved more than 40 vessels. Final outfitting and testing are continuing at Vard Langsten ahead of the scheduled handover to Island Offshore in January 2027.",
+      "body": "Norwegian shipbuilder VARD has held the naming ceremony for Island Evolution, a hybrid ocean energy construction vessel (OECV) being built for Island Offshore, ahead of its planned delivery in January 2027.The vessel, designated VARD newbuild 977…",
       "takeaways": [
-        "Island Offshore's Hybrid Subsea Construction Vessel Gets Its Name Maritime Activity Reports, Inc.",
-        "The vessel, designated VARD newbuild 977, was christened on December 16 at Vard Langsten in Tomrefjorden, Norway, with Olivia U.B.",
-        "Island Evolution is one of two OECVs ordered by Island Offshore from VARD under contracts signed in 2024."
+        "Operational Area: Global Maritime.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1954,27 +1951,25 @@
       "url": "https://www.marinelink.com/news/sanctions-georgian-oil-refinery-lifted-545188",
       "publishedAt": "2026-12-17T19:24:46Z",
       "category": "Geopolitics & Chokepoints",
-      "region": "Suez Canal & Eastern Med",
+      "region": "Baltic Sea & Northern Europe",
       "regions": [
-        "Suez Canal & Eastern Med",
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
+        "Baltic Sea & Northern Europe"
       ],
       "tags": [
-        "port"
+        "geopolitics",
+        "baltic"
       ],
       "coords": [
-        30.58,
-        32.34
+        57.5,
+        19.5
       ],
-      "navarea": "III",
+      "navarea": "I",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stock-175723.jpeg",
       "summary": "The EU removed a transaction ban from Georgia's Kulevi oil refinery in its 22nd sanctions package on Thursday on the grounds the facility had successfully diversified away from Russian crude.Brussels imposed the measures on Kulevi in July as…",
-      "body": "Sanctions on Georgian Oil Refinery Lifted After Diversifying Away From Russian Crude Maritime Activity Reports, Inc. December 17, 2026 © Adobe Stock/Наталья Добровольска The EU removed a transaction ban from Georgia's Kulevi oil refinery in its 22nd sanctions package on Thursday on the grounds the facility had successfully diversified away from Russian crude. Brussels imposed the measures on Kulevi in July as part of its previous sanctions package against Russia over its war in Ukraine, saying the ban would take effect in six months if Black Sea Petroleum (BSP), which owns and operates Kulevi, continued imports from Russia. The EU said the decision was made \"on the basis of the progress achieved in stopping the circumventing behaviour that led to its listing.\" Located in western Georgia on the Black Sea coast, Kulevi came under scrutiny last October when Reuters reported that Russian company Russneft had begun shipping crude to the refinery. After the restrictions were announced, BSP began importing Kazakh crude and since the end of August has imported only from Libya in four shipments totalling approximately 352,000 tons, a company spokeswoman said. Kulevi started operations in October 2025 with an initial processing capacity of 1.2 million metric tons (mmt) a year. BSP says it aims to supply EU customers with more than 100,000 tons of petroleum products per month. Georgia and Russia have had no formal diplomatic ties since their brief 2008 war. But Tbilisi has drawn closer to Moscow under the ruling Georgian Dream party, government critics say, and resumed direct dialogue with Moscow at a meeting in Minsk last month. (Reuters)",
+      "body": "The EU removed a transaction ban from Georgia's Kulevi oil refinery in its 22nd sanctions package on Thursday on the grounds the facility had successfully diversified away from Russian crude.Brussels imposed the measures on Kulevi in July as…",
       "takeaways": [
-        "Sanctions on Georgian Oil Refinery Lifted After Diversifying Away From Russian Crude Maritime Activity Reports, Inc.",
-        "After the restrictions were announced, BSP began importing Kazakh crude and since the end of August has imported only from Libya in four shipments totalling approximately 352,000 tons, a company spokeswoman said.",
-        "Kulevi started operations in October 2025 with an initial processing capacity of 1.2 million metric tons (mmt) a year."
+        "Operational Area: Baltic Sea & Northern Europe.",
+        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
