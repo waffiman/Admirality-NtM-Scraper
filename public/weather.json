@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "2200 UTC",
-  "lastSyncUtc": "2026-12-19T22:48:58.631750+00:00",
+  "synopticCycle": "0100 UTC",
+  "lastSyncUtc": "2026-12-20T01:43:04.462294+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,58 +9,58 @@
       "shortName": "95I",
       "category": "Tropical Disturbance (Active Invest)",
       "center": [
-        17.6,
-        84.9
+        4.9,
+        83.2
       ],
-      "centralPressure": 1008,
-      "maxWinds": 25,
-      "gusts": 32,
-      "movement": "NW at 2 kts",
+      "centralPressure": 1009,
+      "maxWinds": 30,
+      "gusts": 39,
+      "movement": "NW at 4 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            18.0,
-            84.6
+            5.6,
+            82.7
           ],
-          "winds": 30,
+          "winds": 35,
           "radiusNm": 45
         },
         {
           "tau": 24,
           "coords": [
-            17.9,
-            83.7
+            6.2,
+            82.7
           ],
-          "winds": 35,
+          "winds": 40,
           "radiusNm": 60
         },
         {
           "tau": 36,
           "coords": [
-            17.8,
-            83.3
+            5.9,
+            83.7
           ],
-          "winds": 40,
+          "winds": 45,
           "radiusNm": 75
         },
         {
           "tau": 48,
           "coords": [
-            17.9,
-            83.6
+            5.8,
+            82.8
           ],
-          "winds": 45,
+          "winds": 50,
           "radiusNm": 90
         },
         {
           "tau": 60,
           "coords": [
-            18.2,
-            83.5
+            5.3,
+            82.6
           ],
-          "winds": 50,
+          "winds": 55,
           "radiusNm": 105
         }
       ]
@@ -75,7 +75,7 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 5.2,
+      "waveHeight": 5.1,
       "swellPeriod": 11,
       "swellDir": "NW"
     },
@@ -90,16 +90,28 @@
       "waveHeight": 3.2,
       "swellPeriod": 10,
       "swellDir": "SW"
+    },
+    {
+      "id": "WS1",
+      "name": "95I Cyclonic Wave Field",
+      "center": [
+        4.9,
+        83.2
+      ],
+      "radiusNm": 150,
+      "waveHeight": 2.5,
+      "swellPeriod": 8,
+      "swellDir": "NNE"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 1008,
+      "value": 1009,
       "name": "Invest 95I Core Low",
       "coords": [
-        17.6,
-        84.9
+        4.9,
+        83.2
       ]
     },
     {
@@ -133,12 +145,12 @@
   "windVectors": [
     {
       "coords": [
-        17.9,
-        85.2
+        5.2,
+        83.5
       ],
       "dir": 200,
-      "speed": 25,
-      "label": "25 kts (95I)"
+      "speed": 30,
+      "label": "30 kts (95I)"
     }
   ]
 }
