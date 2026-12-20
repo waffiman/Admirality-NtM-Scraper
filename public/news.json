@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T07:39:38Z",
-  "generatedAt": "2026-12-20T07:39:38Z",
+  "updatedAt": "2026-12-20T14:07:41Z",
+  "generatedAt": "2026-12-20T14:07:41Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -11,8 +11,150 @@
     "Hellenic Shipping News",
     "Container News"
   ],
-  "totalArticles": 50,
+  "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-03BA79C73D",
+      "title": "Yang Ming and KMTC adjust intra-Asia slot arrangements",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/yang-ming-and-kmtc-adjust-intra-asia-slot-arrangements/",
+      "publishedAt": "2026-12-20T14:01:31Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "China & East Asia",
+        "Japan & Korea"
+      ],
+      "tags": [
+        "lng",
+        "container",
+        "port",
+        "singapore"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/02/YM-Willpower-300x200.jpg",
+      "summary": "Yang Ming and Korea Marine Transport Co. (KMTC) are adjusting their respective intra-Asia service networks through changes to their slot-chartering arrangements, according to the latest report from Dynaliners. From January 2027, Yang Ming will take slots on the Manila–Singapore leg of the Philippines Express (PHX)...",
+      "body": "Services Sticky News Yang Ming and KMTC adjust intra-Asia slot arrangements December 20, 2026 Facebook X WhatsApp Linkedin Email YM WILLPOWER, a 15,500 TEU LNG dual-fuel container vessel owned by Yang Ming Marine Transport Corporation, delivered from Hyundai Heavy Industries and now under Synergy Marine Group’s technical management. Yang Ming and Korea Marine Transport Co. (KMTC) are adjusting their respective intra-Asia service networks through changes to their slot-chartering arrangements, according to the latest report from Dynaliners. From January 2027, Yang Ming will take slots on the Manila–Singapore leg of the Philippines Express (PHX) service jointly operated by Ocean Network Express (ONE) and Samudera. The service deploys two containerships with capacities of approximately 2,500 TEU each. Although Subic Bay is included in the PHX service rotation, the port will not form part of Yang Ming’s slot arrangement. Meanwhile, KMTC will discontinue its slot-chartering arrangement on SITC’s intra-Far East VTX3 service, which the South Korean carrier currently markets under the same service designation. The VTX3 service follows the port rotation below: Shenzhen (Shekou) – Nagoya – Tokyo – Yokohama – Shanghai – Wenzhou – Laem Chabang – Ho Chi Minh – Shenzhen (Shekou). The two developments reflect separate adjustments to the carriers’ regional service portfolios, with Yang Ming expanding its Philippines–Singapore coverage and KMTC withdrawing from an existing slot arrangement. TAGS KMTC one Samudera SITC Yang MIng Facebook X WhatsApp Linkedin Email Previous article Maersk’s Aliança expands Brazilian cabotage network through Norcoast Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "Yang Ming and Korea Marine Transport Co.",
+        "(KMTC) are adjusting their respective intra-Asia service networks through changes to their slot-chartering arrangements, according to the latest report from Dynaliners.",
+        "From January 2027, Yang Ming will take slots on the Manila–Singapore leg of the Philippines Express (PHX) service jointly operated by Ocean Network Express (ONE) and Samudera."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-B8E915DB7D",
+      "title": "Maersk’s Aliança expands Brazilian cabotage network through Norcoast",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/maersks-alianca-expands-brazilian-cabotage-network-through-norcoast/",
+      "publishedAt": "2026-12-20T12:12:29Z",
+      "category": "Ports & Terminals",
+      "region": "Brazil & South Atlantic",
+      "regions": [
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        -23.96,
+        -46.33
+      ],
+      "navarea": "V",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/images-69-300x300.jpg",
+      "summary": "Aliança Navegação e Logística, the Brazilian subsidiary of Maersk, is set to expand its domestic container shipping network with the addition of Paranaguá and Itajaí. The carrier will secure slots on an existing weekly service operated by Norcoast, a Brazilian coastal shipping joint venture between Hapag-Lloyd and...",
+      "body": "Aliança Navegação e Logística, the Brazilian subsidiary of Maersk, is set to expand its domestic container shipping network with the addition of Paranaguá and Itajaí. The carrier will secure slots on an existing weekly service operated by Norcoast, a Brazilian coastal shipping joint venture between Hapag-Lloyd and Norsul, according to Dynaliners. Aliança will market the connection under the ALCT6 service designation. The weekly operation deploys four containerships with capacities of 3,500 TEU each. The port rotation is as follows: Santos – Paranaguá – Itajaí – Salvador – Suape – Pecém – Manaus – Rio de Janeiro – Santos. The arrangement strengthens Aliança’s domestic shipping coverage in southern Brazil while providing additional connections with major ports across the country. It also establishes a commercial link between Maersk’s Brazilian subsidiary and a coastal shipping operator in which Hapag-Lloyd holds an ownership interest.",
+      "takeaways": [
+        "Aliança Navegação e Logística, the Brazilian subsidiary of Maersk, is set to expand its domestic container shipping network with the addition of Paranaguá and Itajaí.",
+        "The carrier will secure slots on an existing weekly service operated by Norcoast, a Brazilian coastal shipping joint venture between Hapag-Lloyd and Norsul, according to Dynaliners.",
+        "Aliança will market the connection under the ALCT6 service designation."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-8F67CCF683",
+      "title": "European Commission approves first Indian ship recycling facilities",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/european-commission-approves-first-indian-ship-recycling-facilities/",
+      "publishedAt": "2026-12-20T10:04:06Z",
+      "category": "Navigation & Safety",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "Rotterdam & North Sea",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "safety"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/alexandre-lallemand-Pcs3mOL14Sk-unsplash-300x196.jpg",
+      "summary": "The European Commission has approved the inclusion of two Indian ship recycling facilities in the European List of facilities authorised to recycle EU-flagged vessels, marking the first approval of facilities located outside the Organisation for Economic Co-operation and Development (OECD). The newly approved...",
+      "body": "The European Commission has approved the inclusion of two Indian ship recycling facilities in the European List of facilities authorised to recycle EU-flagged vessels, marking the first approval of facilities located outside the Organisation for Economic Co-operation and Development (OECD). The newly approved facilities are Shree Ram Vessel Scrap and YSI Recyclers, both located in Alang, in India’s Gujarat state. The decision forms part of the 16th update of the European List of ship recycling facilities under the EU Ship Recycling Regulation. The European Commission conducted independent assessments and on-site inspections covering environmental performance, occupational health and safety, hazardous material management and downstream waste treatment. Following the latest update, the geographical distribution of approved facilities is as follows: Location Approved facilities Europe, including Norway and the UK 29 Türkiye 8 India 2 United States 1 Total 40 The Commission also renewed the authorisations of five European facilities and removed three facilities from the list, including one in France and two in Türkiye. The inclusion of the Indian facilities expands the recycling options available to owners of EU-flagged vessels, particularly those reaching the end of their commercial lives outside European waters. According to the European Commission, projected recycling demand over the next decade includes periods when more than 200 large EU-flagged vessels could reach the end of their operational lives annually. The decision represents a significant development for India’s ship recycling industry and broadens access to facilities meeting European regulatory requirements.",
+      "takeaways": [
+        "The newly approved facilities are Shree Ram Vessel Scrap and YSI Recyclers, both located in Alang, in India’s Gujarat state.",
+        "The decision forms part of the 16th update of the European List of ship recycling facilities under the EU Ship Recycling Regulation.",
+        "The European Commission conducted independent assessments and on-site inspections covering environmental performance, occupational health and safety, hazardous material management and downstream waste treatment."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-8467E233DE",
+      "title": "ZIM adds Phuoc An port call to Z7S service",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/zim-adds-phuoc-an-port-call-to-z7s-service/",
+      "publishedAt": "2026-12-20T08:34:14Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "US East Coast & New York",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "red sea",
+        "singapore",
+        "china"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/ZIM-NORFOLK-300x169.jpg",
+      "summary": "ZIM is set to revise the rotation of its ZIM Seven Star Express (Z7S) service, introducing a call at Dong Nai’s Phuoc An Port in Vietnam, effective from 16 January 2027. According to Dynaliners, the revised itinerary will replace one of the service’s two Singapore calls with Phuoc An, while retaining Singapore on the...",
+      "body": "Services Top Right ZIM adds Phuoc An port call to Z7S service December 20, 2026 Facebook X WhatsApp Linkedin Email ZIM NORFOLK; Source: VesselFinder Photo by LOVESHIP ZIM is set to revise the rotation of its ZIM Seven Star Express (Z7S) service, introducing a call at Dong Nai’s Phuoc An Port in Vietnam, effective from 16 January 2027. According to Dynaliners, the revised itinerary will replace one of the service’s two Singapore calls with Phuoc An, while retaining Singapore on the leg towards the US East Coast. The updated port rotation will be: Laem Chabang – Yantian – Haiphong – Cai Mep – Singapore – New York – Baltimore – Norfolk – Vizhinjam – Dong Nai (Phuoc An) – Laem Chabang. The adjustment expands the service’s coverage in Vietnam, adding Phuoc An alongside its existing calls at Haiphong and Cai Mep. TAGS Zim Integrated Shipping Services Facebook X WhatsApp Linkedin Email Previous article Yang Ming expands China–Red Sea coverage through slot agreement Next article European Commission approves first Indian ship recycling facilities Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "takeaways": [
+        "According to Dynaliners, the revised itinerary will replace one of the service’s two Singapore calls with Phuoc An, while retaining Singapore on the leg towards the US East Coast.",
+        "The updated port rotation will be: Laem Chabang – Yantian – Haiphong – Cai Mep – Singapore – New York – Baltimore – Norfolk – Vizhinjam – Dong Nai (Phuoc An) – Laem Chabang.",
+        "The adjustment expands the service’s coverage in Vietnam, adding Phuoc An alongside its existing calls at Haiphong and Cai Mep."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-F1B7210647",
       "title": "Yang Ming expands China–Red Sea coverage through slot agreement",
@@ -369,146 +511,6 @@
       ],
       "readingMinutes": 4,
       "readMinutes": 4
-    },
-    {
-      "id": "SN-EBD397F6B5",
-      "title": "NWSA import volumes rise in November",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/nwsa-import-volumes-rise-in-november/",
-      "publishedAt": "2026-12-19T17:00:55Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia",
-        "Japan & Korea",
-        "US West Coast & Pacific"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "china"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2024/09/240724_plane-over_harborisland_007_1-300x200.jpg",
-      "summary": "The Northwest Seaport Alliance reports that consistent, reliable service levels and an extended peak season supported strong import volumes in November. The result continues a growth trend that is steadily narrowing the year-on-year volume gap in the gateway. Exports also grew as new crops began shipping to global...",
-      "body": "The Northwest Seaport Alliance reports that consistent, reliable service levels and an extended peak season supported strong import volumes in November. The result continues a growth trend that is steadily narrowing the year-on-year volume gap in the gateway. Exports also grew as new crops began shipping to global markets. Total volumes, international and domestic combined, reached 271,677 TEUs. That is 7.2% above November 2025 and 5% higher than the five-year average. Full imports grew 18.4% against the same month last year, while full exports rose 2.5%. Full imports and exports both performed above their five-year averages, by 9.3% and 0.2% respectively. Year-to-date volumes stand at 2,681,118 TEUs, with full imports down 7.8% and full exports down 2.3%. Domestic container volumes are 0.9% lower than in the same period of 2025, with Alaska flat and Hawaii down 5.8%. Other cargo also showed movement. Year-to-date November breakbulk volumes of 377,158 metric tons are up 14%, as strong industrial demand continues to support volumes. Year-to-date auto volumes of 250,716 units are 0.6% higher than a year earlier, with the effect of tariffs on the industry offset by strong year-end volumes from original equipment manufacturers. On the service side, MSC has announced the reinstatement of its Mustang Service to the Seattle harbour, giving the gateway a second transpacific service. The first-port-of-call service starts on 13 December, with a rotation of Yantian, Ningbo, Busan, Seattle, Vancouver and back to Yantian. Shippers gain additional capacity, competitive transit times and fast onward access to key inland destinations, supported by MSC’s market-leading low import rail dwell. MSC is also streamlining the eastbound rotation of its Chinook Service from South Vietnam and China. With fewer port calls and less time in port, schedule reliability should improve for customers. The revised rotation is Dong Nai, Xiamen, Shanghai, Qingdao, Busan, Vancouver, Seattle and Prince Rupert. MSC also operates a service connecting the gateway with Europe.",
-      "takeaways": [
-        "The Northwest Seaport Alliance reports that consistent, reliable service levels and an extended peak season supported strong import volumes in November.",
-        "The result continues a growth trend that is steadily narrowing the year-on-year volume gap in the gateway.",
-        "Exports also grew as new crops began shipping to global markets."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-B80D326B13",
-      "title": "Port of Oakland recorded slight increase in November",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/port-of-oakland-recorded-slight-increase-in-november/",
-      "publishedAt": "2026-12-19T15:00:11Z",
-      "category": "Ports & Terminals",
-      "region": "US West Coast & Pacific",
-      "regions": [
-        "US West Coast & Pacific",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        33.73,
-        -118.26
-      ],
-      "navarea": "XII",
-      "image": "https://container-news.com/wp-content/uploads/2025/02/Port_of_Oakland_-_Aerial_-300x201.jpg",
-      "summary": "The Port of Oakland handled 177,302 TEUs in November 2026, a 1.8% increase in total container volume on November 2025. Loaded imports totalled 78,796 TEUs, up 7.8 percent year on year and 8.3 percent from October. The rise followed a weaker October and strengthened the port’s overall loaded cargo performance. Loaded...",
-      "body": "The Port of Oakland handled 177,302 TEUs in November 2026, a 1.8% increase in total container volume on November 2025. Loaded imports totalled 78,796 TEUs, up 7.8 percent year on year and 8.3 percent from October. The rise followed a weaker October and strengthened the port’s overall loaded cargo performance. Loaded exports came to 62,857 TEUs, down 8.7% from November 2025 and 6.7% from October, interrupting three consecutive months of year-on-year export growth. Jason Garben, the port’s Maritime Director, said it is encouraging to see imports rebound after a year of uncertainty in global trade. He added that the export business has held up well through the year and that the port is optimistic about the opportunities ahead in 2027. Empty container movements rose 10.3% year on year to 35,649 TEUs. Empty imports increased by 22.2%, probably reflecting ocean carriers repositioning refrigerated containers ahead of an anticipated strong California citrus export season, while empty exports grew by 2.9%. Total container volume was 0.6 percent lower than in October. The port recorded 80 vessel calls in November, 5.3% more than in the same month last year. For the year to November, the port handled 2,012,658 TEUs, 3% below the same period of 2025. Loaded imports totalled 857,702 TEUs, down 3%, while loaded exports reached 720,694 TEUs, essentially level with last year after a 0.1 percent decline. Combined loaded volume is down 1.7% year to date. Empty container movements have fallen 7.4% and continue to account for more than half of the port’s overall year-to-date decline.",
-      "takeaways": [
-        "The Port of Oakland handled 177,302 TEUs in November 2026, a 1.8% increase in total container volume on November 2025.",
-        "Loaded imports totalled 78,796 TEUs, up 7.8 percent year on year and 8.3 percent from October.",
-        "The rise followed a weaker October and strengthened the port’s overall loaded cargo performance."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-E842716F50",
-      "title": "Rotterdam, Antwerp and Chemelot clusters launch pilot circularity hub",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/rotterdam-antwerp-and-chemelot-clusters-launch-pilot-circularity-hub/",
-      "publishedAt": "2026-12-19T13:00:58Z",
-      "category": "Ports & Terminals",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/Chemie_2025-300x169.png",
-      "summary": "Following the Draghi report on European competitiveness, the European Commission intends to establish Circularity Hubs across Europe. These are regions where cross-border cooperation ensures the high-value reuse of raw materials and other materials. The new hub aims to create the conditions for large-scale investment...",
-      "body": "Following the Draghi report on European competitiveness, the European Commission intends to establish Circularity Hubs across Europe. These are regions where cross-border cooperation ensures the high-value reuse of raw materials and other materials. The new hub aims to create the conditions for large-scale investment in a circular plastics industry. It will bring public and private stakeholders together to tackle barriers to investment and policy jointly. Many projects stall on obstacles that companies cannot overcome alone, such as financial risk, the criteria that determine when waste may be used as a raw material, and limited demand for circular products. Working together should help companies scale their innovations to industrial level more quickly, for example by building new chemical recycling plants or facilities that convert waste into feedstock for the chemical industry. The Port of Rotterdam Authority, the Port of Antwerp-Bruges and Chemelot have joined forces with Brightlands Circular Space, TNO and VITO to set up the hub. The partnership combines the complementary strengths of the three industrial clusters with the expertise and innovative capacity of the knowledge partners. The clusters provide the link to industrial infrastructure and applications, while the knowledge and innovation partners contribute to developing, testing and upscaling circular solutions. A pilot project has been established in cooperation with the European Commission and will begin early next year. The Dutch Ministry of Economic Affairs and Climate Policy and the relevant Flemish authorities are involved. The pilot may be extended to other industrial clusters in the Netherlands, Flanders and the German state of North Rhine-Westphalia, and it will run for between one and one and a half years.",
-      "takeaways": [
-        "Following the Draghi report on European competitiveness, the European Commission intends to establish Circularity Hubs across Europe.",
-        "These are regions where cross-border cooperation ensures the high-value reuse of raw materials and other materials.",
-        "The new hub aims to create the conditions for large-scale investment in a circular plastics industry."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-8599650B4D",
-      "title": "JAXPORT welcomes first containership using increased 205-foot air draft clearance",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/jaxport-welcomes-first-containership-using-increased-205-foot-air-draft-clearance/",
-      "publishedAt": "2026-12-19T11:00:34Z",
-      "category": "Ports & Terminals",
-      "region": "Panama Canal & Caribbean",
-      "regions": [
-        "Panama Canal & Caribbean",
-        "US East Coast & New York",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "panama",
-        "singapore"
-      ],
-      "coords": [
-        9.08,
-        -79.68
-      ],
-      "navarea": "IV",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/55713877453_d7381e4c53_k-300x200.jpg",
-      "summary": "Jacksonville Port Authority (JAXPORT) welcomed the 13,700-TEU HMM Garnet on 17 December 2026, marking the first vessel call using the increased overhead clearance on the St. Johns River near Blount Island. The containership arrived within 24 hours of the National Oceanic and Atmospheric Administration (NOAA)...",
-      "body": "Jacksonville Port Authority (JAXPORT) welcomed the 13,700-TEU HMM Garnet on 17 December 2026, marking the first vessel call using the increased overhead clearance on the St. Johns River near Blount Island. The containership arrived within 24 hours of the National Oceanic and Atmospheric Administration (NOAA) certifying the new 205-foot (62.5-metre) operational clearance. The Jacksonville Electric Authority (JEA) completed the aerial work required to increase the operational clearance at Fulton Cut from 175 feet to 205 feet. The additional 30 feet (9.1 metres) of overhead clearance provides ocean carriers with greater flexibility when selecting vessels for deployment to Jacksonville. Due to its height, HMM Garnet required an air draft clearance exceeding the previous 175-foot limit. A vessel’s height above the waterline can vary depending on cargo loading and unloading, while tidal conditions also affect the available clearance beneath transmission lines. “The first ship to use JAXPORT’s new 205-foot clearance shows how investing in our seaports strengthens Florida’s leadership in global trade,” said Jared W. Perdue, Secretary, Florida Department of Transportation (FDOT). “The added clearance gives carriers more options to serve Jacksonville, helps Florida businesses reach global markets, and supports jobs statewide. FDOT is pleased to have partnered with JAXPORT, JEA, and the city of Jacksonville to make it possible.” Strengthening Jacksonville’s container handling capabilities The Fulton Cut Transmission Line Clearance Project builds on Jacksonville’s previous harbour deepening investments, supporting international container trade that sustains approximately 15,000 jobs in the Jacksonville area. “It is always our goal to make investments that bring the greatest return for our citizens,” said Donna Deegan, Mayor of Jacksonville. “This is one of those projects. It will grow one of our largest industries, support local jobs and businesses, and pay dividends for decades to come. Congratulations to JAXPORT and all our partners on the start of a new era for Jacksonville’s leadership in global trade.” “We appreciate the support of the State of Florida, JEA and the City of Jacksonville. Their investment helps sustain the jobs and local businesses that depend on Jacksonville’s container trade,” said Eric Green, CEO, JAXPORT. “We’re grateful to our cargo customers for continuing to do business here. As more people move to and visit the Southeast, the added clearance gives our customers more flexibility to move goods through Jacksonville and serve the region efficiently.” JEA expects to complete the remaining project works, including the removal of the old transmission towers and site restoration, in summer 2027. “Our teams completed the Fulton Cut transmission line project ahead of schedule, and JAXPORT is already seeing the benefits of this great accomplishment with the arrival of HMM Garnet,” said Jody Brooks, Interim Managing Director and CEO, JEA. “This is a powerful example of how collaboration benefits our entire community.” Premier Alliance updates EC3 service rotation HMM Garnet operates on the Premier Alliance’s East Coast 3 (EC3) container service, which calls weekly at the SSA Jacksonville Container Terminal at Blount Island. According to JAXPORT, effective from 23 December 2026, the service will operate the following rotation: Busan – Ningbo – Laem Chabang – Cai Mep – Singapore – Colombo – New York (via the Cape of Good Hope) – Jacksonville – Savannah – Charleston – Manzanillo (Panama) – Busan (via the Panama Canal). JAXPORT is Florida’s largest container port and one of the leading vehicle-handling ports in the United States. According to the port authority, cargo activities through Jacksonville’s seaport generate US$44 billion in annual economic impact and support more than 258,800 jobs across Florida, including more than 30,000 in the Jacksonville area.",
-      "takeaways": [
-        "Jacksonville Port Authority (JAXPORT) welcomed the 13,700-TEU HMM Garnet on 17 December 2026, marking the first vessel call using the increased overhead clearance on the St.",
-        "The containership arrived within 24 hours of the National Oceanic and Atmospheric Administration (NOAA) certifying the new 205-foot (62.5-metre) operational clearance.",
-        "The Jacksonville Electric Authority (JEA) completed the aerial work required to increase the operational clearance at Fulton Cut from 175 feet to 205 feet."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
     },
     {
       "id": "SN-54EA39B45F",
@@ -1054,26 +1056,31 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/eight-countries-meet-berlin-discuss-545218",
       "publishedAt": "2026-12-18T17:04:35Z",
-      "category": "Shipping & Tankers",
-      "region": "Suez Canal & Eastern Med",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
       "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
         "Suez Canal & Eastern Med"
       ],
       "tags": [
-        "shipping",
-        "suez"
+        "tanker",
+        "port",
+        "hormuz",
+        "red sea"
       ],
       "coords": [
-        30.58,
-        32.34
+        26.56,
+        56.25
       ],
-      "navarea": "III",
+      "navarea": "IX",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockyellow-boat-175745.jpeg",
       "summary": "Foreign ministers from eight countries met in Berlin on Friday in search of ways to end conflicts threatening vital shipping routes and driving up energy and food prices.The closed-door talks from midday were intended to focus on threats to shipping in the Black Sea…",
-      "body": "Foreign ministers from eight countries met in Berlin on Friday in search of ways to end conflicts threatening vital shipping routes and driving up energy and food prices.The closed-door talks from midday were intended to focus on threats to shipping in the Black Sea…",
+      "body": "Eight Countries Meet in Berlin to Discuss Shipping Security Maritime Activity Reports, Inc. December 18, 2026 © Adobe Stock/Yellow Boat Foreign ministers from eight countries met in Berlin on Friday in search of ways to end conflicts threatening vital shipping routes and driving up energy and food prices. The closed-door talks from midday were intended to focus on threats to shipping in the Black Sea, the Strait of Hormuz and the Red Sea, which have disrupted global trade, added to inflationary pressures and worsened food security. German Foreign Minister Johann Wadephul hosted counterparts from France, Britain, Italy, Egypt, Pakistan, Saudi Arabia and Turkey, he said in a statement ahead of the talks. \"Only a joint effort can help to find diplomatic solutions to the conflicts that strike at the very heart of our interests,\" said Wadephul. \"Whether it is Russia, Iran or the Houthis — destructive players are threatening freedom of navigation and holding global trade to ransom.\" Iranian Foreign Minister Abbas Araqchi said such an attitude cast a shadow over the meeting. \"What positive outcome can emerge from a meeting framed in such a provocative, escalatory manner?,\" Araqchi said on X. IRAN AND UKRAINE CONFLICTS SPILL INTO SEAS Threats to key trade routes are increasing, with Iranian attacks on commercial shipping and Russian attacks on grain carriers in the Black Sea jeopardising food security. Houthi attacks at the entrance to the Red Sea threaten another important waterway. Iran hit at least eight oil tankers in incidents across the Middle East in 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources told Reuters on Thursday. Russia and Ukraine have sharply escalated their maritime conflict since the middle of this year, with Moscow stepping up attacks on commercial vessels using Ukraine's Black Sea export corridor and Kyiv launching an intensified drone campaign against Russian shipping. British foreign minister Ed Miliband said before the meeting that there must be a diplomatic solution to the Iran crisis in early 2027. People in Britain and worldwide need to be relieved of high energy prices, he added. (Reuters)",
       "takeaways": [
-        "Operational Area: Suez Canal & Eastern Med.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+        "Eight Countries Meet in Berlin to Discuss Shipping Security Maritime Activity Reports, Inc.",
+        "December 18, 2026 © Adobe Stock/Yellow Boat Foreign ministers from eight countries met in Berlin on Friday in search of ways to end conflicts threatening vital shipping routes and driving up energy and food prices.",
+        "German Foreign Minister Johann Wadephul hosted counterparts from France, Britain, Italy, Egypt, Pakistan, Saudi Arabia and Turkey, he said in a statement ahead of the talks."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1259,26 +1266,28 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/island-offshores-hybrid-subsea-545209",
       "publishedAt": "2026-12-18T11:59:39Z",
-      "category": "Shipping & Tankers",
-      "region": "Global Maritime",
+      "category": "Ports & Terminals",
+      "region": "Rotterdam & North Sea",
       "regions": [
-        "Global Maritime"
+        "Rotterdam & North Sea",
+        "Brazil & South Atlantic"
       ],
       "tags": [
-        "shipping",
-        "global"
+        "port",
+        "shipyard"
       ],
       "coords": [
-        25.0,
-        -40.0
+        51.95,
+        4.14
       ],
-      "navarea": "GLOBAL",
+      "navarea": "I",
       "image": "https://images.marinelink.com/images/maritime/w150/island-evolution-at-vard-langsten-175737.jpg",
       "summary": "Norwegian shipbuilder VARD has held the naming ceremony for Island Evolution, a hybrid ocean energy construction vessel (OECV) being built for Island Offshore, ahead of its planned delivery in January 2027.The vessel, designated VARD newbuild 977…",
-      "body": "Norwegian shipbuilder VARD has held the naming ceremony for Island Evolution, a hybrid ocean energy construction vessel (OECV) being built for Island Offshore, ahead of its planned delivery in January 2027.The vessel, designated VARD newbuild 977…",
+      "body": "Island Offshore's Hybrid Subsea Construction Vessel Gets Its Name Maritime Activity Reports, Inc. December 18, 2026 Island Evolution at Vard Langsten (Credit: VARD/Tone Molnes) Norwegian shipbuilder VARD has held the naming ceremony for Island Evolution, a hybrid ocean energy construction vessel (OECV) being built for Island Offshore, ahead of its planned delivery in January 2027. The vessel, designated VARD newbuild 977, was christened on December 16 at Vard Langsten in Tomrefjorden, Norway, with Olivia U.B. Riise serving as godmother. Island Evolution is one of two OECVs ordered by Island Offshore from VARD under contracts signed in 2024. The vessel's hull was built at Vard Shipyards Romania – Braila, departing Romania at the end of June 2026 before arriving at Vard Langsten on July 29 for final outfitting, completion and testing. Built to VARD's 3 25 design, the 120-metre-long, 25-metre-wide vessel is equipped for subsea construction, inspection, maintenance and repair (IMR), pipelaying and the installation of subsea infrastructure. It is also prepared for offshore wind commissioning and maintenance activities, as well as subsea cable laying and repair. The vessel features a 250-tonne active heave-compensated offshore crane, DP2 positioning capability and two launch and recovery systems for remotely operated vehicles. Its hybrid propulsion arrangement incorporates a 1.7 MWh energy storage system, while the engine installation is prepared for alternative low-emission fuels. Island Evolution can accommodate 120 people and is equipped with an energy-efficient heat recovery system. VARD is responsible for the vessel's design, hull, equipment, outfitting and testing. Its subsidiary Vard Electro is supplying SeaQ power, bridge, communications and control systems, while Vard Interiors is providing interior solutions and an energy-efficient HVAC R system. The vessel has been developed in cooperation between VARD and Island Offshore, continuing a shipbuilding relationship that has involved more than 40 vessels. Final outfitting and testing are continuing at Vard Langsten ahead of the scheduled handover to Island Offshore in January 2027.",
       "takeaways": [
-        "Operational Area: Global Maritime.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+        "Island Offshore's Hybrid Subsea Construction Vessel Gets Its Name Maritime Activity Reports, Inc.",
+        "The vessel, designated VARD newbuild 977, was christened on December 16 at Vard Langsten in Tomrefjorden, Norway, with Olivia U.B.",
+        "Island Evolution is one of two OECVs ordered by Island Offshore from VARD under contracts signed in 2024."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1328,14 +1337,17 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/oil-prices-ease-sharp-gains-middle-east-545202",
       "publishedAt": "2026-12-18T10:17:29Z",
-      "category": "Shipping & Tankers",
+      "category": "Geopolitics & Chokepoints",
       "region": "Strait of Hormuz & Persian Gulf",
       "regions": [
         "Strait of Hormuz & Persian Gulf",
-        "US Gulf & Port of Houston"
+        "US Gulf & Port of Houston",
+        "China & East Asia"
       ],
       "tags": [
-        "tanker"
+        "tanker",
+        "port",
+        "china"
       ],
       "coords": [
         26.56,
@@ -1344,14 +1356,290 @@
       "navarea": "IX",
       "image": "https://images.marinelink.com/images/maritime/w150/artegorov3gmail-adobe-stock-175731.jpeg",
       "summary": "Oil prices dipped on Friday after ticking up this week on escalating attacks by Iran on tankers in the Middle East.Brent futures LCOc1 were down $1.19, or 1.3%, to $88.47 a barrel at 0929 GMT. US West Texas Intermediate futures CLc1 were down $1.15…",
-      "body": "Oil prices dipped on Friday after ticking up this week on escalating attacks by Iran on tankers in the Middle East.Brent futures LCOc1 were down $1.19, or 1.3%, to $88.47 a barrel at 0929 GMT. US West Texas Intermediate futures CLc1 were down $1.15…",
+      "body": "Oil Prices Ease After Sharp Gains on Middle East Supply Fears Maritime Activity Reports, Inc. December 18, 2026 © artegorov3@gmail / Adobe Stock Oil prices dipped on Friday after ticking up this week on escalating attacks by Iran on tankers in the Middle East. Brent futures LCOc1 were down $1.19, or 1.3%, to $88.47 a barrel at 0929 GMT. US West Texas Intermediate futures CLc1 were down $1.15, or 1.4%, to $80.36. Both benchmarks jumped 4% on Thursday and around 3% on Wednesday. However, they are down more than 7% and 2% respectively so far this month, having fallen from highs around $118 and $105 as recently as late October. \"The modest pullback in oil prices this morning looks like a natural cooling after the sharp gains of the past two sessions, particularly the strong move on Thursday,\" said Tim Waterer, chief analyst at KCM Trade. Iran hit at least eight oil tankers in incidents across the Middle East on Thursday, marking the largest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said. Six of the eight tankers hit were carrying crude oil, according to analysis of the incidents based on data from the sources. The attacks included drones targeting two oil tankers that were loading fuel near Iraq's port of Basra, port and security officials said. A third tanker carrying Iraqi crude oil was hit more than 100 nautical miles from Basra's ports, a person at Iraq's Oil Ministry told Reuters. Refiners in the world's top oil importer China, and third-largest India, are delaying signing next year's contracts as they negotiate over volumes and contractual clauses, people familiar with the matter said. In typical years, talks for contracts starting January are concluded by the end of October. Among the new terms buyers are seeking because of \"uncertainty in the Middle East\" is a more robust right of refusal outlined in a proposed clause reviewed by Reuters. Meanwhile in Russia, oil processing at refineries has stayed at post-Soviet lows so far in December, about half the country's nominal refining capacity after Ukrainian drone attacks on the fuel-producing plants, Reuters reported on Thursday. Daily processing volumes averaged around 3.3 million barrels in the first half of December, according to industry sources. (Reuters - Reporting by Shadia Nasralla. Additional reporting by Helen Clark in Perth and Colleen Howe in Beijing. Editing by Sonali Paul and Mark Potter)",
       "takeaways": [
-        "Oil prices dipped on Friday after ticking up this week on escalating attacks by Iran on tankers in the Middle East.Brent futures LCOc1 were down $1.19, or 1.3%, to $88.47 a barrel at 0929 GMT.",
-        "US West Texas Intermediate futures CLc1 were down $1.15…",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+        "Oil Prices Ease After Sharp Gains on Middle East Supply Fears Maritime Activity Reports, Inc.",
+        "December 18, 2026 © artegorov3@gmail / Adobe Stock Oil prices dipped on Friday after ticking up this week on escalating attacks by Iran on tankers in the Middle East.",
+        "Brent futures LCOc1 were down $1.19, or 1.3%, to $88.47 a barrel at 0929 GMT."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
+    },
+    {
+      "id": "SN-8F96E3BA0E",
+      "title": "2026: The year shipping monetised mayhem",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
+      "publishedAt": "2026-12-18T09:55:00Z",
+      "category": "Weather & Cyclones",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Suez Canal & Eastern Med",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "container",
+        "port",
+        "hormuz",
+        "suez"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Picture-of-the-year-2026-300x169.jpg",
+      "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s accession to the World Trade Organization in December...",
+      "body": "Containers Contributions Dry Cargo Environment Gas Operations Ports and Logistics Regulatory Shipyards Tankers Tech 2026: The year shipping monetised mayhem Sam Chambers December 18, 2026 2 1,705 6 minutes read Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s accession to the World Trade Organization in December 2001. The collapse of Lehman Brothers in September 2008. The arrival of covid in March 2020. Russia’s invasion of Ukraine in February 2022. I would argue that February 28, 2026 deserves a place alongside them. The US and Israeli attacks on Iran, followed by the effective closure of the Strait of Hormuz, changed the economics of shipping almost overnight. What followed was a freight market beyond the wildest dreams of most shipowners. In October, the ClarkSea Index reached $84,951 a day, roughly 68% above its previous historical peak, recorded at the height of the Chinese supercycle in 2007. We witnessed tanker earnings assessments requiring seven digits. Clarksons valued a five-year-old VLCC at $215m, against $131m for a newbuilding. Even a 15-year-old VLCC was assessed at $160m. I never thought I would see numbers like these. What makes the current boom so remarkable is that it has not been driven by spectacular global economic growth. Quite the opposite. The great shipping supercycle of the 2000s was built on globalisation. The extraordinary shipping markets of the 2020s have increasingly been built on the fragmentation of globalisation. And 2026 has been the most extreme manifestation of that. Shipping is essentially selling distance, and the world has become a much bigger place. Cargoes are travelling further, vessels are waiting longer, trading routes are being redrawn and enormous amounts of capacity are being absorbed by geopolitical disruption. Shipping is monetising inefficiency on an industrial scale. Hats off to Ga-Hyun Chung and Gianluigi Aponte, the heads of Sinokor and MSC, respectively, for their inspired timing in the VLCC and container markets. But what happens when some of this geopolitical disruption eventually disappears? What happens if Hormuz returns to normal, Suez becomes the default route again and the Black Sea enjoys something approaching peace? Shipping has a habit of mistaking a favourable market for individual business genius. That often leads to ships being ordered at precisely the wrong moment. And, my goodness, have owners been ordering. The containership orderbook now stands at half the existing fleet. More than 6m teu is scheduled for delivery in 2028 alone. Tanker ordering is running at levels not witnessed in decades, while China’s shipyards are expanding at a quite extraordinary pace with Hengli’s expansion in Dalian being one of the stories of the year. At our Maritime CEO Forum in Monaco , Star Bulk’s Milena Pappas described the return of dormant Chinese shipyards as zombies coming back from the dead. Some new yards are apparently asking owners to source their own engines. Clarksons is tracking around 225 shipyard expansion projects worldwide, more than three-quarters of them in China. Anyone who lived through 2008 should be experiencing at least a mild sense of déjà vu. The difference this time is that so much of today’s vessel demand is predicated on a dislocated world. We are building ships for a particular geopolitical moment. The question is whether that moment will still exist when they deliver. Even more extraordinary is that this shipbuilding boom is happening alongside the longest sustained ship recycling depression in more than half a century. Nearly 20% of the global merchant fleet is now aged 20 or older, compared with just 12% in 2021. Less than 0.5% of global tonnage has been scrapped annually for five consecutive years. Never has it been so lucrative to own a ship while being so perilous to work on one We spend endless hours discussing the futuristic ships of 2050 while paying insufficient attention to the condition of the ships built in 2005 that are still trading today. It is a subject with enormous ramifications for safety, insurance, crewing, classification and environmental performance. Another feature of 2026 that fascinates me is the way the global merchant fleet is ceasing to operate as one truly global fleet. At Splash Singapore, Norden boss Jan Rindbo described how shipping is fragmenting into smaller pools of tonnage. Sanctions, environmental regulations, geopolitical allegiances, ship age restrictions and charterer requirements increasingly determine which vessels are eligible to carry which cargoes. We might have enough ships globally on paper, but that does not necessarily mean we have enough suitable ships for a particular trade. It is a profound change that challenges some of the most basic assumptions underpinning traditional shipping market forecasts. Yet amid all the war-related headlines, one of the most significant developments of the year has been taking place thousands of miles from the Middle East. Guinea is rapidly becoming a dry bulk superpower. The Simandou iron ore project, which started exporting late last year, has transformed the country’s place in maritime trade. In October, Guinea overtook South Africa to become the world’s third-largest seaborne iron ore exporter. Guinea accounted for just 3% of global iron ore cargo volumes that month but 6% of tonne-mile demand. The voyage from Guinea to China is more than three times the distance of the equivalent trade from Western Australia. With Simandou ultimately targeting annual production of 120m tonnes, this is a genuinely structural change in shipping geography. There is an interesting geopolitical dimension too. China is not simply buying the iron ore. Chinese companies are involved in the mines, railways, ports, financing and ships needed to transport it. On the environmental front, 2026 has been something of a lost year. The failure to adopt the IMO’s Net-Zero Framework has left shipowners facing some enormously expensive investment decisions without a clear regulatory roadmap. Technology, by contrast, is advancing at a breathtaking pace. Artificial intelligence, robotics, autonomous navigation and near-ubiquitous connectivity are beginning to change the economics of running ships. I have become much more convinced of AI’s practical significance over the past year. Not so long ago, much of the maritime AI conversation struck me as marketing. Today, through our own experience at Splash and the developments we cover at SplashTech , it is becoming clear that established working practices are being rewritten. I suspect AI will transform shipping offices long before it eliminates crews at sea. For us at Splash , 2026 has been a transformational year too. We have expanded our editorial coverage with SplashTech , Splash Ports , Splash Cruise and Splash Crew , alongside the main site, while launching Splash Singapore and continuing to develop Geneva Dry . We’ve already welcomed more than a million extra visitors to Splash compared to the full year total in 2025, no mean achievement in an era where AI is sorely hitting viewing figures at many news organisations around the world. Of all the contributions we published this year, one stands out. Captain Mohit Kohli’s Master under fire: Inside a merchant ship trapped in the Gulf war zone was a powerful first-hand account of a master attempting to keep his crew safe as missiles and drones turned a commercial shipping route into a battlefield. It brought home the enormous disparity between the fortunes of those who own ships and the experiences of those who work on them. One of the industry’s great contradictions is that shipping’s financial prosperity has not translated into anything resembling a golden age for seafaring. There’s a demographic timebomb waiting out at sea. So where does all this leave us heading into 2027? I was amused by BRS’s latest tanker market report, aptly titled Forecasting the unforecastable . The shipbroker presented three scenarios for average VLCC earnings on the Gulf of Oman-China route next year: $30,000, $260,000 and $800,000 a day. When your lowest and highest projections for the same ship differ by a factor of nearly 27, perhaps it is time to put away the Excel spreadsheet and start studying international relations. I would love to play a game of stick the tail on the donkey with shipping analysts at the moment. Shipping is monetising inefficiency on an industrial scale I began my career just as China was joining the WTO. I subsequently witnessed the greatest shipping supercycle in history, its spectacular collapse, a lost decade and the pandemic’s quite bonkers freight markets. This year feels every bit as significant as any of those periods. What makes the 2020s different is that several assumptions underpinning modern merchant shipping are being challenged simultaneously: freedom of navigation, globalisation, the availability of cheap marine fuels, the political neutrality of merchant ships and even the nature of the global fleet itself. I remain enormously optimistic about shipping’s long-term relevance. The industry has an extraordinary ability to adapt to whatever the world throws at it. I am considerably less optimistic about the world in which shipping is operating. The industry’s greatest commercial challenge now is working out how much of its prosperity is structural and how much is simply a war premium. I would rather be reporting on a freight market driven by prosperity than one driven by missiles. Never has it been so lucrative to own a ship while being so perilous to work on one. Splash journalists will continue to update all sites through to the end of the year, with regular newsletters now taking a short holiday through to the start of 2027. And with that, the final thoughts go to our cartoonist, The Freaky Wave . Sam Chambers December 18, 2026 2 1,705 6 minutes read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "When maritime historians eventually look back at the first quarter of this century, certain dates will stand out.",
+        "China’s accession to the World Trade Organization in December 2001.",
+        "The collapse of Lehman Brothers in September 2008."
+      ],
+      "readingMinutes": 9,
+      "readMinutes": 9
+    },
+    {
+      "id": "SN-782C229676",
+      "title": "Avenir LNG returns to China for bunker newbuild brace",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/",
+      "publishedAt": "2026-12-18T09:54:16Z",
+      "category": "Ports & Terminals",
+      "region": "Panama Canal & Caribbean",
+      "regions": [
+        "Panama Canal & Caribbean",
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "lng",
+        "port",
+        "china",
+        "bunker"
+      ],
+      "coords": [
+        9.08,
+        -79.68
+      ],
+      "navarea": "IV",
+      "image": "https://splash247.com/wp-content/uploads/2023/09/Avenir-Aspiration-and-Avenir-Ascension-Avenir-LNG-300x180.jpg",
+      "summary": "Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for the first ship. The London-based small-scale LNG specialist has returned to Nantong CIMC Sinopacific Offshore & Engineering (CIMC SOE) for a...",
+      "body": "Bunkering Europe Gas Avenir LNG returns to China for bunker newbuild brace Adis Ajdin December 18, 2026 0 572 1 minute read Avenir LNG Avenir LNG Stolt-Nielsen and Japan’s NYK have moved to expand their jointly owned Avenir LNG fleet with an order for two LNG bunker vessels in China, securing nine years of employment for the first ship. The London-based small-scale LNG specialist has returned to Nantong CIMC Sinopacific Offshore & Engineering (CIMC SOE) for a pair of 12,500 cu m newbuildings scheduled for delivery in 2029. Swiss energy group Axpo has taken the first unit on a nine-year firm time charter starting in the first quarter of 2029, primarily to support its expanding LNG and bio-LNG bunkering business in the Caribbean. The second vessel is due in mid-2029, with no charterer disclosed. Financial terms of the deals were not revealed. The fixture builds on an existing relationship between the two companies, with Axpo already employing the 7,500 cu m Avenir Advantage . “Securing a nine-year charter with Axpo provides a strong commercial foundation for this investment,” said Avenir LNG managing director Jonathan Quinn. The order follows NYK’s acquisition of a 50% stake in Avenir from Stolt-Nielsen Gas, completed in September. Avenir had previously booked two larger 20,000 cu m bunker vessels at the same Chinese yard in 2024, securing long-term employment for both with Vitol and ExxonMobil’s shipping arm SeaRiver Maritime. The latest additions will take Avenir’s fleet to nine purpose-built LNG bunkering and supply vessels. Tags Japan Norway United Kingdom Adis Ajdin December 18, 2026 0 572 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The London-based small-scale LNG specialist has returned to Nantong CIMC Sinopacific Offshore & Engineering (CIMC SOE) for a pair of 12,500 cu m newbuildings scheduled for delivery in 2029.",
+        "Swiss energy group Axpo has taken the first unit on a nine-year firm time charter starting in the first quarter of 2029, primarily to support its expanding LNG and bio-LNG bunkering business in the Caribbean.",
+        "The second vessel is due in mid-2029, with no charterer disclosed."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-BB600E8A52",
+      "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/mixed-fortunes-for-orsted-on-two-irish-sea-wind-farms/",
+      "publishedAt": "2026-12-18T09:40:00Z",
+      "category": "Ports & Terminals",
+      "region": "Baltic Sea & Northern Europe",
+      "regions": [
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        57.5,
+        19.5
+      ],
+      "navarea": "I",
+      "image": "https://splash247.com/wp-content/uploads/2021/07/Bay-state-wind-Orsted-300x169.jpg",
+      "summary": "Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans for another large wind farm off the Isle of Man. The Crown Estate picked Ørsted to develop the site, which could host up to 1.5GW …",
+      "body": "Europe Offshore Renewables Mixed fortunes for Ørsted on two Irish Sea wind farms Bojan Lepic December 18, 2026 0 1,092 1 minute read Ørsted Ørsted Danish offshore wind giant Ørsted has won the auction for the Morgan offshore wind site in the Irish Sea, a day after an independent panel recommended turning down its plans for another large wind farm off the Isle of Man. The Crown Estate picked Ørsted to develop the site, which could host up to 1.5GW of capacity, after the previous developer pulled out earlier this year. The deal gives Ørsted the right to enter into a 10-year agreement for lease. A subsequent lease would allow the company to build and operate the wind farm and trigger an annual £8m ($10.2m) site exclusivity fee for 20 years. Morgan already has a grid connection agreement. The wind farm secured development consent in August last year, followed by approval for its transmission infrastructure in September this year. The outlook for Ørsted’s 1.4GW Mooir Vannin project off the Isle of Man is less certain. In a report published on Wednesday, the Isle of Man’s examining body urged ministers to refuse consent for up to 87 turbines planned six to 22 km off the island’s east coast. The panel singled out the array’s scale and its impact on coastal views. Ørsted said it was “naturally disappointed” by the recommendation. The island’s Council of Ministers has the final say, with a decision expected in the spring. Tags Denmark Offshore Wind United Kingdom Bojan Lepic December 18, 2026 0 1,092 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The Crown Estate picked Ørsted to develop the site, which could host up to 1.5GW of capacity, after the previous developer pulled out earlier this year.",
+        "The deal gives Ørsted the right to enter into a 10-year agreement for lease.",
+        "A subsequent lease would allow the company to build and operate the wind farm and trigger an annual £8m ($10.2m) site exclusivity fee for 20 years."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-9A6DE22DB2",
+      "title": "PTTEP targets 2028 start for first of five Malaysian gas fields",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/pttep-targets-2028-start-for-first-of-five-malaysian-gas-fields/",
+      "publishedAt": "2026-12-18T09:30:00Z",
+      "category": "Shipping & Tankers",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "lng"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2021/08/PTTEP-300x200.jpg",
+      "summary": "Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had cleared the final investment decision stage, with the partners planning to install remotely operated...",
+      "body": "Asia Offshore PTTEP targets 2028 start for first of five Malaysian gas fields Bojan Lepic December 18, 2026 0 1,269 1 minute read PTTEP PTTEP Thailand’s PTTEP expects to start producing gas from five fields off Malaysia by the end of 2029, with Babadon due onstream first in 2028. The Bangkok-listed company said on Thursday that all five discoveries had cleared the final investment decision stage, with the partners planning to install remotely operated wellhead platforms and lay subsea pipelines over the next two to three years. Babadon, which straddles blocks SK438 and SK405B off Sarawak, is expected to deliver around 60m cu ft of gas per day. Nangka in block SK417 and Paprika in SK410B are set to follow in 2029 at around 60m cu ft per day each. The remaining two fields, Teja and Pepulut, are expected to contribute a combined 180m cu ft per day the same year, taking the gross figure for the five developments to around 360m cu ft per day. PTTEP holds just under 10% of the Shell-operated SK408 block containing Teja and Pepulut through its stake in AzurVista Resources. Shell announced the go-ahead for the pair earlier this month as part of a wider four-field development. Gas will flow via the existing F23 hub to the Petronas LNG complex in Bintulu. PTTEP took its first greenfield investment decision in Malaysia in February with the Sirung and Chenda fields. Tags Thailand Bojan Lepic December 18, 2026 0 1,269 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "Babadon, which straddles blocks SK438 and SK405B off Sarawak, is expected to deliver around 60m cu ft of gas per day.",
+        "Nangka in block SK417 and Paprika in SK410B are set to follow in 2029 at around 60m cu ft per day each.",
+        "The remaining two fields, Teja and Pepulut, are expected to contribute a combined 180m cu ft per day the same year, taking the gross figure for the five developments to around 360m cu ft per day."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-3A4EBC851C",
+      "title": "Vår Energi keeps COSL semisub busy into 2028",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/var-energi-keeps-cosl-semisub-busy-into-2028/",
+      "publishedAt": "2026-12-18T09:25:00Z",
+      "category": "Shipping & Tankers",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea"
+      ],
+      "tags": [
+        "shipping",
+        "rotterdam"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://splash247.com/wp-content/uploads/2021/09/cosl-prospector-300x189.jpg",
+      "summary": "Norwegian oil and gas producer Vår Energi has extended the drilling contract for COSL Drilling’s semisubmersible rig COSLProspector by another six months. The operator’s third option extends the rig’s firm employment into the second quarter of 2028. Three further six-month options remain, which could keep the unit...",
+      "body": "Europe Offshore Vår Energi keeps COSL semisub busy into 2028 Bojan Lepic December 18, 2026 0 559 1 minute read COSL COSL Norwegian oil and gas producer Vår Energi has extended the drilling contract for COSL Drilling’s semisubmersible rig COSLProspector by another six months. The operator’s third option extends the rig’s firm employment into the second quarter of 2028. Three further six-month options remain, which could keep the unit working for Vår Energi into the final quarter of 2029. COSL did not disclose the dayrate for the extension. Vår Energi originally booked the rig in August 2023 for a two-year drilling programme in the Barents Sea in cooperation with Equinor. The deal covered exploration, appraisal and production wells and included up to three years of options. Vår Energi also has the COSLPioneer under contract. In May, the operator exercised its second six-month option on that rig, extending firm work into the first half of 2027. Tags Norway Bojan Lepic December 18, 2026 0 559 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The operator’s third option extends the rig’s firm employment into the second quarter of 2028.",
+        "Three further six-month options remain, which could keep the unit working for Vår Energi into the final quarter of 2029.",
+        "COSL did not disclose the dayrate for the extension."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-F52910BB7B",
+      "title": "DOF adds subsea installation job to 2027 backlog",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/dof-adds-subsea-installation-job-to-2027-backlog/",
+      "publishedAt": "2026-12-18T09:20:00Z",
+      "category": "Ports & Terminals",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Kjell-Randa-Skandi-Installer-DOF-300x180.jpg",
+      "summary": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a further 30 days. DOF’s Atlantic subsea division will...",
+      "body": "Europe Offshore DOF adds subsea installation job to 2027 backlog Bojan Lepic December 18, 2026 0 660 1 minute read MarineTraffic / Kjell Randa MarineTraffic / Kjell Randa Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer . The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a further 30 days. DOF’s Atlantic subsea division will handle the project. The company did not identify the client or say where the vessel would work. The Skandi Installer will carry out pre-lay surveys and install and calibrate underwater positioning systems. The scope also covers the installation of steel sleepers, mud mats and buckle initiators, along with the repositioning and recovery of equipment. The DP3 vessel can accommodate 120 people and carry out subsea construction, inspection and repair work in water depths of up to 3,000 m. The award follows a separate deal earlier this month that will keep three of DOF’s pipelayers busy off Brazil into early 2032. Petrobras booked the Skandi Buzios , Skandi Olinda and Skandi Recife for four years each from January 2028, when their existing contracts expire. Tags Norway Bojan Lepic December 18, 2026 0 660 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a further 30 days.",
+        "DOF’s Atlantic subsea division will handle the project.",
+        "The company did not identify the client or say where the vessel would work."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-8879073CC8",
+      "title": "Chinese railway engineering giant lands four-ship offshore order",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/chinese-railway-engineering-giant-lands-four-ship-offshore-order/",
+      "publishedAt": "2026-12-18T09:15:00Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "China & East Asia"
+      ],
+      "tags": [
+        "port",
+        "china"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/MPSV-sunset-300x184.jpg",
+      "summary": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in Wuhan to build four 5,000-tonne-class multipurpose...",
+      "body": "Greater China Offshore Chinese railway engineering giant lands four-ship offshore order Sam Chambers December 18, 2026 0 863 1 minute read China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in Wuhan to build four 5,000-tonne-class multipurpose offshore platform support and engineering vessels. The ships will be constructed at the state-owned engineering group’s manufacturing base in Wuxue, on the Yangtze River in central China’s Hubei province. The yard will work with the Tianjin-based owner from the design stage, drawing on the latter’s experience in offshore operations, towage and maintenance support. Neither the contract value nor delivery dates have been disclosed. The order provides another example of increasingly diverse industrial players competing for shipbuilding contracts in China, with companies traditionally associated with land-based infrastructure and heavy engineering seeking a greater share of the maritime market. Tags China Sam Chambers December 18, 2026 0 863 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The two companies signed contracts yesterday in Wuhan to build four 5,000-tonne-class multipurpose offshore platform support and engineering vessels.",
+        "The ships will be constructed at the state-owned engineering group’s manufacturing base in Wuxue, on the Yangtze River in central China’s Hubei province.",
+        "The yard will work with the Tianjin-based owner from the design stage, drawing on the latter’s experience in offshore operations, towage and maintenance support."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-9E47E47DD5",
+      "title": "Germany threatens shadow fleet boardings",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/germany-threatens-shadow-fleet-boardings/",
+      "publishedAt": "2026-12-18T08:15:49Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "port"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://splash247.com/wp-content/uploads/2025/02/Risk-Greenpeace-300x176.jpg",
+      "summary": "Germany has signalled its willingness to board uncooperative Russian shadow fleet vessels as European countries weigh measures to slow Moscow’s maritime trade through the Baltic Sea, while uncertainty surrounds whether planned Christmas ceasefires between Russia and Ukraine will extend to shipping in the Black Sea....",
+      "body": "Europe Operations Tankers Germany threatens shadow fleet boardings Sam Chambers December 18, 2026 0 773 2 minutes read Greenpeace Greenpeace Germany has signalled its willingness to board uncooperative Russian shadow fleet vessels as European countries weigh measures to slow Moscow’s maritime trade through the Baltic Sea, while uncertainty surrounds whether planned Christmas ceasefires between Russia and Ukraine will extend to shipping in the Black Sea. German interior minister Alexander Dobrindt said yesterday that boarding operations could form part of a tougher approach towards vessels refusing to cooperate with European authorities. The warning came as interior ministers from Nordic and Baltic countries, Germany and Poland met in Tallinn to discuss a coordinated response to suspected Russian sabotage and other hostile activities. Dobrindt said Germany had already turned away vessels over questionable flag status, documentation and insurance, with all ships complying with instructions to leave German coastal waters to date. Germany is also looking to tighten its maritime legislation, including making sailing without a valid flag a criminal offence. European countries have seized more than a dozen suspected shadow fleet tankers since the start of the year. Estonian interior minister Igor Taro told Reuters that European countries were considering measures to slow Russian shipping through the Baltic, increasing the cost of Moscow’s maritime exports. Russia has repeatedly denied Western accusations of sabotage. Meanwhile, in the Black Sea, the Kremlin yesterday indicated it was prepared to extend planned ceasefires over Christmas and New Year to maritime operations, provided Ukraine refrained from attacks at sea. The Black Sea was not explicitly included in Moscow’s initial ceasefire announcement. The continued absence of a broader maritime ceasefire remains a concern for merchant shipping, with commercial vessels increasingly exposed to attacks well beyond Ukrainian territorial waters. Ukraine has continued its campaign against Russia’s oil industry, with its military yesterday reporting damage to two primary crude processing units at the Ryazan refinery, which has an annual design capacity of 17.1m tonnes. Kyiv also provided an updated assessment of damage inflicted on Lukoil’s Perm refinery earlier this week. Russia’s defence ministry also claimed a fresh strike on a dry cargo ship off Odesa, alleging the vessel was carrying weapons. Neither the identity of the ship nor the nature of its cargo has been independently established. Adding to the pressure on Russian maritime exports, the European Union yesterday formally adopted its 22nd sanctions package, adding another 74 vessels to its shadow fleet blacklist and introducing a ban on services to Russian-insured oil and gas tankers. Two Russian ports and two refineries have also been targeted, while restrictions on Georgia’s Kulevi refinery have been lifted after the facility diversified away from Russian crude. Elsewhere, Belarusian president Alexander Lukashenko revealed yesterday that Washington had proposed establishing a humanitarian corridor through Belarus for Ukrainian grain exports, potentially providing an alternative outlet for the country’s agricultural commodities while its principal Black Sea gateways remain effectively closed to large merchant ships. Tags Estonia Germany Russia Ukraine Sam Chambers December 18, 2026 0 773 2 minutes read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "German interior minister Alexander Dobrindt said yesterday that boarding operations could form part of a tougher approach towards vessels refusing to cooperate with European authorities.",
+        "The warning came as interior ministers from Nordic and Baltic countries, Germany and Poland met in Tallinn to discuss a coordinated response to suspected Russian sabotage and other hostile activities.",
+        "Dobrindt said Germany had already turned away vessels over questionable flag status, documentation and insurance, with all ships complying with instructions to leave German coastal waters to date."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
     },
     {
       "id": "SN-FEC8802AC4",
@@ -1386,6 +1674,81 @@
         "The new service operated by three container lines will strength maritime connectivity with China and Egypt",
         "Operational Area: Red Sea & Bab el-Mandeb, Suez Canal & Eastern Med, China & East Asia.",
         "Assess strait transit security posture, war-risk advisories, and routing alternatives."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-A8B995CE81",
+      "title": "Eight tankers hit as Iran escalates Hormuz campaign",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/",
+      "publishedAt": "2026-12-18T08:00:56Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Rotterdam & North Sea"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "hormuz",
+        "singapore",
+        "imo"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://splash247.com/wp-content/uploads/2026/06/Hormuz-IMO-300x180.jpg",
+      "summary": "Merchant shipping is enduring its darkest period since the outbreak of the war with Iran in February, with maritime security sources reporting strikes on at least eight oil tankers across the Middle East in the space of 24 hours. Iran’s Islamic Revolutionary Guard Corps (IRGC) yesterday announced a new phase in its...",
+      "body": "Middle East Operations Tankers Eight tankers hit as Iran escalates Hormuz campaign Sam Chambers December 18, 2026 0 920 1 minute read IMO IMO Merchant shipping is enduring its darkest period since the outbreak of the war with Iran in February, with maritime security sources reporting strikes on at least eight oil tankers across the Middle East in the space of 24 hours. Iran’s Islamic Revolutionary Guard Corps (IRGC) yesterday announced a new phase in its efforts to control maritime traffic through the Strait of Hormuz, claiming further tanker strikes and accusing vessels of failing to comply with its transit restrictions. Iranian state media also showed how the country is busy mining the strait. The Revolutionary Guards claimed two tankers had caught fire following explosions during ship-to-ship crude oil transfers east of Hormuz. Neither vessel has been identified, with the Iranian claims yet to be independently verified. Separately, UK Maritime Trade Operations (UKMTO) confirmed another tanker strike in the strait yesterday. Maritime security specialist Vanguard Tech identified the vessel as the Liberia-flagged Diamond Shine. A fire was reported in the accommodation block, with no injuries or pollution reported. The tanker was continuing its voyage. The Singapore-flagged Navig8 Prestige JKB has also been identified by maritime security sources as another victim of this week’s attacks, suffering an engine room fire. Further details have emerged of Wednesday’s attacks elsewhere in the region. Three crewmembers were reported missing from the Hong Kong-flagged VLCC Mulberry following a fire in its engine room. Off Fujairah, the Antigua and Barbuda-flagged tanker Mooni was reportedly damaged, while two VLCCs linked to South Korean tanker giant Sinokor, Ocean Loyalty and Plata Singapore, were also reportedly hit. Iran’s Persian Gulf Strait Authority has blacklisted Sinokor’s entire fleet over alleged violations of its transit regulations. The mounting human toll comes just days after the United Nations established a Seafarers Coordination Group, bringing together its maritime, labour and human rights agencies to accelerate assistance to civilian maritime workers caught up in armed conflicts. The agencies have also called for seafarers to be protected against dismissal, loss of wages and blacklisting for legitimate decisions regarding employment in high-risk areas. Tags Iran UAE Sam Chambers December 18, 2026 0 920 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "Iranian state media also showed how the country is busy mining the strait.",
+        "The Revolutionary Guards claimed two tankers had caught fire following explosions during ship-to-ship crude oil transfers east of Hormuz.",
+        "Neither vessel has been identified, with the Iranian claims yet to be independently verified."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-29D029B56A",
+      "title": "Wan Hai adds six feeders to swelling orderbook",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/wan-hai-adds-six-feeders-to-swelling-orderbook/",
+      "publishedAt": "2026-12-18T07:30:00Z",
+      "category": "Weather & Cyclones",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "China & East Asia"
+      ],
+      "tags": [
+        "lng",
+        "container",
+        "singapore",
+        "china",
+        "shipyard"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2021/07/Wan-Hai-Singapore-pollution-300x180.jpg",
+      "summary": "Taiwanese liner Wan Hai Lines has returned to China’s Huangpu Wenchong Shipbuilding for six feeder containerships in a deal worth up to $285m. The Taipei-headquartered carrier said in a stock exchange filing that its board had approved the purchase of six 2,500 teu vessels through its Singapore subsidiary, with CSSC...",
+      "body": "Containers Greater China Shipyards Wan Hai adds six feeders to swelling orderbook Adis Ajdin December 18, 2026 0 486 1 minute read Piet Sinke / Maasmond Maritime Piet Sinke / Maasmond Maritime Taiwanese liner Wan Hai Lines has returned to China’s Huangpu Wenchong Shipbuilding for six feeder containerships in a deal worth up to $285m. The Taipei-headquartered carrier said in a stock exchange filing that its board had approved the purchase of six 2,500 teu vessels through its Singapore subsidiary, with CSSC Huangpu Wenchong Shipbuilding and China Shipbuilding Trading named as the contracting parties. The ships are priced at between $43.1m and $47.5m each, including equipment upgrades, putting the total outlay at between $258.6m and $285m. No delivery schedule or propulsion details were disclosed. openapi. The deal builds on Wan Hai’s growing business with the Guangzhou-based shipbuilder, where the Taiwanese liner already has 10 LNG dual-fuel-ready 6,000 teu vessels on order. Wan Hai also moved to expand its presence at Shanghai Waigaoqiao Shipbuilding in August with a newbuilding programme worth up to $980m covering seven 11,000 teu ships and one 9,200 teu unit. The world’s 11th-largest liner operates 123 ships with a combined capacity of around 620,000 teu. Ahead of the latest feeder deal, its orderbook stood at 48 vessels totalling nearly 496,000 teu, equivalent to about 80% of its existing fleet capacity, according to Alphaliner data. Tags Taiwan Adis Ajdin December 18, 2026 0 486 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The ships are priced at between $43.1m and $47.5m each, including equipment upgrades, putting the total outlay at between $258.6m and $285m.",
+        "No delivery schedule or propulsion details were disclosed.",
+        "The deal builds on Wan Hai’s growing business with the Guangzhou-based shipbuilder, where the Taiwanese liner already has 10 LNG dual-fuel-ready 6,000 teu vessels on order."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1529,25 +1892,25 @@
       "url": "https://www.marinelink.com/news/dof-group-awarded-offshore-installation-545194",
       "publishedAt": "2026-12-17T21:04:46Z",
       "category": "Ports & Terminals",
-      "region": "Brazil & South Atlantic",
+      "region": "Global Maritime",
       "regions": [
-        "Brazil & South Atlantic"
+        "Global Maritime"
       ],
       "tags": [
         "port"
       ],
       "coords": [
-        -23.96,
-        -46.33
+        25.0,
+        -40.0
       ],
-      "navarea": "V",
+      "navarea": "GLOBAL",
       "image": "https://images.marinelink.com/images/maritime/w150/dof-group-175726.png",
       "summary": "DOF Group ASA announced the award of a Substantial* contract for construction support activities to be delivered by the Atlantic subsea region. The contract will utilize DOF's construction support vessel Skandi Installer for the installation…",
-      "body": "DOF Group Awarded Offshore Installation Vessel Contract Maritime Activity Reports, Inc. December 17, 2026 © DOF Group DOF Group ASA announced the award of a Substantial* contract for construction support activities to be delivered by the Atlantic subsea region. The contract will utilize DOF's construction support vessel Skandi Installer for the installation of offshore infrastructure and associated survey activities. The scope includes pre-lay surveys, installation and calibration of subsea positioning arrays, and the installation of steel sleepers, mud mats, buckle initiators and other subsea infrastructure. The vessel will also support equipment repositioning and recovery operations. Offshore activities are scheduled to commence in March 2027, with a firm operational period of 110 days, plus options for a further 30 days. The project will draw on DOF's experience in subsea construction and offshore project execution, supporting the continued development of critical offshore energy infrastructure.",
+      "body": "DOF Group ASA announced the award of a Substantial* contract for construction support activities to be delivered by the Atlantic subsea region. The contract will utilize DOF's construction support vessel Skandi Installer for the installation…",
       "takeaways": [
-        "DOF Group Awarded Offshore Installation Vessel Contract Maritime Activity Reports, Inc.",
-        "December 17, 2026 © DOF Group DOF Group ASA announced the award of a Substantial* contract for construction support activities to be delivered by the Atlantic subsea region.",
-        "The contract will utilize DOF's construction support vessel Skandi Installer for the installation of offshore infrastructure and associated survey activities."
+        "DOF Group ASA announced the award of a Substantial* contract for construction support activities to be delivered by the Atlantic subsea region.",
+        "The contract will utilize DOF's construction support vessel Skandi Installer for the installation…",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1560,15 +1923,15 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/germany-board-uncooperative-russian-545189",
       "publishedAt": "2026-12-17T20:02:25Z",
-      "category": "Shipping & Tankers",
+      "category": "Geopolitics & Chokepoints",
       "region": "Baltic Sea & Northern Europe",
       "regions": [
         "Baltic Sea & Northern Europe",
         "Brazil & South Atlantic"
       ],
       "tags": [
-        "shipping",
-        "baltic"
+        "tanker",
+        "port"
       ],
       "coords": [
         57.5,
@@ -1577,10 +1940,11 @@
       "navarea": "I",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockyaroslav-175724.jpeg",
       "summary": "Germany could start boarding uncooperative vessels as part of efforts with Western allies to step up action against Russia's shadow fleet, Interior Minister Alexander Dobrindt said on Thursday.Western allies are considering stepping up boarding operations and inspections at sea to disrupt the shadow",
-      "body": "Germany could start boarding uncooperative vessels as part of efforts with Western allies to step up action against Russia's shadow fleet, Interior Minister Alexander Dobrindt said on Thursday.Western allies are considering stepping up boarding operations and inspections at sea to disrupt the shadow",
+      "body": "Germany Might Board Uncooperative Russian Shadow Fleet Vessels Maritime Activity Reports, Inc. December 17, 2026 © Adobe Stock/Yaroslav Germany could start boarding uncooperative vessels as part of efforts with Western allies to step up action against Russia's shadow fleet, Interior Minister Alexander Dobrindt said on Thursday. Western allies are considering stepping up boarding operations and inspections at sea to disrupt the shadow fleet, which ships oil and gas to circumvent Western sanctions, Reuters reported earlier this month. European countries have seized more than a dozen suspected shadow fleet tankers since the start of 2026. \"If vessels fail to cooperate, we would resort to more robust measures, including boarding them,” Dobrindt told the Welt TV broadcaster on Thursday on the sidelines of a meeting of Baltic Sea region interior ministers, adding that this counterparts agreed on this approach. So far, however, all shadow fleet vessels denied passage through Germany's coastal waters have cooperated and left, he said. Such decisions followed inspections, typically triggered by unclear flag status, missing or questionable documentation, or missing proof of insurance, he added. \"We agree on the need to significantly step up measures against the shadow fleet, including by expanding inspections and turning away more vessels from coastal waters,\" Dobrindt said. (Reuters)",
       "takeaways": [
-        "Operational Area: Baltic Sea & Northern Europe, Brazil & South Atlantic.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+        "Germany Might Board Uncooperative Russian Shadow Fleet Vessels Maritime Activity Reports, Inc.",
+        "Western allies are considering stepping up boarding operations and inspections at sea to disrupt the shadow fleet, which ships oil and gas to circumvent Western sanctions, Reuters reported earlier this month.",
+        "European countries have seized more than a dozen suspected shadow fleet tankers since the start of 2026."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1594,159 +1958,25 @@
       "url": "https://www.marinelink.com/news/sanctions-georgian-oil-refinery-lifted-545188",
       "publishedAt": "2026-12-17T19:24:46Z",
       "category": "Geopolitics & Chokepoints",
-      "region": "Suez Canal & Eastern Med",
+      "region": "Baltic Sea & Northern Europe",
       "regions": [
-        "Suez Canal & Eastern Med",
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
+        "Baltic Sea & Northern Europe"
       ],
       "tags": [
-        "port"
+        "geopolitics",
+        "baltic"
       ],
       "coords": [
-        30.58,
-        32.34
+        57.5,
+        19.5
       ],
-      "navarea": "III",
+      "navarea": "I",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stock-175723.jpeg",
       "summary": "The EU removed a transaction ban from Georgia's Kulevi oil refinery in its 22nd sanctions package on Thursday on the grounds the facility had successfully diversified away from Russian crude.Brussels imposed the measures on Kulevi in July as…",
-      "body": "Sanctions on Georgian Oil Refinery Lifted After Diversifying Away From Russian Crude Maritime Activity Reports, Inc. December 17, 2026 © Adobe Stock/Наталья Добровольска The EU removed a transaction ban from Georgia's Kulevi oil refinery in its 22nd sanctions package on Thursday on the grounds the facility had successfully diversified away from Russian crude. Brussels imposed the measures on Kulevi in July as part of its previous sanctions package against Russia over its war in Ukraine, saying the ban would take effect in six months if Black Sea Petroleum (BSP), which owns and operates Kulevi, continued imports from Russia. The EU said the decision was made \"on the basis of the progress achieved in stopping the circumventing behaviour that led to its listing.\" Located in western Georgia on the Black Sea coast, Kulevi came under scrutiny last October when Reuters reported that Russian company Russneft had begun shipping crude to the refinery. After the restrictions were announced, BSP began importing Kazakh crude and since the end of August has imported only from Libya in four shipments totalling approximately 352,000 tons, a company spokeswoman said. Kulevi started operations in October 2025 with an initial processing capacity of 1.2 million metric tons (mmt) a year. BSP says it aims to supply EU customers with more than 100,000 tons of petroleum products per month. Georgia and Russia have had no formal diplomatic ties since their brief 2008 war. But Tbilisi has drawn closer to Moscow under the ruling Georgian Dream party, government critics say, and resumed direct dialogue with Moscow at a meeting in Minsk last month. (Reuters)",
+      "body": "The EU removed a transaction ban from Georgia's Kulevi oil refinery in its 22nd sanctions package on Thursday on the grounds the facility had successfully diversified away from Russian crude.Brussels imposed the measures on Kulevi in July as…",
       "takeaways": [
-        "Sanctions on Georgian Oil Refinery Lifted After Diversifying Away From Russian Crude Maritime Activity Reports, Inc.",
-        "After the restrictions were announced, BSP began importing Kazakh crude and since the end of August has imported only from Libya in four shipments totalling approximately 352,000 tons, a company spokeswoman said.",
-        "Kulevi started operations in October 2025 with an initial processing capacity of 1.2 million metric tons (mmt) a year."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-82B91CDB59",
-      "title": "Flurry of attacks may mark record day in Middle East conflict",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict",
-      "publishedAt": "2026-12-17T14:23:58Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf"
-      ],
-      "tags": [
-        "tanker",
-        "hormuz"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blta10ab41cd953e1c5/69a85964ae1ef29ce6143db3/Gulf-strait-of-Hormuz-Credit-NASA.jpg?width=720&quality=80&disable=upscale",
-      "summary": "Up to eight tankers targeted in a single day in the Arabian Gulf, Strait of Hormuz and Gulf of Oman.",
-      "body": "Up to eight tankers targeted in a single day in the Arabian Gulf, Strait of Hormuz and Gulf of Oman.",
-      "takeaways": [
-        "Up to eight tankers targeted in a single day in the Arabian Gulf, Strait of Hormuz and Gulf of Oman.",
-        "Operational Area: Strait of Hormuz & Persian Gulf.",
+        "Operational Area: Baltic Sea & Northern Europe.",
         "Assess strait transit security posture, war-risk advisories, and routing alternatives."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-2C9F982AC5",
-      "title": "World's first wind-assisted methanol dual-fuel ore carrier delivered",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/dry-bulk/world-s-first-wind-assisted-methanol-dual-fuel-ore-carrier-delivered",
-      "publishedAt": "2026-12-17T08:10:42Z",
-      "category": "Shipping & Tankers",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "shipping",
-        "global"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltf43259edcc82ab76/6b239aaf8f3aac6268e9b65a/Beihai_Shipbuilding_ore_carrier.jpg?width=720&quality=80&disable=upscale",
-      "summary": "The Shandong Shipping vessels utlises wind and fuel in tandem to set an efficiency benchmark",
-      "body": "The Shandong Shipping vessels utlises wind and fuel in tandem to set an efficiency benchmark",
-      "takeaways": [
-        "The Shandong Shipping vessels utlises wind and fuel in tandem to set an efficiency benchmark",
-        "Operational Area: Global Maritime.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-319834C753",
-      "title": "Global container volumes on course to top 200m teu",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/containers/global-container-volumes-on-course-to-top-200m-teu",
-      "publishedAt": "2026-12-17T07:32:20Z",
-      "category": "Ports & Terminals",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "container"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt2452a5b2fc660b51/6b1760c2b390ad1a76c680d5/Generic_container_ship_credit_Port_Houston_Authority.jpg?width=720&quality=80&disable=upscale",
-      "summary": "In what has been a turbulent year trading has continued to grow and could reach record levels for the year according to Container trade Statistics (CTS)",
-      "body": "In what has been a turbulent year trading has continued to grow and could reach record levels for the year according to Container trade Statistics (CTS)",
-      "takeaways": [
-        "In what has been a turbulent year trading has continued to grow and could reach record levels for the year according to Container trade Statistics (CTS)",
-        "Operational Area: Global Maritime.",
-        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-0BC3D06075",
-      "title": "Unpredictable attacks and uncertainty - Iran's maritime strategy",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/security/unpredictable-attacks-and-uncertainty-iran-s-maritime-strategy",
-      "publishedAt": "2026-12-17T06:56:48Z",
-      "category": "Shipping & Tankers",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "shipping",
-        "strait"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltfd27bf1f9b6843d8/6b239846aeb99898ad17ee87/Maritime-Crossroads-2-article-image.jpeg?width=720&quality=80&disable=upscale",
-      "summary": "Iran’s maritime campaign is intensifying—and its impact on commercial shipping reaches far beyond the number of vessels attacked",
-      "body": "Iran’s maritime campaign is intensifying—and its impact on commercial shipping reaches far beyond the number of vessels attacked",
-      "takeaways": [
-        "Iran’s maritime campaign is intensifying—and its impact on commercial shipping reaches far beyond the number of vessels attacked",
-        "Operational Area: Strait of Hormuz & Persian Gulf, Singapore & Malacca Strait.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
