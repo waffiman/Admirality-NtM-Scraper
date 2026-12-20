@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "1900 UTC",
-  "lastSyncUtc": "2026-12-20T19:06:22.927463+00:00",
+  "synopticCycle": "2300 UTC",
+  "lastSyncUtc": "2026-12-20T23:06:45.754226+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -64,6 +64,68 @@
           "radiusNm": 105
         }
       ]
+    },
+    {
+      "id": "SH942026",
+      "name": "Invest 94S",
+      "shortName": "94S",
+      "category": "Tropical Disturbance (Active Invest)",
+      "center": [
+        -13.4,
+        52.8
+      ],
+      "centralPressure": 1008,
+      "maxWinds": 25,
+      "gusts": 32,
+      "movement": "NW at 6 kts",
+      "dangerRadiusNm": 65,
+      "forecastTrack": [
+        {
+          "tau": 12,
+          "coords": [
+            -12.7,
+            51.8
+          ],
+          "winds": 30,
+          "radiusNm": 45
+        },
+        {
+          "tau": 24,
+          "coords": [
+            -11.9,
+            51.1
+          ],
+          "winds": 35,
+          "radiusNm": 60
+        },
+        {
+          "tau": 36,
+          "coords": [
+            -11.2,
+            50.6
+          ],
+          "winds": 40,
+          "radiusNm": 75
+        },
+        {
+          "tau": 48,
+          "coords": [
+            -10.5,
+            50.3
+          ],
+          "winds": 45,
+          "radiusNm": 90
+        },
+        {
+          "tau": 60,
+          "coords": [
+            -9.8,
+            49.8
+          ],
+          "winds": 50,
+          "radiusNm": 105
+        }
+      ]
     }
   ],
   "waves": [
@@ -75,7 +137,7 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 4.6,
+      "waveHeight": 4.7,
       "swellPeriod": 9,
       "swellDir": "W"
     },
@@ -87,7 +149,7 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 2.6,
+      "waveHeight": 2.5,
       "swellPeriod": 10,
       "swellDir": "SW"
     },
@@ -112,6 +174,15 @@
       "coords": [
         5.5,
         84.2
+      ]
+    },
+    {
+      "type": "L",
+      "value": 1008,
+      "name": "Invest 94S Core Low",
+      "coords": [
+        -13.4,
+        52.8
       ]
     },
     {
@@ -151,6 +222,15 @@
       "dir": 200,
       "speed": 30,
       "label": "30 kts (95I)"
+    },
+    {
+      "coords": [
+        -13.1,
+        53.1
+      ],
+      "dir": 200,
+      "speed": 25,
+      "label": "25 kts (94S)"
     }
   ]
 }
