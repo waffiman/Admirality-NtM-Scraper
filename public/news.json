@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T23:06:48Z",
-  "generatedAt": "2026-12-20T23:06:48Z",
+  "updatedAt": "2026-12-21T04:14:52Z",
+  "generatedAt": "2026-12-21T04:14:52Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -11,8 +11,175 @@
     "Hellenic Shipping News",
     "Container News"
   ],
-  "totalArticles": 60,
+  "totalArticles": 50,
   "articles": [
+    {
+      "id": "SN-E542D0E024",
+      "title": "Four vessels struck off Iraq and in Strait of Hormuz",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/security/four-vessels-struck-off-iraq-and-in-strait-of-hormuz",
+      "publishedAt": "2026-12-21T03:38:41Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf"
+      ],
+      "tags": [
+        "hormuz"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltd9c0cc94c82d54d6/6adf7da11ae793fbe7b9db01/Admiral-Cooper-Hormuz-Credit-CentCom.jpeg?width=720&quality=80&disable=upscale",
+      "summary": "After a brief lull in attacks on commercial shipping resumed in the Strait of Hormuz and offshore Iraq on Sunday",
+      "body": "After a brief lull in attacks on commercial shipping resumed in the Strait of Hormuz and offshore Iraq on Sunday",
+      "takeaways": [
+        "After a brief lull in attacks on commercial shipping resumed in the Strait of Hormuz and offshore Iraq on Sunday",
+        "Operational Area: Strait of Hormuz & Persian Gulf.",
+        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-3885AA5107",
+      "title": "DynaLiners Shares Index falls as maritime stocks come under renewed pressure",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/dynaliners-shares-index-falls-as-maritime-stocks-come-under-renewed-pressure/",
+      "publishedAt": "2026-12-21T02:00:47Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "China & East Asia",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "port",
+        "china"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/conny-schneider-xuTJZ7uD7PI-unsplash-1-300x159.jpg",
+      "summary": "The DynaLiners Shares Index (DLSI) reversed its recent recovery, falling by 87 points, or 3.3%, to 2,555 points over the latest trading week. The decline follows two consecutive weeks of gains, marking a return to the downward trend that has characterised much of the fourth quarter of 2026. All four sector indices...",
+      "body": "The DynaLiners Shares Index (DLSI) reversed its recent recovery, falling by 87 points, or 3.3%, to 2,555 points over the latest trading week. The decline follows two consecutive weeks of gains, marking a return to the downward trend that has characterised much of the fourth quarter of 2026. All four sector indices recorded significant losses, with both DLSI Carriers and DLSI Owners shedding more than 100 points each. However, DLSI Boxes recorded the largest percentage decline, losing 53 points, equivalent to a 4.2% contraction. According to DynaLiners, 75 companies registered share price declines, almost twice the number of gainers. The average share price movement across all companies monitored stood at -1.8%. Port operators among strongest and weakest performers Vietnam’s Danang Port and China’s Xiamen Port were among the strongest individual performers, recording gains of 15% and 13%, respectively. Meanwhile, Mercantile Ports & Logistics continued to face downward pressure, with its shares declining by a further 22%, following the 74% contraction recorded in the previous reporting period. Chinese shipowner LC Logistics also experienced a significant decline, with its shares falling by 12%. Selected company Weekly share price change Danang Port +15% Xiamen Port +13% LC Logistics -12% Mercantile Ports & Logistics -22% The latest correction highlights the continued volatility across maritime equities heading towards the end of 2026.",
+      "takeaways": [
+        "The DynaLiners Shares Index (DLSI) reversed its recent recovery, falling by 87 points, or 3.3%, to 2,555 points over the latest trading week.",
+        "The decline follows two consecutive weeks of gains, marking a return to the downward trend that has characterised much of the fourth quarter of 2026.",
+        "All four sector indices recorded significant losses, with both DLSI Carriers and DLSI Owners shedding more than 100 points each."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-4E94DB06C5",
+      "title": "HD Hyundai inks shipbuilding MoU with Peru shipyard",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/shipyards/hd-hyundai-inks-shipbuilding-mou-with-peru-shipyard",
+      "publishedAt": "2026-12-21T01:35:24Z",
+      "category": "Shipping & Tankers",
+      "region": "Japan & Korea",
+      "regions": [
+        "Japan & Korea"
+      ],
+      "tags": [
+        "shipyard"
+      ],
+      "coords": [
+        35.1,
+        129.04
+      ],
+      "navarea": "XI",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt5dbe9c30e255656d/6b288355aa7c54b5a1db2e3c/HD_HYUNDAI_CHAIRMAN_&_PRESIDENT_KEIKO_FUJIMORI.jpg?width=720&quality=80&disable=upscale",
+      "summary": "South Korean firm eyes commercial shipbuilding Peru through agreement with SIMA shipyard",
+      "body": "South Korean firm eyes commercial shipbuilding Peru through agreement with SIMA shipyard",
+      "takeaways": [
+        "South Korean firm eyes commercial shipbuilding Peru through agreement with SIMA shipyard",
+        "Operational Area: Japan & Korea.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-71219551A1",
+      "title": "Dalian automated container terminal slashes stowage planning to 5 minutes",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/ports-logistics/dalian-automated-container-terminal-slashes-stowage-planning-to-5-minutes",
+      "publishedAt": "2026-12-21T01:22:11Z",
+      "category": "Ports & Terminals",
+      "region": "China & East Asia",
+      "regions": [
+        "China & East Asia"
+      ],
+      "tags": [
+        "container"
+      ],
+      "coords": [
+        30.6,
+        122.1
+      ],
+      "navarea": "XI",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt48f23b7c5bab1ef6/6b28807b03a8f291b22a699d/Dalian_port_terminal.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Automation, AI scheduling, and clean energy converge at Dalian's Container Terminal Zone 3",
+      "body": "Automation, AI scheduling, and clean energy converge at Dalian's Container Terminal Zone 3",
+      "takeaways": [
+        "Automation, AI scheduling, and clean energy converge at Dalian's Container Terminal Zone 3",
+        "Operational Area: China & East Asia.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-10E65C24FD",
+      "title": "Nord Gas Solutions secures LNG bunkering vessel equipment order",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/nord-gas-solutions-secures-lng-bunkering-vessel-equipment-order/",
+      "publishedAt": "2026-12-21T00:12:43Z",
+      "category": "Weather & Cyclones",
+      "region": "China & East Asia",
+      "regions": [
+        "China & East Asia",
+        "US West Coast & Pacific"
+      ],
+      "tags": [
+        "lng",
+        "china",
+        "bunker",
+        "shipyard"
+      ],
+      "coords": [
+        30.6,
+        122.1
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/bcffb0b25edb6a69_800x800ar-300x200.png",
+      "summary": "Nord Gas Solutions has been selected to supply cargo handling and fuel gas supply systems for a new 12,000 m³ LNG bunkering vessel under construction at Nantong CIMC Sinopacific Offshore & Engineering in China. The vessel is being built for a Chinese shipowner, with the equipment order recorded in the fourth quarter...",
+      "body": "News Top Right Nord Gas Solutions secures LNG bunkering vessel equipment order December 21, 2026 Facebook X WhatsApp Linkedin Email Nord Gas Solutions has been selected to supply cargo handling and fuel gas supply systems for a new 12,000 m³ LNG bunkering vessel under construction at Nantong CIMC Sinopacific Offshore & Engineering in China. The vessel is being built for a Chinese shipowner, with the equipment order recorded in the fourth quarter of 2026. The contract extends the existing cooperation between Nord Gas Solutions and the Chinese shipyard, following the delivery of gas handling technologies for several previous projects. The scope of supply includes LNG cargo handling and fuel gas supply systems, engineering and design services, as well as integrated control and monitoring technologies covering the vessel’s LNG cargo handling operations. “We are very pleased to continue our cooperation with Nantong CIMC Sinopacific Offshore & Engineering. Our experience with LNG bunkering vessel applications, combined with our proven Cargo Handling and Fuel Gas Supply technologies, enables us to provide reliable and efficient solutions for these demanding operations,” said Barry Yang, Sales Manager, Nord Gas Solutions, China. Delivery of the equipment is scheduled for August 2027. TAGS CIMC Sinopacific LNG bunkering Nord Gas Solutions Facebook X WhatsApp Linkedin Email Previous article MSC adds Nador West Med and reinstates Gioia Tauro on Dragon service Next article DynaLiners Shares Index falls as maritime stocks come under renewed pressure Antonia Saratsopoulou Managing Editor Linkedin Mail",
+      "takeaways": [
+        "The vessel is being built for a Chinese shipowner, with the equipment order recorded in the fourth quarter of 2026.",
+        "The contract extends the existing cooperation between Nord Gas Solutions and the Chinese shipyard, following the delivery of gas handling technologies for several previous projects.",
+        "The scope of supply includes LNG cargo handling and fuel gas supply systems, engineering and design services, as well as integrated control and monitoring technologies covering the vessel’s LNG cargo handling operations."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-D312530A77",
       "title": "Russian Crude Exports Surge as Gulf Shipments Collapse, Reshaping Global Trade Flows",
@@ -421,147 +588,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-DB89C89955",
-      "title": "COSCO moves to pool multipurpose fleets",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/",
-      "publishedAt": "2026-12-20T20:14:48Z",
-      "category": "Shipping & Tankers",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "china",
-        "bunker"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2025/06/COSCO-Shipping-Specialized-Carriers-300x180.jpg",
-      "summary": "China’s COSCO Shipping Group is moving to consolidate the commercial operations of its multipurpose fleets through a new shipping pool that could eventually bring third-party owners into the fold. Shanghai-listed COSCO Shipping Specialized Carriers has secured board approval to establish the operation with sister...",
-      "body": "Greater China Operations COSCO moves to pool multipurpose fleets Adis Ajdin December 21, 2026 0 67 1 minute read COSCO Shipping Specialized Carriers COSCO Shipping Specialized Carriers China’s COSCO Shipping Group is moving to consolidate the commercial operations of its multipurpose fleets through a new shipping pool that could eventually bring third-party owners into the fold. Shanghai-listed COSCO Shipping Specialized Carriers has secured board approval to establish the operation with sister company COSCO Shipping Bulk under an initial two-year agreement. The specialised shipping arm will set up a wholly owned management company with registered capital of RMB300m ($44.7m), bringing chartering, cargo booking, route planning and vessel deployment under a single commercial platform. The new company will negotiate freight contracts and charterparties, procure bunkers and collect freight revenues on behalf of participating owners. After voyage, management and financing costs, the platform will retain 5% of the pool’s net income as its management fee, distributing the remainder to participants in the form of time charter hire. The scale of the planned operation is reflected in COSCO’s estimates that annual hire payments to its dry bulk sister company could reach RMB3.5bn ($522m). Neither the number nor the identity of the vessels earmarked for the pool has been disclosed. The founding partners intend to open the operation to qualifying independent shipowners once it is established. The move comes amid a substantial expansion of COSCO’s multipurpose and heavylift fleet. In September, COSCO Shipping Specialized Carriers unveiled plans to add 14 more 60,000 dwt heavylifters through a combination of owned newbuildings and long-term bareboat charters. Shareholders will be asked to approve revised related-party transaction limits to accommodate the pooling arrangements in January. Adis Ajdin December 21, 2026 0 67 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "Shanghai-listed COSCO Shipping Specialized Carriers has secured board approval to establish the operation with sister company COSCO Shipping Bulk under an initial two-year agreement.",
-        "The new company will negotiate freight contracts and charterparties, procure bunkers and collect freight revenues on behalf of participating owners.",
-        "After voyage, management and financing costs, the platform will retain 5% of the pool’s net income as its management fee, distributing the remainder to participants in the form of time charter hire."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-0E61C7E09A",
-      "title": "Ernst Russ triples bulker fleet with Cargill-backed double",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/ernst-russ-triples-bulker-fleet-with-cargill-backed-double/",
-      "publishedAt": "2026-12-20T20:12:49Z",
-      "category": "Ports & Terminals",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "China & East Asia"
-      ],
-      "tags": [
-        "tanker",
-        "container",
-        "china",
-        "shipyard"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Reggie-Russ-Paul-Spillane-Marine-Traffic-300x180.jpg",
-      "summary": "German shipowner Ernst Russ has stepped up its diversification into dry bulk with the acquisition of two modern handymax bulkers, both fixed to commodities giant Cargill for five years. The Hamburg-based outfit has struck deals for two 2024-built, 40,500 dwt vessels, taking its bulker fleet to three ships alongside...",
-      "body": "Dry Cargo Europe Ernst Russ triples bulker fleet with Cargill-backed double Adis Ajdin December 21, 2026 0 112 1 minute read Paul Spillane / Marine Traffic Paul Spillane / Marine Traffic German shipowner Ernst Russ has stepped up its diversification into dry bulk with the acquisition of two modern handymax bulkers, both fixed to commodities giant Cargill for five years. The Hamburg-based outfit has struck deals for two 2024-built, 40,500 dwt vessels, taking its bulker fleet to three ships alongside the handysize Rubina . The acquisitions are backed by index-linked charters with agreed minimum rates, giving the German owner exposure to any upside in the freight market. The first ship, renamed Reggie Russ , joined the fleet earlier this month, with the second, to be named Robbie Russ , expected to follow in the coming weeks. Meanwhile, Ernst Russ has sold the 2006-built, 917 teu Faith , which is set to change hands in the first quarter of next year. Financial terms and counterparties to the S&P deals were not disclosed. The transactions take Ernst Russ’ acquisitions this year to 10 vessels across three shipping segments, while four older containerships have been sold. The latest deals also deepen ties with Cargill, which in September took two of the German owner’s 18,500 dwt chemical and product tanker newbuildings on charters of at least three years. Earlier this month, Ernst Russ secured 10-year financing from DekaBank for another four tankers under construction at China’s Wuhu Shipyard, having also moved into modern multipurpose tonnage with two acquisitions backed by seven-year charters to dship Carriers. Tags Germany Adis Ajdin December 21, 2026 0 112 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Hamburg-based outfit has struck deals for two 2024-built, 40,500 dwt vessels, taking its bulker fleet to three ships alongside the handysize Rubina .",
-        "The acquisitions are backed by index-linked charters with agreed minimum rates, giving the German owner exposure to any upside in the freight market.",
-        "The first ship, renamed Reggie Russ , joined the fleet earlier this month, with the second, to be named Robbie Russ , expected to follow in the coming weeks."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-C7A31D2917",
-      "title": "Karpowership lands two-vessel deal in Venezuela",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/karpowership-lands-two-vessel-deal-in-venezuela/",
-      "publishedAt": "2026-12-20T20:09:09Z",
-      "category": "Ports & Terminals",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med",
-        "Panama Canal & Caribbean"
-      ],
-      "tags": [
-        "lng",
-        "port"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Karpowership-Venezuela-300x180.jpg",
-      "summary": "Turkey’s Karpowership has secured a deal to deploy two of its floating power plants in Venezuela, expanding its presence in South America. The Istanbul-based outfit, part of Karadeniz Holding, has signed agreements with Venezuelan state-owned electricity utility Corpoelec to supply a combined 200 MW of generating...",
-      "body": "Americas Europe Operations Karpowership lands two-vessel deal in Venezuela Adis Ajdin December 21, 2026 0 96 1 minute read Karpowership Karpowership Turkey’s Karpowership has secured a deal to deploy two of its floating power plants in Venezuela, expanding its presence in South America. The Istanbul-based outfit, part of Karadeniz Holding, has signed agreements with Venezuelan state-owned electricity utility Corpoelec to supply a combined 200 MW of generating capacity in the western state of Zulia. The two vessels will be stationed on Lake Maracaibo and connected to the national grid via the Ramón Laguna thermal power plant, supplying electricity to Maracaibo and the surrounding region. Karpowership said electricity deliveries would start once grid connection works and commissioning were completed. Financial terms and the duration of the contracts were not disclosed. The deal was first announced by Venezuelan authorities in November, with the first of the two units, the 80 MW Karadeniz Powership Filiz Sultan , reportedly reaching waters off Curaçao late last month ahead of its deployment. The Turkish floating power specialist already has an established foothold in South America through its LNG-to-power operations in Brazil. Karpowership has been active in Sepetiba Bay since 2022, where it operates four powerships alongside a floating LNG terminal, providing 530 MW of generating capacity. Tags Turkey Venezuela Adis Ajdin December 21, 2026 0 96 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Istanbul-based outfit, part of Karadeniz Holding, has signed agreements with Venezuelan state-owned electricity utility Corpoelec to supply a combined 200 MW of generating capacity in the western state of Zulia.",
-        "The two vessels will be stationed on Lake Maracaibo and connected to the national grid via the Ramón Laguna thermal power plant, supplying electricity to Maracaibo and the surrounding region.",
-        "Karpowership said electricity deliveries would start once grid connection works and commissioning were completed."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-0CAF16B617",
-      "title": "Peter Döhle picks up modern handy bulker",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/peter-dohle-picks-up-modern-handy-bulker/",
-      "publishedAt": "2026-12-20T20:04:21Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "china"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Super-Dry-handy-bulker-David-Mathew-Marine-Traffic-300x180.jpg",
-      "summary": "German shipowner Peter Döhle Schiffahrts has emerged as the buyer of a modern Japanese-built handymax previously operated by Greece’s DryDel Shipping, according to shipping market reports. The Hamburg-based outfit has taken over the 2026-built Super Dry, now trading as the Stellar Warrior under the Portuguese flag....",
-      "body": "Containers Dry Cargo Europe Peter Döhle picks up modern handy bulker Adis Ajdin December 21, 2026 0 100 1 minute read David Mathew / Marine Traffic David Mathew / Marine Traffic German shipowner Peter Döhle Schiffahrts has emerged as the buyer of a modern Japanese-built handymax previously operated by Greece’s DryDel Shipping, according to shipping market reports. The Hamburg-based outfit has taken over the 2026-built Super Dry , now trading as the Stellar Warrior under the Portuguese flag. Classification society ClassNK lists Peter Döhle as the manager of the 42,809 dwt vessel, with Stellar Warrior Company Limited registered as its owner. Built at Oshima Shipbuilding in Japan, the vessel joined the Costas Delaportas-led DryDel fleet in March this year. No transaction price has emerged. Better known for its extensive containership interests, Peter Döhle has also been investing in dry bulk tonnage, having picked up two modern kamsarmaxes last year. The transaction comes shortly after DryDel made its first move into the container shipping sector, booking two firm 3,200 teu newbuildings and two options at China’s Hengli Shipbuilding. The Greek owner also has a substantial Japanese bulker newbuilding programme spanning the handysize, ultramax, kamsarmax and capesize segments, with its four capesize newbuilds at Namura Shipbuilding fixed to Japan’s K Line for five years each. Tags Germany Adis Ajdin December 21, 2026 0 100 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Hamburg-based outfit has taken over the 2026-built Super Dry , now trading as the Stellar Warrior under the Portuguese flag.",
-        "Classification society ClassNK lists Peter Döhle as the manager of the 42,809 dwt vessel, with Stellar Warrior Company Limited registered as its owner.",
-        "Built at Oshima Shipbuilding in Japan, the vessel joined the Costas Delaportas-led DryDel fleet in March this year."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-28DF4DE905",
       "title": "Melbourne Intermodal Terminal expands biosecurity services",
       "source": "Container News",
@@ -591,176 +617,6 @@
         "The approval enables eligible imported containers to move directly by rail from the Port of Melbourne to MIT, where they can undergo biosecurity inspections before continuing by road to their final regional destinations.",
         "Rural tailgate inspections are required for eligible imported sea containers destined for unpacking in rural areas, helping protect Australia’s agricultural sector against exotic pests and diseases.",
         "Under its Class 14.4 Approved Arrangement, ITC is recognised as a Biosecurity Industry Participant."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-6B24DB9B79",
-      "title": "COSCO lines up $1.2bn car carrier spree",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/cosco-lines-up-1-2bn-car-carrier-spree/",
-      "publishedAt": "2026-12-20T19:51:06Z",
-      "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "lng",
-        "port",
-        "china",
-        "shipyard"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2017/01/COSCO-car-carrier-e1658904096186-300x180.jpg",
-      "summary": "China’s COSCO Shipping Specialized Carriers has set aside up to RMB8.1bn ($1.21bn) for nine of the largest car carriers on the market. The Shanghai-listed arm of state-owned shipping giant COSCO has secured board approval for a series of LNG dual-fuel 11,000 ceu newbuildings at two domestic shipyards. Guangzhou...",
-      "body": "Greater China Operations COSCO lines up $1.2bn car carrier spree Adis Ajdin December 21, 2026 0 91 1 minute read China’s COSCO Shipping Specialized Carriers has set aside up to RMB8.1bn ($1.21bn) for nine of the largest car carriers on the market. The Shanghai-listed arm of state-owned shipping giant COSCO has secured board approval for a series of LNG dual-fuel 11,000 ceu newbuildings at two domestic shipyards. Guangzhou Shipyard International will build six of the vessels, with Fujian-based Xiamen Shipbuilding Industry taking the remaining three. The ships, costing up to RMB900m ($134.3m) each, are scheduled to enter service in 2029 and 2030. The investment will be made through wholly owned subsidiary Guangzhou Yuanhai Specialized Carriers or one of its affiliated companies. COSCO said the additional tonnage would support the overseas expansion of Chinese carmakers and underpin long-term shipping partnerships with major manufacturers. The company has put the projected internal rate of return on the investment at 6.2%, with a payback period of just over 14 years. The nine-ship programme will add a combined 99,000 ceu to COSCO’s car-carrying capacity. Adis Ajdin December 21, 2026 0 91 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Shanghai-listed arm of state-owned shipping giant COSCO has secured board approval for a series of LNG dual-fuel 11,000 ceu newbuildings at two domestic shipyards.",
-        "Guangzhou Shipyard International will build six of the vessels, with Fujian-based Xiamen Shipbuilding Industry taking the remaining three.",
-        "The ships, costing up to RMB900m ($134.3m) each, are scheduled to enter service in 2029 and 2030."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-34A6D60E55",
-      "title": "Keppel nets $470m from first leg of rig sell-off",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/keppel-nets-470m-from-first-leg-of-rig-sell-off/",
-      "publishedAt": "2026-12-20T19:50:19Z",
-      "category": "Shipping & Tankers",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "singapore"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2021/06/Keppel-yard-rigs-300x161.jpg",
-      "summary": "Singapore’s Keppel has completed the $957m sale of six working jackups to an offshore fund backed by US investment giant Apollo. Keppel subsidiary RigCo received about $940m at closing, with a further payment of up to $16m tied to the charter status of the rigs. Keppel and Apollo put up equal amounts of cash for …",
-      "body": "Americas Asia Offshore Keppel nets $470m from first leg of rig sell-off Bojan Lepic December 21, 2026 0 108 1 minute read Keppel Keppel Singapore’s Keppel has completed the $957m sale of six working jackups to an offshore fund backed by US investment giant Apollo. Keppel subsidiary RigCo received about $940m at closing, with a further payment of up to $16m tied to the charter status of the rigs. Keppel and Apollo put up equal amounts of cash for the purchase. After deducting its own contribution, Keppel said it had bagged about $470m from the deal. The six rig-owning companies have passed to a subsidiary of the Keppel Offshore Fund, in which Keppel retains a 50% stake. The rigs changing hands are the AD 110 , AD 120 , ADM 683 , ADM 684 , ADM 685 , and ADM 686 . RigCo recently secured a five-year bareboat charter extension worth around $51m for the AD 110 with Saudi Arabia’s Arabian Drilling, keeping the unit employed into 2030. Apollo-managed funds and affiliates committed $1.5bn to the fund in July under a plan covering up to 10 of Keppel’s legacy rigs. Four more rigs could follow in 2027 and 2028. RigCo has teamed up with Seatrium to complete the drillship Can Do , jackup Jasper and semisubs Nordic Winter and Nordic Spring . Tags Singapore United States Bojan Lepic December 21, 2026 0 108 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "Keppel subsidiary RigCo received about $940m at closing, with a further payment of up to $16m tied to the charter status of the rigs.",
-        "Keppel and Apollo put up equal amounts of cash for the purchase.",
-        "After deducting its own contribution, Keppel said it had bagged about $470m from the deal."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-61312331FC",
-      "title": "Equinor pushes ahead with Barents Sea FPSO plans",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/equinor-pushes-ahead-with-barents-sea-fpso-plans/",
-      "publishedAt": "2026-12-20T19:49:50Z",
-      "category": "Ports & Terminals",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port",
-        "shipyard"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://splash247.com/wp-content/uploads/2026/10/Wisting-FPSO-Aibel-300x190.jpg",
-      "summary": "Norwegian energy giant Equinor and its partners have agreed to move the Wisting oil project forward with an FPSO and a new pipeline that could also enable gas exports from the nearby Johan Castberg field. The line would carry gas from Wisting to Snøhvit via Johan Castberg in the Barents Sea. The two licence groups …",
-      "body": "Europe Offshore Equinor pushes ahead with Barents Sea FPSO plans Bojan Lepic December 21, 2026 0 68 1 minute read Aibel Aibel Norwegian energy giant Equinor and its partners have agreed to move the Wisting oil project forward with an FPSO and a new pipeline that could also enable gas exports from the nearby Johan Castberg field. The line would carry gas from Wisting to Snøhvit via Johan Castberg in the Barents Sea. The two licence groups will set up a joint venture for part of the gas infrastructure and submit a separate plan for its installation and operation. Wisting, some 310 km north of Hammerfest in 400 m of water, is Norway’s largest undeveloped oil discovery, with estimated recoverable resources of just under 500m barrels of oil equivalent. The partners have opted for a gas turbine to power the newbuild FPSO after ruling out a connection to shore on cost and technical grounds. They are still weighing up whether to fit carbon capture equipment on board. Aibel landed the front-end engineering and design contract for the topsides in October. In November, US engineering group KBR said its design for the hull and marine systems was ready to hand over to shipyards. Equinor and its partners plan to put the impact assessment out for public consultation towards the end of the second quarter of 2027, ahead of a final investment decision targeted for the end of the year. Equinor operates Wisting with 42.5%, alongside Aker BP (27.5%), Petoro (20%), and Inpex Idemitsu Norge (10%). Tags Norway Bojan Lepic December 21, 2026 0 68 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The line would carry gas from Wisting to Snøhvit via Johan Castberg in the Barents Sea.",
-        "The two licence groups will set up a joint venture for part of the gas infrastructure and submit a separate plan for its installation and operation.",
-        "Wisting, some 310 km north of Hammerfest in 400 m of water, is Norway’s largest undeveloped oil discovery, with estimated recoverable resources of just under 500m barrels of oil equivalent."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-11D86B1721",
-      "title": "Skyborn set to replace Ørsted on 1GW Polish offshore wind project",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/skyborn-set-to-replace-orsted-on-1gw-polish-offshore-wind-project/",
-      "publishedAt": "2026-12-20T19:48:00Z",
-      "category": "Ports & Terminals",
-      "region": "Baltic Sea & Northern Europe",
-      "regions": [
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        57.5,
-        19.5
-      ],
-      "navarea": "I",
-      "image": "https://splash247.com/wp-content/uploads/2023/08/Orsted-logo-300x180.jpg",
-      "summary": "Danish offshore wind giant Ørsted has agreed to sell its 50% stake in Poland’s 1,045MW Baltica 3 project to joint venture partner PGE, which has already lined up a buyer for the holding. The Polish utility said it had signed a separate deal to sell the entire stake to Skyborn Renewables, part of BlackRock’s Global …",
-      "body": "Europe Offshore Renewables Skyborn set to replace Ørsted on 1GW Polish offshore wind project Bojan Lepic December 21, 2026 0 62 1 minute read Ørsted Ørsted Danish offshore wind giant Ørsted has agreed to sell its 50% stake in Poland’s 1,045MW Baltica 3 project to joint venture partner PGE, which has already lined up a buyer for the holding. The Polish utility said it had signed a separate deal to sell the entire stake to Skyborn Renewables, part of BlackRock’s Global Infrastructure Partners portfolio. Ørsted expects to close its sale in the first quarter of 2027 at around book value. No price was disclosed. Skyborn’s entry requires clearance from Poland’s competition watchdog. Ørsted and PGE teamed up in 2021, when they saw scope to have Baltica 3 up and running as early as 2026. The pair have spent several years reworking the project after economic conditions deteriorated following the award of a contract for difference. PGE now aims to take a final investment decision with Skyborn in the first quarter of 2029 and start commercial operations in 2032. The partners have until the end of that year to bring the wind farm online to retain the support contract. Ørsted will remain PGE’s partner on the 1.5GW Baltica 2 project, where Van Oord has completed the monopile installation campaign. First power is due in the second quarter of 2027. Tags Denmark Germany Offshore Wind Poland Bojan Lepic December 21, 2026 0 62 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Polish utility said it had signed a separate deal to sell the entire stake to Skyborn Renewables, part of BlackRock’s Global Infrastructure Partners portfolio.",
-        "Ørsted expects to close its sale in the first quarter of 2027 at around book value.",
-        "Skyborn’s entry requires clearance from Poland’s competition watchdog."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-2F17927167",
-      "title": "Prysmian gets green light for $749m Mallorca cable deal",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/prysmian-gets-green-light-for-749m-mallorca-cable-deal/",
-      "publishedAt": "2026-12-20T19:47:00Z",
-      "category": "Shipping & Tankers",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "shipping",
-        "singapore"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2021/03/Prysmian-Leonardo-Da-Vinci-300x190.jpg",
-      "summary": "Italian cable giant Prysmian has secured the go-ahead from Spanish grid operator Red Eléctrica to lay a second subsea power link between mainland Spain and Mallorca. The Milan-listed company said it would add around €700m ($749m) to its orderbook after receiving the notice to proceed for the Peninsula–Baleares 2...",
-      "body": "Europe Offshore Prysmian gets green light for $749m Mallorca cable deal Bojan Lepic December 21, 2026 0 47 1 minute read Prysmian Group Prysmian Group Italian cable giant Prysmian has secured the go-ahead from Spanish grid operator Red Eléctrica to lay a second subsea power link between mainland Spain and Mallorca. The Milan-listed company said it would add around €700m ($749m) to its orderbook after receiving the notice to proceed for the Peninsula–Baleares 2 project. Prysmian received the original letter of award in July 2024, when it valued the job at more than €500m ($535m). The scope covers the design, manufacture, installation and testing of the high-voltage direct current system, both offshore and on land, as well as fibre-optic links for communications and monitoring. The 400MW interconnector will run from the Fadrell converter station in Castellón to Sant Martí in Mallorca. Spanish permitting documents put the subsea stretch at around 392 km, with the cables coming ashore near Alcúdia in the north of the island. Prysmian also worked on the first mainland connection, which entered service in 2012 and includes a 237 km subsea crossing from Sagunto to Santa Ponsa. Red Eléctrica estimates the two links together could meet 65% of electricity demand across the Balearic Islands. Tags Italy Spain Bojan Lepic December 21, 2026 0 47 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Milan-listed company said it would add around €700m ($749m) to its orderbook after receiving the notice to proceed for the Peninsula–Baleares 2 project.",
-        "Prysmian received the original letter of award in July 2024, when it valued the job at more than €500m ($535m).",
-        "The scope covers the design, manufacture, installation and testing of the high-voltage direct current system, both offshore and on land, as well as fibre-optic links for communications and monitoring."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -919,7 +775,6 @@
         "Japan & Korea"
       ],
       "tags": [
-        "lng",
         "container",
         "port",
         "singapore"
@@ -931,7 +786,7 @@
       "navarea": "XI",
       "image": "https://container-news.com/wp-content/uploads/2026/02/YM-Willpower-300x200.jpg",
       "summary": "Yang Ming and Korea Marine Transport Co. (KMTC) are adjusting their respective intra-Asia service networks through changes to their slot-chartering arrangements, according to the latest report from Dynaliners. From January 2027, Yang Ming will take slots on the Manila–Singapore leg of the Philippines Express (PHX)...",
-      "body": "Services Sticky News Yang Ming and KMTC adjust intra-Asia slot arrangements December 20, 2026 Facebook X WhatsApp Linkedin Email YM WILLPOWER, a 15,500 TEU LNG dual-fuel container vessel owned by Yang Ming Marine Transport Corporation, delivered from Hyundai Heavy Industries and now under Synergy Marine Group’s technical management. Yang Ming and Korea Marine Transport Co. (KMTC) are adjusting their respective intra-Asia service networks through changes to their slot-chartering arrangements, according to the latest report from Dynaliners. From January 2027, Yang Ming will take slots on the Manila–Singapore leg of the Philippines Express (PHX) service jointly operated by Ocean Network Express (ONE) and Samudera. The service deploys two containerships with capacities of approximately 2,500 TEU each. Although Subic Bay is included in the PHX service rotation, the port will not form part of Yang Ming’s slot arrangement. Meanwhile, KMTC will discontinue its slot-chartering arrangement on SITC’s intra-Far East VTX3 service, which the South Korean carrier currently markets under the same service designation. The VTX3 service follows the port rotation below: Shenzhen (Shekou) – Nagoya – Tokyo – Yokohama – Shanghai – Wenzhou – Laem Chabang – Ho Chi Minh – Shenzhen (Shekou). The two developments reflect separate adjustments to the carriers’ regional service portfolios, with Yang Ming expanding its Philippines–Singapore coverage and KMTC withdrawing from an existing slot arrangement. TAGS KMTC one Samudera SITC Yang MIng Facebook X WhatsApp Linkedin Email Previous article Maersk’s Aliança expands Brazilian cabotage network through Norcoast Next article Northern Sea Route container traffic grows but Asia–Europe trade remains limited Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "body": "Yang Ming and Korea Marine Transport Co. (KMTC) are adjusting their respective intra-Asia service networks through changes to their slot-chartering arrangements, according to the latest report from Dynaliners. From January 2027, Yang Ming will take slots on the Manila–Singapore leg of the Philippines Express (PHX) service jointly operated by Ocean Network Express (ONE) and Samudera. The service deploys two containerships with capacities of approximately 2,500 TEU each. Although Subic Bay is included in the PHX service rotation, the port will not form part of Yang Ming’s slot arrangement. Meanwhile, KMTC will discontinue its slot-chartering arrangement on SITC’s intra-Far East VTX3 service, which the South Korean carrier currently markets under the same service designation. The VTX3 service follows the port rotation below: Shenzhen (Shekou) – Nagoya – Tokyo – Yokohama – Shanghai – Wenzhou – Laem Chabang – Ho Chi Minh – Shenzhen (Shekou). The two developments reflect separate adjustments to the carriers’ regional service portfolios, with Yang Ming expanding its Philippines–Singapore coverage and KMTC withdrawing from an existing slot arrangement.",
       "takeaways": [
         "Yang Ming and Korea Marine Transport Co.",
         "(KMTC) are adjusting their respective intra-Asia service networks through changes to their slot-chartering arrangements, according to the latest report from Dynaliners.",
@@ -1015,103 +870,29 @@
       "sourceRegion": "Europe / Liner & Ports",
       "url": "https://container-news.com/zim-adds-phuoc-an-port-call-to-z7s-service/",
       "publishedAt": "2026-12-20T08:34:14Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
+      "category": "Ports & Terminals",
+      "region": "US East Coast & New York",
       "regions": [
-        "Red Sea & Bab el-Mandeb",
         "US East Coast & New York",
         "Singapore & Malacca Strait"
       ],
       "tags": [
-        "container",
         "port",
-        "red sea",
         "singapore",
-        "china"
+        "imo"
       ],
       "coords": [
-        13.5,
-        42.8
+        40.5,
+        -73.95
       ],
-      "navarea": "IX",
+      "navarea": "IV",
       "image": "https://container-news.com/wp-content/uploads/2026/12/ZIM-NORFOLK-300x169.jpg",
       "summary": "ZIM is set to revise the rotation of its ZIM Seven Star Express (Z7S) service, introducing a call at Dong Nai’s Phuoc An Port in Vietnam, effective from 16 January 2027. According to Dynaliners, the revised itinerary will replace one of the service’s two Singapore calls with Phuoc An, while retaining Singapore on the...",
-      "body": "Services Top Right ZIM adds Phuoc An port call to Z7S service December 20, 2026 Facebook X WhatsApp Linkedin Email ZIM NORFOLK; Source: VesselFinder Photo by LOVESHIP ZIM is set to revise the rotation of its ZIM Seven Star Express (Z7S) service, introducing a call at Dong Nai’s Phuoc An Port in Vietnam, effective from 16 January 2027. According to Dynaliners, the revised itinerary will replace one of the service’s two Singapore calls with Phuoc An, while retaining Singapore on the leg towards the US East Coast. The updated port rotation will be: Laem Chabang – Yantian – Haiphong – Cai Mep – Singapore – New York – Baltimore – Norfolk – Vizhinjam – Dong Nai (Phuoc An) – Laem Chabang. The adjustment expands the service’s coverage in Vietnam, adding Phuoc An alongside its existing calls at Haiphong and Cai Mep. TAGS Zim Integrated Shipping Services Facebook X WhatsApp Linkedin Email Previous article Yang Ming expands China–Red Sea coverage through slot agreement Next article European Commission approves first Indian ship recycling facilities Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "body": "ZIM is set to revise the rotation of its ZIM Seven Star Express (Z7S) service, introducing a call at Dong Nai’s Phuoc An Port in Vietnam, effective from 16 January 2027. According to Dynaliners, the revised itinerary will replace one of the service’s two Singapore calls with Phuoc An, while retaining Singapore on the leg towards the US East Coast. The updated port rotation will be: Laem Chabang – Yantian – Haiphong – Cai Mep – Singapore – New York – Baltimore – Norfolk – Vizhinjam – Dong Nai (Phuoc An) – Laem Chabang. The adjustment expands the service’s coverage in Vietnam, adding Phuoc An alongside its existing calls at Haiphong and Cai Mep.",
       "takeaways": [
+        "ZIM is set to revise the rotation of its ZIM Seven Star Express (Z7S) service, introducing a call at Dong Nai’s Phuoc An Port in Vietnam, effective from 16 January 2027.",
         "According to Dynaliners, the revised itinerary will replace one of the service’s two Singapore calls with Phuoc An, while retaining Singapore on the leg towards the US East Coast.",
-        "The updated port rotation will be: Laem Chabang – Yantian – Haiphong – Cai Mep – Singapore – New York – Baltimore – Norfolk – Vizhinjam – Dong Nai (Phuoc An) – Laem Chabang.",
-        "The adjustment expands the service’s coverage in Vietnam, adding Phuoc An alongside its existing calls at Haiphong and Cai Mep."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-F1B7210647",
-      "title": "Yang Ming expands China–Red Sea coverage through slot agreement",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/yang-ming-expands-china-red-sea-coverage-through-slot-agreement/",
-      "publishedAt": "2026-12-20T06:30:52Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med",
-        "China & East Asia"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "red sea",
-        "china"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2025/05/Yang-Ming-vessel-300x169.jpg",
-      "summary": "Yang Ming is set to expand its service coverage between China and the Red Sea through a new slot arrangement, effective from January 2027. The Taiwanese carrier will take slots on the RES/CRX service jointly operated by CU Lines and Zhonggu Logistics, according to information published by Dynaliners. The weekly...",
-      "body": "Yang Ming is set to expand its service coverage between China and the Red Sea through a new slot arrangement, effective from January 2027. The Taiwanese carrier will take slots on the RES/CRX service jointly operated by CU Lines and Zhonggu Logistics, according to information published by Dynaliners. The weekly service is operated by eight containerships with capacities ranging from 1,700 to 4,600 TEU. The port rotation is as follows: Shanghai – Ningbo – Nansha – Jeddah – Aqaba – Sokhna – Shanghai. The slot arrangement will provide Yang Ming with additional connectivity between major Chinese ports and Red Sea gateways in Saudi Arabia, Jordan and Egypt.",
-      "takeaways": [
-        "Yang Ming is set to expand its service coverage between China and the Red Sea through a new slot arrangement, effective from January 2027.",
-        "The Taiwanese carrier will take slots on the RES/CRX service jointly operated by CU Lines and Zhonggu Logistics, according to information published by Dynaliners.",
-        "The weekly service is operated by eight containerships with capacities ranging from 1,700 to 4,600 TEU."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-AA219E3177",
-      "title": "CMA CGM adds Port Said and revises EPIC service rotation",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/cma-cgm-adds-port-said-and-revises-epic-service-rotation/",
-      "publishedAt": "2026-12-20T04:23:51Z",
-      "category": "Ports & Terminals",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med",
-        "Rotterdam & North Sea"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-3.02.54-PM-1.jpeg-300x200.jpg",
-      "summary": "CMA CGM has revised its Europe Pakistan India Consortium (EPIC) service, connecting North Europe with the Middle East and the Indian subcontinent. According to the latest report from Dynaliners, the carrier has replaced Tangier with Algeciras and introduced a westbound call at Port Said in Egypt. Under the revised...",
-      "body": "CMA CGM has revised its Europe Pakistan India Consortium (EPIC) service, connecting North Europe with the Middle East and the Indian subcontinent. According to the latest report from Dynaliners, the carrier has replaced Tangier with Algeciras and introduced a westbound call at Port Said in Egypt. Under the revised itinerary, Algeciras will be served in both directions. The adjustments follow the earlier reinstatement of Karachi in Pakistan, replacing Colombo in Sri Lanka. The updated port rotation is as follows: Southampton – Rotterdam – Hamburg – Antwerp – Le Havre – Algeciras – Jeddah – Duqm – Nhava Sheva – Mundra – Karachi – Jeddah – Port Said – Algeciras – Southampton. The revised rotation introduces additional connectivity through Egypt while maintaining direct links between Northern Europe, the Middle East, India and Pakistan.",
-      "takeaways": [
-        "CMA CGM has revised its Europe Pakistan India Consortium (EPIC) service, connecting North Europe with the Middle East and the Indian subcontinent.",
-        "According to the latest report from Dynaliners, the carrier has replaced Tangier with Algeciras and introduced a westbound call at Port Said in Egypt.",
-        "Under the revised itinerary, Algeciras will be served in both directions."
+        "The updated port rotation will be: Laem Chabang – Yantian – Haiphong – Cai Mep – Singapore – New York – Baltimore – Norfolk – Vizhinjam – Dong Nai (Phuoc An) – Laem Chabang."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1689,44 +1470,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-8F96E3BA0E",
-      "title": "2026: The year shipping monetised mayhem",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
-      "publishedAt": "2026-12-18T09:55:00Z",
-      "category": "Weather & Cyclones",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "container",
-        "port",
-        "hormuz",
-        "suez"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Picture-of-the-year-2026-300x169.jpg",
-      "summary": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s accession to the World Trade Organization in December...",
-      "body": "Containers Contributions Dry Cargo Environment Gas Operations Ports and Logistics Regulatory Shipyards Tankers Tech 2026: The year shipping monetised mayhem Sam Chambers December 18, 2026 2 1,979 6 minutes read Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s accession to the World Trade Organization in December 2001. The collapse of Lehman Brothers in September 2008. The arrival of covid in March 2020. Russia’s invasion of Ukraine in February 2022. I would argue that February 28, 2026 deserves a place alongside them. The US and Israeli attacks on Iran, followed by the effective closure of the Strait of Hormuz, changed the economics of shipping almost overnight. What followed was a freight market beyond the wildest dreams of most shipowners. In October, the ClarkSea Index reached $84,951 a day, roughly 68% above its previous historical peak, recorded at the height of the Chinese supercycle in 2007. We witnessed tanker earnings assessments requiring seven digits. Clarksons valued a five-year-old VLCC at $215m, against $131m for a newbuilding. Even a 15-year-old VLCC was assessed at $160m. I never thought I would see numbers like these. What makes the current boom so remarkable is that it has not been driven by spectacular global economic growth. Quite the opposite. The great shipping supercycle of the 2000s was built on globalisation. The extraordinary shipping markets of the 2020s have increasingly been built on the fragmentation of globalisation. And 2026 has been the most extreme manifestation of that. Shipping is essentially selling distance, and the world has become a much bigger place. Cargoes are travelling further, vessels are waiting longer, trading routes are being redrawn and enormous amounts of capacity are being absorbed by geopolitical disruption. Shipping is monetising inefficiency on an industrial scale. Hats off to Ga-Hyun Chung and Gianluigi Aponte, the heads of Sinokor and MSC, respectively, for their inspired timing in the VLCC and container markets. But what happens when some of this geopolitical disruption eventually disappears? What happens if Hormuz returns to normal, Suez becomes the default route again and the Black Sea enjoys something approaching peace? Shipping has a habit of mistaking a favourable market for individual business genius. That often leads to ships being ordered at precisely the wrong moment. And, my goodness, have owners been ordering. The containership orderbook now stands at half the existing fleet. More than 6m teu is scheduled for delivery in 2028 alone. Tanker ordering is running at levels not witnessed in decades, while China’s shipyards are expanding at a quite extraordinary pace with Hengli’s expansion in Dalian being one of the stories of the year. At our Maritime CEO Forum in Monaco , Star Bulk’s Milena Pappas described the return of dormant Chinese shipyards as zombies coming back from the dead. Some new yards are apparently asking owners to source their own engines. Clarksons is tracking around 225 shipyard expansion projects worldwide, more than three-quarters of them in China. Anyone who lived through 2008 should be experiencing at least a mild sense of déjà vu. The difference this time is that so much of today’s vessel demand is predicated on a dislocated world. We are building ships for a particular geopolitical moment. The question is whether that moment will still exist when they deliver. Even more extraordinary is that this shipbuilding boom is happening alongside the longest sustained ship recycling depression in more than half a century. Nearly 20% of the global merchant fleet is now aged 20 or older, compared with just 12% in 2021. Less than 0.5% of global tonnage has been scrapped annually for five consecutive years. Never has it been so lucrative to own a ship while being so perilous to work on one We spend endless hours discussing the futuristic ships of 2050 while paying insufficient attention to the condition of the ships built in 2005 that are still trading today. It is a subject with enormous ramifications for safety, insurance, crewing, classification and environmental performance. Another feature of 2026 that fascinates me is the way the global merchant fleet is ceasing to operate as one truly global fleet. At Splash Singapore, Norden boss Jan Rindbo described how shipping is fragmenting into smaller pools of tonnage. Sanctions, environmental regulations, geopolitical allegiances, ship age restrictions and charterer requirements increasingly determine which vessels are eligible to carry which cargoes. We might have enough ships globally on paper, but that does not necessarily mean we have enough suitable ships for a particular trade. It is a profound change that challenges some of the most basic assumptions underpinning traditional shipping market forecasts. Yet amid all the war-related headlines, one of the most significant developments of the year has been taking place thousands of miles from the Middle East. Guinea is rapidly becoming a dry bulk superpower. The Simandou iron ore project, which started exporting late last year, has transformed the country’s place in maritime trade. In October, Guinea overtook South Africa to become the world’s third-largest seaborne iron ore exporter. Guinea accounted for just 3% of global iron ore cargo volumes that month but 6% of tonne-mile demand. The voyage from Guinea to China is more than three times the distance of the equivalent trade from Western Australia. With Simandou ultimately targeting annual production of 120m tonnes, this is a genuinely structural change in shipping geography. There is an interesting geopolitical dimension too. China is not simply buying the iron ore. Chinese companies are involved in the mines, railways, ports, financing and ships needed to transport it. On the environmental front, 2026 has been something of a lost year. The failure to adopt the IMO’s Net-Zero Framework has left shipowners facing some enormously expensive investment decisions without a clear regulatory roadmap. Technology, by contrast, is advancing at a breathtaking pace. Artificial intelligence, robotics, autonomous navigation and near-ubiquitous connectivity are beginning to change the economics of running ships. I have become much more convinced of AI’s practical significance over the past year. Not so long ago, much of the maritime AI conversation struck me as marketing. Today, through our own experience at Splash and the developments we cover at SplashTech , it is becoming clear that established working practices are being rewritten. I suspect AI will transform shipping offices long before it eliminates crews at sea. For us at Splash , 2026 has been a transformational year too. We have expanded our editorial coverage with SplashTech , Splash Ports , Splash Cruise and Splash Crew , alongside the main site, while launching Splash Singapore and continuing to develop Geneva Dry . We’ve already welcomed more than a million extra visitors to Splash compared to the full year total in 2025, no mean achievement in an era where AI is sorely hitting viewing figures at many news organisations around the world. Of all the contributions we published this year, one stands out. Captain Mohit Kohli’s Master under fire: Inside a merchant ship trapped in the Gulf war zone was a powerful first-hand account of a master attempting to keep his crew safe as missiles and drones turned a commercial shipping route into a battlefield. It brought home the enormous disparity between the fortunes of those who own ships and the experiences of those who work on them. One of the industry’s great contradictions is that shipping’s financial prosperity has not translated into anything resembling a golden age for seafaring. There’s a demographic timebomb waiting out at sea. So where does all this leave us heading into 2027? I was amused by BRS’s latest tanker market report, aptly titled Forecasting the unforecastable . The shipbroker presented three scenarios for average VLCC earnings on the Gulf of Oman-China route next year: $30,000, $260,000 and $800,000 a day. When your lowest and highest projections for the same ship differ by a factor of nearly 27, perhaps it is time to put away the Excel spreadsheet and start studying international relations. I would love to play a game of stick the tail on the donkey with shipping analysts at the moment. Shipping is monetising inefficiency on an industrial scale I began my career just as China was joining the WTO. I subsequently witnessed the greatest shipping supercycle in history, its spectacular collapse, a lost decade and the pandemic’s quite bonkers freight markets. This year feels every bit as significant as any of those periods. What makes the 2020s different is that several assumptions underpinning modern merchant shipping are being challenged simultaneously: freedom of navigation, globalisation, the availability of cheap marine fuels, the political neutrality of merchant ships and even the nature of the global fleet itself. I remain enormously optimistic about shipping’s long-term relevance. The industry has an extraordinary ability to adapt to whatever the world throws at it. I am considerably less optimistic about the world in which shipping is operating. The industry’s greatest commercial challenge now is working out how much of its prosperity is structural and how much is simply a war premium. I would rather be reporting on a freight market driven by prosperity than one driven by missiles. Never has it been so lucrative to own a ship while being so perilous to work on one. Splash journalists will continue to update all sites through to the end of the year, with regular newsletters now taking a short holiday through to the start of 2027. And with that, the final thoughts go to our cartoonist, The Freaky Wave . Sam Chambers December 18, 2026 2 1,979 6 minutes read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "When maritime historians eventually look back at the first quarter of this century, certain dates will stand out.",
-        "China’s accession to the World Trade Organization in December 2001.",
-        "The collapse of Lehman Brothers in September 2008."
-      ],
-      "readingMinutes": 9,
-      "readMinutes": 9
-    },
-    {
       "id": "SN-FEC8802AC4",
       "title": "Mawani adds Red Sea express service at Jeddah Islamic Port",
       "source": "Seatrade Maritime",
@@ -1989,6 +1732,39 @@
         "Sanctions on Georgian Oil Refinery Lifted After Diversifying Away From Russian Crude Maritime Activity Reports, Inc.",
         "After the restrictions were announced, BSP began importing Kazakh crude and since the end of August has imported only from Libya in four shipments totalling approximately 352,000 tons, a company spokeswoman said.",
         "Kulevi started operations in October 2025 with an initial processing capacity of 1.2 million metric tons (mmt) a year."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-82B91CDB59",
+      "title": "Flurry of attacks may mark record day in Middle East conflict",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict",
+      "publishedAt": "2026-12-17T14:23:58Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf"
+      ],
+      "tags": [
+        "tanker",
+        "hormuz"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blta10ab41cd953e1c5/69a85964ae1ef29ce6143db3/Gulf-strait-of-Hormuz-Credit-NASA.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Up to eight tankers targeted in a single day in the Arabian Gulf, Strait of Hormuz and Gulf of Oman.",
+      "body": "Up to eight tankers targeted in a single day in the Arabian Gulf, Strait of Hormuz and Gulf of Oman.",
+      "takeaways": [
+        "Up to eight tankers targeted in a single day in the Arabian Gulf, Strait of Hormuz and Gulf of Oman.",
+        "Operational Area: Strait of Hormuz & Persian Gulf.",
+        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
       ],
       "readingMinutes": 2,
       "readMinutes": 2

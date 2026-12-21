@@ -1,90 +1,28 @@
 {
-  "synopticCycle": "2300 UTC",
-  "lastSyncUtc": "2026-12-20T23:06:45.754226+00:00",
+  "synopticCycle": "0400 UTC",
+  "lastSyncUtc": "2026-12-21T04:14:51.241398+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
-    {
-      "id": "IO952026",
-      "name": "Invest 95I",
-      "shortName": "95I",
-      "category": "Tropical Disturbance (Active Invest)",
-      "center": [
-        5.5,
-        84.2
-      ],
-      "centralPressure": 1009,
-      "maxWinds": 30,
-      "gusts": 39,
-      "movement": "SSW at 5 kts",
-      "dangerRadiusNm": 65,
-      "forecastTrack": [
-        {
-          "tau": 12,
-          "coords": [
-            4.6,
-            84.0
-          ],
-          "winds": 35,
-          "radiusNm": 45
-        },
-        {
-          "tau": 24,
-          "coords": [
-            4.2,
-            83.7
-          ],
-          "winds": 40,
-          "radiusNm": 60
-        },
-        {
-          "tau": 36,
-          "coords": [
-            4.1,
-            83.5
-          ],
-          "winds": 45,
-          "radiusNm": 75
-        },
-        {
-          "tau": 48,
-          "coords": [
-            4.0,
-            83.8
-          ],
-          "winds": 50,
-          "radiusNm": 90
-        },
-        {
-          "tau": 60,
-          "coords": [
-            4.1,
-            84.2
-          ],
-          "winds": 55,
-          "radiusNm": 105
-        }
-      ]
-    },
     {
       "id": "SH942026",
       "name": "Invest 94S",
       "shortName": "94S",
       "category": "Tropical Disturbance (Active Invest)",
       "center": [
-        -13.4,
-        52.8
+        -9.0,
+        -147.6
       ],
-      "centralPressure": 1008,
+      "centralPressure": 1001,
       "maxWinds": 25,
       "gusts": 32,
-      "movement": "NW at 6 kts",
+      "movement": "NNW at 6 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -12.7,
-            51.8
+            -8.0,
+            -148.2
           ],
           "winds": 30,
           "radiusNm": 45
@@ -92,8 +30,8 @@
         {
           "tau": 24,
           "coords": [
-            -11.9,
-            51.1
+            -8.8,
+            -147.6
           ],
           "winds": 35,
           "radiusNm": 60
@@ -101,8 +39,8 @@
         {
           "tau": 36,
           "coords": [
-            -11.2,
-            50.6
+            -9.4,
+            -147.8
           ],
           "winds": 40,
           "radiusNm": 75
@@ -110,8 +48,8 @@
         {
           "tau": 48,
           "coords": [
-            -10.5,
-            50.3
+            -9.6,
+            -148.2
           ],
           "winds": 45,
           "radiusNm": 90
@@ -120,7 +58,7 @@
           "tau": 60,
           "coords": [
             -9.8,
-            49.8
+            -148.1
           ],
           "winds": 50,
           "radiusNm": 105
@@ -137,9 +75,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 4.7,
+      "waveHeight": 5.0,
       "swellPeriod": 9,
-      "swellDir": "W"
+      "swellDir": "WNW"
     },
     {
       "id": "W2",
@@ -150,39 +88,18 @@
       ],
       "radiusNm": 300,
       "waveHeight": 2.5,
-      "swellPeriod": 10,
-      "swellDir": "SW"
-    },
-    {
-      "id": "WS1",
-      "name": "95I Cyclonic Wave Field",
-      "center": [
-        5.5,
-        84.2
-      ],
-      "radiusNm": 150,
-      "waveHeight": 2.5,
       "swellPeriod": 9,
-      "swellDir": "NE"
+      "swellDir": "SW"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 1009,
-      "name": "Invest 95I Core Low",
-      "coords": [
-        5.5,
-        84.2
-      ]
-    },
-    {
-      "type": "L",
-      "value": 1008,
+      "value": 1001,
       "name": "Invest 94S Core Low",
       "coords": [
-        -13.4,
-        52.8
+        -9.0,
+        -147.6
       ]
     },
     {
@@ -216,19 +133,10 @@
   "windVectors": [
     {
       "coords": [
-        5.8,
-        84.5
+        -8.7,
+        -147.3
       ],
-      "dir": 200,
-      "speed": 30,
-      "label": "30 kts (95I)"
-    },
-    {
-      "coords": [
-        -13.1,
-        53.1
-      ],
-      "dir": 200,
+      "dir": 160,
       "speed": 25,
       "label": "25 kts (94S)"
     }
