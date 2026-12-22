@@ -1,8 +1,88 @@
 {
-  "synopticCycle": "0300 UTC",
-  "lastSyncUtc": "2026-12-22T03:02:47.929922+00:00",
+  "synopticCycle": "1100 UTC",
+  "lastSyncUtc": "2026-12-22T11:02:35.327267+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
+    {
+      "id": "SH-08",
+      "name": "Tropical Storm EIGHT",
+      "shortName": "Eight",
+      "category": "Tropical Storm (JTWC)",
+      "center": [
+        -10.3,
+        -147.0
+      ],
+      "centralPressure": 1000,
+      "maxWinds": 35,
+      "gusts": 44,
+      "movement": "SSW at 6 kts",
+      "dangerRadiusNm": 65,
+      "forecastTrack": [
+        {
+          "tau": 12,
+          "coords": [
+            -11.4,
+            -147.6
+          ],
+          "winds": 50,
+          "radiusNm": 56
+        },
+        {
+          "tau": 24,
+          "coords": [
+            -12.6,
+            -148.4
+          ],
+          "winds": 60,
+          "radiusNm": 73
+        },
+        {
+          "tau": 36,
+          "coords": [
+            -13.7,
+            -149.0
+          ],
+          "winds": 65,
+          "radiusNm": 90
+        },
+        {
+          "tau": 48,
+          "coords": [
+            -14.7,
+            -149.3
+          ],
+          "winds": 60,
+          "radiusNm": 107
+        },
+        {
+          "tau": 60,
+          "coords": [
+            -15.6,
+            -149.7
+          ],
+          "winds": 50,
+          "radiusNm": 124
+        },
+        {
+          "tau": 72,
+          "coords": [
+            -16.3,
+            -150.1
+          ],
+          "winds": 40,
+          "radiusNm": 140
+        },
+        {
+          "tau": 84,
+          "coords": [
+            -17.0,
+            -150.5
+          ],
+          "winds": 25,
+          "radiusNm": 157
+        }
+      ]
+    },
     {
       "id": "SH942026",
       "name": "Invest 94S",
@@ -15,14 +95,14 @@
       "centralPressure": 1002,
       "maxWinds": 30,
       "gusts": 39,
-      "movement": "SSE at 1 kts",
+      "movement": "SSE at 7 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -10.1,
-            -147.2
+            -11.3,
+            -146.9
           ],
           "winds": 35,
           "radiusNm": 45
@@ -30,8 +110,8 @@
         {
           "tau": 24,
           "coords": [
-            -10.5,
-            -147.4
+            -11.4,
+            -147.5
           ],
           "winds": 40,
           "radiusNm": 60
@@ -39,8 +119,8 @@
         {
           "tau": 36,
           "coords": [
-            -11.1,
-            -147.5
+            -12.0,
+            -148.2
           ],
           "winds": 45,
           "radiusNm": 75
@@ -48,8 +128,8 @@
         {
           "tau": 48,
           "coords": [
-            -11.8,
-            -147.7
+            -12.3,
+            -149.0
           ],
           "winds": 50,
           "radiusNm": 90
@@ -57,8 +137,8 @@
         {
           "tau": 60,
           "coords": [
-            -12.5,
-            -148.0
+            -12.6,
+            -149.5
           ],
           "winds": 55,
           "radiusNm": 105
@@ -75,9 +155,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 3.6,
+      "waveHeight": 4.8,
       "swellPeriod": 9,
-      "swellDir": "W"
+      "swellDir": "WSW"
     },
     {
       "id": "W2",
@@ -88,11 +168,23 @@
       ],
       "radiusNm": 300,
       "waveHeight": 2.5,
-      "swellPeriod": 8,
-      "swellDir": "SW"
+      "swellPeriod": 6,
+      "swellDir": "N"
     },
     {
       "id": "WS1",
+      "name": "Eight Cyclonic Wave Field",
+      "center": [
+        -10.3,
+        -147.0
+      ],
+      "radiusNm": 150,
+      "waveHeight": 2.6,
+      "swellPeriod": 9,
+      "swellDir": "NNW"
+    },
+    {
+      "id": "WS2",
       "name": "94S Cyclonic Wave Field",
       "center": [
         -9.9,
@@ -101,10 +193,19 @@
       "radiusNm": 150,
       "waveHeight": 2.5,
       "swellPeriod": 10,
-      "swellDir": "N"
+      "swellDir": "NNW"
     }
   ],
   "pressureCenters": [
+    {
+      "type": "L",
+      "value": 1000,
+      "name": "Tropical Storm EIGHT Core Low",
+      "coords": [
+        -10.3,
+        -147.0
+      ]
+    },
     {
       "type": "L",
       "value": 1002,
@@ -143,6 +244,15 @@
     }
   ],
   "windVectors": [
+    {
+      "coords": [
+        -10.0,
+        -146.7
+      ],
+      "dir": 160,
+      "speed": 35,
+      "label": "35 kts (Eight)"
+    },
     {
       "coords": [
         -9.6,
