@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "1200 UTC",
-  "lastSyncUtc": "2026-12-23T12:07:09.593978+00:00",
+  "synopticCycle": "1900 UTC",
+  "lastSyncUtc": "2026-12-23T19:29:41.034799+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,14 +9,14 @@
       "shortName": "Zita",
       "category": "Category 1 Hurricane (JTWC)",
       "center": [
-        -12.5,
-        -148.6
+        -13.3,
+        -148.9
       ],
-      "centralPressure": 984,
-      "maxWinds": 65,
-      "gusts": 81,
-      "movement": "SSW at 6 kts",
-      "dangerRadiusNm": 78,
+      "centralPressure": 980,
+      "maxWinds": 70,
+      "gusts": 88,
+      "movement": "SW at 2 kts",
+      "dangerRadiusNm": 84,
       "forecastTrack": [
         {
           "tau": 12,
@@ -84,8 +84,8 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 7.7,
-      "swellPeriod": 14,
+      "waveHeight": 6.2,
+      "swellPeriod": 12,
       "swellDir": "WSW"
     },
     {
@@ -96,31 +96,31 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.2,
-      "swellPeriod": 8,
+      "waveHeight": 2.9,
+      "swellPeriod": 9,
       "swellDir": "SW"
     },
     {
       "id": "WS1",
       "name": "Zita Cyclonic Wave Field",
       "center": [
-        -12.5,
-        -148.6
+        -13.3,
+        -148.9
       ],
-      "radiusNm": 156,
-      "waveHeight": 3.6,
-      "swellPeriod": 8,
-      "swellDir": "N"
+      "radiusNm": 168,
+      "waveHeight": 4.0,
+      "swellPeriod": 9,
+      "swellDir": "NNE"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 984,
+      "value": 980,
       "name": "Hurricane ZITA Core Low",
       "coords": [
-        -12.5,
-        -148.6
+        -13.3,
+        -148.9
       ]
     },
     {
@@ -154,12 +154,12 @@
   "windVectors": [
     {
       "coords": [
-        -12.2,
-        -148.3
+        -13.0,
+        -148.6
       ],
       "dir": 160,
-      "speed": 65,
-      "label": "65 kts (Zita)"
+      "speed": 70,
+      "label": "70 kts (Zita)"
     }
   ]
 }
