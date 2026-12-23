@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T23:41:35Z",
-  "generatedAt": "2026-12-22T23:41:35Z",
+  "updatedAt": "2026-12-23T04:58:35Z",
+  "generatedAt": "2026-12-23T04:58:35Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,206 @@
   ],
   "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-6464A9DB55",
+      "title": "Explainer: Saudi ports under new operational status",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/explainer-saudi-ports-under-new-operational-status/",
+      "publishedAt": "2026-12-23T04:00:03Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "red sea",
+        "imo"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/cleaned_Χάρτης-Σαουδικής-Αραβίας-και-φλεγόμενο-λιμάνι-300x169.png",
+      "summary": "Saudi Arabia’s Red Sea gateways can survive the Houthi threat. Working normally under it is another matter. On 19 December, after Saudi-led forces struck the Houthi-held port of Ras Isa, the Houthis declared every Saudi port on the Red Sea a target and told shipping companies to leave.",
+      "body": "CN Premium Articles Sticky News Explainer: Saudi ports under new operational status December 23, 2026 Facebook X WhatsApp Linkedin Email Saudi Arabia’s Red Sea gateways can survive the Houthi threat. Working normally under it is another matter. On 19 December, after Saudi-led forces struck the Houthi-held port of Ras Isa, the Houthis declared every Saudi port on the Red Sea a target and told shipping companies to leave. This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register TAGS attacks Houthis LOGISTICS Red Sea crisis Saudi Arabian ports Facebook X WhatsApp Linkedin Email Previous article Ernst Russ sells feeder containership and expands bulker fleet Alexandros Itimoudis https://container-news.com/ Shipping Analyst Linkedin Mail",
+      "takeaways": [
+        "CN Premium Articles Sticky News Explainer: Saudi ports under new operational status December 23, 2026 Facebook X WhatsApp Linkedin Email Saudi Arabia’s Red Sea gateways can survive the Houthi threat.",
+        "Working normally under it is another matter.",
+        "On 19 December, after Saudi-led forces struck the Houthi-held port of Ras Isa, the Houthis declared every Saudi port on the Red Sea a target and told shipping companies to leave."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-A9467B69D3",
+      "title": "Fuel cell study identifies possible applications and potential benefits",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/sustainability/fuel-cell-study-identifies-possible-applications-and-potential-benefits",
+      "publishedAt": "2026-12-23T03:42:41Z",
+      "category": "Shipping & Tankers",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "lng"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt841977de315cd59e/6b2b45d7de766071d52f5e80/dnv-press-01.jpg?width=720&quality=80&disable=upscale",
+      "summary": "DNV used an LNG-powered VLCC to assess the potential costs and benefits of solid oxide fuel cells (SOFC) on behalf of a client.",
+      "body": "DNV used an LNG-powered VLCC to assess the potential costs and benefits of solid oxide fuel cells (SOFC) on behalf of a client.",
+      "takeaways": [
+        "DNV used an LNG-powered VLCC to assess the potential costs and benefits of solid oxide fuel cells (SOFC) on behalf of a client.",
+        "Operational Area: Global Maritime.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-712772EE70",
+      "title": "DP World extends Chile’s San Antonio Port Concession to 2041",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/ports-logistics/dp-world-extends-chile-s-san-antonio-port-concession-to-2041",
+      "publishedAt": "2026-12-23T02:55:23Z",
+      "category": "Ports & Terminals",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt1560f8503fe51573/6b2b3907176e4f4fc15dc7d4/DP_WORLD_CHILE-_SIGNATURE.png?width=720&quality=80&disable=upscale",
+      "summary": "The contract extension paves the way for approximately $250 million in investments to expand capacity at the port in Chile",
+      "body": "The contract extension paves the way for approximately $250 million in investments to expand capacity at the port in Chile",
+      "takeaways": [
+        "The contract extension paves the way for approximately $250 million in investments to expand capacity at the port in Chile",
+        "Operational Area: Global Maritime.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-60735AE578",
+      "title": "UP-NS rail merger could squeeze transpac box backhauls, senator warns",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/containers/up-ns-rail-merger-could-squeeze-transpac-box-backhauls-senator-warns",
+      "publishedAt": "2026-12-23T02:41:56Z",
+      "category": "Ports & Terminals",
+      "region": "US West Coast & Pacific",
+      "regions": [
+        "US West Coast & Pacific"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        33.73,
+        -118.26
+      ],
+      "navarea": "XII",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt05abf61fc6e8068a/6b2b3678d3399ac5eef2adca/114D_Photo_4_NS_204_Cramerton_NC_RT.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
+      "body": "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
+      "takeaways": [
+        "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
+        "Operational Area: US West Coast & Pacific.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-939564DDE5",
+      "title": "Record ship attacks, net zero stalled - Maritime in Minutes December in Review",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/security/record-ship-attacks-net-zero-stalled-maritime-in-minutes-december-in-review",
+      "publishedAt": "2026-12-23T01:58:59Z",
+      "category": "Shipping & Tankers",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "shipping",
+        "global"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltef31229a18ff1ed6/6b2b2d3e797a1237f1f09f00/Maritime-in-Minutes-2026-Dec-article.jpeg?width=720&quality=80&disable=upscale",
+      "summary": "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
+      "body": "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
+      "takeaways": [
+        "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
+        "Operational Area: Global Maritime.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-5ABB729471",
+      "title": "Ernst Russ sells feeder containership and expands bulker fleet",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/ernst-russ-sells-feeder-containership-and-expands-bulker-fleet/",
+      "publishedAt": "2026-12-23T01:10:11Z",
+      "category": "Ports & Terminals",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "container"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/1776237867735-300x128.jpg",
+      "summary": "Ernst Russ AG continues to diversify and rejuvenate its fleet through the acquisition of two modern handymax bulkers and the sale of an older feeder containership. The Hamburg-based shipowner announced on 18 December that it had agreed to sell the 2006-built containership Faith, which has a capacity of 917 TEU. The...",
+      "body": "Ernst Russ AG continues to diversify and rejuvenate its fleet through the acquisition of two modern handymax bulkers and the sale of an older feeder containership. The Hamburg-based shipowner announced on 18 December that it had agreed to sell the 2006-built containership Faith, which has a capacity of 917 TEU. The vessel is scheduled to be handed over to its new owner during the first quarter of 2027. Consequently, the transaction will have no impact on the company’s assets, financial position or earnings for the 2026 financial year. Including Faith, Ernst Russ has sold four older containerships during 2026. Meanwhile, the company has agreed to acquire two 2024-built handymax bulkers, each with a capacity of 40,500 dwt. Both vessels have secured five-year charter agreements with Cargill. The first vessel was delivered in early December and now operates as Reggie Russ, while the second vessel, to be named Robbie Russ, is expected to be delivered in the coming weeks. The acquisitions will expand Ernst Russ’ bulker fleet from one to three vessels. The charter agreements feature index-linked rates with an agreed minimum rate, providing revenue visibility while allowing the company to benefit from favourable dry bulk market developments. Fleet diversification strategy During 2026, Ernst Russ acquired ten vessels across three shipping segments: Two multipurpose vessels Six product/chemical tanker newbuildings Two handymax bulkers Two of the six tanker newbuildings have already been delivered. “Both transactions demonstrate how we are executing our strategy. We are investing in modern vessels with broad trading flexibility and divesting older tonnage,” said Joseph Schuchmann, Co-CEO and Chief Commercial Officer, Ernst Russ AG. “With the two modern, versatile handymax bulkers, we are also strengthening our position in a segment where only limited new tonnage is entering the market. This further diversifies our business and reduces our exposure to any single market.”",
+      "takeaways": [
+        "Ernst Russ AG continues to diversify and rejuvenate its fleet through the acquisition of two modern handymax bulkers and the sale of an older feeder containership.",
+        "The Hamburg-based shipowner announced on 18 December that it had agreed to sell the 2006-built containership Faith, which has a capacity of 917 TEU.",
+        "The vessel is scheduled to be handed over to its new owner during the first quarter of 2027."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-E764D47C46",
       "title": "Hunan Ocean orders two LNG-powered vessels for Yueyang–Shanghai corridor",
@@ -720,7 +920,7 @@
       "navarea": "XI",
       "image": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers-300x180.jpg",
       "summary": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical and product tanker project, according...",
-      "body": "Greater China Shipyards Tankers Jiangsu Zhiyuan breaks into chemical tanker market Adis Ajdin December 23, 2026 0 0 1 minute read Stainless Tankers Stainless Tankers China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical and product tanker project, according to a procurement announcement issued on Tuesday. Zhiyuan emerged ahead of Zhejiang Dongpeng Shipbuilding and Zhoushan Dashenzhou Shipbuilding in a competitive tender, coming in below the owner’s RMB177m budget. The turnkey contract covers vessel design, construction and equipment procurement, with the tanker to be built to China Classification Society standards. No delivery date has been disclosed in the available documentation. Based in Lianyungang, Jiangsu province, Zhiyuan was established in 2024 and has been building up its orderbook across the smaller bulker and containership segments. Earlier this year, the yard secured a RMB293.8m ($43m) contract for a 4,350 teu containership from Chinese non-operating owner Xiamen Feihongshun Shipping, scheduled for delivery in December 2027. Zhoushan-based Xinyihai specialises in chemical and product tanker operations, with vessel registry data identifying five tankers totalling just over 32,000 dwt under its ownership and management. Adis Ajdin December 23, 2026 0 0 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Greater China Shipyards Tankers Jiangsu Zhiyuan breaks into chemical tanker market Adis Ajdin December 23, 2026 0 157 1 minute read Stainless Tankers Stainless Tankers China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical and product tanker project, according to a procurement announcement issued on Tuesday. Zhiyuan emerged ahead of Zhejiang Dongpeng Shipbuilding and Zhoushan Dashenzhou Shipbuilding in a competitive tender, coming in below the owner’s RMB177m budget. The turnkey contract covers vessel design, construction and equipment procurement, with the tanker to be built to China Classification Society standards. No delivery date has been disclosed in the available documentation. Based in Lianyungang, Jiangsu province, Zhiyuan was established in 2024 and has been building up its orderbook across the smaller bulker and containership segments. Earlier this year, the yard secured a RMB293.8m ($43m) contract for a 4,350 teu containership from Chinese non-operating owner Xiamen Feihongshun Shipping, scheduled for delivery in December 2027. Zhoushan-based Xinyihai specialises in chemical and product tanker operations, with vessel registry data identifying five tankers totalling just over 32,000 dwt under its ownership and management. Adis Ajdin December 23, 2026 0 157 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical and product tanker project, according to a procurement announcement issued on Tuesday.",
         "Zhiyuan emerged ahead of Zhejiang Dongpeng Shipbuilding and Zhoushan Dashenzhou Shipbuilding in a competitive tender, coming in below the owner’s RMB177m budget.",
@@ -757,7 +957,7 @@
       "navarea": "XI",
       "image": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping-300x180.jpg",
       "summary": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed through Taiwan’s government procurement system this week, follows a competitive tender involving four...",
-      "body": "Dry Cargo Greater China Yang Ming’s dry bulk arm seals $32m coal shipping deal Adis Ajdin December 23, 2026 0 25 1 minute read Kuang Ming Shipping Kuang Ming Shipping Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed through Taiwan’s government procurement system this week, follows a competitive tender involving four shipping companies. Kuang Ming beat bids from compatriot U-Ming Marine Transport, Ta-Ho Maritime and BIT Maritime. The contract is expected to run from February 2027 until the end of February 2028. The vessels to be deployed have not been identified. Established in 1990, Kuang Ming initially supported Yang Ming’s container shipping operations before diversifying into dry bulk in 2008. Its business also includes shipmanagement services for Taipower’s coal carriers. The Taipei-based outfit is investing in a younger fleet, having contracted four ultramax bulk carriers at Japanese shipyards in December last year. Those orders, placed with Nihon Shipyard, Imabari Shipbuilding and Oshima Shipbuilding in partnership with Sumisho Marine, carry a combined value of up to NT$5.4bn. Tags Taiwan Adis Ajdin December 23, 2026 0 25 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Dry Cargo Greater China Yang Ming’s dry bulk arm seals $32m coal shipping deal Adis Ajdin December 23, 2026 0 144 1 minute read Kuang Ming Shipping Kuang Ming Shipping Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed through Taiwan’s government procurement system this week, follows a competitive tender involving four shipping companies. Kuang Ming beat bids from compatriot U-Ming Marine Transport, Ta-Ho Maritime and BIT Maritime. The contract is expected to run from February 2027 until the end of February 2028. The vessels to be deployed have not been identified. Established in 1990, Kuang Ming initially supported Yang Ming’s container shipping operations before diversifying into dry bulk in 2008. Its business also includes shipmanagement services for Taipower’s coal carriers. The Taipei-based outfit is investing in a younger fleet, having contracted four ultramax bulk carriers at Japanese shipyards in December last year. Those orders, placed with Nihon Shipyard, Imabari Shipbuilding and Oshima Shipbuilding in partnership with Sumisho Marine, carry a combined value of up to NT$5.4bn. Tags Taiwan Adis Ajdin December 23, 2026 0 144 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The award, disclosed through Taiwan’s government procurement system this week, follows a competitive tender involving four shipping companies.",
         "Kuang Ming beat bids from compatriot U-Ming Marine Transport, Ta-Ho Maritime and BIT Maritime.",
@@ -791,7 +991,7 @@
       "navarea": "I",
       "image": "https://splash247.com/wp-content/uploads/2021/07/Seven-Borealis-Subsea-7-300x164.jpg",
       "summary": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with Italy’s Saipem. The transaction comes with a leaseback agreement running until the end of 2028,...",
-      "body": "Europe Offshore Allseas lands $260m pipelayer in Saipem merger fallout Adis Ajdin December 23, 2026 0 94 1 minute read Subsea 7 Subsea 7 Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis , striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with Italy’s Saipem. The transaction comes with a leaseback agreement running until the end of 2028, allowing Subsea7 to complete work already secured for the 2012-built vessel. The sale remains subject to regulatory approval and completion of the merger, which will create offshore engineering heavyweight Saipem7. The Seven Borealis was put up for disposal in November as a condition of Brazilian competition watchdog CADE giving the two contractors the green light to combine. The regulator had raised concerns over the loss of competition in Brazil’s subsea engineering, procurement, construction and installation market, particularly for projects involving Petrobras and the country’s prolific pre-salt fields. The divestment is also intended to address competition concerns raised by the European Commission during its review of the proposed tie-up. For the Heerema family-controlled Allseas, the acquisition will add another deepwater construction asset to a fleet that includes the giant Pioneering Spirit . Tags Italy Norway Switzerland Adis Ajdin December 23, 2026 0 94 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Europe Offshore Allseas lands $260m pipelayer in Saipem merger fallout Adis Ajdin December 23, 2026 0 389 1 minute read Subsea 7 Subsea 7 Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis , striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with Italy’s Saipem. The transaction comes with a leaseback agreement running until the end of 2028, allowing Subsea7 to complete work already secured for the 2012-built vessel. The sale remains subject to regulatory approval and completion of the merger, which will create offshore engineering heavyweight Saipem7. The Seven Borealis was put up for disposal in November as a condition of Brazilian competition watchdog CADE giving the two contractors the green light to combine. The regulator had raised concerns over the loss of competition in Brazil’s subsea engineering, procurement, construction and installation market, particularly for projects involving Petrobras and the country’s prolific pre-salt fields. The divestment is also intended to address competition concerns raised by the European Commission during its review of the proposed tie-up. For the Heerema family-controlled Allseas, the acquisition will add another deepwater construction asset to a fleet that includes the giant Pioneering Spirit . Tags Italy Norway Switzerland Adis Ajdin December 23, 2026 0 389 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The transaction comes with a leaseback agreement running until the end of 2028, allowing Subsea7 to complete work already secured for the 2012-built vessel.",
         "The sale remains subject to regulatory approval and completion of the merger, which will create offshore engineering heavyweight Saipem7.",
@@ -825,8 +1025,9 @@
       "navarea": "IX",
       "image": "https://images.marinelink.com/images/maritime/w150/harlequin9-stockadobecom-175794.jpeg",
       "summary": "Denmark's Maersk said on Tuesday its container vessel Charlotte Maersk was hit by what was believed to be debris earlier in the day off the port city of Khor Fakkan in the United Arab Emirates, receiving superficial damage.The vessel appeared to have been hit by debris of unknown origin while at anc",
-      "body": "Denmark's Maersk said on Tuesday its container vessel Charlotte Maersk was hit by what was believed to be debris earlier in the day off the port city of Khor Fakkan in the United Arab Emirates, receiving superficial damage.The vessel appeared to have been hit by debris of unknown origin while at anc",
+      "body": "Maersk Container Ship Struck by Debris Off UAE Maritime Activity Reports, Inc. December 22, 2026 © harlequin9 - stock.adobe.com Denmark's Maersk said on Tuesday its container vessel Charlotte Maersk was hit by what was believed to be debris earlier in the day off the port city of Khor Fakkan in the United Arab Emirates, receiving superficial damage. The vessel appeared to have been hit by debris of unknown origin while at anchor waiting to enter the port, a spokesperson at the Danish shipping group said The crew was unharmed in the incident and the ship remained manoeuvrable, the spokesperson said MarineTraffic data showed the ship moved south from Khor Fakkan after the incident and was at 1718 GMT located in the Gulf of Oman (Reuters)",
       "takeaways": [
+        "Maersk Container Ship Struck by Debris Off UAE Maritime Activity Reports, Inc.",
         "Operational Area: Strait of Hormuz & Persian Gulf, Baltic Sea & Northern Europe.",
         "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
       ],
@@ -845,10 +1046,13 @@
       "region": "Strait of Hormuz & Persian Gulf",
       "regions": [
         "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb"
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
       ],
       "tags": [
-        "tanker"
+        "tanker",
+        "port",
+        "panama"
       ],
       "coords": [
         26.56,
@@ -857,10 +1061,11 @@
       "navarea": "IX",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockquality-stock-arts-175793.jpeg",
       "summary": "Most Gulf equities ended lower on Tuesday against a backdrop of escalating maritime tensions, renewed Saudi-Houthi hostilities and fading prospects of a diplomatic breakthrough.Dubai's main share index dropped 0.3%, with top lender Emirates NBD losing 0.7%.A projectile struck a tanker on Sunday whil",
-      "body": "Most Gulf equities ended lower on Tuesday against a backdrop of escalating maritime tensions, renewed Saudi-Houthi hostilities and fading prospects of a diplomatic breakthrough.Dubai's main share index dropped 0.3%, with top lender Emirates NBD losing 0.7%.A projectile struck a tanker on Sunday whil",
+      "body": "Most Gulf Markets Drop As Tensions Escalate Maritime Activity Reports, Inc. December 22, 2026 © Adobe Stock/Quality Stock Arts Most Gulf equities ended lower on Tuesday against a backdrop of escalating maritime tensions, renewed Saudi-Houthi hostilities and fading prospects of a diplomatic breakthrough. Dubai's main share index dropped 0.3%, with top lender Emirates NBD losing 0.7%. A projectile struck a tanker on Sunday while it was at Saudi Arabia's Jazan oil terminal, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Tuesday, citing a delayed report from the vessel. Iraq's port infrastructure came under fresh attack on Tuesday when another projectile hit a Panama-flagged oil tanker in Basra, officials said. Saudi Arabia's benchmark index finished flat with oil major Saudi Aramco gaining 0.5%. Caution prevailed as fresh regional threats, Gulf shipping disruptions and fading diplomatic hopes weighed on sentiment, said Sky Links Capital CEO Daniel Takieddine, who also pointed to a potential increase to US interest rates in January, elevated Treasury yields and soft Asian markets. Firm oil prices and recovering crude exports offered revenue support even as shipping risks persisted, he added. Saudi Arabia's October crude oil exports rose nearly 16.5% from September to 6.27 million barrels per day, their highest since February, data from the Joint Organizations Data Initiative showed on Monday. Meanwhile, Washington moved on Monday to approve a $12 billion defence package for Saudi Arabia, covering a ballistic missile warning and satellite communications system, as the kingdom's conflict with Iran-backed Houthi forces in Yemen intensifies. In Abu Dhabi, the main index was down 0.2% while the Qatari index eased 0.2%. Outside the Gulf, Egypt's blue-chip index rose 0.4%. Saudi Arabia <.TASI> finished flat at 9,890 Abu Dhabi <.FTFADGI> lost 0.2% to 10,144 Dubai <.DFMGI> lost 0.3% to 6,831 Qatar <.QSI> lost 0.2% to 10,467 Egypt <.EGX30> gained 0.4% to 50,609 Bahrain <.BAX> finished flat at 1,796 Oman <.MSX30> gained 0.1% to 7,427 Kuwait <.BKP> lost 0.5% to 9,002 (Reuters)",
       "takeaways": [
-        "Operational Area: Strait of Hormuz & Persian Gulf, Red Sea & Bab el-Mandeb.",
-        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
+        "Most Gulf Markets Drop As Tensions Escalate Maritime Activity Reports, Inc.",
+        "Dubai's main share index dropped 0.3%, with top lender Emirates NBD losing 0.7%.",
+        "A projectile struck a tanker on Sunday while it was at Saudi Arabia's Jazan oil terminal, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Tuesday, citing a delayed report from the vessel."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -873,18 +1078,13 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/four-tankers-struck-offshore-iraq-uae-545285",
       "publishedAt": "2026-12-22T18:40:36Z",
-      "category": "Geopolitics & Chokepoints",
+      "category": "Shipping & Tankers",
       "region": "Strait of Hormuz & Persian Gulf",
       "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb",
-        "Panama Canal & Caribbean"
+        "Strait of Hormuz & Persian Gulf"
       ],
       "tags": [
-        "tanker",
-        "lng",
-        "port",
-        "panama"
+        "tanker"
       ],
       "coords": [
         26.56,
@@ -893,11 +1093,10 @@
       "navarea": "IX",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockyellow-boat-175792.jpeg",
       "summary": "At least four oil tankers have been hit in separate attacks off Iraq and the United Arab Emirates so far this week, in another escalation of strikes on shipping in the Gulf region.The rise in attacks over the past week comes as Iraqi Prime Minister Ali al-Zaidi seeks to assert more centralized state",
-      "body": "Four Tankers Struck Offshore Iraq, UAE Maritime Activity Reports, Inc. December 22, 2026 © Adobe Stock/Yellow Boat At least four oil tankers have been hit in separate attacks off Iraq and the United Arab Emirates so far this week, in another escalation of strikes on shipping in the Gulf region. The rise in attacks over the past week comes as Iraqi Prime Minister Ali al-Zaidi seeks to assert more centralized state control and curb the influence of powerful Iran-backed militias. Tuesday's strikes also follow Monday's killing in Iraq of members of Iran's Revolutionary Guards, which Tehran blamed on the US and Zaidi condemned as a violation of international law. The Panama-flagged OPHELIA1 was struck on Tuesday by an unidentified projectile in the port of Basra, but there were no reported injuries and damage was limited to some shattered glass, two security officials and one port official told Reuters. There were no claims of responsibility for the attack. Debris from a drone attack on a nearby tanker in Iraqi territorial waters fell onto the OPHELIA1, which LSEG data shows as managed by Dubai-based Callista Shipping Services Inc. Callista Shipping did not respond to a request for comment. Iraq's military said that the tanker MT TRIDENT 9 was also attacked on Tuesday, at 1236 local time (0936 GMT) while in Iraqi territorial waters, by a drone striking the starboard side of the vessel's bridge. An initial inspection found a suspicious object, believed to be an unexploded bomb, on the vessel's deck near the starboard side of the pump room, the military said in a statement. Specialist teams were working to secure the tanker, while authorities investigated who was responsible. Separately, UK Maritime Trade Operations said that a tanker was struck by two unidentified projectiles on Monday, 32 nautical miles southeast of Faw port, near Basra. The tanker was hit on the starboard side, but no casualties or environmental impact have been reported, UKMTO added. UKMTO also said an LNG tanker was struck by an unknown projectile on its port side 7 nautical miles southeast of Khor Fakkan in the United Arab Emirates, citing the vessel's company security officer. A resulting fire has since been extinguished, UKMTO said, adding that all crew members were accounted for but the full extent of the damage and environmental impact remained unknown. UKMTO also reported a cargo ship's master as saying the vessel was struck by an unidentified projectile 10 nautical miles east of Khor Fakkan, with all crew safe and no reported environmental impact. UAE authorities did not immediately comment. (Reuters)",
+      "body": "At least four oil tankers have been hit in separate attacks off Iraq and the United Arab Emirates so far this week, in another escalation of strikes on shipping in the Gulf region.The rise in attacks over the past week comes as Iraqi Prime Minister Ali al-Zaidi seeks to assert more centralized state",
       "takeaways": [
-        "Four Tankers Struck Offshore Iraq, UAE Maritime Activity Reports, Inc.",
-        "The rise in attacks over the past week comes as Iraqi Prime Minister Ali al-Zaidi seeks to assert more centralized state control and curb the influence of powerful Iran-backed militias.",
-        "Tuesday's strikes also follow Monday's killing in Iraq of members of Iran's Revolutionary Guards, which Tehran blamed on the US and Zaidi condemned as a violation of international law."
+        "Operational Area: Strait of Hormuz & Persian Gulf.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -927,7 +1126,7 @@
       "navarea": "I",
       "image": "https://splash247.com/wp-content/uploads/2022/09/Normand-Maximus-300x180.jpg",
       "summary": "Norwegian offshore vessel owner Solstad Offshore has secured a $250m financing package covering the refinancing of existing debt and the acquisition of the large construction support vessel Normand Maximus. The Oslo-listed outfit has signed up for $230m in senior secured term loans alongside a $20m revolving credit...",
-      "body": "Europe Finance and Insurance Offshore Solstad wraps up $250m financing deal covering flagship CSV Adis Ajdin December 23, 2026 0 70 1 minute read Solstad Solstad Norwegian offshore vessel owner Solstad Offshore has secured a $250m financing package covering the refinancing of existing debt and the acquisition of the large construction support vessel Normand Maximus . The Oslo-listed outfit has signed up for $230m in senior secured term loans alongside a $20m revolving credit facility, extending its financing arrangements through the fourth quarter of 2030. The largest chunk of the package, worth $125m, has been earmarked for the purchase of the 2016-built Normand Maximus from Solstad Maritime in October next year. Solstad Offshore exercised its purchase option on the vessel in October, having taken the ship on bareboat charter from Solstad Maritime subsidiary Maximus Shipping in 2022. The original agreement gave Solstad Offshore the right to acquire the vessel after five years of chartering, subject to 12 months’ notice. Under the new financing arrangements, Solstad will draw down a further $70m in January to refinance outstanding debt at the parent company, followed by around $35m in April covering four Brazilian-built vessels in its local subsidiary. The loans carry an interest margin of 320 basis points over SOFR, with seven-year repayment profiles for the parent company and Normand Maximus facilities and five years for the Brazilian tranche. The refinancing also gives Solstad greater flexibility to move cash between group companies, with financial covenants measured on a consolidated basis. Dividend payments will be permitted provided the company retains liquidity of at least $50m or 8% of gross debt, whichever is higher, excluding lease liabilities associated with Solstad Maritime vessels. Tags Norway Adis Ajdin December 23, 2026 0 70 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Europe Finance and Insurance Offshore Solstad wraps up $250m financing deal covering flagship CSV Adis Ajdin December 23, 2026 0 153 1 minute read Solstad Solstad Norwegian offshore vessel owner Solstad Offshore has secured a $250m financing package covering the refinancing of existing debt and the acquisition of the large construction support vessel Normand Maximus . The Oslo-listed outfit has signed up for $230m in senior secured term loans alongside a $20m revolving credit facility, extending its financing arrangements through the fourth quarter of 2030. The largest chunk of the package, worth $125m, has been earmarked for the purchase of the 2016-built Normand Maximus from Solstad Maritime in October next year. Solstad Offshore exercised its purchase option on the vessel in October, having taken the ship on bareboat charter from Solstad Maritime subsidiary Maximus Shipping in 2022. The original agreement gave Solstad Offshore the right to acquire the vessel after five years of chartering, subject to 12 months’ notice. Under the new financing arrangements, Solstad will draw down a further $70m in January to refinance outstanding debt at the parent company, followed by around $35m in April covering four Brazilian-built vessels in its local subsidiary. The loans carry an interest margin of 320 basis points over SOFR, with seven-year repayment profiles for the parent company and Normand Maximus facilities and five years for the Brazilian tranche. The refinancing also gives Solstad greater flexibility to move cash between group companies, with financial covenants measured on a consolidated basis. Dividend payments will be permitted provided the company retains liquidity of at least $50m or 8% of gross debt, whichever is higher, excluding lease liabilities associated with Solstad Maritime vessels. Tags Norway Adis Ajdin December 23, 2026 0 153 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The Oslo-listed outfit has signed up for $230m in senior secured term loans alongside a $20m revolving credit facility, extending its financing arrangements through the fourth quarter of 2030.",
         "The largest chunk of the package, worth $125m, has been earmarked for the purchase of the 2016-built Normand Maximus from Solstad Maritime in October next year.",
@@ -995,7 +1194,7 @@
       "navarea": "I",
       "image": "https://splash247.com/wp-content/uploads/2020/08/Reach-Havila-Subsea-300x181.jpg",
       "summary": "Norwegian offshore vessel owner Havila Shipping has sold one of its subsea vessels to a company controlled by its parent, Havila Holding, ahead of a bond repayment deadline later this month. The Oslo-listed company has offloaded the 2011-built Havila Subsea in a related-party transaction expected to generate a...",
-      "body": "Europe Finance and Insurance Offshore Havila Shipping sells subsea vessel to tackle debt Adis Ajdin December 23, 2026 0 149 1 minute read Reach Subsea Reach Subsea Norwegian offshore vessel owner Havila Shipping has sold one of its subsea vessels to a company controlled by its parent, Havila Holding, ahead of a bond repayment deadline later this month. The Oslo-listed company has offloaded the 2011-built Havila Subsea in a related-party transaction expected to generate a fourth-quarter accounting gain of NOK170m ($17.1m). The sale price was not disclosed, but the Njål Sævik-led outfit said the deal had been struck on arm’s length terms based on independent valuations. Havila will use the proceeds alongside existing cash reserves to redeem NOK525m ($52.8m) of outstanding bonds issued by Havila Finans and maturing on December 30. The vessel sale coincides with a partial settlement of the company’s long-running dispute with lenders over its 2020 financial restructuring. Havila has reached an agreement with DNB, Swedbank and Danske Bank to repay just over NOK135m ($13.6m) in undisputed debt. In return, the banks have agreed, subject to the provision of security, to defer payment of the disputed amount until March 31 next year and withdraw enforcement proceedings. The Norwegian owner suffered a setback in October when the Borgarting Court of Appeal ruled against it in the restructuring dispute. Havila has since appealed to Norway’s Supreme Court and is awaiting a decision on whether the case will be heard. The Havila Subsea has been employed by compatriot offshore contractor Reach Subsea since October 2021, with a three-year extension agreed in 2024 covering employment through the end of 2027, plus two one-year options. Tags Norway Adis Ajdin December 23, 2026 0 149 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Europe Finance and Insurance Offshore Havila Shipping sells subsea vessel to tackle debt Adis Ajdin December 23, 2026 0 488 1 minute read Reach Subsea Reach Subsea Norwegian offshore vessel owner Havila Shipping has sold one of its subsea vessels to a company controlled by its parent, Havila Holding, ahead of a bond repayment deadline later this month. The Oslo-listed company has offloaded the 2011-built Havila Subsea in a related-party transaction expected to generate a fourth-quarter accounting gain of NOK170m ($17.1m). The sale price was not disclosed, but the Njål Sævik-led outfit said the deal had been struck on arm’s length terms based on independent valuations. Havila will use the proceeds alongside existing cash reserves to redeem NOK525m ($52.8m) of outstanding bonds issued by Havila Finans and maturing on December 30. The vessel sale coincides with a partial settlement of the company’s long-running dispute with lenders over its 2020 financial restructuring. Havila has reached an agreement with DNB, Swedbank and Danske Bank to repay just over NOK135m ($13.6m) in undisputed debt. In return, the banks have agreed, subject to the provision of security, to defer payment of the disputed amount until March 31 next year and withdraw enforcement proceedings. The Norwegian owner suffered a setback in October when the Borgarting Court of Appeal ruled against it in the restructuring dispute. Havila has since appealed to Norway’s Supreme Court and is awaiting a decision on whether the case will be heard. The Havila Subsea has been employed by compatriot offshore contractor Reach Subsea since October 2021, with a three-year extension agreed in 2024 covering employment through the end of 2027, plus two one-year options. Tags Norway Adis Ajdin December 23, 2026 0 488 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The Oslo-listed company has offloaded the 2011-built Havila Subsea in a related-party transaction expected to generate a fourth-quarter accounting gain of NOK170m ($17.1m).",
         "The sale price was not disclosed, but the Njål Sævik-led outfit said the deal had been struck on arm’s length terms based on independent valuations.",
@@ -1031,7 +1230,7 @@
       "navarea": "III",
       "image": "https://splash247.com/wp-content/uploads/2025/04/Nam-Cheong-AHTS-300x180.jpg",
       "summary": "Malaysian offshore vessel owner and shipbuilder Nam Cheong has secured a build-and-charter deal worth up to $190m, marking its entry into the Papua New Guinea offshore market. The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug supply (AHTS) vessel for an undisclosed Australian-listed...",
-      "body": "Asia Offshore Nam Cheong locks in up to 20 years of work for AHTS newbuild Adis Ajdin December 23, 2026 0 118 1 minute read Nam Cheong Nam Cheong Malaysian offshore vessel owner and shipbuilder Nam Cheong has secured a build-and-charter deal worth up to $190m, marking its entry into the Papua New Guinea offshore market. The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug supply (AHTS) vessel for an undisclosed Australian-listed energy company, with employment stretching potentially into 2048. The contract comes with a firm 10-year charter and options for up to another decade. Nam Cheong will retain ownership and operate the vessel, which is scheduled to start work in the second quarter of 2028. The value of the firm charter period, dayrate and construction cost have not been disclosed. The deal remains subject to contractual conditions being met. The Leong Seng Keat-led company operates a chartering fleet of 38 vessels and has been stepping up its shipbuilding activities while recycling capital from the disposal of older tonnage. In April, the Sarawak-based outfit struck $36.7m worth of vessel sales to Indonesian and Egyptian buyers, including its first newbuild sale in more than a decade. It followed up in November with a further $21.2m newbuilding deal with Egypt’s Timsah Shipbuilding. The latest contract comes just days after ExxonMobil and its partners took a final investment decision on the Papua LNG development, which will add around 6m tonnes of annual liquefaction capacity and is targeting first production in 2031. Nam Cheong did not identify the project its new anchor handler will support. Tags Malaysia Adis Ajdin December 23, 2026 0 118 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Asia Offshore Nam Cheong locks in up to 20 years of work for AHTS newbuild Adis Ajdin December 23, 2026 0 289 1 minute read Nam Cheong Nam Cheong Malaysian offshore vessel owner and shipbuilder Nam Cheong has secured a build-and-charter deal worth up to $190m, marking its entry into the Papua New Guinea offshore market. The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug supply (AHTS) vessel for an undisclosed Australian-listed energy company, with employment stretching potentially into 2048. The contract comes with a firm 10-year charter and options for up to another decade. Nam Cheong will retain ownership and operate the vessel, which is scheduled to start work in the second quarter of 2028. The value of the firm charter period, dayrate and construction cost have not been disclosed. The deal remains subject to contractual conditions being met. The Leong Seng Keat-led company operates a chartering fleet of 38 vessels and has been stepping up its shipbuilding activities while recycling capital from the disposal of older tonnage. In April, the Sarawak-based outfit struck $36.7m worth of vessel sales to Indonesian and Egyptian buyers, including its first newbuild sale in more than a decade. It followed up in November with a further $21.2m newbuilding deal with Egypt’s Timsah Shipbuilding. The latest contract comes just days after ExxonMobil and its partners took a final investment decision on the Papua LNG development, which will add around 6m tonnes of annual liquefaction capacity and is targeting first production in 2031. Nam Cheong did not identify the project its new anchor handler will support. Tags Malaysia Adis Ajdin December 23, 2026 0 289 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug supply (AHTS) vessel for an undisclosed Australian-listed energy company, with employment stretching potentially into 2048.",
         "The contract comes with a firm 10-year charter and options for up to another decade.",
@@ -1067,7 +1266,7 @@
       "navarea": "XI",
       "image": "https://splash247.com/wp-content/uploads/2026/09/FPSO-BW-Offshore-BW-Opal-300x189.jpg",
       "summary": "Oslo-listed FPSO specialist BW Offshore has struck an $86.75m deal to buy out Macquarie’s interest in the floating production unit serving Santos’ Barossa gas development off northern Australia. The acquisition will lift BW Offshore’s stake in the company owning the BW Opal from 51% to 75%, with Japanese partners...",
-      "body": "Asia Offshore BW Offshore buys out Macquarie in Barossa FPSO deal Adis Ajdin December 23, 2026 0 188 1 minute read BW Offshore BW Offshore Oslo-listed FPSO specialist BW Offshore has struck an $86.75m deal to buy out Macquarie’s interest in the floating production unit serving Santos’ Barossa gas development off northern Australia. The acquisition will lift BW Offshore’s stake in the company owning the BW Opal from 51% to 75%, with Japanese partners Itochu and Meiji Shipping retaining the remaining quarter through their joint venture. The deal adds around $520m to BW Offshore’s share of the vessel’s contracted operating cash flow backlog. The Marco Beenen-led company has structured the acquisition to defer 90% of the purchase price until the vessel-owning entity makes its first dividend payment, with a December 22, 2027, deadline. The balance will be paid in two instalments. Additional payments to Macquarie could be triggered by refinancing or the exercise of a purchase option by Santos, subject to BW Offshore achieving a 12% equity return on the acquired stake. BW Offshore is exploring refinancing options for the floater that could release sufficient cash to cover a significant portion of the acquisition cost. The BW Opal has been producing since September last year, supplying gas to Darwin LNG. Its firm 15-year contract with Santos is due to kick in upon practical completion in the second quarter of 2027, with options for another decade. The newbuild floater can process 850m standard cubic feet of gas and 11,000 barrels of condensate per day. The acquisition is expected to close in the first quarter of 2027, subject to Australian regulatory and customary lender and shareholder approvals. BW Offshore is also working towards a potential contract award early next year for Equinor’s Bay du Nord FPSO offshore eastern Canada, having completed front-end engineering and design work in September. Tags Australia Singapore Adis Ajdin December 23, 2026 0 188 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Asia Offshore BW Offshore buys out Macquarie in Barossa FPSO deal Adis Ajdin December 23, 2026 0 453 1 minute read BW Offshore BW Offshore Oslo-listed FPSO specialist BW Offshore has struck an $86.75m deal to buy out Macquarie’s interest in the floating production unit serving Santos’ Barossa gas development off northern Australia. The acquisition will lift BW Offshore’s stake in the company owning the BW Opal from 51% to 75%, with Japanese partners Itochu and Meiji Shipping retaining the remaining quarter through their joint venture. The deal adds around $520m to BW Offshore’s share of the vessel’s contracted operating cash flow backlog. The Marco Beenen-led company has structured the acquisition to defer 90% of the purchase price until the vessel-owning entity makes its first dividend payment, with a December 22, 2027, deadline. The balance will be paid in two instalments. Additional payments to Macquarie could be triggered by refinancing or the exercise of a purchase option by Santos, subject to BW Offshore achieving a 12% equity return on the acquired stake. BW Offshore is exploring refinancing options for the floater that could release sufficient cash to cover a significant portion of the acquisition cost. The BW Opal has been producing since September last year, supplying gas to Darwin LNG. Its firm 15-year contract with Santos is due to kick in upon practical completion in the second quarter of 2027, with options for another decade. The newbuild floater can process 850m standard cubic feet of gas and 11,000 barrels of condensate per day. The acquisition is expected to close in the first quarter of 2027, subject to Australian regulatory and customary lender and shareholder approvals. BW Offshore is also working towards a potential contract award early next year for Equinor’s Bay du Nord FPSO offshore eastern Canada, having completed front-end engineering and design work in September. Tags Australia Singapore Adis Ajdin December 23, 2026 0 453 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The acquisition will lift BW Offshore’s stake in the company owning the BW Opal from 51% to 75%, with Japanese partners Itochu and Meiji Shipping retaining the remaining quarter through their joint venture.",
         "The deal adds around $520m to BW Offshore’s share of the vessel’s contracted operating cash flow backlog.",
@@ -1084,15 +1283,14 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/eomap-celebrates-years-satellite-545281",
       "publishedAt": "2026-12-22T16:36:08Z",
-      "category": "Ports & Terminals",
+      "category": "Shipping & Tankers",
       "region": "Singapore & Malacca Strait",
       "regions": [
-        "Singapore & Malacca Strait",
-        "Australia & Pilbara",
-        "Brazil & South Atlantic"
+        "Singapore & Malacca Strait"
       ],
       "tags": [
-        "port"
+        "shipping",
+        "singapore"
       ],
       "coords": [
         1.26,
@@ -1101,14 +1299,14 @@
       "navarea": "XI",
       "image": "https://images.marinelink.com/images/maritime/w150/eomap-175791.png",
       "summary": "EOMAP has turned 20 this year. Physicist Dr. Thomas Heege, formerly a scientist at the German Aerospace Center (DLR), founded the company in 2006 to turn science into practical solutions. What began with coasts, lakes and river basins now reaches well beyond the waterline.",
-      "body": "EOMAP Celebrates 20 Years of Satellite Intelligence Maritime Activity Reports, Inc. December 22, 2026 Satellite imagery showing turbidity in the Mekong Delta (EOMAP for UNESCO IIWQ Portal) © EOMAP EOMAP has turned 20 this year. Physicist Dr. Thomas Heege, formerly a scientist at the German Aerospace Center (DLR), founded the company in 2006 to turn science into practical solutions. What began with coasts, lakes and river basins now reaches well beyond the waterline. EOMAP has been been part of the Dutch geodata company Fugro since 2025, and its satellite analytics increasingly serve clients on land. Beyond water: from seabed to infrastructure EOMAP’s growth no longer stops at the shoreline. High-resolution digital surface and terrain models or land cover maps support engineering, coastal development and climate adaptation projects. Often, these are delivered as one seamless dataset from the seabed to the hinterland. Satellite radar (InSAR) adds ground motion monitoring for cities, bridges, and other infrastructure. A terrestrial services team is building this business, and satellite-based maritime surveillance to protect coastal and offshore infrastructure is the next field in development. The basis is the same on land and at sea: sensor-agnostic algorithms that process data from public missions such as Copernicus as well as from private operators, such as Planet or Vantor. Together with Fugro Since EOMAP joined Fugro, satellite intelligence has become part of the group’s services. EOMAP’s water quality products, for example, provide baselines and forecasts that help plan Fugro’s airborne lidar bathymetry surveys more efficiently. In the MER project for Italy’s environmental agency ISPRA, completed in 2026, Fugro and EOMAP mapped the seagrass meadows and seafloor along the entire Italian coast, more than 12,000 km² in total. The result is a key building block of the national habitat map and a basis for targeted conservation. EOMAP contributed very high-resolution water depths, multi-source seabed classification and the analysis of underwater images, providing the wide-area view of the shallow coastal zone and closing survey gaps. With Fugro’s global reach and survey expertise, this combined approach is now growing into land surveys, infrastructure monitoring, and maritime security. The two companies also drive European innovation in three major Horizon Europe projects with a combined funding volume of about USD$18.1 million (€17 million): POSEIDON (marine pollution detection with optical and radar data and AI), m-CONNECT (links between coral reefs, mangroves and seagrass) and OCEANITY (what-if scenarios for the European Digital Twin Ocean). Two decades of work EOMAP specializes in Satellite-Derived Bathymetry (SDB) and satellite-based water quality monitoring. In 2006, the then start-up used satellites for the first time to map seagrass meadows off Brindisi on Italy’s Adriatic coast. In 2018, it built a global water quality portal for UNESCO, and in 2019, together with Australian marine researchers, it created the world’s first comprehensive 3D habitat map of the Great Barrier Reef. EOMAP has won multiple awards, among them the 2023 Cassini Prize of the EU Agency for the Space Programme (EUSPA) for the plastic litter app Eyes on Plastic and the 2022 Bavarian Innovation Prize for eoapp SDB-ONLINE. This cloud-based solution calculates shallow-water depths from space. Earth Observation on the rise EOMAP has grown with its market. In 2006, remote sensing was a small niche with just over 150 companies in Europe. According to the 2026 industry survey of the European Association of Remote Sensing Companies (EARSC), 843 European companies now offer satellite-based services. They employ 17,188 people, and their combined revenue exceeds USD$3.21 billion (€3 billion) for the first time, 13% more than a year earlier. The data basis is growing just as fast: according to market research firm Novaspace, around 2,100 Earth observation satellites were launched between 2014 and 2023 alone.",
+      "body": "EOMAP has turned 20 this year. Physicist Dr. Thomas Heege, formerly a scientist at the German Aerospace Center (DLR), founded the company in 2006 to turn science into practical solutions. What began with coasts, lakes and river basins now reaches well beyond the waterline.",
       "takeaways": [
-        "EOMAP Celebrates 20 Years of Satellite Intelligence Maritime Activity Reports, Inc.",
-        "December 22, 2026 Satellite imagery showing turbidity in the Mekong Delta (EOMAP for UNESCO IIWQ Portal) © EOMAP EOMAP has turned 20 this year.",
-        "Thomas Heege, formerly a scientist at the German Aerospace Center (DLR), founded the company in 2006 to turn science into practical solutions."
+        "Thomas Heege, formerly a scientist at the German Aerospace Center (DLR), founded the company in 2006 to turn science into practical solutions.",
+        "What began with coasts, lakes and river basins now reaches well beyond the waterline.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
-      "readingMinutes": 3,
-      "readMinutes": 3
+      "readingMinutes": 2,
+      "readMinutes": 2
     },
     {
       "id": "SN-4C8A5DB079",
@@ -1229,14 +1427,12 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/taiwan-coast-guard-personnel-graduate-545280",
       "publishedAt": "2026-12-22T15:28:24Z",
-      "category": "Geopolitics & Chokepoints",
+      "category": "Shipping & Tankers",
       "region": "China & East Asia",
       "regions": [
-        "China & East Asia",
-        "Australia & Pilbara"
+        "China & East Asia"
       ],
       "tags": [
-        "port",
         "autonomous"
       ],
       "coords": [
@@ -1246,11 +1442,11 @@
       "navarea": "XI",
       "image": "https://images.marinelink.com/images/maritime/w150/graduation-ceremony-held-at-martacs-175789.png",
       "summary": "Maritime Tactical Systems, Inc. (MARTAC), a U.S. provider of fully autonomous unmanned surface vessels (USVs), announced the graduation of 11 senior personnel from the Taiwan Coast Guard Administration (CGA) for completing their training on MARTAC’s Devil Ray T24.",
-      "body": "11 Taiwan Coast Guard Personnel Graduate From USV Operations Training Program Maritime Activity Reports, Inc. December 22, 2026 Graduation ceremony held at MARTAC's Melbourne headquarters. © MARTAC Maritime Tactical Systems, Inc. (MARTAC), a U.S. provider of fully autonomous unmanned surface vessels (USVs), announced the graduation of 11 senior personnel from the Taiwan Coast Guard Administration (CGA) for completing their training on MARTAC’s Devil Ray T24. This marks the first time in MARTAC’s history that a customer achieved Level 3 Operator status, certifying their knowledge and expertise in handling MARTAC’s USVs in diverse environments and conditions, and authorizing these service members to teach MARTAC training material to the next generation of operators. The CGA Director of the Fleet Branch and 11 CGA Delegation members attended the ceremony held at MARTAC’s headquarters in Melbourne, FL, along with representatives from Confucian Co., Ltd., MARTAC’s local partner in Taiwan. The CGA recently acquired 25 MARTAC T24s, a 27.5 foot (8.4 m) high-performance USV capable of burst speeds exceeding 50 knots. The T24 is designed to support a wide range of missions for coast guard and military organizations operating in complex maritime environments. The training program is led by MARTAC’s Training and Technical Publications Manager, Michael “Mike” Cornwell, who spent more than 26 years in the U.S. Coast Guard supporting technical training, curriculum development, operational readiness and complex field operations. Cornwell and his experienced team built MARTAC’s demanding curriculum and led the Taiwanese personnel through 160 hours of training on water and in classroom settings across multiple weeks. The program focused on three levels of education: vessel operations, mission planning and instructor qualification. The graduating class will begin a second phase of training in early 2027, focused on maintenance of the T24. These trainings will comprise servicing of the USVs and an instructor qualification course.",
+      "body": "Maritime Tactical Systems, Inc. (MARTAC), a U.S. provider of fully autonomous unmanned surface vessels (USVs), announced the graduation of 11 senior personnel from the Taiwan Coast Guard Administration (CGA) for completing their training on MARTAC’s Devil Ray T24.",
       "takeaways": [
-        "11 Taiwan Coast Guard Personnel Graduate From USV Operations Training Program Maritime Activity Reports, Inc.",
-        "December 22, 2026 Graduation ceremony held at MARTAC's Melbourne headquarters.",
-        "© MARTAC Maritime Tactical Systems, Inc."
+        "provider of fully autonomous unmanned surface vessels (USVs), announced the graduation of 11 senior personnel from the Taiwan Coast Guard Administration (CGA) for completing their training on MARTAC’s Devil Ray T24.",
+        "Operational Area: China & East Asia.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1361,15 +1557,14 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/vard-books-mplus-order-two-cable-layers-545277",
       "publishedAt": "2026-12-22T12:20:42Z",
-      "category": "Weather & Cyclones",
+      "category": "Shipping & Tankers",
       "region": "Rotterdam & North Sea",
       "regions": [
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait",
-        "Brazil & South Atlantic"
+        "Rotterdam & North Sea"
       ],
       "tags": [
-        "port"
+        "shipping",
+        "rotterdam"
       ],
       "coords": [
         51.95,
@@ -1378,11 +1573,10 @@
       "navarea": "I",
       "image": "https://images.marinelink.com/images/maritime/w150/credit-vard-175786.jpg",
       "summary": "Norwegian shipbuilder Vard has signed a contract worth more than $320 million (€300 million) with Danish vessel owner NCT Offshore for the design and construction of two fiber-optic cable laying vessels (CLVs).The first vessel is scheduled for delivery from Norway in the second quarter of 2029…",
-      "body": "Vard Books $320M-Plus Order for Two Cable Layers from NCT Offshore Maritime Activity Reports, Inc. December 22, 2026 (Credit: Vard) Norwegian shipbuilder Vard has signed a contract worth more than $320 million (€300 million) with Danish vessel owner NCT Offshore for the design and construction of two fiber-optic cable laying vessels (CLVs). The first vessel is scheduled for delivery from Norway in the second quarter of 2029, while the second is expected to be delivered from Vard Vung Tau in Vietnam in the fourth quarter of the same year, according to Vard, a subsidiary of Italian shipbuilding group Fincantieri. The newbuilds will be based on VARD's 9 05 design, developed for subsea cable installation, repair, burial and remotely operated vehicle (ROV) survey operations. Each vessel will measure 133 meters in length and 22.4 meters in width, featuring a DP2 positioning system and an operational endurance of at least 80 days. The vessels will be equipped with three cable tanks with segregation compartments, a 21-wheelpair linear cable engine, cable burial equipment including a plough and trencher, and an enclosed cable hangar. Additional equipment will include an A-frame for plough handling with a safe working load of 50 tonnes, a 12-tonne offshore crane with a 30-metre reach and a 350-square-metre external deck. (Credit: Vard) \"We are very pleased to welcome NCT Offshore back as a customer. Our collaboration is built on mutual trust and the ability to make decisions in a partnership where knowledge of ambitions and visions is important. “The market for fiber optic cable layers is growing, with a large need for vessels of this size, and the VARD 9 05 design is developed to meet the most demanding cable installation work. We are looking forward to the collaboration with the customer and to continue to develop this project together,” said Andreas Backlund, VP Sales at Vard. Vard Electro will supply an integrated SeaQ package covering power, control, bridge and communication systems, including DC switchboards, an energy storage system and shore connection technology designed to enable zero-emission operations while the vessels are at quay. The package will also include SeaQ Green Pilot, a cloud-based energy management system for monitoring fuel consumption, emissions and vessel performance. Vard Interiors will provide accommodation interiors, HVAC-R and piping systems. The agreement marks another shipbuilding project between the companies following delivery of the multi-purpose support vessel Coco in 2022 and the CLV Freja in 2024.",
+      "body": "Norwegian shipbuilder Vard has signed a contract worth more than $320 million (€300 million) with Danish vessel owner NCT Offshore for the design and construction of two fiber-optic cable laying vessels (CLVs).The first vessel is scheduled for delivery from Norway in the second quarter of 2029…",
       "takeaways": [
-        "Vard Books $320M-Plus Order for Two Cable Layers from NCT Offshore Maritime Activity Reports, Inc.",
-        "The newbuilds will be based on VARD's 9 05 design, developed for subsea cable installation, repair, burial and remotely operated vehicle (ROV) survey operations.",
-        "Each vessel will measure 133 meters in length and 22.4 meters in width, featuring a DP2 positioning system and an operational endurance of at least 80 days."
+        "Operational Area: Rotterdam & North Sea.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1698,38 +1892,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-631BDA989B",
-      "title": "Etihad Cargo expands freighter fleet with Airbus A330-200P2F",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/etihad-cargo-expands-freighter-fleet-with-airbus-a330-200p2f/",
-      "publishedAt": "2026-12-22T09:00:12Z",
-      "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/Etihad-Cargo-A330F-300x200.jpg",
-      "summary": "Etihad Cargo has added an Airbus A330-200P2F converted freighter to its fleet, strengthening its regional and medium-haul air cargo operations. The aircraft entered commercial service with an inaugural flight to Jinnah International Airport in Karachi, Pakistan. With a payload capacity of up to 60 tonnes, the...",
-      "body": "Etihad Cargo has added an Airbus A330-200P2F converted freighter to its fleet, strengthening its regional and medium-haul air cargo operations. The aircraft entered commercial service with an inaugural flight to Jinnah International Airport in Karachi, Pakistan. With a payload capacity of up to 60 tonnes, the freighter will serve markets within six to seven hours’ flying time of Abu Dhabi, allowing Etihad Cargo to deploy its Boeing 777F fleet more effectively across long-haul routes and major international trade corridors. The converted aircraft will also provide additional main-deck capacity for oversized, heavy, time-sensitive and specialised cargo. “The addition of the Airbus A330 freighter is an important step in Etihad Cargo’s growth journey, giving us greater flexibility to serve medium-haul markets while we invest across our fleet, technology, infrastructure and people,” said Stanislas Brun, Chief Cargo Officer at Etihad Airways. Historically, approximately 60% of Etihad Cargo’s capacity has been provided through passenger aircraft belly holds, with dedicated freighters accounting for the remaining 40%. The company expects this balance to remain broadly unchanged as both networks expand. Etihad Cargo expects to increase its overall cargo capacity by more than 120% by 2030, supported by fleet expansion, passenger network growth and investments in Abu Dhabi’s cargo infrastructure. The carrier has also committed to 10 Airbus A350F freighters, with the first aircraft expected to arrive in 2028.",
-      "takeaways": [
-        "Etihad Cargo has added an Airbus A330-200P2F converted freighter to its fleet, strengthening its regional and medium-haul air cargo operations.",
-        "The aircraft entered commercial service with an inaugural flight to Jinnah International Airport in Karachi, Pakistan.",
-        "The converted aircraft will also provide additional main-deck capacity for oversized, heavy, time-sensitive and specialised cargo."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-A0AF087444",
       "title": "Congress sends port channel-deepening bill to White House",
       "source": "Seatrade Maritime",
@@ -1787,184 +1949,11 @@
       "navarea": "IX",
       "image": "https://splash247.com/wp-content/uploads/2015/03/Bulker_at_sunset-e1620797827712-300x186.jpg",
       "summary": "China’s Hubei Guangji Green Energy Shipbuilding has secured a deal covering up to 20 battery-powered inland bulk carriers featuring swappable battery systems. The Wuxue-based builder signed an agreement with compatriot Hubei Yunhui Navigation Technology on December 18 for a series of 3,000-tonne vessels. The deal...",
-      "body": "Dry Cargo Greater China Tech Hubei shipbuilder lands deal for up to 20 electric bulkers Bojan Lepic December 22, 2026 0 598 1 minute read China’s Hubei Guangji Green Energy Shipbuilding has secured a deal covering up to 20 battery-powered inland bulk carriers featuring swappable battery systems. The Wuxue-based builder signed an agreement with compatriot Hubei Yunhui Navigation Technology on December 18 for a series of 3,000-tonne vessels. The deal comprises two firm newbuildings, options for another four and a letter of intent covering a further 14 ships. Pricing and delivery dates have not been disclosed. The bulkers will primarily serve the Han River and its tributaries, drawing on an expanding network of battery charging and swapping stations along the Han and Yangtze rivers. The vessels are based on one of three initial standardised battery-swapping bulker designs developed by four design institutes in Hubei province. Wuhan Weimai New Energy Power will act as general contractor and oversee propulsion system integration, drawing on technology from China State Shipbuilding Corporation’s 712 Research Institute. The latest deal comes just over a week after Guangji secured a sizeable international order from Greek feeder specialist Contships Logistics. The Nikolas Pateras-led company firmed up contracts for 10 1,300 teu containerships at the yard, with options for another 20 units and deliveries scheduled between September 2028 and June 2029. Guangji has also attracted business this year from Norway’s Songa, Dubai-based Emarat Maritime, and French liner Marfret. Tags China Bojan Lepic December 22, 2026 0 598 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Dry Cargo Greater China Tech Hubei shipbuilder lands deal for up to 20 electric bulkers Bojan Lepic December 22, 2026 0 713 1 minute read China’s Hubei Guangji Green Energy Shipbuilding has secured a deal covering up to 20 battery-powered inland bulk carriers featuring swappable battery systems. The Wuxue-based builder signed an agreement with compatriot Hubei Yunhui Navigation Technology on December 18 for a series of 3,000-tonne vessels. The deal comprises two firm newbuildings, options for another four and a letter of intent covering a further 14 ships. Pricing and delivery dates have not been disclosed. The bulkers will primarily serve the Han River and its tributaries, drawing on an expanding network of battery charging and swapping stations along the Han and Yangtze rivers. The vessels are based on one of three initial standardised battery-swapping bulker designs developed by four design institutes in Hubei province. Wuhan Weimai New Energy Power will act as general contractor and oversee propulsion system integration, drawing on technology from China State Shipbuilding Corporation’s 712 Research Institute. The latest deal comes just over a week after Guangji secured a sizeable international order from Greek feeder specialist Contships Logistics. The Nikolas Pateras-led company firmed up contracts for 10 1,300 teu containerships at the yard, with options for another 20 units and deliveries scheduled between September 2028 and June 2029. Guangji has also attracted business this year from Norway’s Songa, Dubai-based Emarat Maritime, and French liner Marfret. Tags China Bojan Lepic December 22, 2026 0 713 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The Wuxue-based builder signed an agreement with compatriot Hubei Yunhui Navigation Technology on December 18 for a series of 3,000-tonne vessels.",
         "The deal comprises two firm newbuildings, options for another four and a letter of intent covering a further 14 ships.",
         "Pricing and delivery dates have not been disclosed."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-A7F48A6DC3",
-      "title": "Pistiolis hands Chinese shipyard venture its first tanker order",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order/",
-      "publishedAt": "2026-12-22T08:27:12Z",
-      "category": "Shipping & Tankers",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "China & East Asia",
-        "Japan & Korea"
-      ],
-      "tags": [
-        "tanker",
-        "china",
-        "shipyard"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://splash247.com/wp-content/uploads/2021/05/Guangzhou-Shipyard-International-GSI-300x180.jpg",
-      "summary": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up for the four 50,000 dwt vessels on December 15 in a deal...",
-      "body": "Europe Greater China Shipyards Tankers Pistiolis hands Chinese shipyard venture its first tanker order Bojan Lepic December 22, 2026 0 485 1 minute read GSI GSI Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up for the four 50,000 dwt vessels on December 15 in a deal involving GSI and China Shipbuilding Trading Co. CSSC Ganghang (Guangdong) Shipbuilding, a joint venture between GSI and Guangdong New China Shipyard, will handle construction, with work starting in 2028 and all four ships scheduled for delivery by 2030. The deal builds on a relationship established earlier this year when Central Group booked 10 MR tankers at GSI in a deal approaching $500m, marking Pistiolis’ first foray into Chinese newbuilding after years of favouring South Korean yards. The Greek entrepreneur, who also heads US-listed Top Ships, has put together one of the year’s more aggressive product tanker ordering programmes, with commitments spanning Chinese and South Korean builders. By early December, Pistiolis had been linked to 25 product tanker newbuildings through his listed and private shipping interests. For GSI, the latest contract marks the start of tanker construction at its Xiaohu Island shipbuilding base in Guangzhou’s Nansha district, where the Chinese builder holds a 51% stake in the venture. The facility is undergoing an RMB800m ($114m) upgrade, including extending an existing 220 m construction slipway to 450 m and installing a 600-tonne gantry crane. Once fully operational, the yard is expected to have an annual shipbuilding capacity of around 320,000 dwt. Tags China Greece Bojan Lepic December 22, 2026 0 485 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "Pistiolis’ privately held Central Group signed up for the four 50,000 dwt vessels on December 15 in a deal involving GSI and China Shipbuilding Trading Co.",
-        "CSSC Ganghang (Guangdong) Shipbuilding, a joint venture between GSI and Guangdong New China Shipyard, will handle construction, with work starting in 2028 and all four ships scheduled for delivery by 2030.",
-        "The Greek entrepreneur, who also heads US-listed Top Ships, has put together one of the year’s more aggressive product tanker ordering programmes, with commitments spanning Chinese and South Korean builders."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-DEEC6F2014",
-      "title": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle/",
-      "publishedAt": "2026-12-22T08:13:48Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait",
-        "Japan & Korea"
-      ],
-      "tags": [
-        "tanker",
-        "lpg",
-        "suez"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://splash247.com/wp-content/uploads/2024/02/Great-Eastern-Shipping-e1708332979625-300x180.jpg",
-      "summary": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third party. The 47,400 dwt tanker, built at South Korea’s …",
-      "body": "Asia Tankers Great Eastern offloads ageing MR in tanker fleet reshuffle Bojan Lepic December 22, 2026 0 594 1 minute read Great Eastern Shipping Great Eastern Shipping India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third party. The 47,400 dwt tanker, built at South Korea’s STX Shipbuilding in Jinhae, is scheduled to change hands between January and March next year. Neither the buyer nor the sale price has been disclosed. The disposal follows an agreement to acquire a 2013-built, 49,999 dwt MR, which is expected to join the fleet during the same period. Great Eastern has been active on both sides of the secondhand market this year, with its tanker purchases including the $35.5m MR Ardmore Engineer and the $72m LR2 Seriana . The Indian owner currently controls 43 owned vessels totalling 3.46m dwt, including 16 product tankers, five crude carriers, five LPG carriers and 17 bulkers. Beyond its secondhand investments, the company has also lined up a 157,000 dwt suezmax newbuilding for delivery between October 2028 and March 2029. Tags India Bojan Lepic December 22, 2026 0 594 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third party.",
-        "The 47,400 dwt tanker, built at South Korea’s STX Shipbuilding in Jinhae, is scheduled to change hands between January and March next year.",
-        "Neither the buyer nor the sale price has been disclosed."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-B70B026C23",
-      "title": "Ship attacks resume in Iraqi waters as crude exports recover",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/security/ship-attacks-resume-in-iraqi-waters-as-crude-exports-recover",
-      "publishedAt": "2026-12-22T08:01:50Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf"
-      ],
-      "tags": [
-        "port",
-        "hormuz"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt7b4c4d75f94a8060/6b2a31db462c3803961dfd47/Iraq-Washington-Institue-Map.jpg?width=720&quality=80&disable=upscale",
-      "summary": "Iraq is one of the vulnerable economies in the Gulf highly dependent on oil exports via the Strait of Hormuz making it susceptible to attacks",
-      "body": "Iraq is one of the vulnerable economies in the Gulf highly dependent on oil exports via the Strait of Hormuz making it susceptible to attacks",
-      "takeaways": [
-        "Iraq is one of the vulnerable economies in the Gulf highly dependent on oil exports via the Strait of Hormuz making it susceptible to attacks",
-        "Operational Area: Strait of Hormuz & Persian Gulf.",
-        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-E773864E08",
-      "title": "How Middle Eastern ports are hedging against insecurity",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/how-middle-eastern-ports-are-hedging-against-insecurity/",
-      "publishedAt": "2026-12-22T07:30:10Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Suez Canal & Eastern Med",
-        "India & Indian Ocean"
-      ],
-      "tags": [
-        "port",
-        "hormuz",
-        "suez"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/cleaned_Χάρτης-Θαλάσσιων-Διαδρομών-και-Κρίσιμων-Σημείων-300x169.png",
-      "summary": "The Middle East’s maritime economy is being shaped by two forces pulling in opposite directions. On one side, the region’s key chokepoints, the Strait of Hormuz, the Bab al-Mandeb and the Suez route, face sustained military, asymmetric and digital threats. On the other, Gulf states are deploying sovereign capital at...",
-      "body": "The Middle East’s maritime economy is being shaped by two forces pulling in opposite directions. On one side, the region’s key chokepoints, the Strait of Hormuz, the Bab al-Mandeb and the Suez route, face sustained military, asymmetric and digital threats. On the other, Gulf states are deploying sovereign capital at scale to expand and modernise port gateways, largely in support of the India–Middle East–Europe Economic Corridor (IMEC). This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register",
-      "takeaways": [
-        "The Middle East’s maritime economy is being shaped by two forces pulling in opposite directions.",
-        "On one side, the region’s key chokepoints, the Strait of Hormuz, the Bab al-Mandeb and the Suez route, face sustained military, asymmetric and digital threats.",
-        "On the other, Gulf states are deploying sovereign capital at scale to expand and modernise port gateways, largely in support of the India–Middle East–Europe Economic Corridor (IMEC)."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-6FB3552682",
-      "title": "ANDOC tanker attacked off Sohar",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/security/andoc-tanker-attacked-off-sohar",
-      "publishedAt": "2026-12-22T04:16:34Z",
-      "category": "Shipping & Tankers",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf"
-      ],
-      "tags": [
-        "tanker"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt54575dcc0f840148/6b29fa3d462c381c291dfd0c/sohar-attack-ukmto.jpg?width=720&quality=80&disable=upscale",
-      "summary": "Iran would appear to be targeting a shift in ship-to-ship transfer operations away from Fujairah to further south off Oman",
-      "body": "Iran would appear to be targeting a shift in ship-to-ship transfer operations away from Fujairah to further south off Oman",
-      "takeaways": [
-        "Iran would appear to be targeting a shift in ship-to-ship transfer operations away from Fujairah to further south off Oman",
-        "Operational Area: Strait of Hormuz & Persian Gulf.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2

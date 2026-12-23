@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "2300 UTC",
-  "lastSyncUtc": "2026-12-22T23:41:33.527914+00:00",
+  "synopticCycle": "0400 UTC",
+  "lastSyncUtc": "2026-12-23T04:58:32.208531+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,13 +9,13 @@
       "shortName": "Zita",
       "category": "Tropical Storm (JTWC)",
       "center": [
-        -11.6,
-        -148.0
+        -12.2,
+        -148.1
       ],
-      "centralPressure": 991,
+      "centralPressure": 990,
       "maxWinds": 55,
       "gusts": 69,
-      "movement": "SSW at 6 kts",
+      "movement": "SW at 4 kts",
       "dangerRadiusNm": 66,
       "forecastTrack": [
         {
@@ -93,8 +93,8 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 8.2,
-      "swellPeriod": 13,
+      "waveHeight": 9.5,
+      "swellPeriod": 15,
       "swellDir": "WSW"
     },
     {
@@ -107,29 +107,29 @@
       "radiusNm": 300,
       "waveHeight": 3.0,
       "swellPeriod": 7,
-      "swellDir": "N"
+      "swellDir": "NW"
     },
     {
       "id": "WS1",
       "name": "Zita Cyclonic Wave Field",
       "center": [
-        -11.6,
-        -148.0
+        -12.2,
+        -148.1
       ],
       "radiusNm": 150,
-      "waveHeight": 3.5,
-      "swellPeriod": 8,
-      "swellDir": "NE"
+      "waveHeight": 4.6,
+      "swellPeriod": 9,
+      "swellDir": "NNE"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 991,
+      "value": 990,
       "name": "Tropical Storm ZITA Core Low",
       "coords": [
-        -11.6,
-        -148.0
+        -12.2,
+        -148.1
       ]
     },
     {
@@ -163,8 +163,8 @@
   "windVectors": [
     {
       "coords": [
-        -11.3,
-        -147.7
+        -11.9,
+        -147.8
       ],
       "dir": 160,
       "speed": 55,
