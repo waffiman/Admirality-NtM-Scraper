@@ -1,37 +1,37 @@
 {
-  "synopticCycle": "0400 UTC",
-  "lastSyncUtc": "2026-12-23T04:58:32.208531+00:00",
+  "synopticCycle": "1200 UTC",
+  "lastSyncUtc": "2026-12-23T12:07:09.593978+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
       "id": "SH-08",
-      "name": "Tropical Storm ZITA",
+      "name": "Hurricane ZITA",
       "shortName": "Zita",
-      "category": "Tropical Storm (JTWC)",
+      "category": "Category 1 Hurricane (JTWC)",
       "center": [
-        -12.2,
-        -148.1
+        -12.5,
+        -148.6
       ],
-      "centralPressure": 990,
-      "maxWinds": 55,
-      "gusts": 69,
-      "movement": "SW at 4 kts",
-      "dangerRadiusNm": 66,
+      "centralPressure": 984,
+      "maxWinds": 65,
+      "gusts": 81,
+      "movement": "SSW at 6 kts",
+      "dangerRadiusNm": 78,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -12.7,
-            -148.7
+            -13.6,
+            -149.2
           ],
-          "winds": 65,
+          "winds": 75,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -13.8,
-            -149.3
+            -14.5,
+            -149.5
           ],
           "winds": 70,
           "radiusNm": 73
@@ -39,47 +39,38 @@
         {
           "tau": 36,
           "coords": [
-            -14.8,
+            -15.4,
             -149.7
           ],
-          "winds": 60,
+          "winds": 55,
           "radiusNm": 90
         },
         {
           "tau": 48,
           "coords": [
-            -15.4,
-            -149.9
+            -16.0,
+            -149.8
           ],
-          "winds": 50,
+          "winds": 45,
           "radiusNm": 107
         },
         {
           "tau": 60,
           "coords": [
-            -16.0,
-            -150.0
+            -16.8,
+            -149.8
           ],
-          "winds": 40,
+          "winds": 35,
           "radiusNm": 124
         },
         {
           "tau": 72,
           "coords": [
-            -16.7,
-            -150.2
-          ],
-          "winds": 35,
-          "radiusNm": 140
-        },
-        {
-          "tau": 84,
-          "coords": [
-            -17.7,
-            -150.1
+            -17.8,
+            -149.7
           ],
           "winds": 30,
-          "radiusNm": 157
+          "radiusNm": 140
         }
       ]
     }
@@ -93,8 +84,8 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 9.5,
-      "swellPeriod": 15,
+      "waveHeight": 7.7,
+      "swellPeriod": 14,
       "swellDir": "WSW"
     },
     {
@@ -105,31 +96,31 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.0,
-      "swellPeriod": 7,
-      "swellDir": "NW"
+      "waveHeight": 3.2,
+      "swellPeriod": 8,
+      "swellDir": "SW"
     },
     {
       "id": "WS1",
       "name": "Zita Cyclonic Wave Field",
       "center": [
-        -12.2,
-        -148.1
+        -12.5,
+        -148.6
       ],
-      "radiusNm": 150,
-      "waveHeight": 4.6,
-      "swellPeriod": 9,
-      "swellDir": "NNE"
+      "radiusNm": 156,
+      "waveHeight": 3.6,
+      "swellPeriod": 8,
+      "swellDir": "N"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 990,
-      "name": "Tropical Storm ZITA Core Low",
+      "value": 984,
+      "name": "Hurricane ZITA Core Low",
       "coords": [
-        -12.2,
-        -148.1
+        -12.5,
+        -148.6
       ]
     },
     {
@@ -163,12 +154,12 @@
   "windVectors": [
     {
       "coords": [
-        -11.9,
-        -147.8
+        -12.2,
+        -148.3
       ],
       "dir": 160,
-      "speed": 55,
-      "label": "55 kts (Zita)"
+      "speed": 65,
+      "label": "65 kts (Zita)"
     }
   ]
 }
