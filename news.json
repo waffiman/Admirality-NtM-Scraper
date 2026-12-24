@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T13:21:06Z",
-  "generatedAt": "2026-12-24T13:21:06Z",
+  "updatedAt": "2026-12-24T19:48:40Z",
+  "generatedAt": "2026-12-24T19:48:40Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,483 @@
   ],
   "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-EC3380801A",
+      "title": "Emirates SkyCargo renews humanitarian logistics partnership with Dubai Humanitarian",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/emirates-skycargo-renews-humanitarian-logistics-partnership-with-dubai-humanitarian/",
+      "publishedAt": "2026-12-24T19:30:32Z",
+      "category": "Ports & Terminals",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/1920_emiratesskycargodubaihumanitarianmoudec2026-300x272.jpg",
+      "summary": "Emirates SkyCargo and Dubai Humanitarian have renewed their Memorandum of Understanding (MoU) to strengthen humanitarian logistics, emergency response and supply chain resilience. The partnership, first established in 2020, will explore preferential freight rates and dedicated air cargo capacity to support the...",
+      "body": "Emirates SkyCargo and Dubai Humanitarian have renewed their Memorandum of Understanding (MoU) to strengthen humanitarian logistics, emergency response and supply chain resilience. The partnership, first established in 2020, will explore preferential freight rates and dedicated air cargo capacity to support the delivery of humanitarian assistance during global emergencies. The renewed agreement also covers knowledge exchange, specialised training, cold-chain logistics and complex cargo handling. Since its establishment, the partnership has facilitated the transportation of more than 850 tonnes of humanitarian relief cargo across 70 flights. “Humanitarian logistics is most effective when strong partnerships are built long before a crisis occurs,” said Badr Abbas, Divisional Senior Vice President of Emirates SkyCargo. In September 2026, the partners coordinated an emergency relief charter to Nepal, transporting 79 tonnes of humanitarian aid, including medicines, shelter materials and hygiene kits. In 2025, Emirates SkyCargo allocated 100 tonnes of cargo capacity over two weeks to support relief efforts following floods in Sri Lanka. The collaboration also supported humanitarian operations following the Türkiye–Syria earthquake in 2023 and the Pakistan floods in 2022. Under the renewed agreement, Dubai Humanitarian will continue to coordinate with Emirates SkyCargo as a carrier of first resort for humanitarian shipments.",
+      "takeaways": [
+        "Emirates SkyCargo and Dubai Humanitarian have renewed their Memorandum of Understanding (MoU) to strengthen humanitarian logistics, emergency response and supply chain resilience.",
+        "The partnership, first established in 2020, will explore preferential freight rates and dedicated air cargo capacity to support the delivery of humanitarian assistance during global emergencies.",
+        "The renewed agreement also covers knowledge exchange, specialised training, cold-chain logistics and complex cargo handling."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-9628A2524E",
+      "title": "Oil Prices Slip Further as Trump Turns Down Military Action Against Iran",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/oil-prices-slip-further-trump-turns-down-545345",
+      "publishedAt": "2026-12-24T17:06:10Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "US Gulf & Port of Houston"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "hormuz"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockquality-stock-arts-175848.jpeg",
+      "summary": "Oil eased on Thursday after US President Donald Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to Middle East supply, though the market remained on track for gains of at least 40% this year.Brent futures were down 12 cents…",
+      "body": "Oil Prices Slip Further as Trump Turns Down Military Action Against Iran Maritime Activity Reports, Inc. December 24, 2026 © Adobe Stock/Quality Stock Arts Oil eased on Thursday after US President Donald Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to Middle East supply, though the market remained on track for gains of at least 40% this year. Brent futures were down 12 cents, or 0.1%, to $90.53 a barrel at 11:24 a.m. ET (1624 GMT), while US West Texas Intermediate futures fell 41 cents, or 0.5%, to $80.88. Both benchmarks dropped more than 3% on Wednesday. The contracts will not trade on Friday for the Christmas holiday. For the year, Brent is set to rise 48%, while WTI is on track to gain 40%. \"Oil prices are unwinding some of the geopolitical risk premium accrued this week following Trump's dismissal of imminent military action against Iran,\" Energy Aspects analyst Richard Price said. \"Yet latent supply risks remain, with Houthis claiming more attacks on Saudi energy infrastructure today and shipping attacks around Hormuz continuing.\" Trump said on Tuesday the US had no \"immediate plan\" for new action on Iran after discussing the topic with visiting Israeli Prime Minister Gadi Eisenkot. Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations agency said on Thursday. The Iran-aligned Houthis said they had attacked the port of Jazan in southwest Saudi Arabia, the Uthmaniyah gas plant in the east of the kingdom and facilities of oil major Saudi Aramco in Riyadh. \"The market is increasingly paying attention to the actual impact of these attacks on global oil supplies. This could make it difficult for oil price rallies driven by geopolitical tensions to last long if oil production and exports are not significantly disrupted,\" said XS.com analyst Linh Tran. Excess supply expectations have pressured prices in recent months, as Middle East Gulf exports nearly recovered to pre-war levels. Adding to pressure on prices, US crude inventories rose by 828,000 barrels to 423.3 million barrels in the week ended December 18, government data showed on Wednesday, against analysts' expectations for a 764,000-barrel draw. \"In the short term, with attacks on energy infrastructure continuing ... I believe it is still too early to expect oil prices to enter a deep and prolonged decline,\" Tran said. (Reuters)",
+      "takeaways": [
+        "Oil Prices Slip Further as Trump Turns Down Military Action Against Iran Maritime Activity Reports, Inc.",
+        "Brent futures were down 12 cents, or 0.1%, to $90.53 a barrel at 11:24 a.m.",
+        "ET (1624 GMT), while US West Texas Intermediate futures fell 41 cents, or 0.5%, to $80.88."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-EEC2099502",
+      "title": "Port Houston posts record November container volumes",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/port-houston-posts-record-november-container-volumes/",
+      "publishedAt": "2026-12-24T17:00:56Z",
+      "category": "Ports & Terminals",
+      "region": "US Gulf & Port of Houston",
+      "regions": [
+        "US Gulf & Port of Houston"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "houston"
+      ],
+      "coords": [
+        29.35,
+        -94.78
+      ],
+      "navarea": "IV",
+      "image": "https://container-news.com/wp-content/uploads/2025/03/Screenshot-2025-03-05-at-12.11.31-300x222.png",
+      "summary": "Strong energy exports and record November container volumes at Port Houston’s public terminals continue to show the Houston Ship Channel’s critical role in supporting American industry, jobs and economic growth. Foreign tonnage moving along the channel rose 15% year to date through October, driven largely by exports...",
+      "body": "Strong energy exports and record November container volumes at Port Houston’s public terminals continue to show the Houston Ship Channel’s critical role in supporting American industry, jobs and economic growth. Foreign tonnage moving along the channel rose 15% year to date through October, driven largely by exports of crude oil and refined petroleum products. Houston now accounts for roughly one-fifth of all US waterborne exports by tonnage, including almost one-third of the nation’s waterborne crude oil and refined product exports. Barge movements are up 6% year to date through November. Domestic cargo, about one-quarter of the channel’s total waterborne tonnage, is also trending upward, although updated federal statistics are still pending. At the public terminals, total container volume grew 13% to 379,407 TEUs, a November record, with record loaded imports and exports for the month. Growth extended beyond containers: November steel tonnage more than doubled, and year-to-date general cargo volumes increased 102% to 1.63 million tons. General cargo imports rose 114%, reflecting strong demand for materials and equipment for major infrastructure projects across Texas. Charlie Jenkins, CEO of Port Houston, said the channel exists to support jobs and that the growth demonstrates its importance to the American economy. To keep American businesses competitive, he said, the port is investing in channel capacity and efficiency, service excellence and the long-term growth of its public terminals at City Docks and its container terminals at Barbours Cut and Bayport. Three factors stand out. On energy competitiveness, Houston’s crude oil and refined product exports each rose 31% through October, outpacing national growth of 13% and 21% respectively. On seasonality, holiday shopping demand and inventory replenishment likely supported strong container imports, and preparations for the coming Lunar New Year may also influence shipping ahead of seasonal manufacturing shutdowns in Asia. On demand, imports increased in 11 of 12 containerised commodity categories through November, led by machinery, appliances and electronics, with apparel, plastics and construction materials also posting double-digit growth.",
+      "takeaways": [
+        "Strong energy exports and record November container volumes at Port Houston’s public terminals continue to show the Houston Ship Channel’s critical role in supporting American industry, jobs and economic growth.",
+        "Foreign tonnage moving along the channel rose 15% year to date through October, driven largely by exports of crude oil and refined petroleum products.",
+        "Houston now accounts for roughly one-fifth of all US waterborne exports by tonnage, including almost one-third of the nation’s waterborne crude oil and refined product exports."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-197D897698",
+      "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+      "publishedAt": "2026-12-24T15:44:18Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras-300x180.jpg",
+      "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro,...",
+      "body": "Americas Asia Offshore Yinson adds fourth Brazilian FPSO project with $3.6bn win Bojan Lepic December 24, 2026 0 0 1 minute read Petrobras Petrobras Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro, with first oil slated for 2031. In a Thursday filing with Bursa Malaysia, parent Yinson Holdings said the figure covers the sale of the FPSO and a separate services agreement. Petrobras, whose board has sanctioned the redevelopment, said Yinson submitted the lowest of five bids. Under the build, operate and transfer deal, Petrobras will own the floater. Yinson will operate and maintain it for six years, followed by six months assisting Petrobras with operations. The parties can agree to extend the operating term by up to six years. The FPSO will be able to produce 120,000 barrels of oil and process 6m cu m of gas a day, with storage for 1.24m barrels. Petrobras plans to tie in 22 wells, tapping the Forno pre-salt reservoir alongside existing post-salt production. Yinson has already delivered the Anna Nery and Maria Quitéria FPSOs to Petrobras for the Marlim and Jubarte fields, respectively. As reported by Splash, Petrobras has earmarked about $400m to extend the lives of the P-25 and P-31 , both once due for decommissioning, to keep Albacora producing until the new unit arrives. Tags Brazil Malaysia Bojan Lepic December 24, 2026 0 0 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro, with first oil slated for 2031.",
+        "In a Thursday filing with Bursa Malaysia, parent Yinson Holdings said the figure covers the sale of the FPSO and a separate services agreement.",
+        "Petrobras, whose board has sanctioned the redevelopment, said Yinson submitted the lowest of five bids."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-C44C0BA592",
+      "title": "Eldorado Drilling strikes deal for SFL semisub",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
+      "publishedAt": "2026-12-24T15:40:11Z",
+      "category": "Ports & Terminals",
+      "region": "US East Coast & New York",
+      "regions": [
+        "US East Coast & New York",
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        40.5,
+        -73.95
+      ],
+      "navarea": "IV",
+      "image": "https://splash247.com/wp-content/uploads/2022/05/west-hercules-300x180.jpg",
+      "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions,...",
+      "body": "Europe Middle East Offshore Eldorado Drilling strikes deal for SFL semisub Bojan Lepic December 24, 2026 0 2 1 minute read Lundin Lundin John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end of the rig’s upcoming drilling campaign off eastern Canada. SFL fixed the unit in March for a minimum of 400 days in a deal worth around $170m. Odfjell Drilling will manage the rig for the campaign, which is due to start in the first quarter of 2027. The Norwegian manager said in its third-quarter report that the rig was warm-stacked at Ølen in Norway while preparing for the Canadian job. The semisub will join an Eldorado fleet that includes the drillships Deep Value Driller , Atlantic Zonda , Tungsten Explorer , and Platinum Explorer . SFL said the sale of the debt-free rig should have little impact on its balance sheet. The company plans to disclose more details when it reports fourth-quarter results in February. Tags Norway United Arab Emirates Bojan Lepic December 24, 2026 0 2 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig.",
+        "The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end of the rig’s upcoming drilling campaign off eastern Canada.",
+        "SFL fixed the unit in March for a minimum of 400 days in a deal worth around $170m."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-497FD696F5",
+      "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
+      "publishedAt": "2026-12-24T15:34:37Z",
+      "category": "Shipping & Tankers",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "shipping",
+        "rotterdam"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker-300x180.jpg",
+      "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the...",
+      "body": "Europe Offshore Saipem and Subsea 7 backers extend merger pact into 2027 Bojan Lepic December 24, 2026 0 14 1 minute read Saipem Saipem The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed in February 2025, which was due to expire at the end of this year. It will now run until March 31, 2027, unless the merger takes effect or the deal is called off earlier. The extension keeps restrictions on share sales in place for Eni and CDP Equity, which hold 21.19% and 12.82% of Saipem, respectively. Separate shareholder agreements signed in July last year will take effect when the deal closes. The shareholder groups will each own half of the combined company, to be called Saipem7. The filing came a day after Subsea 7 announced a deal to sell its heavy-lift and pipelay vessel Seven Borealis to Allseas for $260m. Brazil’s competition watchdog Cade made the disposal of a pipelayer a condition of its approval in November. The sale also aims to address concerns raised by the European Commission. The vessel deal hinges on regulatory clearance and completion of the merger. Subsea 7 has arranged to lease the ship back until the end of 2028 to cover existing work. Tags Italy Norway Bojan Lepic December 24, 2026 0 14 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed in February 2025, which was due to expire at the end of this year.",
+        "It will now run until March 31, 2027, unless the merger takes effect or the deal is called off earlier.",
+        "The extension keeps restrictions on share sales in place for Eni and CDP Equity, which hold 21.19% and 12.82% of Saipem, respectively."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-FE9E8F028D",
+      "title": "Shearwater finds buyer for two idle seismic vessels",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/shearwater-finds-buyer-for-two-idle-seismic-vessels/",
+      "publishedAt": "2026-12-24T15:30:36Z",
+      "category": "Ports & Terminals",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://splash247.com/wp-content/uploads/2024/12/Shearwater-300x180.jpg",
+      "summary": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the ships, the buyer or their next...",
+      "body": "Europe Offshore Shearwater finds buyer for two idle seismic vessels Bojan Lepic December 24, 2026 0 25 1 minute read Shearwater Geoservices Shearwater Geoservices Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the ships, the buyer or their next assignment. The sale, for an undisclosed sum, is subject to conditions on both sides and is expected to close in the first quarter of 2027. Neither vessel forms part of Shearwater’s active fleet. The conversions would remove two potential reactivation candidates from the global pool of seismic streamer vessels. Chief financial officer Andreas Hveding Aubert said the sale would help Shearwater cut debt and costs while keeping its operational capacity intact. In April, the company agreed to sell the 2012-built SW Baret above book value for conversion into a dedicated source vessel. Reporting third-quarter results in November, Shearwater said it had no plans to reactivate vessels despite a jump in its orderbook. Fleet utilisation stood at 59% in the three months to September, while backlog rose to $755m, some three and a half times the level at the end of June. The company has three vessels fully booked for 2027. In Brazil, it has lined up the SW Empress to shoot more than 3,800 sq km of 3D seismic data in the Pelotas basin by the end of March. Tags Norway Bojan Lepic December 24, 2026 0 25 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector.",
+        "It did not name the ships, the buyer or their next assignment.",
+        "The sale, for an undisclosed sum, is subject to conditions on both sides and is expected to close in the first quarter of 2027."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-AB4A291FB9",
+      "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
+      "publishedAt": "2026-12-24T15:25:33Z",
+      "category": "Weather & Cyclones",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait",
+        "Australia & Pilbara"
+      ],
+      "tags": [
+        "port",
+        "imo"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker-300x180.jpg",
+      "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and...",
+      "body": "Americas Asia Europe Offshore Finder hands SLB OneSubsea full Timor-Leste contract Bojan Lepic December 24, 2026 0 31 1 minute read SLB OneSubsea SLB OneSubsea Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and orders for long-lead equipment. SLB OneSubsea will now build, integrate and test the equipment, including subsea trees, multiphase pumps, gathering skids and umbilicals. It will also support offshore installation and commissioning. The principal scope is on a fixed-price basis, with earlier payments credited against the contract. Finder has not disclosed the price. The contract took effect on signing, although either party can terminate it within three months if the board of Finder’s Timor-Leste subsidiary has not yet approved it. Finder operates block 19-11 with a 66% stake. State-owned Timor Gap holds the remaining 34%. The partners plan to tie three production wells back to Finder’s Petrojarl I FPSO. The pumps will allow the wells to keep producing at lower reservoir pressures. Together with lower projected operating costs, the technology helped lift estimated gross proved and probable reserves by 11% to 24.6m barrels. Finder is targeting financial close on its senior debt in February. Eneos Drilling’s Hakuryu-5 semisub is lined up to start the three-well campaign in December 2027, with first oil targeted for the second half of 2028. Tags Australia Norway Timor-Leste United States Bojan Lepic December 24, 2026 0 31 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and orders for long-lead equipment.",
+        "SLB OneSubsea will now build, integrate and test the equipment, including subsea trees, multiphase pumps, gathering skids and umbilicals.",
+        "It will also support offshore installation and commissioning."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-07AA29E58B",
+      "title": "Sector88 Introduces Mission Intelligence Technology to Pelagos Vantage AUV",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/sector-introduces-mission-intelligence-545344",
+      "publishedAt": "2026-12-24T15:16:45Z",
+      "category": "Weather & Cyclones",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.marinelink.com/images/maritime/w150/pelagos-175847.jpg",
+      "summary": "Sector88, which puts AI and compute directly on machines, and Pelagos, maker of the Vantage backpack-portable micro-AUV, announced a collaboration to bring Sector88's mission intelligence on board Vantage. The ocean covers most of the planet and is still almost entirely unwatched.",
+      "body": "Sector88 Introduces Mission Intelligence Technology to Pelagos Vantage AUV Maritime Activity Reports, Inc. December 24, 2026 © Pelagos © Pelagos © Pelagos Sector88, which puts AI and compute directly on machines, and Pelagos, maker of the Vantage backpack-portable micro-AUV, announced a collaboration to bring Sector88's mission intelligence on board Vantage. The ocean covers most of the planet and is still almost entirely unwatched. Ports, subsea cables, pipelines, offshore wind farms and the seabed itself sit in the dark, checked on rarely. Recent cuts and suspected sabotage of subsea cables and pipelines have made seabed security a live issue for navies and operators. Underwater, GPS is unavailable, radio communication is severely limited and the cloud is out of reach. Every decision has to be made where the mission is happening, by a machine that may not hear from a human again until it surfaces. Sector88 runs AI and compute directly on critical infrastructure, on the asset itself, connected or not. Data stays under the operator's authority. Decisions happen where the mission is. Operators stay in command, even when they can't be on the line. The same technology is built for ports, vessels, airfields, aircraft and satellites, and through its collaboration with Pelagos, the companies aim to take it beneath the surface. Vantage is designed to be carried and hand-launched by a single operator for applications including mine countermeasures, hull search, forward reconnaissance and persistent subsea infrastructure monitoring and security. It is small, fast to deploy and built around Pelagos's own control and autonomy architecture, making it the right place to take onboard mission intelligence even further. Starting with Vantage, the companies will explore what happens when a fleet of underwater robots can see, decide and adapt together without calling home. The vehicles will reroute around what they find, hand tasks to each other, and bring back not just data but answers. The work will begin in Pelagos's Vantage V1 simulator, on vehicle health and onboard intelligence, ahead of water trials.",
+      "takeaways": [
+        "Sector88 Introduces Mission Intelligence Technology to Pelagos Vantage AUV Maritime Activity Reports, Inc.",
+        "The ocean covers most of the planet and is still almost entirely unwatched.",
+        "Ports, subsea cables, pipelines, offshore wind farms and the seabed itself sit in the dark, checked on rarely."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-81CEA741B8",
+      "title": "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/sdhi-build-four-methanol-ready-dry-cargo-545343",
+      "publishedAt": "2026-12-24T15:08:56Z",
+      "category": "Weather & Cyclones",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.marinelink.com/images/maritime/w150/sdhi-175844.jpg",
+      "summary": "Swan Defence and Heavy Industries Limited (SDHI), India’s largest shipbuilding and heavy engineering company, has secured an order from Norwegian short-sea shipping company Wilson ASA to construct four 9,000 DWT dry cargo vessels based on Conoship International’s series CIP9000 design.",
+      "body": "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA Maritime Activity Reports, Inc. December 24, 2026 © SDHI Swan Defence and Heavy Industries Limited (SDHI), India’s largest shipbuilding and heavy engineering company, has secured an order from Norwegian short-sea shipping company Wilson ASA to construct four 9,000 DWT dry cargo vessels based on Conoship International’s series CIP9000 design. The first vessel will be delivered within 27 months, with the sister vessels following at regular intervals. Each vessel will measure about 125 meters in length and 17 meters in moulded breadth, with a cargo hold capacity of about 12,600 cubic meters. Built to DNV class, the vessels will be powered by a dual-fuel main engine running on Marine Gas Oil (MGO), with provisions for future methanol use. Designed for the European dry cargo market, the series will operate in hybrid mode and allows a future shift from diesel-based power generation to methanol fueled or batteries as technology and regulations evolve.",
+      "takeaways": [
+        "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA Maritime Activity Reports, Inc.",
+        "The first vessel will be delivered within 27 months, with the sister vessels following at regular intervals.",
+        "Each vessel will measure about 125 meters in length and 17 meters in moulded breadth, with a cargo hold capacity of about 12,600 cubic meters."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-ABF22232C5",
+      "title": "IMO clarifies life-saving appliance requirements for existing ships",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/imo-clarifies-life-saving-appliance-requirements-for-existing-ships/",
+      "publishedAt": "2026-12-24T15:00:54Z",
+      "category": "Navigation & Safety",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "safety",
+        "imo"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/imo_headquarters-logo.jpg-300x169.webp",
+      "summary": "The International Maritime Organization (IMO) has approved new guidance clarifying the application of amendments to the International Life-Saving Appliance (LSA) Code for existing ships. According to BIMCO, the circular was approved during the 112th session of the IMO’s Maritime Safety Committee (MSC), held from 14...",
+      "body": "The International Maritime Organization (IMO) has approved new guidance clarifying the application of amendments to the International Life-Saving Appliance (LSA) Code for existing ships. According to BIMCO, the circular was approved during the 112th session of the IMO’s Maritime Safety Committee (MSC), held from 14 to 18 December 2026. The guidance consolidates previous amendments into a single reference table, covering relevant provisions, entry-into-force dates and specific application requirements. The initiative aims to reduce uncertainty among shipowners, equipment manufacturers and surveyors, particularly when replacing life-saving equipment already in service. Implications for shipowners One example concerns ventilation requirements for totally enclosed lifeboats under IMO Resolution MSC.535(107). Although the amendments entered into force on 1 January 2026, the new ventilation standards apply to lifeboats installed on or after 1 January 2029, as defined in the resolution. For existing vessels, the contractual delivery date of replacement equipment determines applicability. Where no contractual delivery date exists, the actual delivery date to the ship applies. The amendment does not itself require the replacement or retrofitting of existing compliant lifeboats. BIMCO emphasised that the new circular introduces no additional regulatory obligations or retrospective changes to existing equipment standards. The IMO’s MSC 113 is expected to consider a more consistent approach to establishing application dates for future amendments, including provisions concerning equipment undergoing repairs or maintenance.",
+      "takeaways": [
+        "The International Maritime Organization (IMO) has approved new guidance clarifying the application of amendments to the International Life-Saving Appliance (LSA) Code for existing ships.",
+        "According to BIMCO, the circular was approved during the 112th session of the IMO’s Maritime Safety Committee (MSC), held from 14 to 18 December 2026.",
+        "The guidance consolidates previous amendments into a single reference table, covering relevant provisions, entry-into-force dates and specific application requirements."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-E56ED5BAAC",
+      "title": "Master Boat Builders to Compete for US Navy Service Craft, Boat Contract",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/master-boat-builders-compete-us-navy-545342",
+      "publishedAt": "2026-12-24T14:37:28Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.marinelink.com/images/maritime/w150/master-boat-builders-175843.jpg",
+      "summary": "Master Boat Builders, Inc. (MBB), a Gulf Coast shipbuilder, announced its selection as an awardee under the U.S. Navy's $3.5 billion Service Craft and Boat Multiple Award Contract (MAC), expanding the company's opportunities to support Navy shipbuilding, modernization and maritime operations.",
+      "body": "Master Boat Builders to Compete for US Navy Service Craft, Boat Contract Maritime Activity Reports, Inc. December 24, 2026 © Master Boat Builders Master Boat Builders, Inc. (MBB), a Gulf Coast shipbuilder, announced its selection as an awardee under the U.S. Navy's $3.5 billion Service Craft and Boat Multiple Award Contract (MAC), expanding the company's opportunities to support Navy shipbuilding, modernization and maritime operations. Announced by the Department of War, the firm-fixed-price, indefinite-delivery/indefinite-quantity (IDIQ) contract covers the procurement, construction, modernization, outfitting and support of small boats, large service craft and auxiliary floating dry docks. MBB was selected as one of more than 30 shipbuilders eligible to compete for future orders under the contract’s shared $3.5 billing ceiling. The contract establishes a framework for the Navy to issue future delivery orders to qualified shipbuilders. Funding will be allocated as individual orders are awarded.",
+      "takeaways": [
+        "Master Boat Builders to Compete for US Navy Service Craft, Boat Contract Maritime Activity Reports, Inc.",
+        "December 24, 2026 © Master Boat Builders Master Boat Builders, Inc.",
+        "(MBB), a Gulf Coast shipbuilder, announced its selection as an awardee under the U.S."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-17837694D7",
+      "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+      "publishedAt": "2026-12-24T13:14:33Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "hormuz"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "summary": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war.",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Smoke rises from a vessel in the Strait of Hormuz, as seen from Musandam, Oman, December 2, 2026. REUTERS/Stringer Dec 24 (Reuters) – Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war . The British navy-affiliated UKMTO said local authorities had reported a tanker struck by an unknown projectile while at anchor 22 nautical miles north of Oman’s Sohar. It added that multiple casualties were reported but no environmental impact. The UKMTO reported earlier that another tanker was struck by an unknown projectile while at anchor off Shinas, an Omani coastal town near the UAE border. It later updated its report to say the tanker was not hit but that the impact was sustained by a tug boat attached to the vessel. It added that all crew members were safe and accounted for and there were no reports of environmental impact. The number of attacks on commercial vessels has increased in the past week as the US has sought to increase pressure on Iran to reach a deal to end the war that began with US-Israeli attacks at the end of February. The war has driven up energy prices by restricting the transport of supplies through strategic waterways in the Middle East. (Reporting by Eman Abouhassira and Nayera Abdallah. Editing by Mark Potter) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher. Iran's Revolutionary Guards navy said on Friday that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night, causing explosions and fires that prevented them from continuing their journey, Iranian state TV reported. A tanker caught fire early on Wednesday after striking a sea mine in the eastern Strait of Hormuz, having entered a prohibited area with its identification and navigation systems switched off, Iran's navy said, according to state media. Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Join the leading maritime news network Smoke rises from a vessel in the Strait of Hormuz, as seen from Musandam, Oman, December 2, 2026.",
+        "The British navy-affiliated UKMTO said local authorities had reported a tanker struck by an unknown projectile while at anchor 22 nautical miles north of Oman’s Sohar."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-C46BB44F0C",
+      "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
+      "publishedAt": "2026-12-24T13:12:07Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Baltic Sea & Northern Europe",
+      "regions": [
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait",
+        "China & East Asia"
+      ],
+      "tags": [
+        "tanker",
+        "lng",
+        "port",
+        "china"
+      ],
+      "coords": [
+        57.5,
+        19.5
+      ],
+      "navarea": "I",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
+      "summary": "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network FILE PHOTO: Model of LNG tanker is seen in front of the U.S. flag in this illustration taken May 19, 2022. REUTERS/Dado Ruvic/Illustration/File Photo/File Photo By Benjamin Liu Dec 24, 2026 (Bloomberg) –The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported. “There’ll be a huge gap that America is actually 99.9% going to fill,” US Ambassador to Belgium Bill White told the FT in an interview. “Our conservative estimate is that $45 billion will flow from the United States into Belgium, and some of that stays here, some of that goes into Europe.” White is set to announce the plans in the coming days, along with Washington’s bid to replace Novatek PJSC, which currently handles Russian LNG shipments at a terminal in Belgium. The potential sales would also help the EU fulfill its pledge to buy $750 billion worth of US energy under a trade deal negotiated last year, he said. Read More: Novatek in Talks With China as Europe’s Russian LNG Ban Looms The US push comes as Europe prepares to ban Russian LNG imports from Jan. 1 as part of sanctions over the war in Ukraine. Russia is currently the EU’s second-largest supplier of the fuel, with roughly one cargo arriving every other day, accounting for about 7% of the bloc’s gas needs. Europe has been rapidly drawing down its gas reserves this winter, leaving it more vulnerable to supply shocks as it prepares to phase out Russian supplies. Additional shipments from the US could help ease the pressure. © 2026 Bloomberg L.P. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Russia’s crude oil output has dropped to the lowest in almost a quarter century, as it struggles to export or store barrels that it can’t process because of Ukraine’s attacks on its refineries. Europe is about to cut off its second-largest source of liquefied natural gas at a particularly precarious moment, with gas reserves running low, energy bills set to rise and the coldest months of winter still ahead. ExxonMobil XOM.N, France's TotalEnergiesTTEF.PA and Australia's Santos STO.AX have given final approval for a roughly $14 billion investment in the long-delayed Papua LNG project in Papua New Guinea, the companies said on Thursday. Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Join the leading maritime news network FILE PHOTO: Model of LNG tanker is seen in front of the U.S.",
+        "flag in this illustration taken May 19, 2022."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
     {
       "id": "SN-165AC39240",
       "title": "Maersk’s Qilin service: The challenge of maintaining premium connectivity",
@@ -157,14 +634,13 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/classnk-validates-mols-datadriven-545334",
       "publishedAt": "2026-12-24T09:10:28Z",
-      "category": "Shipping & Tankers",
+      "category": "Weather & Cyclones",
       "region": "Japan & Korea",
       "regions": [
         "Japan & Korea"
       ],
       "tags": [
-        "shipping",
-        "japan"
+        "port"
       ],
       "coords": [
         35.1,
@@ -173,11 +649,11 @@
       "navarea": "XI",
       "image": "https://images.marinelink.com/images/maritime/w150/credit-mol-175835.jpg",
       "summary": "Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K. Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming…",
-      "body": "Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K. Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming…",
+      "body": "ClassNK Validates MOL's Data-Driven Approach to Cutting Ship Fuel Consumption Maritime Activity Reports, Inc. December 24, 2026 (Credit: MOL) Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K. Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming the method's validity. The verification covers a method deployed in MOL's DarWIN Project, a digital initiative designed to evaluate ship fuel efficiency improvements by accounting for differences in weather, sea conditions and vessel operations. ClassNK reviewed the method, which is based on ISO 19030-3 and ISO 25817, the latter of which remains under development. The review confirmed the technical appropriateness of procedures covering operational data quality control, corrections for weather and sea conditions, and calculations of fuel savings. ClassNK also verified the reproducibility of the results using representative operational data collected from actual vessels, confirming that the analysis method had been properly implemented in the system. The assessment marks ClassNK's first verification of an energy-saving effect analysis method using actual operational data from hundreds of ships. MOL's DarWIN Project, short for Digital Approach to Reduce GHG With Integrated Network, evaluates energy-saving measures across three areas: specification improvement, condition maintenance and operational optimization. The project uses operational data to assess the effectiveness of measures such as energy-saving devices, hull and propeller maintenance, and improvements to vessel operations. By accounting for variations between voyages, the analysis is intended to provide a more reliable basis for evaluating fuel efficiency improvements and selecting technologies for future investment. ClassNK plans to verify additional analysis methods used in the DarWIN Project as part of its efforts to support independent assessments of maritime energy-saving technologies.",
       "takeaways": [
-        "Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K.",
-        "Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming…",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+        "ClassNK Validates MOL's Data-Driven Approach to Cutting Ship Fuel Consumption Maritime Activity Reports, Inc.",
+        "December 24, 2026 (Credit: MOL) Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K.",
+        "Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming the method's validity."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -681,75 +1157,6 @@
       "readMinutes": 9
     },
     {
-      "id": "SN-FC01A55F90",
-      "title": "Maersk cuts emergency surcharges from Indian Subcontinent to Latin America",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/maersk-cuts-emergency-surcharges-from-indian-subcontinent-to-latin-america/",
-      "publishedAt": "2026-12-23T21:30:40Z",
-      "category": "Ports & Terminals",
-      "region": "Panama Canal & Caribbean",
-      "regions": [
-        "Panama Canal & Caribbean",
-        "Singapore & Malacca Strait",
-        "India & Indian Ocean"
-      ],
-      "tags": [
-        "container"
-      ],
-      "coords": [
-        9.08,
-        -79.68
-      ],
-      "navarea": "IV",
-      "image": "https://container-news.com/wp-content/uploads/2026/09/tangier-maersk-at-the-port-of-mobile_1024x576-300x169.webp",
-      "summary": "Maersk will reduce its Emergency Contingency Surcharge (ECS) on the B1S trade connecting the Indian Subcontinent with the West Coast of South America, the Caribbean and Central America. The revised surcharge levels will take effect from 1 January 2027, based on the applicable Price Calculation Date (PCD). Compared...",
-      "body": "Maersk will reduce its Emergency Contingency Surcharge (ECS) on the B1S trade connecting the Indian Subcontinent with the West Coast of South America, the Caribbean and Central America. The revised surcharge levels will take effect from 1 January 2027, based on the applicable Price Calculation Date (PCD). Compared with the surcharge levels introduced on 3 December 2026, the latest adjustment represents a reduction of US$500 per container across all listed corridors and equipment categories. Origin region 20-foot dry 40-foot dry/high cube/45-foot high cube 40-foot high-cube reefer Northwest India and Pakistan US$2,250 US$2,050 US$2,450 South and East India US$2,450 US$2,450 US$3,050 Bangladesh, Sri Lanka and Maldives US$1,350 US$1,150 US$2,950 The revised surcharges also apply to out-of-gauge (OOG), shipper-owned (SOC) and non-operating reefer (NOR) containers. Forty-foot flat racks, open-top containers and NOR units will be charged at the same rate as 40-foot dry containers. Northwest India covers Mundra, Jawaharlal Nehru, Hazira and Pipavav, while South and East India includes Ennore, Chennai, Kattupalli, Tuticorin, Visakhapatnam, Kolkata, Cochin, Mangalore and Haldia. For non-Spot bookings, the applicable PCD is determined by the scheduled departure of the first water leg for non-FMC-regulated trades and the last container gate-in date for FMC-regulated trades. For Spot bookings, the surcharge is determined by the first vessel’s estimated departure date at the time of booking confirmation. The revised charges remain subject to applicable regulatory approvals and notice periods.",
-      "takeaways": [
-        "Maersk will reduce its Emergency Contingency Surcharge (ECS) on the B1S trade connecting the Indian Subcontinent with the West Coast of South America, the Caribbean and Central America.",
-        "The revised surcharge levels will take effect from 1 January 2027, based on the applicable Price Calculation Date (PCD).",
-        "Compared with the surcharge levels introduced on 3 December 2026, the latest adjustment represents a reduction of US$500 per container across all listed corridors and equipment categories."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-5D4A41A296",
-      "title": "Yantian breaks 17m teu barrier amid inland cargo surge",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/yantian-breaks-17m-teu-barrier-amid-inland-cargo-surge/",
-      "publishedAt": "2026-12-23T21:09:13Z",
-      "category": "Ports & Terminals",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "China & East Asia"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "china"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://splash247.com/wp-content/uploads/2024/12/Hutchison-Ports-Yantian-300x180.jpg",
-      "summary": "Hutchison Ports’ Yantian container terminal in southern China has handled more than 17m teu this year, with a growing inland logistics network and stronger cargo flows through Hong Kong helping push volumes to a new record. The Shenzhen gateway reached the milestone this week, having surpassed 15m teu in 2024 and...",
-      "body": "Uncategorized Yantian breaks 17m teu barrier amid inland cargo surge Splash Ports December 24, 2026 0 68 1 minute read Hutchison Ports Hutchison Ports Hutchison Ports’ Yantian container terminal in southern China has handled more than 17m teu this year, with a growing inland logistics network and stronger cargo flows through Hong Kong helping push volumes to a new record. The Shenzhen gateway reached the milestone this week, having surpassed 15m teu in 2024 and handled 16.1m teu last year. Yantian added 10 inland ports to its network this year, taking the total to 40, supported by an equal number of rail-sea services. Annual rail-sea container volumes are expected to reach around 310,000 teu, marking an eighth consecutive year of growth, with laden export containers in the segment up 48% year-on-year. Laden container volumes on barge services between Yantian and Hong Kong also increased by 17%. The growth comes ahead of the opening of additional capacity at Yantian’s East Port development. The first two berths passed construction acceptance checks in July and obtained operating licences in August, with final inspections still pending. The first phase of the expansion comprises three automated deepwater berths designed to accommodate containerships of up to 32,000 teu. Splash Ports December 24, 2026 0 68 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Shenzhen gateway reached the milestone this week, having surpassed 15m teu in 2024 and handled 16.1m teu last year.",
-        "Yantian added 10 inland ports to its network this year, taking the total to 40, supported by an equal number of rail-sea services.",
-        "Annual rail-sea container volumes are expected to reach around 310,000 teu, marking an eighth consecutive year of growth, with laden export containers in the segment up 48% year-on-year."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-32BAF10080",
       "title": "Sanctions now cover a fifth of global crude tanker capacity",
       "source": "Splash247",
@@ -776,7 +1183,7 @@
       "navarea": "IX",
       "image": "https://splash247.com/wp-content/uploads/2024/02/Sovcomflot-tanker-300x180.jpg",
       "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, published on Tuesday, put the proportion of...",
-      "body": "Operations Regulatory Tankers Sanctions now cover a fifth of global crude tanker capacity Adis Ajdin December 24, 2026 0 202 1 minute read Sovcomflot Sovcomflot A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, published on Tuesday, put the proportion of global shipping tonnage subject to individual sanctions listings at 5%, with the equivalent figure for crude tankers running four times higher. Despite successive rounds of restrictions, blacklisted tonnage continues to play a significant role in international oil trades. Fresh vessel tracking data from maritime intelligence platform Sanviz showed sanctioned tankers and vessels flagged by Ukrainian military intelligence accounted for 47% of the estimated 14m barrels of oil loaded at Russian terminals covered by its Baltic and Norwegian waters monitoring network in the week to December 20. That was down six percentage points on the previous week, even as estimated loadings jumped 68% over the same period. The figures come just days after Brussels launched another crackdown on Russia’s shadow fleet, adding 74 vessels to its blacklist and removing 11, taking the total number of ships subject to EU port access and maritime service restrictions to 735. The EU’s 22nd sanctions package, adopted on December 17, also targeted five shipping companies, five shipmasters and two insurers involved in shadow fleet operations across Russia, the UAE, Comoros and Chile. The latest measures extend beyond individually designated tonnage, banning the provision of services to oil and LNG tankers insured in Russia. Brussels has also widened the criteria for blacklisting vessels to include ships delivering oil and petroleum products into Russia, expanding a sanctions regime that has largely focused on the country’s seaborne exports. Restrictions have also been extended to Russian energy infrastructure, including the Bukhta Sever and Petersburg oil terminals and the Moscow and Omsk refineries. The growing sanctions exposure comes on top of an increasingly challenging security environment for shipowners. Clarksons recorded nearly 500 vessels attacked and damaged worldwide this year, representing around 1% of global shipping tonnage. Adis Ajdin December 24, 2026 0 202 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Operations Regulatory Tankers Sanctions now cover a fifth of global crude tanker capacity Adis Ajdin December 24, 2026 0 1,137 1 minute read Sovcomflot Sovcomflot A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, published on Tuesday, put the proportion of global shipping tonnage subject to individual sanctions listings at 5%, with the equivalent figure for crude tankers running four times higher. Despite successive rounds of restrictions, blacklisted tonnage continues to play a significant role in international oil trades. Fresh vessel tracking data from maritime intelligence platform Sanviz showed sanctioned tankers and vessels flagged by Ukrainian military intelligence accounted for 47% of the estimated 14m barrels of oil loaded at Russian terminals covered by its Baltic and Norwegian waters monitoring network in the week to December 20. That was down six percentage points on the previous week, even as estimated loadings jumped 68% over the same period. The figures come just days after Brussels launched another crackdown on Russia’s shadow fleet, adding 74 vessels to its blacklist and removing 11, taking the total number of ships subject to EU port access and maritime service restrictions to 735. The EU’s 22nd sanctions package, adopted on December 17, also targeted five shipping companies, five shipmasters and two insurers involved in shadow fleet operations across Russia, the UAE, Comoros and Chile. The latest measures extend beyond individually designated tonnage, banning the provision of services to oil and LNG tankers insured in Russia. Brussels has also widened the criteria for blacklisting vessels to include ships delivering oil and petroleum products into Russia, expanding a sanctions regime that has largely focused on the country’s seaborne exports. Restrictions have also been extended to Russian energy infrastructure, including the Bukhta Sever and Petersburg oil terminals and the Moscow and Omsk refineries. The growing sanctions exposure comes on top of an increasingly challenging security environment for shipowners. Clarksons recorded nearly 500 vessels attacked and damaged worldwide this year, representing around 1% of global shipping tonnage. Adis Ajdin December 24, 2026 0 1,137 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "Despite successive rounds of restrictions, blacklisted tonnage continues to play a significant role in international oil trades.",
         "That was down six percentage points on the previous week, even as estimated loadings jumped 68% over the same period.",
@@ -812,7 +1219,7 @@
       "navarea": "III",
       "image": "https://splash247.com/wp-content/uploads/2023/04/Mariel-Container-Terminal-TCM-Cuba-300x180.jpg",
       "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the widening scope of US enforcement...",
-      "body": "Americas Operations Cuba-bound shipping faces mounting US enforcement risks Adis Ajdin December 24, 2026 0 131 1 minute read TCM TCM Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the widening scope of US enforcement activity beyond conventional oil tanker operations to include containerised fuel shipments. Ambrey director of risk analytics Robert Peters noted that while the immediate threat to merchant shipping transiting the wider Caribbean remained limited, vessels engaged in Cuban trade faced greater risks. The company warned that any escalation in hostilities could lead to temporary restrictions on navigation and disruption to commercial shipping operations. Washington has progressively tightened restrictions on Cuba’s maritime supply chains this year, targeting companies and vessels involved in supplying the island with fuel. In November, the US blacklisted five Cuban tankers alongside companies in Cyprus, Panama and Havana involved in their management. The US Treasury also extended its sanctions authority to foreign businesses operating in Cuba’s maritime sector, increasing the compliance burden on international shipping companies. Subsequent Treasury guidance clarified that the measures did not automatically blacklist all businesses operating in the sector and that authorised humanitarian and agricultural trades could continue. Tags Cuba United States Adis Ajdin December 24, 2026 0 131 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Americas Operations Cuba-bound shipping faces mounting US enforcement risks Adis Ajdin December 24, 2026 0 554 1 minute read TCM TCM Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the widening scope of US enforcement activity beyond conventional oil tanker operations to include containerised fuel shipments. Ambrey director of risk analytics Robert Peters noted that while the immediate threat to merchant shipping transiting the wider Caribbean remained limited, vessels engaged in Cuban trade faced greater risks. The company warned that any escalation in hostilities could lead to temporary restrictions on navigation and disruption to commercial shipping operations. Washington has progressively tightened restrictions on Cuba’s maritime supply chains this year, targeting companies and vessels involved in supplying the island with fuel. In November, the US blacklisted five Cuban tankers alongside companies in Cyprus, Panama and Havana involved in their management. The US Treasury also extended its sanctions authority to foreign businesses operating in Cuba’s maritime sector, increasing the compliance burden on international shipping companies. Subsequent Treasury guidance clarified that the measures did not automatically blacklist all businesses operating in the sector and that authorised humanitarian and agricultural trades could continue. Tags Cuba United States Adis Ajdin December 24, 2026 0 554 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "In its latest risk assessment, the UK-based outfit highlighted the widening scope of US enforcement activity beyond conventional oil tanker operations to include containerised fuel shipments.",
         "Ambrey director of risk analytics Robert Peters noted that while the immediate threat to merchant shipping transiting the wider Caribbean remained limited, vessels engaged in Cuban trade faced greater risks.",
@@ -846,7 +1253,7 @@
       "navarea": "IX",
       "image": "https://splash247.com/wp-content/uploads/2026/12/Gulf-Energy-Maritime-300x180.jpg",
       "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker specialist, is expected to close towards...",
-      "body": "Middle East Tankers Abu Dhabi investor swoops for control of Gulf Energy Maritime Adis Ajdin December 24, 2026 0 154 1 minute read Gulf Energy Maritime Gulf Energy Maritime Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker specialist, is expected to close towards the end of the first quarter of 2027, subject to regulatory approvals. Financial terms for the majority stake have not been disclosed. EXG, led by executive chairman Mohamed Juma Al Shamsi, will steer GEM’s strategic expansion, with the tanker owner retaining its existing management team under chief executive Dereck Wate. The Dubai outfit operates 18 tankers, comprising five LR1s and 13 chemical and product carriers, with another 10 vessels listed on its orderbook. The company is targeting a fleet of 28 ships by 2029. The ownership shake-up follows a significant newbuilding drive at GEM, which earlier this year commissioned six 50,000 dwt product tankers at HD Hyundai’s shipbuilding facilities in South Korea and Vietnam in a deal worth around $300m. In November, shipbuilding sources identified GEM behind a package of up to four 74,000 dwt LR1 tankers at South Korea’s K Shipbuilding, valued at around $264m if all options are exercised. GEM was established in 2004 as a joint venture between Dubai’s Emirates National Oil Company, Abu Dhabi’s former International Petroleum Investment Company, Oman Oil Company and France’s Thales. EXG, which invests across energy, maritime and trade infrastructure in the Middle East, Asia and Africa, has signalled further investments in energy shipping. Tags UAE Adis Ajdin December 24, 2026 0 154 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Middle East Tankers Abu Dhabi investor swoops for control of Gulf Energy Maritime Adis Ajdin December 24, 2026 0 852 1 minute read Gulf Energy Maritime Gulf Energy Maritime Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker specialist, is expected to close towards the end of the first quarter of 2027, subject to regulatory approvals. Financial terms for the majority stake have not been disclosed. EXG, led by executive chairman Mohamed Juma Al Shamsi, will steer GEM’s strategic expansion, with the tanker owner retaining its existing management team under chief executive Dereck Wate. The Dubai outfit operates 18 tankers, comprising five LR1s and 13 chemical and product carriers, with another 10 vessels listed on its orderbook. The company is targeting a fleet of 28 ships by 2029. The ownership shake-up follows a significant newbuilding drive at GEM, which earlier this year commissioned six 50,000 dwt product tankers at HD Hyundai’s shipbuilding facilities in South Korea and Vietnam in a deal worth around $300m. In November, shipbuilding sources identified GEM behind a package of up to four 74,000 dwt LR1 tankers at South Korea’s K Shipbuilding, valued at around $264m if all options are exercised. GEM was established in 2004 as a joint venture between Dubai’s Emirates National Oil Company, Abu Dhabi’s former International Petroleum Investment Company, Oman Oil Company and France’s Thales. EXG, which invests across energy, maritime and trade infrastructure in the Middle East, Asia and Africa, has signalled further investments in energy shipping. Tags UAE Adis Ajdin December 24, 2026 0 852 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker specialist, is expected to close towards the end of the first quarter of 2027, subject to regulatory approvals.",
         "Financial terms for the majority stake have not been disclosed.",
@@ -883,7 +1290,7 @@
       "navarea": "III",
       "image": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping-300x180.jpg",
       "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard. The...",
-      "body": "Asia Tankers Great Eastern steps up tanker expansion with MR newbuild pair Adis Ajdin December 24, 2026 0 153 1 minute read Great Eastern Shipping Great Eastern Shipping India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard. The ships are due in 2030, with Great Eastern planning to fund the acquisitions from internal resources. No price has been disclosed. The deal marks a further shift towards newbuilding tonnage for the Indian owner following a particularly busy year in the secondhand market. In September, Great Eastern contracted to acquire a 157,000 dwt suezmax newbuilding scheduled to join its fleet between October 2028 and March 2029. The latest investment comes just days after the company struck separate deals to buy a 2013-built MR and offload its 2007-built Jag Pushpa , with both transactions expected to be completed in the first quarter of next year. Great Eastern’s secondhand tanker spending this year has also included the $35.5m acquisition of the MR Ardmore Engineer and a $72m deal for the LR2 Seriana . The company currently owns 43 vessels totalling 3.46m dwt, comprising 16 product tankers, five crude carriers, five LPG carriers and 17 bulkers. Tags India Adis Ajdin December 24, 2026 0 153 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Asia Tankers Great Eastern steps up tanker expansion with MR newbuild pair Adis Ajdin December 24, 2026 0 847 1 minute read Great Eastern Shipping Great Eastern Shipping India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard. The ships are due in 2030, with Great Eastern planning to fund the acquisitions from internal resources. No price has been disclosed. The deal marks a further shift towards newbuilding tonnage for the Indian owner following a particularly busy year in the secondhand market. In September, Great Eastern contracted to acquire a 157,000 dwt suezmax newbuilding scheduled to join its fleet between October 2028 and March 2029. The latest investment comes just days after the company struck separate deals to buy a 2013-built MR and offload its 2007-built Jag Pushpa , with both transactions expected to be completed in the first quarter of next year. Great Eastern’s secondhand tanker spending this year has also included the $35.5m acquisition of the MR Ardmore Engineer and a $72m deal for the LR2 Seriana . The company currently owns 43 vessels totalling 3.46m dwt, comprising 16 product tankers, five crude carriers, five LPG carriers and 17 bulkers. Tags India Adis Ajdin December 24, 2026 0 847 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard.",
         "The ships are due in 2030, with Great Eastern planning to fund the acquisitions from internal resources.",
@@ -919,7 +1326,7 @@
       "navarea": "XI",
       "image": "https://splash247.com/wp-content/uploads/2026/12/Seong-Ho-Shipping-chemical-tanker-300x180.jpg",
       "summary": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lifted the value of its contract with the...",
-      "body": "Asia Shipyards Tankers Seong Ho ups chemical tanker order at SK Oceanplant Adis Ajdin December 24, 2026 0 143 1 minute read Seong Ho Shipping Seong Ho Shipping South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lifted the value of its contract with the Busan-based owner from KRW71.8bn to KRW107.7bn ($74.8m), based on the exchange rate at the time of the original agreement. Seong Ho commissioned the first two ships in July, with the latest addition extending the construction programme through to the end of June 2029. The 119.5-m-long newbuildings feature stainless steel cargo tanks designed for chemical and petroleum product transportation. Established in 1965, Seong Ho specialises in regional chemical and product tanker trades, operating vessels ranging from 5,000 dwt to 14,000 dwt across Northeast and Southeast Asia. South Korean maritime employment records list nine chemical tankers under the company’s management. The order strengthens SK Oceanplant’s commercial shipbuilding business, which includes smaller specialised tankers alongside its more recent push into larger merchant tonnage. Tags South Korea Adis Ajdin December 24, 2026 0 143 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Asia Shipyards Tankers Seong Ho ups chemical tanker order at SK Oceanplant Adis Ajdin December 24, 2026 0 507 1 minute read Seong Ho Shipping Seong Ho Shipping South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lifted the value of its contract with the Busan-based owner from KRW71.8bn to KRW107.7bn ($74.8m), based on the exchange rate at the time of the original agreement. Seong Ho commissioned the first two ships in July, with the latest addition extending the construction programme through to the end of June 2029. The 119.5-m-long newbuildings feature stainless steel cargo tanks designed for chemical and petroleum product transportation. Established in 1965, Seong Ho specialises in regional chemical and product tanker trades, operating vessels ranging from 5,000 dwt to 14,000 dwt across Northeast and Southeast Asia. South Korean maritime employment records list nine chemical tankers under the company’s management. The order strengthens SK Oceanplant’s commercial shipbuilding business, which includes smaller specialised tankers alongside its more recent push into larger merchant tonnage. Tags South Korea Adis Ajdin December 24, 2026 0 507 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "Seong Ho commissioned the first two ships in July, with the latest addition extending the construction programme through to the end of June 2029.",
         "The 119.5-m-long newbuildings feature stainless steel cargo tanks designed for chemical and petroleum product transportation.",
@@ -1009,60 +1416,26 @@
       "url": "https://www.marinelink.com/news/three-oil-tankers-struck-drones-near-545325",
       "publishedAt": "2026-12-23T19:06:55Z",
       "category": "Geopolitics & Chokepoints",
-      "region": "Global Maritime",
+      "region": "Strait of Hormuz & Persian Gulf",
       "regions": [
-        "Global Maritime"
+        "Strait of Hormuz & Persian Gulf"
       ],
       "tags": [
         "tanker",
         "port"
       ],
       "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://images.marinelink.com/images/maritime/w150/credit-adobe-stockmoofushi-175828.jpeg",
-      "summary": "Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service, in an escalation of shipping strikes in Iraqi waters…",
-      "body": "Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service, in an escalation of shipping strikes in Iraqi waters…",
-      "takeaways": [
-        "Operational Area: Global Maritime.",
-        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-E99EC5F07A",
-      "title": "ASRY and Seven Seas Group establish shipyard partnership in Oman",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/asry-and-seven-seas-group-establish-shipyard-partnership-in-oman/",
-      "publishedAt": "2026-12-23T19:00:54Z",
-      "category": "Ports & Terminals",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port",
-        "shipyard"
-      ],
-      "coords": [
         26.56,
         56.25
       ],
       "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/ASRY-x-Seven-Seas-Group-1-300x200.jpeg",
-      "summary": "Arab Shipbuilding and Repair Yard Company (ASRY) and Seven Seas Group have signed two strategic agreements to expand their maritime industrial activities in Oman. Under the first agreement, the companies will establish a joint venture, ASRY Oman, specialising in shipbuilding, maintenance and repair services. The...",
-      "body": "Arab Shipbuilding and Repair Yard Company (ASRY) and Seven Seas Group have signed two strategic agreements to expand their maritime industrial activities in Oman. Under the first agreement, the companies will establish a joint venture, ASRY Oman, specialising in shipbuilding, maintenance and repair services. The second agreement will see the joint venture assume responsibility for the management, operation and development of Al Musannah Shipbuilding and Repair Yard in Oman. The partnership aims to improve the shipyard’s operational efficiency, expand its range of services and strengthen regional maritime industrial capabilities. “This partnership supports ASRY’s expansion strategy, opening new opportunities to grow its business, broaden its activities and diversify its revenue streams, while strengthening its regional and international presence,” said Dr Ahmed Al Abri, CEO of ASRY. The agreements form part of Bahrain-based ASRY’s strategy to diversify its operations and expand its presence across the region. Established in 1977, ASRY operates maritime industrial facilities covering more than three million square metres, providing ship repair, conversion, construction and engineering services.",
+      "image": "https://images.marinelink.com/images/maritime/w150/credit-adobe-stockmoofushi-175828.jpeg",
+      "summary": "Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service, in an escalation of shipping strikes in Iraqi waters…",
+      "body": "Three Oil Tankers Struck by Drones Near Basra Port Maritime Activity Reports, Inc. December 23, 2026 Credit: Adobe Stock/moofushi Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service, in an escalation of shipping strikes in Iraqi waters since the US-Israeli war on Iran broke out at the beginning of the year. The information service said two tankers were hit, with one sustaining minor damage. It added that no casualties were reported. Separately, security and port sources said a third tanker was struck, resulting in a fire on board. The rise in attacks over the past week comes as US-backed Iraqi Prime Minister Ali al-Zaidi seeks to assert more centralised state control and curb the influence of powerful Iran-backed militias. The intensified shipping attacks in the past two days also follow Monday's killing in Iraq of members of Iran's Revolutionary Guards, which Tehran blamed on the US and Zaidi condemned as a violation of international law. At least four oil tankers were hit on Tuesday in separate attacks off Iraq and the United Arab Emirates, as the Iran war continue to rattle energy markets by restricting the transport of vital commodities through strategic waterways. Iraq has been a battleground for influence between Washington and Tehran since the fall of former Iraqi President Saddam Hussein in 2003. Tehran has steadily entrenched itself in Iraq through several militia partners such as Kataib Hezbollah and influential Shi'ite politicians allied with the armed groups. (Reuters)",
       "takeaways": [
-        "Arab Shipbuilding and Repair Yard Company (ASRY) and Seven Seas Group have signed two strategic agreements to expand their maritime industrial activities in Oman.",
-        "Under the first agreement, the companies will establish a joint venture, ASRY Oman, specialising in shipbuilding, maintenance and repair services.",
-        "The second agreement will see the joint venture assume responsibility for the management, operation and development of Al Musannah Shipbuilding and Repair Yard in Oman."
+        "Three Oil Tankers Struck by Drones Near Basra Port Maritime Activity Reports, Inc.",
+        "The information service said two tankers were hit, with one sustaining minor damage.",
+        "It added that no casualties were reported."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1142,40 +1515,6 @@
       ],
       "readingMinutes": 9,
       "readMinutes": 9
-    },
-    {
-      "id": "SN-7006E8920F",
-      "title": "Weathernews and Veracity by DNV team up to simplify maritime emissions compliance",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/weathernews-and-veracity-by-dnv-team-up-to-simplify-maritime-emissions-compliance/",
-      "publishedAt": "2026-12-23T17:00:21Z",
-      "category": "Weather & Cyclones",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port",
-        "imo"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/9c642ea4-384d-22bb-cc6d-7f9595a881a8-300x100.png",
-      "summary": "Weathernews Inc. and Veracity by DNV have launched a new collaboration to connect their maritime data platforms. The partnership links Weathernews’ SeaNavigator system and Emissions Compliance Managed service with DNV’s Emissions Connect via Veracity. The integration uses the Operational Vessel Data (OVD) standard to...",
-      "body": "Weathernews Inc. and Veracity by DNV have launched a new collaboration to connect their maritime data platforms. The partnership links Weathernews’ SeaNavigator system and Emissions Compliance Managed service with DNV’s Emissions Connect via Veracity. The integration uses the Operational Vessel Data (OVD) standard to allow shipowners to share verified vessel data directly for regulatory reporting. ZIM Integrated Shipping Services is the first shipping operator to adopt the new connection. The company uses the automated data flow for annual IMO DCS and EU MRV checks, as well as continuous verification through DNV’s Emissions Connect. Shipping firms currently face strict rules on fuel consumption and emissions reporting under frameworks like EU/UK ETS, FuelEU Maritime, and CII. Because these requirements vary by vessel and trade route, crews often have to enter and check the exact same data across multiple systems. The new OVD-based link cuts down on duplicate data entry and simplifies how companies review and correct their filings. Customers keep full ownership of their data and must authorize all sharing, while DNV handles independent verification. “Our customers already put real effort into capturing accurate voyage data, not only for environmental compliance but also to gain the right insights for running their fleets. Our collaboration makes that process simpler and smarter for our joint customers, as data captured once can flow directly to the verification process through OVD. I see this as the first step in a broader partnership, combining Weathernews’ capability and intelligence with DNV’s expertise in the market, so customers can spend less time on reporting and focus more on business outcomes,” said Keemoon Kwon, Executive Officer of Sea Business Division at Weathernews Inc. “Through our collaboration with Weathernews, we are helping customers make better use of the data they already collect. By connecting vessel reporting directly with DNV’s verification services through Veracity and leveraging open industry standards such as OVD, we can reduce manual effort, improve data quality and create a more efficient journey from vessel reporting to verified emissions data. This also lays the foundation for customers to derive greater value from their trusted data beyond regulatory compliance,” said Mikkel Skou, Executive Director at Veracity by DNV. “Emissions compliance is an important part of our operations. We’ve been working closely with Weathernews and DNV to explore ways to streamline reporting and verification, and we welcome the collaboration between our two partners. We also value the opportunity to contribute our operational experience to developing more efficient and practical emissions reporting solutions for the maritime industry,” said Andriy Yakubovych, SMD Technical Department Manager for Fleet Division at ZIM Integrated Shipping Services. The OVD standard sets a common format for sharing vessel operational and fuel data between different platforms. Originally created by DNV, the framework became a voluntary industry standard in October 2026 when a BIMCO-chaired working group released version 1.0. Both companies plan to support open data standards and coordinate customer onboarding going forward. The linked system will support data collection and verification starting with the 2027 reporting year.",
-      "takeaways": [
-        "and Veracity by DNV have launched a new collaboration to connect their maritime data platforms.",
-        "The partnership links Weathernews’ SeaNavigator system and Emissions Compliance Managed service with DNV’s Emissions Connect via Veracity.",
-        "The integration uses the Operational Vessel Data (OVD) standard to allow shipowners to share verified vessel data directly for regulatory reporting."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
     },
     {
       "id": "SN-BDB3E1267C",
@@ -1323,42 +1662,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-CD8CA59EA8",
-      "title": "Hutchison Ports YANTIAN Surpasses 17 Million TEUs in 2026",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/hutchison-ports-yantian-surpasses-million-545320",
-      "publishedAt": "2026-12-23T14:39:53Z",
-      "category": "Ports & Terminals",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Rotterdam & North Sea",
-        "China & East Asia"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "china"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://images.marinelink.com/images/maritime/w150/yantians-annual-container-throughput-surpassed-175824.jpg",
-      "summary": "Hutchison Ports YANTIAN (YANTIAN), a member of the Hutchison Ports network under CK Hutchison Holdings, has surpassed 17 million TEUs in annual container throughput in 2026, becoming the first single container terminal in Shenzhen to achieve this milestone.",
-      "body": "Hutchison Ports YANTIAN Surpasses 17 Million TEUs in 2026 Maritime Activity Reports, Inc. December 23, 2026 YANTIAN’s annual container throughput surpassed 17 million TEUs for the first time. In the distance is the East Port, which obtained its Port Operation Licence by the Transportation Bureau of Shenzhen Municipality in August 2026. © YANTIAN Hutchison Ports YANTIAN (YANTIAN), a member of the Hutchison Ports network under CK Hutchison Holdings, has surpassed 17 million TEUs in annual container throughput in 2026, becoming the first single container terminal in Shenzhen to achieve this milestone. During the year, YANTIAN welcomed 15 new APEC services. On October 2, it handled 28,684 TEUs for the HAMBURG EXPRESS , a 24,000-TEU-class container vessel and one of the world’s largest of its kind, setting a new national record for the highest container volume handled for a single vessel. Carbon emissions per TEU also fell to a historic low. Cooperation and Connectivity YANTIAN continues to deepen logistics cooperation between Shenzhen and Hong Kong, while strengthening connectivity between the Guangdong-Hong Kong-Macao Greater Bay Area (GBA) and inland regions through water-water transshipment and rail-sea intermodal transport. Feeder services between YANTIAN and Hong Kong have been operating for approximately 33 years, with container volumes recording sustained annual growth. In 2026, YANTIAN’s feeder throughput across the GBA reached a new high. Building on the strong momentum of 2025, laden container volumes on feeder services between YANTIAN and Hong Kong increased by a further 17% this year. As Shenzhen’s only port area with direct on-dock railway access, YANTIAN further expanded its rail-sea network in 2026, adding 10 inland ports to bring the total to 40, supported by 40 rail-sea services. This continued expansion has strengthened its inland logistics network, with annual rail-sea cargo volumes expected to reach approximately 310,000 TEUs, marking eight consecutive years of growth. Export laden container volumes also increased by 48% year on year. In addition, 18 water-water transshipment and port alliance initiatives across the GBA have been integrated with the rail-sea network, providing strong support for sustained container throughput growth. This interconnected network further enhances logistics connectivity among inland regions, Shenzhen and Hong Kong, creating mutually beneficial opportunities for all three. Steady Progress in East Port Expansion The first two berths of Phase 1 of YANTIAN’s East Port development passed the Project Completion and Acceptance in July and obtained a Port Operation Licence from the Transportation Bureau of Shenzhen Municipality in August. With a total investment exceeding RMB 10 billion, the East Port development includes three fully automated 200,000-tonne-class berths designed to accommodate container vessels with capacities of up to 32,000 TEUs, approximately 33% greater than the capacity of the world’s largest container vessels currently in operation. The facility is also equipped with China’s largest domestically developed automated dual-trolley quay cranes. YANTIAN is working closely with the relevant authorities to complete the port inspection and acceptance process as soon as possible. The expansion will further unlock the port's development potential, foster new quality productive forces and support the high-quality development of China’s foreign trade.",
-      "takeaways": [
-        "Hutchison Ports YANTIAN Surpasses 17 Million TEUs in 2026 Maritime Activity Reports, Inc.",
-        "December 23, 2026 YANTIAN’s annual container throughput surpassed 17 million TEUs for the first time.",
-        "In the distance is the East Port, which obtained its Port Operation Licence by the Transportation Bureau of Shenzhen Municipality in August 2026."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
       "id": "SN-E905EDB953",
       "title": "Two ships hit off Basra within two hours",
       "source": "Seatrade Maritime",
@@ -1387,107 +1690,6 @@
         "Iraq reports more strikes in its waters as US disables bulker and Nakilat confirms damage to LNG carrier",
         "Operational Area: Global Maritime.",
         "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-2E31740010",
-      "title": "EIB Backs Fincantieri's Digital Shipbuilding Push with $42M",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/eib-backs-fincantieris-digital-545318",
-      "publishedAt": "2026-12-23T13:49:52Z",
-      "category": "Weather & Cyclones",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://images.marinelink.com/images/maritime/w150/credit-fincantieri-175822.jpg",
-      "summary": "Italian shipbuilder Fincantieri has secured a $42.8 million (€40 million) loan from the European Investment Bank (EIB) to develop digital technologies for civilian and military vessels, including artificial intelligence (AI)-based systems for predictive maintenance…",
-      "body": "EIB Backs Fincantieri's Digital Shipbuilding Push with $42M Maritime Activity Reports, Inc. December 23, 2026 (Credit: Fincantieri) Italian shipbuilder Fincantieri has secured a $42.8 million (€40 million) loan from the European Investment Bank (EIB) to develop digital technologies for civilian and military vessels, including artificial intelligence (AI)-based systems for predictive maintenance, energy management and cybersecurity. The financing agreement will support Fincantieri's investment program scheduled for completion by 2030, focusing on the development of an integrated digital infrastructure connecting onboard systems with shore-based facilities. The investments will take place across the Italian regions of Lombardy, Lazio, Friuli-Venezia Giulia and Liguria. A central component of the program is the Fincantieri Digital Ecosystem, a modular infrastructure designed to integrate vessel data and applications while allowing ship capabilities to be expanded and updated throughout their operational lives. The ecosystem has been designed and built by Fincantieri NexTech, which is also responsible for its continued development, coordination and implementation. One of its principal applications, Navis Sapiens, is an open and scalable digital platform incorporating machine learning and artificial intelligence. The system is designed to support predictive maintenance, optimize energy management and strengthen cybersecurity, with the aim of improving vessel reliability while reducing fuel consumption and operating costs. The financing forms part of the EIB Group's broader efforts to support European security and defense capabilities through investments in advanced technologies and strategic infrastructure. \"Digital technologies are transforming the shipbuilding sector, opening up new opportunities for innovation, efficiency and security. With this financing, we are supporting a leading Italian industrial player in developing advanced solutions for both civilian and military applications, helping to strengthen European competitiveness and technological autonomy,\" said Gelsomina Vigliotti, Vice-President of the EIB.",
-      "takeaways": [
-        "EIB Backs Fincantieri's Digital Shipbuilding Push with $42M Maritime Activity Reports, Inc.",
-        "The investments will take place across the Italian regions of Lombardy, Lazio, Friuli-Venezia Giulia and Liguria.",
-        "The ecosystem has been designed and built by Fincantieri NexTech, which is also responsible for its continued development, coordination and implementation."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-159F9931A0",
-      "title": "Gulf Energy Maritime Set for New Ownership in $875M Deal",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/gulf-energy-maritime-set-new-ownership-m-545317",
-      "publishedAt": "2026-12-23T13:44:17Z",
-      "category": "Ports & Terminals",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "port"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.marinelink.com/images/maritime/w150/credit-gem-175821.jpg",
-      "summary": "Abu Dhabi-based investment company EXG has agreed to acquire a controlling 51% stake in Dubai-based tanker owner and operator Gulf Energy Maritime (GEM), in a transaction valuing the company at $875 million.The agreement, announced on December 23…",
-      "body": "Gulf Energy Maritime Set for New Ownership in $875M Deal Maritime Activity Reports, Inc. December 23, 2026 (Credit: GEM) Abu Dhabi-based investment company EXG has agreed to acquire a controlling 51% stake in Dubai-based tanker owner and operator Gulf Energy Maritime (GEM), in a transaction valuing the company at $875 million. The agreement, announced on December 23, will give EXG majority control of GEM, which operates a fleet of 18 product and chemical tankers serving energy companies and commodity traders across regional and international markets. The transaction values GEM at an enterprise value of $875 million (AED 3.21 billion), although the financial consideration for the 51% stake was not disclosed. Founded in 2004, GEM operates five LR1 tankers and 13 chemical/product tankers, with an average fleet age of less than seven years. The company plans to expand its fleet to 28 vessels by 2029 through a newbuilding programme, alongside expansion into new markets. GEM will continue operating under its existing management team, with no changes to its day-to-day operations or customer commitments following the acquisition. “The acquisition of a controlling stake in Gulf Energy Maritime is a strategic step that strengthens EXG's presence in energy shipping, one of the key sectors in our investment portfolio. “GEM has a modern fleet and a strong operating track record of more than twenty years, together with close relationships with leading energy companies and commodity traders around the world. We will support its growth plans to create sustainable value for our partners, and to strengthen EXG's position as an international investment company operating from Abu Dhabi,” said Captain Mohamed Juma Al Shamsi, Executive Chairman of EXG. Completion of the transaction is subject to customary conditions, including regulatory approvals, and is expected towards the end of the first quarter of 2027. The acquisition forms part of EXG's plans to expand its investments in energy shipping and the wider maritime sector.",
-      "takeaways": [
-        "Gulf Energy Maritime Set for New Ownership in $875M Deal Maritime Activity Reports, Inc.",
-        "The transaction values GEM at an enterprise value of $875 million (AED 3.21 billion), although the financial consideration for the 51% stake was not disclosed.",
-        "Founded in 2004, GEM operates five LR1 tankers and 13 chemical/product tankers, with an average fleet age of less than seven years."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-73360A1ADD",
-      "title": "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/van-oord-completes-monopile-installation-545316",
-      "publishedAt": "2026-12-23T13:37:31Z",
-      "category": "Navigation & Safety",
-      "region": "Baltic Sea & Northern Europe",
-      "regions": [
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port",
-        "safety"
-      ],
-      "coords": [
-        57.5,
-        19.5
-      ],
-      "navarea": "I",
-      "image": "https://images.marinelink.com/images/maritime/w150/credit-van-oord-175820.jpg",
-      "summary": "Dutch marine contractor Van Oord has completed its offshore installation scope for the 1.5 GW Baltica 2 offshore wind farm in Poland, including the installation of 111 monopile foundations, scour protection and more than 400 secondary structures.The project…",
-      "body": "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2 Maritime Activity Reports, Inc. December 23, 2026 (Credit: Van Oord) Dutch marine contractor Van Oord has completed its offshore installation scope for the 1.5 GW Baltica 2 offshore wind farm in Poland, including the installation of 111 monopile foundations, scour protection and more than 400 secondary structures. The project, being developed by Ørsted and PGE Polska Grupa Energetyczna, is expected to generate enough electricity to supply approximately 2.5 million Polish households once operational. Van Oord said on December 23 that its installation campaign involved transporting monopiles from the Port of Rønne in Denmark to the offshore construction site in the Baltic Sea. The company's installation vessels Svanen and Aeolus carried out foundation installation operations in parallel, while the flexible fallpipe vessel Nordnes installed scour protection. The chartered vessel Lone handled the installation of secondary structures, with Subsea Viking supporting supplementary commissioning activities. The work was completed on schedule, following coordinated offshore operations involving Van Oord, the Baltica 2 project team and Polish and international subcontractors. “The Van Oord and Baltica 2 teams put tremendous effort into completing these complex offshore installation campaigns safely and on schedule, working closely together. The teams managed risks carefully, coordinated the offshore work with precision and executed the installations to a high standard. “I want to thank the teams at Van Oord, Ørsted and PGE, as well as our Polish and international subcontractors, for making safety the first priority in every decision. That shared commitment made this milestone possible and brings us another step closer to delivering Baltica 2 on time and ensuring its reliable operation for decades to come”, said Ulrik Lange, Managing Director of Baltica 2 at Ørsted. Van Oord has now completed its installation scopes for both Baltica 2 and Baltic Power in Poland during 2026. Its heavy-lift installation vessel Svanen will remain in Gdynia for the time being, maintaining the company's operational presence in the country.",
-      "takeaways": [
-        "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2 Maritime Activity Reports, Inc.",
-        "The project, being developed by Ørsted and PGE Polska Grupa Energetyczna, is expected to generate enough electricity to supply approximately 2.5 million Polish households once operational.",
-        "Van Oord said on December 23 that its installation campaign involved transporting monopiles from the Port of Rønne in Denmark to the offshore construction site in the Baltic Sea."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1558,75 +1760,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-F593C1AFFD",
-      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/",
-      "publishedAt": "2026-12-23T09:00:00Z",
-      "category": "Ports & Terminals",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia"
-      ],
-      "tags": [
-        "tanker",
-        "container",
-        "port",
-        "china",
-        "shipyard"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers-300x180.jpg",
-      "summary": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical and product tanker project, according...",
-      "body": "Greater China Shipyards Tankers Jiangsu Zhiyuan breaks into chemical tanker market Adis Ajdin December 23, 2026 0 701 1 minute read Stainless Tankers Stainless Tankers China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical and product tanker project, according to a procurement announcement issued on Tuesday. Zhiyuan emerged ahead of Zhejiang Dongpeng Shipbuilding and Zhoushan Dashenzhou Shipbuilding in a competitive tender, coming in below the owner’s RMB177m budget. The turnkey contract covers vessel design, construction and equipment procurement, with the tanker to be built to China Classification Society standards. No delivery date has been disclosed in the available documentation. Based in Lianyungang, Jiangsu province, Zhiyuan was established in 2024 and has been building up its orderbook across the smaller bulker and containership segments. Earlier this year, the yard secured a RMB293.8m ($43m) contract for a 4,350 teu containership from Chinese non-operating owner Xiamen Feihongshun Shipping, scheduled for delivery in December 2027. Zhoushan-based Xinyihai specialises in chemical and product tanker operations, with vessel registry data identifying five tankers totalling just over 32,000 dwt under its ownership and management. Adis Ajdin December 23, 2026 0 701 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical and product tanker project, according to a procurement announcement issued on Tuesday.",
-        "Zhiyuan emerged ahead of Zhejiang Dongpeng Shipbuilding and Zhoushan Dashenzhou Shipbuilding in a competitive tender, coming in below the owner’s RMB177m budget.",
-        "The turnkey contract covers vessel design, construction and equipment procurement, with the tanker to be built to China Classification Society standards."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-F1E2DA7DEE",
-      "title": "US slashes offshore decom guarantees by $6.2bn",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/us-slashes-offshore-decom-guarantees-by-6-2bn/",
-      "publishedAt": "2026-12-23T08:57:14Z",
-      "category": "Ports & Terminals",
-      "region": "US Gulf & Port of Houston",
-      "regions": [
-        "US Gulf & Port of Houston",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        29.35,
-        -94.78
-      ],
-      "navarea": "IV",
-      "image": "https://splash247.com/wp-content/uploads/2025/01/Donald-Trump-signing-300x200.jpg",
-      "summary": "The Trump administration has finalised a rollback of US offshore oil and gas bonding rules that it estimates will cut the financial guarantees required from the industry by $6.2bn. The Marine Minerals Administration said on Tuesday that operators would remain responsible for plugging wells and removing platforms,...",
-      "body": "Americas Offshore US slashes offshore decom guarantees by $6.2bn Bojan Lepic December 23, 2026 0 593 1 minute read White House White House The Trump administration has finalised a rollback of US offshore oil and gas bonding rules that it estimates will cut the financial guarantees required from the industry by $6.2bn. The Marine Minerals Administration said on Tuesday that operators would remain responsible for plugging wells and removing platforms, pipelines and other offshore infrastructure. The changes, first proposed in March, take effect 60 days after publication in the Federal Register. The biggest change for companies buying mature fields is that the regulator will take account of the financial strength of former leaseholders that remain liable for decommissioning. The agency estimates the new rule will eliminate 89% of the additional guarantees previously required, with most of the reduction coming from the change in how it treats former leaseholders. The agency has also lowered the credit rating threshold from BBB- to BB- and will use the median estimate of decommissioning costs to calculate the guarantees, down from the 70th percentile. Independent producers were expected to put up around $6bn of the $6.9bn in additional guarantees originally projected under the Biden administration’s 2024 rules. A US Government Accountability Office report found that more than 2,700 wells and 500 platforms in the Gulf of Mexico were overdue for decommissioning as of June 2023. Tags United States Bojan Lepic December 23, 2026 0 593 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Marine Minerals Administration said on Tuesday that operators would remain responsible for plugging wells and removing platforms, pipelines and other offshore infrastructure.",
-        "The changes, first proposed in March, take effect 60 days after publication in the Federal Register.",
-        "The biggest change for companies buying mature fields is that the regulator will take account of the financial strength of former leaseholders that remain liable for decommissioning."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-3B0EB73114",
       "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
       "source": "gCaptain",
@@ -1638,8 +1771,8 @@
       "region": "Strait of Hormuz & Persian Gulf",
       "regions": [
         "Strait of Hormuz & Persian Gulf",
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
+        "Red Sea & Bab el-Mandeb",
+        "Rotterdam & North Sea"
       ],
       "tags": [
         "tanker",
@@ -1655,7 +1788,7 @@
       "navarea": "IX",
       "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
       "summary": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Smoke rises from a vessel in the Strait of Hormuz, as seen from Musandam, Oman, December 2, 2026. REUTERS/Stringer By Elena Mazneva and Stephen Stapczynski Dec 22, 2026 (Bloomberg) –Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher. Benchmark futures rose as much as 2.6% to €71.94 a megawatt-hour on Wednesday during Asian trading hours, before trading at €71.44 as of 10:26 a.m. in Singapore. A LNG carrier was struck by a projectile near Khor Fakkan in the United Arab Emirates on Tuesday, according to UK Maritime Trade Operations, resulting in a fire that was extinguished. Al Shamal , another tanker jointly-owned by Qatar Transport Co., was hit by an unidentified object in the Persian Gulf the same day, the company said. The vessel was damaged but none of the crew members were injured. Traders have been watching whether a string of attacks in the region will result in a drop in production in Qatar, the world’s second largest LNG producer last year. Ten trains at the country’s Ras Laffan LNG facility were showing thermal activity as of Monday, according to satellite data analyzed by Bloomberg, down slightly compared to earlier in the month. While European gas has lost nearly 20% so far in December, prices remain double the levels seen last winter and traders are watching for signs of further supply disruptions or demands spikes. Weather forecasts also remain volatile, adding to price fluctuations at a time when some market players are cutting positions and taking profits ahead of the holiday season. “While there is a rebound this morning following this morning’s incident, I don’t expect that to arrest the general bearish trajectory,” said Tom Marzec-Manser, director of Europe gas and LNG at Wood Mackenzie. Europe’s gas inventories are less than 56% full, the lowest level on record for this time of year and well below a five-year average of 74%. The region entered this winter with thin fuel buffers, and they depleted rapidly in November before weaker demand in Asia and rising LNG flows to Europe eased the strain on the market. Late last week, Qatar extended its force majeure to Italy’s Edison SpA until early May. That suggests the country “is not entirely certain” about the pace of recovery in its fuel supplies given continued shipping risks, according to Engie SA’s EnergyScan. Still, European gas prices remain under pressure “as long as Qatari LNG flows continue to rise and Asian buyers moderate their willingness to pay,” it said in a note this week. © 2026 Bloomberg L.P. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Dec 21 (Reuters) – A bulk carrier and a tanker were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires on board both vessels, the United Kingdom... DUBAI, Dec 13 (Reuters) – Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran’s Revolutionary Guards navy said in two separate statements,... Iran's Revolutionary Guards navy said on Friday that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night, causing explosions and fires that prevented them from continuing their journey, Iranian state TV reported. Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Smoke rises from a vessel in the Strait of Hormuz, as seen from Musandam, Oman, December 2, 2026. REUTERS/Stringer By Elena Mazneva and Stephen Stapczynski Dec 22, 2026 (Bloomberg) –Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher. Benchmark futures rose as much as 2.6% to €71.94 a megawatt-hour on Wednesday during Asian trading hours, before trading at €71.44 as of 10:26 a.m. in Singapore. A LNG carrier was struck by a projectile near Khor Fakkan in the United Arab Emirates on Tuesday, according to UK Maritime Trade Operations, resulting in a fire that was extinguished. Al Shamal , another tanker jointly-owned by Qatar Transport Co., was hit by an unidentified object in the Persian Gulf the same day, the company said. The vessel was damaged but none of the crew members were injured. Traders have been watching whether a string of attacks in the region will result in a drop in production in Qatar, the world’s second largest LNG producer last year. Ten trains at the country’s Ras Laffan LNG facility were showing thermal activity as of Monday, according to satellite data analyzed by Bloomberg, down slightly compared to earlier in the month. While European gas has lost nearly 20% so far in December, prices remain double the levels seen last winter and traders are watching for signs of further supply disruptions or demands spikes. Weather forecasts also remain volatile, adding to price fluctuations at a time when some market players are cutting positions and taking profits ahead of the holiday season. “While there is a rebound this morning following this morning’s incident, I don’t expect that to arrest the general bearish trajectory,” said Tom Marzec-Manser, director of Europe gas and LNG at Wood Mackenzie. Europe’s gas inventories are less than 56% full, the lowest level on record for this time of year and well below a five-year average of 74%. The region entered this winter with thin fuel buffers, and they depleted rapidly in November before weaker demand in Asia and rising LNG flows to Europe eased the strain on the market. Late last week, Qatar extended its force majeure to Italy’s Edison SpA until early May. That suggests the country “is not entirely certain” about the pace of recovery in its fuel supplies given continued shipping risks, according to Engie SA’s EnergyScan. Still, European gas prices remain under pressure “as long as Qatari LNG flows continue to rise and Asian buyers moderate their willingness to pay,” it said in a note this week. © 2026 Bloomberg L.P. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war. Dec 21 (Reuters) – A bulk carrier and a tanker were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires on board both vessels, the United Kingdom... DUBAI, Dec 13 (Reuters) – Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran’s Revolutionary Guards navy said in two separate statements,... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
       "takeaways": [
         "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
         "Join the leading maritime news network Smoke rises from a vessel in the Strait of Hormuz, as seen from Musandam, Oman, December 2, 2026.",
@@ -1663,75 +1796,6 @@
       ],
       "readingMinutes": 4,
       "readMinutes": 4
-    },
-    {
-      "id": "SN-1B91B55980",
-      "title": "Hanwha Ocean denies receiving Samsung FLNG designs after raids",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/hanwha-ocean-denies-receiving-samsung-flng-designs-after-raids/",
-      "publishedAt": "2026-12-23T08:49:30Z",
-      "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "Japan & Korea"
-      ],
-      "tags": [
-        "lng"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Hanwha-Ocean-FLNG-300x175.jpg",
-      "summary": "South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the shipbuilder’s Geoje headquarters and an office in the capital as part of a probe into a suspected...",
-      "body": "Asia Offshore Hanwha Ocean denies receiving Samsung FLNG designs after raids Bojan Lepic December 23, 2026 0 1,288 1 minute read Hanwha Ocean Hanwha Ocean South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the shipbuilder’s Geoje headquarters and an office in the capital as part of a probe into a suspected leak of engineering drawings for floating gas liquefaction units. The investigation centres on three former Samsung Heavy employees. Two went on to work for Hanwha Ocean, while the third, described by Hanwha as the main suspect, never joined the company. Hanwha Ocean was not listed as a suspect in the search warrant, according to local Korean business outlets. The yard said it had received no FLNG technical material from the individuals and had already developed its own technology. Both yards have experience building floating liquefaction units. Hanwha Ocean’s predecessor, Daewoo Shipbuilding & Marine Engineering, launched the hull of Malaysian energy giant Petronas’ first FLNG unit at its Okpo yard in 2014. Samsung Heavy’s orderbook includes the Cedar LNG floater for Canada’s Haisla Nation and Pembina Pipeline. The yard started cutting steel for the unit in Geoje last year. Tags South Korea Bojan Lepic December 23, 2026 0 1,288 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "Investigators from Seoul searched the shipbuilder’s Geoje headquarters and an office in the capital as part of a probe into a suspected leak of engineering drawings for floating gas liquefaction units.",
-        "The investigation centres on three former Samsung Heavy employees.",
-        "Two went on to work for Hanwha Ocean, while the third, described by Hanwha as the main suspect, never joined the company."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-7AA6EDF9F2",
-      "title": "Nigeria gives go-ahead for $2.5bn FLNG project",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/",
-      "publishedAt": "2026-12-23T08:39:43Z",
-      "category": "Shipping & Tankers",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia",
-        "Japan & Korea"
-      ],
-      "tags": [
-        "lng",
-        "lpg",
-        "china"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/FLNG-AI-generated-300x171.jpg",
-      "summary": "Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State government signed off on the project in Abuja on Tuesday. The unit will be moored in around 60 m of …",
-      "body": "Africa Offshore Nigeria gives go-ahead for $2.5bn FLNG project Bojan Lepic December 23, 2026 0 394 1 minute read Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State government signed off on the project in Abuja on Tuesday. The unit will be moored in around 60 m of water, some 60 km offshore, and process 200m standard cu ft of gas per day from the Seplat-operated Yoho field in OML 104. NNPC is targeting sailaway in the fourth quarter of 2030 and first gas in the second quarter of 2031. The floater will produce 1.5m tonnes of LNG and 300,000 tonnes of natural gas liquids a year. All of the LPG will go to the Nigerian market. The partners secured feedgas in July under a 15-year deal with the NNPC and Seplat joint venture. UTM signed binding heads of agreement with PetroChina International this month covering 15 years of LNG offtake and $500m in mezzanine financing, according to the African Energy Chamber. PetroChina will take 80% of the LNG, with NNPC Trading taking the balance. Japan’s JGC and France’s Technip Energies landed the front-end engineering and design contract in 2022. JGC led the topsides, with Technip Energies responsible for the hull and mooring system. Tags Nigeria Bojan Lepic December 23, 2026 0 394 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "NNPC, UTM FLNG, and the Delta State government signed off on the project in Abuja on Tuesday.",
-        "The unit will be moored in around 60 m of water, some 60 km offshore, and process 200m standard cu ft of gas per day from the Seplat-operated Yoho field in OML 104.",
-        "NNPC is targeting sailaway in the fourth quarter of 2030 and first gas in the second quarter of 2031."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
     },
     {
       "id": "SN-C75506820E",
@@ -1891,72 +1955,6 @@
         "The contract extension paves the way for approximately $250 million in investments to expand capacity at the port in Chile",
         "Operational Area: Global Maritime.",
         "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-60735AE578",
-      "title": "UP-NS rail merger could squeeze transpac box backhauls, senator warns",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/containers/up-ns-rail-merger-could-squeeze-transpac-box-backhauls-senator-warns",
-      "publishedAt": "2026-12-23T02:41:56Z",
-      "category": "Ports & Terminals",
-      "region": "US West Coast & Pacific",
-      "regions": [
-        "US West Coast & Pacific"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        33.73,
-        -118.26
-      ],
-      "navarea": "XII",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt05abf61fc6e8068a/6b2b3678d3399ac5eef2adca/114D_Photo_4_NS_204_Cramerton_NC_RT.jpg?width=720&quality=80&disable=upscale",
-      "summary": "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
-      "body": "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
-      "takeaways": [
-        "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
-        "Operational Area: US West Coast & Pacific.",
-        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-939564DDE5",
-      "title": "Record ship attacks, net zero stalled - Maritime in Minutes December in Review",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/security/record-ship-attacks-net-zero-stalled-maritime-in-minutes-december-in-review",
-      "publishedAt": "2026-12-23T01:58:59Z",
-      "category": "Shipping & Tankers",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "shipping",
-        "global"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltef31229a18ff1ed6/6b2b2d3e797a1237f1f09f00/Maritime-in-Minutes-2026-Dec-article.jpeg?width=720&quality=80&disable=upscale",
-      "summary": "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
-      "body": "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
-      "takeaways": [
-        "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
-        "Operational Area: Global Maritime.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
