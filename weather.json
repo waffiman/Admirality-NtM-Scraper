@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "1900 UTC",
-  "lastSyncUtc": "2026-12-24T19:48:39.596991+00:00",
+  "synopticCycle": "2300 UTC",
+  "lastSyncUtc": "2026-12-24T23:56:44.622918+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -13,46 +13,37 @@
         -148.9
       ],
       "centralPressure": 999,
-      "maxWinds": 55,
-      "gusts": 69,
-      "movement": "S at 2 kts",
-      "dangerRadiusNm": 66,
+      "maxWinds": 40,
+      "gusts": 50,
+      "movement": "SSE at 4 kts",
+      "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -15.4,
-            -148.9
+            -15.6,
+            -148.7
           ],
-          "winds": 45,
+          "winds": 35,
           "radiusNm": 56
         },
         {
           "tau": 24,
           "coords": [
-            -16.2,
-            -148.8
+            -16.3,
+            -148.6
           ],
-          "winds": 40,
+          "winds": 35,
           "radiusNm": 73
         },
         {
           "tau": 36,
           "coords": [
-            -17.0,
-            -148.6
-          ],
-          "winds": 35,
-          "radiusNm": 90
-        },
-        {
-          "tau": 48,
-          "coords": [
-            -18.2,
-            -148.1
+            -17.2,
+            -148.4
           ],
           "winds": 30,
-          "radiusNm": 107
+          "radiusNm": 90
         }
       ]
     }
@@ -66,7 +57,7 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 5.3,
+      "waveHeight": 4.9,
       "swellPeriod": 10,
       "swellDir": "WSW"
     },
@@ -78,7 +69,7 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.0,
+      "waveHeight": 3.1,
       "swellPeriod": 10,
       "swellDir": "SW"
     },
@@ -90,9 +81,9 @@
         -148.9
       ],
       "radiusNm": 150,
-      "waveHeight": 3.2,
+      "waveHeight": 3.3,
       "swellPeriod": 8,
-      "swellDir": "SSE"
+      "swellDir": "S"
     }
   ],
   "pressureCenters": [
@@ -140,8 +131,8 @@
         -148.6
       ],
       "dir": 160,
-      "speed": 55,
-      "label": "55 kts (Zita)"
+      "speed": 40,
+      "label": "40 kts (Zita)"
     }
   ]
 }

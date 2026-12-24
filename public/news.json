@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T19:48:40Z",
-  "generatedAt": "2026-12-24T19:48:40Z",
+  "updatedAt": "2026-12-24T23:56:46Z",
+  "generatedAt": "2026-12-24T23:56:46Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,42 @@
   ],
   "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-FA8686A469",
+      "title": "Freightos Weekly Update: Transpac ocean rates rebounding on possible frontloading",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/freightos-weekly-update-transpac-ocean-rates-rebounding-on-possible-frontloading/",
+      "publishedAt": "2026-12-24T21:54:33Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port",
+        "red sea",
+        "china"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/02/olga-subach-Zuxxq0iHkN4-unsplash-300x200.jpg",
+      "summary": "Transpacific ocean rates started climbing last week after a respite of just three weeks of price declines from peak season levels. Rates increased 3% on both lanes to $6,800/FEU to the West Coast and $8,600/FEU to the East Coast with daily prices this week already about $500/FEU higher for both trades. Frontloading...",
+      "body": "Transpacific ocean rates started climbing last week after a respite of just three weeks of price declines from peak season levels. Rates increased 3% on both lanes to $6,800/FEU to the West Coast and $8,600/FEU to the East Coast with daily prices this week already about $500/FEU higher for both trades. Frontloading ahead of possible February tariff increases via the recently released Section 301 report may be driving the relatively early start to the pre-Lunar New Year demand bump. And though most observers still expect China and the US to extend the trade truce that expires on January 10th, tensions have risen somewhat on tightened US chip controls and China’s threat to retaliate. Transatlantic rates climbed 6% to $2,700/FEU last week after cooling from about the $2,900/FEU level since late October. Asia – Europe rates trended up again last week, with N. Europe prices up more than $1,000/FEU and 30% since early November to $4,500/FEU, and Mediterranean rates up 70% and more than $3,000/FEU during that stretch to $7,300/FEU, with daily rates climbing moderately so far this week as well. The higher rate levels are now supported by pre-LNY demand with the stronger rate increases to the Mediterranean possibly also helped by a higher rate of blanked sailings on this lane. Though some forwarders are already seeing signs that the pre-holiday demand is past its peak, some carriers, expecting volumes to increase in early January, have announced increases of $1,000/FEU or more to start the new year. And though most Asia-Europe capacity is now sailing back through the Red Sea, prices remain about double their levels last year, as the anticipated increase to effective capacity on this lane is for now muted by sticky congestion in the Far East which is likely to worsen over the LNY period. In air cargo, week on week volume declines on most major lanes last week signal the coming close of this year’s air peak season, and rates are cooling on most lanes as well. Transatlantic prices fell 8% from a year high the previous week to $3.69/kg, and South East Asia – N. Europe rates eased 5% to less than $5.00/kg. SEA – N. America prices meanwhile surged 13% to more than $9.60/kg and close to its year high last week, though daily rates have retreated so far this week. China – Europe prices fell 7% last week to $4.18/kg as demand decreased. The sharp decline of e-commerce volumes since July was one driver of lower demand on some key Asia – Europe lanes this peak season, with some smaller air hubs particularly impacted. Judah Levine, Head of Research, Freightos Group (Nasdaq: CRGO)",
+      "takeaways": [
+        "Transpacific ocean rates started climbing last week after a respite of just three weeks of price declines from peak season levels.",
+        "Rates increased 3% on both lanes to $6,800/FEU to the West Coast and $8,600/FEU to the East Coast with daily prices this week already about $500/FEU higher for both trades.",
+        "Frontloading ahead of possible February tariff increases via the recently released Section 301 report may be driving the relatively early start to the pre-Lunar New Year demand bump."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-EC3380801A",
       "title": "Emirates SkyCargo renews humanitarian logistics partnership with Dubai Humanitarian",
@@ -296,25 +332,25 @@
       "url": "https://www.marinelink.com/news/sector-introduces-mission-intelligence-545344",
       "publishedAt": "2026-12-24T15:16:45Z",
       "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
+      "region": "Global Maritime",
       "regions": [
-        "Singapore & Malacca Strait"
+        "Global Maritime"
       ],
       "tags": [
         "port"
       ],
       "coords": [
-        1.26,
-        103.82
+        25.0,
+        -40.0
       ],
-      "navarea": "XI",
+      "navarea": "GLOBAL",
       "image": "https://images.marinelink.com/images/maritime/w150/pelagos-175847.jpg",
       "summary": "Sector88, which puts AI and compute directly on machines, and Pelagos, maker of the Vantage backpack-portable micro-AUV, announced a collaboration to bring Sector88's mission intelligence on board Vantage. The ocean covers most of the planet and is still almost entirely unwatched.",
-      "body": "Sector88 Introduces Mission Intelligence Technology to Pelagos Vantage AUV Maritime Activity Reports, Inc. December 24, 2026 © Pelagos © Pelagos © Pelagos Sector88, which puts AI and compute directly on machines, and Pelagos, maker of the Vantage backpack-portable micro-AUV, announced a collaboration to bring Sector88's mission intelligence on board Vantage. The ocean covers most of the planet and is still almost entirely unwatched. Ports, subsea cables, pipelines, offshore wind farms and the seabed itself sit in the dark, checked on rarely. Recent cuts and suspected sabotage of subsea cables and pipelines have made seabed security a live issue for navies and operators. Underwater, GPS is unavailable, radio communication is severely limited and the cloud is out of reach. Every decision has to be made where the mission is happening, by a machine that may not hear from a human again until it surfaces. Sector88 runs AI and compute directly on critical infrastructure, on the asset itself, connected or not. Data stays under the operator's authority. Decisions happen where the mission is. Operators stay in command, even when they can't be on the line. The same technology is built for ports, vessels, airfields, aircraft and satellites, and through its collaboration with Pelagos, the companies aim to take it beneath the surface. Vantage is designed to be carried and hand-launched by a single operator for applications including mine countermeasures, hull search, forward reconnaissance and persistent subsea infrastructure monitoring and security. It is small, fast to deploy and built around Pelagos's own control and autonomy architecture, making it the right place to take onboard mission intelligence even further. Starting with Vantage, the companies will explore what happens when a fleet of underwater robots can see, decide and adapt together without calling home. The vehicles will reroute around what they find, hand tasks to each other, and bring back not just data but answers. The work will begin in Pelagos's Vantage V1 simulator, on vehicle health and onboard intelligence, ahead of water trials.",
+      "body": "Sector88, which puts AI and compute directly on machines, and Pelagos, maker of the Vantage backpack-portable micro-AUV, announced a collaboration to bring Sector88's mission intelligence on board Vantage. The ocean covers most of the planet and is still almost entirely unwatched.",
       "takeaways": [
-        "Sector88 Introduces Mission Intelligence Technology to Pelagos Vantage AUV Maritime Activity Reports, Inc.",
+        "Sector88, which puts AI and compute directly on machines, and Pelagos, maker of the Vantage backpack-portable micro-AUV, announced a collaboration to bring Sector88's mission intelligence on board Vantage.",
         "The ocean covers most of the planet and is still almost entirely unwatched.",
-        "Ports, subsea cables, pipelines, offshore wind farms and the seabed itself sit in the dark, checked on rarely."
+        "Cross-check live NOAA NHC / JMA / JTWC tropical cyclone cones and ECMWF wave heights on SetChart."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -765,41 +801,6 @@
         "Ocean Network Express (ONE) has held the naming ceremony for ONE GREEN, the first methanol dual-fuel newbuilding in its owned fleet, at Jiangnan Shipyard in Shanghai, China.",
         "The 13,000 TEU containership is the first in a series of methanol dual-fuel vessels ordered by the Singapore-headquartered carrier.",
         "In January 2024, ONE signed shipbuilding contracts with Jiangnan Shipyard and Yangzijiang Shipbuilding for twelve 13,000 TEU methanol dual-fuel containerships."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-04C5251D34",
-      "title": "Arkas Line adds 1,000 reefer containers and introduces controlled atmosphere technology",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/arkas-line-adds-1000-reefer-containers-and-introduces-controlled-atmosphere-technology/",
-      "publishedAt": "2026-12-24T00:00:34Z",
-      "category": "Weather & Cyclones",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait",
-        "India & Indian Ocean"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/arkas-container-300x225.jpg",
-      "summary": "Arkas Line is expanding its refrigerated container fleet with 1,000 new reefer containers, a portion of which will feature Daikin Active Controlled Atmosphere (CA) technology. The investment expands the Turkish carrier’s temperature-controlled transportation capabilities, particularly for sensitive fresh produce...",
-      "body": "Arkas Line is expanding its refrigerated container fleet with 1,000 new reefer containers, a portion of which will feature Daikin Active Controlled Atmosphere (CA) technology. The investment expands the Turkish carrier’s temperature-controlled transportation capabilities, particularly for sensitive fresh produce requiring extended transit times. Arkas Line operates regular services across the Mediterranean, Black Sea, West and North Africa, the East Coast of the Americas and India. Controlled atmosphere technology Daikin’s Active CA system enables the management of atmospheric conditions inside refrigerated containers alongside conventional temperature control. The technology rapidly reduces oxygen levels inside the container, helping slow the respiration and natural ripening of fresh fruit and vegetables. Using Vacuum Pressure Swing Adsorption (VPSA) technology, the system generates nitrogen-rich gas from ambient air without requiring an external gas supply. Positive pressure inside the container limits the entry of outside air, helping maintain the controlled atmosphere throughout transportation. The technology is designed to preserve product quality and extend shelf life during maritime transportation, while its ability to rapidly reduce oxygen levels also makes it suitable for shorter transit times. Opportunities in India’s fresh produce market Arkas Line plans to prioritise the deployment of the new equipment across trade corridors with significant fresh fruit and vegetable exports. The company has identified banana shipments originating in India as a potential market for controlled atmosphere transportation, following customer demand for specialised equipment. Deployment decisions will depend on cargo characteristics and customer requirements, without commitments to specific services or customers. Further investment in reefer capabilities The latest expansion follows Arkas Line’s investment in 500 new reefer containers announced in May 2026. Those containers were equipped with Daikin Zestia refrigeration units, focusing on precise temperature control and energy efficiency. The introduction of Active CA-equipped containers marks the carrier’s entry into controlled atmosphere transportation. Arkas Line plans to further expand its controlled atmosphere container fleet based on customer demand and operational requirements, particularly for sensitive fresh produce transported over longer distances.",
-      "takeaways": [
-        "Arkas Line is expanding its refrigerated container fleet with 1,000 new reefer containers, a portion of which will feature Daikin Active Controlled Atmosphere (CA) technology.",
-        "The investment expands the Turkish carrier’s temperature-controlled transportation capabilities, particularly for sensitive fresh produce requiring extended transit times.",
-        "Arkas Line operates regular services across the Mediterranean, Black Sea, West and North Africa, the East Coast of the Americas and India."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1343,15 +1344,15 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/russian-oil-revenue-set-drop-lowest-545326",
       "publishedAt": "2026-12-23T19:44:17Z",
-      "category": "Geopolitics & Chokepoints",
+      "category": "Shipping & Tankers",
       "region": "Strait of Hormuz & Persian Gulf",
       "regions": [
         "Strait of Hormuz & Persian Gulf",
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
+        "Baltic Sea & Northern Europe"
       ],
       "tags": [
-        "port"
+        "shipping",
+        "strait"
       ],
       "coords": [
         26.56,
@@ -1360,11 +1361,10 @@
       "navarea": "IX",
       "image": "https://images.marinelink.com/images/maritime/w150/credit-adobe-stockle-175830.jpeg",
       "summary": "Russia's oil and gas revenue is set to fall 6% this year to its lowest since 2020 despite a surge in global oil prices triggered by the Iran war, due to hefty tax rebates for fuel producers and declining oil production following attacks on refineries.The…",
-      "body": "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020 Maritime Activity Reports, Inc. December 23, 2026 Credit: Adobe Stock/le Russia's oil and gas revenue is set to fall 6% this year to its lowest since 2020 despite a surge in global oil prices triggered by the Iran war, due to hefty tax rebates for fuel producers and declining oil production following attacks on refineries. The decline highlights Moscow's struggle to capitalise on soaring energy prices at a time when it needs oil revenue to finance its war in Ukraine. Oil and gas account for roughly a fifth of Russian state revenue, making the drop particularly significant as military spending reaches 8% of gross domestic product. Russian oil and gas revenue is expected to reach 7.94 trillion roubles ($96 billion) in 2026, 11% below the Finance Ministry's initial budget projection of 8.918 trillion roubles, Reuters calculations show. The calculations are based on oil and gas production data, refinery throughput and supplies to domestic and export markets. OIL PRICES SURGE Brent crude futures have surged 50% this year, putting them on track for their biggest annual gain since 2016, driven by fears of supply disruptions following attacks on Middle Eastern energy infrastructure and shipping since the US and Israel began striking Iran in late February. Meanwhile, the price of Russian oil used for tax purposes has risen around 29% this year to $71.94 a barrel. Russia, the world's third-largest oil producer and exporter after the US and Saudi Arabia, relies heavily on oil and gas sales, which help fund its military campaign in Ukraine. Russia's subsidies are expected to more than double this year to a record 2.24 trillion roubles ($27.22 billion), from 882 billion roubles in 2025, according to Reuters calculations, as soaring global fuel prices drive up compensation payments under a government scheme designed to keep domestic prices in check. The so-called fuel damper mechanism, introduced in 2019, compensates refiners to help shield Russian consumers from increases in global gasoline and diesel prices. Russian oil production has declined this year due to Ukrainian drone attacks on energy infrastructure, including refineries. Output is seen falling 3% to a 17-year low of 494 million metric tons. Despite the projected annual decline, Russia's oil and gas revenue is expected to jump 63% in December from a year earlier to 730 billion roubles, an increase of 280 billion roubles, as Russian oil prices rise, Reuters calculations show. The projected annual revenue would exceed the Finance Ministry's revised forecast of 7.6 trillion roubles, issued in September, although it would remain 11% below the ministry's original budget target. The Finance Ministry is due to publish its oil and gas revenue figures for December on January 13. ($1 = 82.3050 roubles) (Reuters)",
+      "body": "Russia's oil and gas revenue is set to fall 6% this year to its lowest since 2020 despite a surge in global oil prices triggered by the Iran war, due to hefty tax rebates for fuel producers and declining oil production following attacks on refineries.The…",
       "takeaways": [
-        "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020 Maritime Activity Reports, Inc.",
-        "The decline highlights Moscow's struggle to capitalise on soaring energy prices at a time when it needs oil revenue to finance its war in Ukraine.",
-        "Oil and gas account for roughly a fifth of Russian state revenue, making the drop particularly significant as military spending reaches 8% of gross domestic product."
+        "Operational Area: Strait of Hormuz & Persian Gulf, Baltic Sea & Northern Europe.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1416,26 +1416,25 @@
       "url": "https://www.marinelink.com/news/three-oil-tankers-struck-drones-near-545325",
       "publishedAt": "2026-12-23T19:06:55Z",
       "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
+      "region": "Global Maritime",
       "regions": [
-        "Strait of Hormuz & Persian Gulf"
+        "Global Maritime"
       ],
       "tags": [
         "tanker",
         "port"
       ],
       "coords": [
-        26.56,
-        56.25
+        25.0,
+        -40.0
       ],
-      "navarea": "IX",
+      "navarea": "GLOBAL",
       "image": "https://images.marinelink.com/images/maritime/w150/credit-adobe-stockmoofushi-175828.jpeg",
       "summary": "Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service, in an escalation of shipping strikes in Iraqi waters…",
-      "body": "Three Oil Tankers Struck by Drones Near Basra Port Maritime Activity Reports, Inc. December 23, 2026 Credit: Adobe Stock/moofushi Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service, in an escalation of shipping strikes in Iraqi waters since the US-Israeli war on Iran broke out at the beginning of the year. The information service said two tankers were hit, with one sustaining minor damage. It added that no casualties were reported. Separately, security and port sources said a third tanker was struck, resulting in a fire on board. The rise in attacks over the past week comes as US-backed Iraqi Prime Minister Ali al-Zaidi seeks to assert more centralised state control and curb the influence of powerful Iran-backed militias. The intensified shipping attacks in the past two days also follow Monday's killing in Iraq of members of Iran's Revolutionary Guards, which Tehran blamed on the US and Zaidi condemned as a violation of international law. At least four oil tankers were hit on Tuesday in separate attacks off Iraq and the United Arab Emirates, as the Iran war continue to rattle energy markets by restricting the transport of vital commodities through strategic waterways. Iraq has been a battleground for influence between Washington and Tehran since the fall of former Iraqi President Saddam Hussein in 2003. Tehran has steadily entrenched itself in Iraq through several militia partners such as Kataib Hezbollah and influential Shi'ite politicians allied with the armed groups. (Reuters)",
+      "body": "Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service, in an escalation of shipping strikes in Iraqi waters…",
       "takeaways": [
-        "Three Oil Tankers Struck by Drones Near Basra Port Maritime Activity Reports, Inc.",
-        "The information service said two tankers were hit, with one sustaining minor damage.",
-        "It added that no casualties were reported."
+        "Operational Area: Global Maritime.",
+        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
