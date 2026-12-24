@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T05:43:27Z",
-  "generatedAt": "2026-12-24T05:43:27Z",
+  "updatedAt": "2026-12-24T13:21:06Z",
+  "generatedAt": "2026-12-24T13:21:06Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -11,8 +11,215 @@
     "Hellenic Shipping News",
     "Container News"
   ],
-  "totalArticles": 50,
+  "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-165AC39240",
+      "title": "Maersk’s Qilin service: The challenge of maintaining premium connectivity",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/maersks-qilin-service-the-challenge-of-maintaining-premium-connectivity/",
+      "publishedAt": "2026-12-24T13:00:23Z",
+      "category": "Weather & Cyclones",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "China & East Asia",
+        "Australia & Pilbara"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "china"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/Πλεύση-και-αναμονή-στον-θαλάσσιο-διάδρομο-cleaned-300x169.png",
+      "summary": "Less than five months after its scheduled launch, Maersk’s Qilin service between China and Australia is facing another temporary network adjustment. The latest changes, announced on 17 December, highlight the challenges of maintaining a fast, direct container shipping product when operational disruptions affect a key...",
+      "body": "Less than five months after its scheduled launch, Maersk’s Qilin service between China and Australia is facing another temporary network adjustment. The latest changes, announced on 17 December , highlight the challenges of maintaining a fast, direct container shipping product when operational disruptions affect a key origin port. However, the evolution of Qilin also raises a broader commercial question. Can a service maintain its competitive advantage when fast transit times are accompanied by departure delays and reduced direct connectivity? The original commercial proposition On 22 May 2026, Maersk announced the launch of Qilin , a premium product designed to complement its existing Dragon service between China and Australia. As previously reported by Container News , the service was scheduled to commence on 24 July, offering weekly departures and a simplified rotation covering Shanghai, Sydney and Melbourne. Its main commercial advantage was shorter transit times. Route Qilin Dragon Reduction Shanghai–Sydney 14 days 18 days 22.2% Shanghai–Melbourne 17 days 21 days 19.0% Sydney–Shanghai 19 days 28 days 32.1% Melbourne–Shanghai 15 days 24 days 37.5% Source: Maersk, May 2026. Figures represent advertised transit times at launch. Percentage reductions calculated by Container News. The original schedule offered particularly significant improvements for Australian exporters, with advertised transit times reduced by nine days from both Sydney and Melbourne to Shanghai. The product combined three commercial advantages: shorter transit times, weekly frequency and direct connectivity. A wider restructuring of the China–Australia network The introduction of Qilin was followed by changes to Maersk’s existing Dragon service. On 4 August, the carrier announced a revised Dragon rotation , removing Shanghai following the introduction of the dedicated Qilin connection. The revised Dragon rotation was: Qingdao – Ningbo – Hong Kong – Yantian – Sydney – Melbourne – Brisbane – Qingdao. The changes were scheduled to take effect with ONE San Diego voyage 634S, departing Qingdao on 21 August. This created a clearer geographical distinction between the two products. Qilin concentrated on Shanghai, while Dragon maintained broader coverage of Chinese and Australian ports. Subsequent adjustments to Qilin therefore became relevant to the interaction between both services. From direct connectivity to alternating port calls On 16 September, Maersk announced a one-week schedule adjustment following adverse weather and associated operational disruption in the Shanghai region. Five days later, the carrier introduced a more extensive contingency arrangement covering ten scheduled sailings. Under the September adjustment reported by Container News , Hong Kong was introduced as a connection port, while Sydney and Melbourne were assigned to alternating voyages. Maersk attributed the changes to extended vessel waiting times and weather-related operational disruption around Shanghai. While the published schedule maintained weekly Shanghai calls, each Australian destination was scheduled to receive a direct Qilin call every two weeks rather than every week. Connections with Dragon through Hong Kong were available where required. An announced return to the original rotation On 17 November, Maersk announced the restoration of Qilin’s original rotation . The change was scheduled to begin with Capitaine Baret voyage 649S, departing Shanghai on 4 December. As reported by Container News , the revised programme was designed to reinstate direct calls at both Sydney and Melbourne on every sailing, alongside the original advertised transit times. However, on 17 December, Maersk announced another temporary adjustment, citing prolonged vessel waiting times in the Shanghai area. The latest contingency programme covers four sailings, from GSL Elizabeth voyage 651S to JPO Aquarius voyage 701S, again introducing Hong Kong and alternating Australian port calls. Measuring the change in direct connectivity A comparison of the original and revised service structures reveals a significant change in scheduled direct port coverage. Connectivity indicator Original rotation Temporary rotation Scheduled Shanghai calls Weekly Weekly Direct Sydney calls Weekly Every two weeks Direct Melbourne calls Weekly Every two weeks Australian port calls per four sailings 8 4 Hong Kong connection No Yes Source: Container News calculations based on Maersk’s original and revised service schedules. Across the four scheduled sailings, the combined number of direct Australian port calls falls from eight to four. This represents a 50% reduction in scheduled direct Australian port calls by Qilin over the selected period. It does not, however, establish a corresponding reduction in cargo capacity or overall Maersk connectivity. Vessel sizes, slot availability and alternative routing options must also be considered. Transit time is only part of the equation Publicly available freight market data provides another perspective on Qilin’s performance. In its October 2026 Freight Market Update , logistics provider Navia reported an actual transit time of 12.2 days for Qilin, alongside an origin departure delay of 3.9 days. The combined measure reached 16.1 days, placing Qilin first among the services included in the comparison. In its November market update , the corresponding figures increased to 13.4 days and 6.4 days respectively. Qilin performance indicator October report November report Change Actual transit time 12.2 days 13.4 days +1.2 days Origin departure delay 3.9 days 6.4 days +2.5 days Combined time 16.1 days 19.8 days +3.7 days Source: Navia Freight Market Updates, October and November 2026. The combined measure increased by approximately 23%. The increase in origin departure delays represented 2.5 days, or approximately 67.6% of the overall 3.7-day increase. Despite the deterioration in the combined measure, Qilin retained the shortest actual transit time in Navia’s November comparison. However, it moved to second place when origin departure delays were included. The A3C/SAC service, operated by ANL, COSCO, OOCL and PIL, recorded a combined time of 19.6 days, despite a longer actual transit time of 15.9 days. The comparison illustrates how a service’s transit time advantage can be eroded by delays at origin. Navia’s published figures draw on Xeneta, Linerlytica and its own transit data. Its accompanying carrier performance charts cover three-month periods. The figures therefore represent comparisons between successive report editions rather than separate calendar-month datasets or identical individual voyages. Hong Kong and the role of Dragon The introduction of Hong Kong into the temporary Qilin rotation allows Maersk to use connections with Dragon to support broader destination coverage. However, the wider network is also undergoing adjustments. On 17 December, Maersk announced a blank sailing on its Dragon service , affecting voyages 653S and 704N. While the carrier plans to transfer affected bookings to alternative vessels, it has not disclosed whether the cancellation will affect connections with Qilin through Hong Kong. The distinction between direct and transshipment-based connectivity remains important. An additional cargo transfer makes the overall transport time dependent on the availability and timing of the connecting vessel. The published advisories do not quantify connection waiting times or identify how much cargo is being transferred between Qilin and Dragon. What defines a premium container shipping service? The evolution of Qilin highlights four indicators that influence the commercial value of a differentiated container shipping product: advertised transit times, actual transit times, departure reliability and direct sailing frequency. A service may remain competitive in one category while experiencing temporary challenges in another. For importers and freight forwarders, changes in direct sailing frequency can influence booking decisions, inventory planning and the coordination of inland transport. However, the available public information does not establish additional landside costs or specific financial losses resulting from Qilin’s adjustments. Nor does it establish that the service has permanently lost its premium characteristics. Instead, the case demonstrates the difficulty of maintaining all elements of a differentiated shipping product simultaneously when disruption occurs at a key origin port. For shippers, the value of a premium service ultimately depends not only on how quickly cargo reaches its destination, but also on how consistently customers can access that connection.",
+      "takeaways": [
+        "Less than five months after its scheduled launch, Maersk’s Qilin service between China and Australia is facing another temporary network adjustment.",
+        "The latest changes, announced on 17 December , highlight the challenges of maintaining a fast, direct container shipping product when operational disruptions affect a key origin port.",
+        "However, the evolution of Qilin also raises a broader commercial question."
+      ],
+      "readingMinutes": 7,
+      "readMinutes": 7
+    },
+    {
+      "id": "SN-B52698C014",
+      "title": "Port Everglades and Royal Caribbean Group extend their partnership through 2030",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/port-everglades-and-royal-caribbean-group-extend-their-partnership-through-2030/",
+      "publishedAt": "2026-12-24T11:00:20Z",
+      "category": "Ports & Terminals",
+      "region": "Panama Canal & Caribbean",
+      "regions": [
+        "Panama Canal & Caribbean",
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        9.08,
+        -79.68
+      ],
+      "navarea": "IV",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/Legend_of_the_Seas_at_Port_Everglades_2026_2U5A1735_ADJ_resized_c79552ec-ef39-430d-a589-010eca61f909-300x88.jpg",
+      "summary": "Port Everglades in Broward County and Royal Caribbean Group have extended their long-standing partnership by four years, prolonging the company’s Passenger Cruise Terminal and Berth User Agreement until 30 September 2030. The Broward County Board of County Commissioners approved the Fifth Amendment to the agreement...",
+      "body": "Port Everglades in Broward County and Royal Caribbean Group have extended their long-standing partnership by four years, prolonging the company’s Passenger Cruise Terminal and Berth User Agreement until 30 September 2030. The Broward County Board of County Commissioners approved the Fifth Amendment to the agreement at a recent meeting. It raises guaranteed annual passenger movements and is projected to generate at least $3.1 billion in economic activity over the four-year term through the group’s Royal Caribbean, Celebrity Cruises and Silversea brands. Joseph M. Morris, CEO and Port Director of Port Everglades, called Royal Caribbean Group an instrumental partner in the port’s rise as one of the world’s leading cruise homeports. He said the extension reflects a shared commitment to an exceptional guest experience, to investment in infrastructure for the next generation of cruise ships and to economic opportunity for the community. Under the amended agreement, the group’s guaranteed minimum annual passenger movements increase by 15%, to 1.5 million. The extension builds on the partnership formalised in 2017 and follows the Fourth Amendment, approved in August 2026, which funded improvements to Cruise Terminal 18 so that it could receive Royal Caribbean’s Icon Class ship Legend of the Seas, which arrived in early November. These terminal enhancements support the changing needs of the cruise industry and improve the guest experience. The company also keeps an additional five-year renewal option, subject to the agreement’s terms, which could extend the partnership to 2035. The agreement comes during a period of record cruise growth at the port, which welcomed 5.38 million cruise guests in Fiscal Year 2026, up 13% on the previous year, with 56% of them sailing on Royal Caribbean brands. The continued commitment underlines the group’s position as the port’s largest cruise partner by number of ships and passengers, and reinforces Port Everglades’ standing as a premier global cruise homeport and a significant economic driver for Broward County and Florida.",
+      "takeaways": [
+        "The Broward County Board of County Commissioners approved the Fifth Amendment to the agreement at a recent meeting.",
+        "It raises guaranteed annual passenger movements and is projected to generate at least $3.1 billion in economic activity over the four-year term through the group’s Royal Caribbean, Celebrity Cruises and Silversea brands.",
+        "Morris, CEO and Port Director of Port Everglades, called Royal Caribbean Group an instrumental partner in the port’s rise as one of the world’s leading cruise homeports."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-CF50C24068",
+      "title": "WiseTech Global introduces digital US Certificates of Origin through CargoWise",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/wisetech-global-introduces-digital-us-certificates-of-origin-through-cargowise/",
+      "publishedAt": "2026-12-24T10:35:56Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Australia & Pilbara"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/Ψηφιακά-πιστοποιητικά-στο-αμερικανικό-λιμάνι-cleaned-300x169.png",
+      "summary": "WiseTech Global has introduced a digital solution enabling US exporters to obtain Certificates of Origin (COOs) within minutes through its CargoWise logistics platform. Supported by an ICC-accredited US Chamber of Commerce, the service provides round-the-clock application processing and automated data validation. It...",
+      "body": "WiseTech Global has introduced a digital solution enabling US exporters to obtain Certificates of Origin (COOs) within minutes through its CargoWise logistics platform. Supported by an ICC-accredited US Chamber of Commerce, the service provides round-the-clock application processing and automated data validation. It is available at no additional cost to users of the CargoWise Freight Forwarding and Customs Clearance Value Packs. The solution automatically cross-checks certificate applications against existing shipment records, including shipper and consignee details, while verifying the relevant Harmonized System (HS) codes. Repeat applications containing previously approved information are validated immediately, helping reduce processing times and rejected submissions. “Speed and accuracy is critical to the export process,” said Ann-Marie Slevin, Global Certification Program Lead at WiseTech Global. The company aims to reduce manual intervention and improve connectivity between exporters, freight forwarders and regulatory bodies. Applications can be submitted directly through CargoWise or via the integrated global trade management platforms BSM Global and ImpexDocs. WiseTech is already accredited to issue preferential Certificates of Origin in Australia and New Zealand and has been contracted by the New Zealand Customs Service to digitise the country’s tariff system.",
+      "takeaways": [
+        "WiseTech Global has introduced a digital solution enabling US exporters to obtain Certificates of Origin (COOs) within minutes through its CargoWise logistics platform.",
+        "Supported by an ICC-accredited US Chamber of Commerce, the service provides round-the-clock application processing and automated data validation.",
+        "It is available at no additional cost to users of the CargoWise Freight Forwarding and Customs Clearance Value Packs."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-F164D5CAD7",
+      "title": "Shearwater to Shed Two Idle Vessels from Global Seismic Fleet",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/shearwater-shed-two-idle-vessels-global-545337",
+      "publishedAt": "2026-12-24T09:45:48Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.marinelink.com/images/maritime/w150/illustration-credit-shearwater-geoservices-175838.jpg",
+      "summary": "Norwegian marine geoscience company Shearwater GeoServices has entered into a conditional agreement to sell two cold-stacked seismic vessels that will be converted for use outside the marine seismic industry.The transaction, agreed through wholly owned subsidiaries…",
+      "body": "Shearwater to Shed Two Idle Vessels from Global Seismic Fleet Maritime Activity Reports, Inc. December 24, 2026 Illustration (Credit: Shearwater GeoServices) Norwegian marine geoscience company Shearwater GeoServices has entered into a conditional agreement to sell two cold-stacked seismic vessels that will be converted for use outside the marine seismic industry. The transaction, agreed through wholly owned subsidiaries, involves two vessels currently in lay-up and excluded from Shearwater's active seismic acquisition fleet. Following the sale, the vessels are expected to undergo substantial conversion before being deployed in other sectors, permanently removing them from the global supply of seismic streamer vessels. The divestment is part of Shearwater's efforts to reduce costs and debt while maintaining its existing operational capacity. Shearwater did not disclose the identity of the buyer, the names of the vessels or the transaction value. “The transaction represents further execution of our communicated financial priorities of deleveraging and reducing costs while maintaining full operational capacity. Subject to the remaining conditions being satisfied, the sale will enable us to realize value from long-term inactive vessels, strengthen our financial flexibility and focus resources on our core operations,” said Andreas Hveding Aubert, CFO of Shearwater. Completion of the transaction is planned for the first quarter of 2027, subject to conditions that must be satisfied by both parties.",
+      "takeaways": [
+        "Shearwater to Shed Two Idle Vessels from Global Seismic Fleet Maritime Activity Reports, Inc.",
+        "The transaction, agreed through wholly owned subsidiaries, involves two vessels currently in lay-up and excluded from Shearwater's active seismic acquisition fleet.",
+        "Following the sale, the vessels are expected to undergo substantial conversion before being deployed in other sectors, permanently removing them from the global supply of seismic streamer vessels."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-BD96F48403",
+      "title": "ClassNK Validates MOL's Data-Driven Approach to Cutting Ship Fuel Consumption",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/classnk-validates-mols-datadriven-545334",
+      "publishedAt": "2026-12-24T09:10:28Z",
+      "category": "Shipping & Tankers",
+      "region": "Japan & Korea",
+      "regions": [
+        "Japan & Korea"
+      ],
+      "tags": [
+        "shipping",
+        "japan"
+      ],
+      "coords": [
+        35.1,
+        129.04
+      ],
+      "navarea": "XI",
+      "image": "https://images.marinelink.com/images/maritime/w150/credit-mol-175835.jpg",
+      "summary": "Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K. Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming…",
+      "body": "Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K. Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming…",
+      "takeaways": [
+        "Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K.",
+        "Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming…",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-B0B2F0E04F",
+      "title": "Geopolitical uncertainty and the resilience of container shipping stocks",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/geopolitical-uncertainty-and-the-resilience-of-container-shipping-stocks/",
+      "publishedAt": "2026-12-24T07:00:19Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "hormuz",
+        "red sea",
+        "suez"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/Παγκόσμιο-εμπόριο-ναυτιλία-και-γεωπολιτική-cleaned-300x169.webp",
+      "summary": "Geopolitical uncertainty dominated the container shipping industry in 2026. Military conflicts, maritime security threats, trade restrictions and disruptions across strategic waterways reshaped global supply chains. Nevertheless, container shipping stocks recorded predominantly positive returns. According to...",
+      "body": "Geopolitical uncertainty dominated the container shipping industry in 2026. Military conflicts, maritime security threats, trade restrictions and disruptions across strategic waterways reshaped global supply chains. Nevertheless, container shipping stocks recorded predominantly positive returns. According to Container News’ Global Container Shipping Stocks Report 2026, 18 of the 21 listed companies examined recorded positive share-price returns. The equally weighted average return reached 22.59% through 18 December. However, these gains conceal considerable volatility throughout the year. They also reveal a fundamental contradiction within the industry. Geopolitical instability can increase operational risks while simultaneously supporting freight rates and vessel demand. Combining the findings of the annual stock report with Container News’ weekly freight index analyses provides a broader perspective on this relationship. The Iran conflict and the Strait of Hormuz The conflict involving Iran, Israel and the United States emerged as a major source of maritime uncertainty following its escalation in late February. Disruptions around the Strait of Hormuz affected container operations, energy supplies and maritime insurance costs. Consequently, carriers faced difficulties maintaining regular connections with Gulf ports. The impact extended beyond the region. Alternative gateways, inland transport arrangements and congestion at transshipment hubs placed additional pressure on shipping networks. Furthermore, the disruption significantly increased marine fuel costs. According to UNCTAD, average Singapore prices for very low-sulphur fuel oil increased from US$473 per tonne during January and February to US$937 in March. This represented an increase of approximately 98%. The effects were also visible in corporate financial results. Hapag-Lloyd reported approximately US$600 million in additional costs associated with the Middle East conflict, primarily due to higher oil prices. However, the initial stock market reaction was not uniformly negative. On 2 March, Maersk’s B shares gained 7.9%, while Hapag-Lloyd increased 6.4%. Matson gained 3.1%, whereas ZIM remained unchanged. By the end of March, however, the picture had changed considerably. Hapag-Lloyd recorded a monthly decline of 7.7%, ZIM fell 8.6%, and Matson declined 1.3%. Maersk retained a more modest gain of 2.4%. Across all 21 companies, March produced an average loss of 3.8%, with only seven stocks recording positive returns. These contrasting movements demonstrate how initial expectations of higher freight rates can coexist with growing concerns over operational costs and broader economic uncertainty. Red Sea, Suez Canal and the Cape of Good Hope The Red Sea crisis remained another defining factor for container shipping stocks in 2026. Diversions around the Cape of Good Hope extended sailing distances, increased fuel consumption and absorbed available vessel capacity. Consequently, carriers required additional tonnage to maintain regular service frequencies. Although these conditions increased operating costs, they also limited effective shipping capacity and supported freight rates. However, the gradual return of container services to the Suez Canal introduced a different set of considerations. In November, Maersk and Hapag-Lloyd announced the return of three additional Gemini services to Suez . Meanwhile, other alliances also began preparing broader network adjustments. During the first half of December, Suez Canal vessel transits increased by 36.7% year-on-year , reaching 726 vessels compared with 531 during the corresponding period of 2025. These figures cover all vessel categories. Therefore, they do not establish that container shipping networks have fully returned to the waterway. Nevertheless, a broader return could release vessel capacity currently absorbed by longer voyages around Africa. This would potentially reduce operating costs while placing downward pressure on freight and charter rates. For listed shipping companies, the financial implications of maritime normalisation are therefore more complex than they initially appear. Freight rates and the second-half stock market recovery The evolution of container freight rates provides important context for the stock market performance recorded throughout 2026. Drewry’s World Container Index stood at US$1,919 per 40-foot container on 19 February. By late June, it had reached US$4,166. Meanwhile, according to UNCTAD’s Review of Maritime Transport 2026 , container spot freight rates more than doubled between January and August. The Shanghai Containerized Freight Index (SCFI) increased from approximately 1,500 points in January to around 3,400 points in August on a monthly-average basis. During the summer, the stock market also experienced a substantial recovery. The 21 companies recorded an average monthly return of 8.7% in July, followed by 13.6% in August. Moreover, 19 companies recorded positive returns during August, making it the strongest month in the report. T.S. Lines gained 55.1% during August alone. Wan Hai Lines followed with 34.6%, while Regional Container Lines recorded an increase of 25.7%. However, Container News’ freight index analysis published on 2 September revealed considerable differences between individual trade lanes. The SCFI reached 3,509.54 points on 28 August. Meanwhile, Drewry’s WCI declined 1% to US$4,473 per 40-foot container in its 27 August assessment. At the same time, the NYSHEX Freight Index (NYFI) recorded increases of approximately 5.4% on Asia–US West Coast and 4% on Asia–US East Coast. In contrast, Asia–North Europe declined approximately 2.2%. This divergence continued during September, as Transpacific rates strengthened while European trades faced downward pressure . Consequently, a carrier’s geographical network and exposure to individual trade lanes became particularly relevant when assessing its financial performance. Corporate earnings also supported the broader recovery. According to Sea-Intelligence’s third-quarter financial analysis , combined revenue across 11 reporting shipping lines increased by 39.1% year-on-year. Their combined operating profit increased by 176.4%. Higher freight rates played a central role in that recovery, rather than comparable growth in transported volumes. Tariffs and the changing geography of global trade Military conflicts were not the only source of geopolitical uncertainty during 2026. Trade relations between the United States and China continued to influence container demand, booking patterns and freight rate expectations. The prospect of higher tariffs encouraged importers to accelerate shipments ahead of potential regulatory changes. However, frontloading can also create subsequent periods of weaker demand. Moreover, US maritime measures targeting China’s shipping and shipbuilding sectors introduced uncertainty for fleet deployment and investment decisions. In November, the United States extended the suspension of the relevant Section 301 maritime fees until 10 January 2027. Meanwhile, additional proposed tariffs raised the prospect of further cargo frontloading heading into 2027. Despite these uncertainties, US container imports increased 2.9% year-on-year during the first eleven months of 2026, reaching approximately 26.6 million TEU, according to Descartes Systems Group . Trade diversification also remained relevant. India’s shipments to the United States increased 28.3% year-on-year in November, while Thailand recorded growth of 11.6%. These developments can create new commercial opportunities for regional container carriers. Nevertheless, the available figures do not isolate the impact of tariffs from other factors influencing trade demand. SITC International provides an interesting example. The regional carrier topped Container News’ annual stock ranking with a gain of 57.45%. During the first nine months, SITC reported revenue growth of 14.2% , alongside higher transported volumes and average freight rates. Russia–Ukraine, Taiwan and strategic maritime infrastructure Beyond the Middle East, several geopolitical risks continued to shape the industry’s operating environment. The Russia–Ukraine war maintained pressure on Black Sea shipping, insurance arrangements and sanctions compliance. In November, CMA CGM introduced a US$35 per TEU war risk surcharge for cargo moving to and from Black Sea countries, illustrating the continuing commercial consequences of regional insecurity. Meanwhile, the militarisation of the Taiwan Strait remained a strategic concern for East Asian shipping networks. Nevertheless, Taiwan’s three listed container carriers recorded positive but substantially different stock performances. Evergreen Marine gained 32.37%, Wan Hai Lines increased 25.00%, and Yang Ming recorded growth of 5.39%. Their contrasting returns demonstrate why geographical exposure alone cannot explain individual stock performances. Geopolitical competition also extended to strategic maritime infrastructure. In January, Panama’s Supreme Court annulled port concessions held by a subsidiary of CK Hutchison , highlighting the political and regulatory risks surrounding ownership of key logistics assets. However, the decision concerned port concessions rather than the closure of the Panama Canal. Container carriers versus containership owners One of the report’s most significant findings concerns the different stock performances of liner operators and containership owners. The 17 container carriers recorded an average return of 25.75%. Meanwhile, the four containership owners achieved an average return of 9.16%. This difference of 16.59 percentage points highlights their different exposure to changing freight market conditions. Liner operators can benefit relatively quickly from rising spot freight rates. However, they also face direct exposure to fuel costs, rerouting expenses and fluctuations in cargo demand. In contrast, containership owners with longer-term charter agreements can secure greater revenue visibility. Nevertheless, geopolitical disruptions do not necessarily translate immediately into higher earnings for vessels already under contract. According to Container News’ containership charter market coverage , the New ConTex assessment reached US$33,877 per day in August. This represented an increase of 26.6% compared with August 2025. Furthermore, Global Ship Lease reported contracted revenue of US$3.4 billion at the end of September, including its newbuilding programme. The company’s charter coverage reached 98% for 2027, illustrating the different financial characteristics of the shipowning business model. Why November reversed the positive momentum Despite the strong summer recovery, November emerged as the weakest month for the 21 stocks examined. The average return reached negative 8.0%. Only three companies recorded gains, while 17 declined and one remained unchanged. The decline coincided with several developments, including expectations of further Suez Canal transits, uncertainty over future freight rates and third-quarter earnings announcements. Container News’ weekly freight index analyses provide additional context for this correction. At the beginning of November, the NYSHEX Freight Index recorded increases across all five monitored trade lanes . Meanwhile, both Drewry’s WCI and the Freightos Baltic Index (FBX) declined. By mid-November, the pressure had become more widespread. Drewry’s WCI declined to US$4,305 per 40-foot container , while the SCFI, CCFI and NCFI also recorded weekly decreases. Later in the month, the Transpacific market experienced further weakness , with NYFI recording substantial declines on both major Asia–US routes. By the end of November, Drewry’s WCI had fallen to US$4,032 , marking its fifth consecutive weekly decrease. Nevertheless, December brought another change in market conditions. Container News’ freight index analysis published on 15 December showed improving composite benchmarks, supported by stronger Asia–Europe pricing. Meanwhile, Transpacific weakness persisted. Across the 21 stocks, the average share-price return recovered to 2.8% between the end of November and 18 December. These developments illustrate the relationship between freight market expectations and shipping equities. However, they do not establish a direct causal relationship between individual freight index movements and stock returns. Corporate developments also remained important. ZIM’s annual gain of 54.59%, for example, occurred against the background of its proposed acquisition by Hapag-Lloyd and the associated regulatory uncertainty. As a result, company-specific factors must remain central to any assessment of geopolitical exposure. Geopolitical uncertainty and container shipping stocks in 2027 The annual distribution of stock price extremes provides a final perspective on the industry’s changing financial environment. Sixteen of the 21 companies recorded their lowest daily closing prices during the first half of 2026. Conversely, sixteen reached their highest closing prices during the second half. However, geopolitical instability remained present throughout both periods. This suggests that the financial market’s assessment of disruption can change over time, depending on freight rates, profitability, vessel availability and expectations of future earnings. As container shipping enters 2027, the central question is not simply whether geopolitical risks will increase or decrease. Rather, it is how changes in those risks will affect the balance between shipping capacity, operating costs and transport demand. The performance of container shipping stocks in 2026 demonstrates that greater geopolitical uncertainty does not necessarily mean weaker share prices. Equally, maritime normalisation does not automatically guarantee stronger financial returns.",
+      "takeaways": [
+        "Geopolitical uncertainty dominated the container shipping industry in 2026.",
+        "Military conflicts, maritime security threats, trade restrictions and disruptions across strategic waterways reshaped global supply chains.",
+        "Nevertheless, container shipping stocks recorded predominantly positive returns."
+      ],
+      "readingMinutes": 10,
+      "readMinutes": 10
+    },
     {
       "id": "SN-891146AE3B",
       "title": "Maersk revises peak season surcharges from Indian Subcontinent and Middle East to North America",
@@ -722,6 +929,110 @@
       "readMinutes": 2
     },
     {
+      "id": "SN-284D0CA730",
+      "title": "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/russian-oil-revenue-set-drop-lowest-545326",
+      "publishedAt": "2026-12-23T19:44:17Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.marinelink.com/images/maritime/w150/credit-adobe-stockle-175830.jpeg",
+      "summary": "Russia's oil and gas revenue is set to fall 6% this year to its lowest since 2020 despite a surge in global oil prices triggered by the Iran war, due to hefty tax rebates for fuel producers and declining oil production following attacks on refineries.The…",
+      "body": "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020 Maritime Activity Reports, Inc. December 23, 2026 Credit: Adobe Stock/le Russia's oil and gas revenue is set to fall 6% this year to its lowest since 2020 despite a surge in global oil prices triggered by the Iran war, due to hefty tax rebates for fuel producers and declining oil production following attacks on refineries. The decline highlights Moscow's struggle to capitalise on soaring energy prices at a time when it needs oil revenue to finance its war in Ukraine. Oil and gas account for roughly a fifth of Russian state revenue, making the drop particularly significant as military spending reaches 8% of gross domestic product. Russian oil and gas revenue is expected to reach 7.94 trillion roubles ($96 billion) in 2026, 11% below the Finance Ministry's initial budget projection of 8.918 trillion roubles, Reuters calculations show. The calculations are based on oil and gas production data, refinery throughput and supplies to domestic and export markets. OIL PRICES SURGE Brent crude futures have surged 50% this year, putting them on track for their biggest annual gain since 2016, driven by fears of supply disruptions following attacks on Middle Eastern energy infrastructure and shipping since the US and Israel began striking Iran in late February. Meanwhile, the price of Russian oil used for tax purposes has risen around 29% this year to $71.94 a barrel. Russia, the world's third-largest oil producer and exporter after the US and Saudi Arabia, relies heavily on oil and gas sales, which help fund its military campaign in Ukraine. Russia's subsidies are expected to more than double this year to a record 2.24 trillion roubles ($27.22 billion), from 882 billion roubles in 2025, according to Reuters calculations, as soaring global fuel prices drive up compensation payments under a government scheme designed to keep domestic prices in check. The so-called fuel damper mechanism, introduced in 2019, compensates refiners to help shield Russian consumers from increases in global gasoline and diesel prices. Russian oil production has declined this year due to Ukrainian drone attacks on energy infrastructure, including refineries. Output is seen falling 3% to a 17-year low of 494 million metric tons. Despite the projected annual decline, Russia's oil and gas revenue is expected to jump 63% in December from a year earlier to 730 billion roubles, an increase of 280 billion roubles, as Russian oil prices rise, Reuters calculations show. The projected annual revenue would exceed the Finance Ministry's revised forecast of 7.6 trillion roubles, issued in September, although it would remain 11% below the ministry's original budget target. The Finance Ministry is due to publish its oil and gas revenue figures for December on January 13. ($1 = 82.3050 roubles) (Reuters)",
+      "takeaways": [
+        "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020 Maritime Activity Reports, Inc.",
+        "The decline highlights Moscow's struggle to capitalise on soaring energy prices at a time when it needs oil revenue to finance its war in Ukraine.",
+        "Oil and gas account for roughly a fifth of Russian state revenue, making the drop particularly significant as military spending reaches 8% of gross domestic product."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-741262278E",
+      "title": "Oil Prices Drop 3% After Trump Confirms No Military Action",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/oil-prices-drop-trump-confirms-military-545327",
+      "publishedAt": "2026-12-23T19:14:38Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "hormuz",
+        "red sea",
+        "imo"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.marinelink.com/images/maritime/w150/credit-adobe-stockzulfugar-karimov-175829.jpeg",
+      "summary": "Oil prices were down nearly 3% on Wednesday after US President Donald Trump said no military action against Iran was planned for now, while a firmer dollar and a rise in US crude inventories added to the downward price pressure in thin holiday trading.Brent crude futures were down $2.73…",
+      "body": "Oil Prices Drop 3% After Trump Confirms No Military Action Maritime Activity Reports, Inc. December 23, 2026 Credit: Adobe Stock/Zulfugar Karimov Oil prices were down nearly 3% on Wednesday after US President Donald Trump said no military action against Iran was planned for now, while a firmer dollar and a rise in US crude inventories added to the downward price pressure in thin holiday trading. Brent crude futures were down $2.73, or 2.91%, to $91.17 a barrel at 12:05 p.m. ET (1705 GMT), while US West Texas Intermediate crude futures were down $2.73, or 3.24%, to $81.61. Both benchmarks erased Tuesday's gains, when fears of further supply disruptions from tanker attacks in the Middle East pushed prices to nearly three-week closing highs. On Tuesday, Trump said the US had no \"immediate plan\" to take new action on Iran after discussing the topic with visiting Israeli Prime Minister Gadi Eisenkot. Trump also said he would back Israeli military action against Hamas in Gaza if the Palestinian militant group refused to disarm, and that he expected Israel to return territory to Syria. \"President Trump ruling out immediate military action against Iran has calmed immediate supply panic, while a firm US dollar ... is adding mild pressure by making crude pricier for non-US holders,\" said Tim Waterer, chief market analyst at KCM Trade, as the dollar held near a 21-month high against major currencies on Wednesday. US crude inventories rose last week as imports increased and exports fell, while higher refinery activity boosted fuel stocks, the Energy Information Administration said on Wednesday. Crude stocks rose by 828,000 barrels to 423.3 million barrels in the week ended December 18, above analysts' expectations in a Reuters poll for a 764,000-barrel draw. Gasoline inventories rose less than expected, while diesel stocks climbed more than forecast. Still, geopolitical risks and attacks on Middle Eastern energy infrastructure and shipping are cushioning oil prices against further losses, analysts say. The Iran-aligned Houthis said they had attacked the port of Jazan in southwest Saudi Arabia, the Uthmaniyah gas plant in the east of the kingdom and facilities of oil major Saudi Aramco in Riyadh. Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service. At least four tankers were also hit in separate attacks this week off the United Arab Emirates as well as Iraq, where Prime Minister Ali al-Zaidi is seeking to curb the influence of Iran-backed militias. Attacks near the Strait of Hormuz have pushed global crude exports below their October highs, though increased supply from non-OPEC+ producers such as the United Arab Emirates has partly offset the decline, Vortexa said in a note on Wednesday. The attacks have also disrupted Middle East crude loadings, prompting increased use of alternative export routes, including through the Red Sea, in the first half of December, the report said. \"These headlines are directly affecting short-term sentiment against the prospect of crude returning to the global supply chain,\" Vijay Valecha, chief investment officer at Century Financial, said. Brent prices are on track to rise about 50% this year, their biggest annual jump since 2021. (Reuters)",
+      "takeaways": [
+        "Oil Prices Drop 3% After Trump Confirms No Military Action Maritime Activity Reports, Inc.",
+        "Brent crude futures were down $2.73, or 2.91%, to $91.17 a barrel at 12:05 p.m.",
+        "ET (1705 GMT), while US West Texas Intermediate crude futures were down $2.73, or 3.24%, to $81.61."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-F1BA11A241",
+      "title": "Three Oil Tankers Struck by Drones Near Basra Port",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/three-oil-tankers-struck-drones-near-545325",
+      "publishedAt": "2026-12-23T19:06:55Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "tanker",
+        "port"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://images.marinelink.com/images/maritime/w150/credit-adobe-stockmoofushi-175828.jpeg",
+      "summary": "Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service, in an escalation of shipping strikes in Iraqi waters…",
+      "body": "Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service, in an escalation of shipping strikes in Iraqi waters…",
+      "takeaways": [
+        "Operational Area: Global Maritime.",
+        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
       "id": "SN-E99EC5F07A",
       "title": "ASRY and Seven Seas Group establish shipyard partnership in Oman",
       "source": "Container News",
@@ -978,38 +1289,74 @@
       "readMinutes": 4
     },
     {
-      "id": "SN-B410FAD320",
-      "title": "Explainer: The safe harbour keeps moving",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/explainer-the-safe-harbour-keeps-moving/",
-      "publishedAt": "2026-12-23T15:00:31Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
+      "id": "SN-A78F1B3991",
+      "title": "AURELIA Clean Sailing Joins GAMMA Consortium",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/aurelia-clean-sailing-joins-gamma-545321",
+      "publishedAt": "2026-12-23T15:30:53Z",
+      "category": "Weather & Cyclones",
+      "region": "Suez Canal & Eastern Med",
       "regions": [
-        "Strait of Hormuz & Persian Gulf"
+        "Suez Canal & Eastern Med"
       ],
       "tags": [
-        "tanker",
         "port",
-        "hormuz"
+        "safety",
+        "imo"
       ],
       "coords": [
-        26.56,
-        56.25
+        30.58,
+        32.34
       ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/03/war_risks-002-300x169.webp",
-      "summary": "Insuring a tanker through Hormuz is getting dearer again. The bigger story is what the danger is doing to the ports built to avoid it.",
-      "body": "Insuring a tanker through Hormuz is getting dearer again. The bigger story is what the danger is doing to the ports built to avoid it. This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register",
+      "navarea": "III",
+      "image": "https://images.marinelink.com/images/maritime/w150/aurelia-clean-sailing-175827.jpeg",
+      "summary": "AURELIA Clean Sailing has joined the GAMMA consortium. This marks the first AURELIA Clean Sailing vessel linked with blue charters will serve as the demonstration platform to test and validate advanced fuel conversion technologies in real commercial…",
+      "body": "AURELIA Clean Sailing Joins GAMMA Consortium Maritime Activity Reports, Inc. December 23, 2026 © AURELIA Clean Sailing AURELIA Clean Sailing has joined the GAMMA consortium. This marks the first AURELIA Clean Sailing vessel linked with blue charters will serve as the demonstration platform to test and validate advanced fuel conversion technologies in real commercial operations. AURELIA Clean Sailing enters the GAMMA project to lead the demonstration phase, integrating the fuel systems on board one of our vessels operating in the Mediterranean Sea. Participation in this EU-backed initiative strengthens the vessel’s long-term positioning under evolving IMO and EU regulatory frameworks while providing tangible proof of technology performance for future fleet decisions. The GAMMA project represents a step towards decarbonizing the maritime industry through the integration of advanced fuel processing and clean energy technologies. This USD$18.1 million (€17 million) project, funded by the European Union, tests both methanol and ammonia as hydrogen carriers on board a vessel in the Mediterranean Sea. At the heart of this concept lies a fuel pathway, using stored ammonia and methanol as primary energy carriers. Ammonia is safely stored onboard and directed to an ammonia cracker, where it is converted into hydrogen-rich gas. In parallel, methanol is processed through a reformer, producing hydrogen through catalytic conversion. The generated hydrogen is then refined using two PSA purification units, ensuring the high purity required for optimal fuel cell performance. This clean hydrogen feeds the fuel cell modules, where electrochemical reactions generate up to 1 MW of clean electrical power. All components are seamlessly integrated within the vessel, balancing safety, efficiency and spatial optimisation. For owners, private equity sponsors and shipping lenders, the value of GAMMA lies in de-risking the energy transition at asset level. Successful demonstration of these systems supports residual value protection, improves CII and GHG intensity trajectories, and creates a clearer pathway for future financing and charter attractiveness under tightening regulatory and counterparty requirements.",
       "takeaways": [
-        "Insuring a tanker through Hormuz is getting dearer again.",
-        "The bigger story is what the danger is doing to the ports built to avoid it.",
-        "This content is locked Select a CN Premium Subscription Package To Unlock The Content!"
+        "AURELIA Clean Sailing Joins GAMMA Consortium Maritime Activity Reports, Inc.",
+        "December 23, 2026 © AURELIA Clean Sailing AURELIA Clean Sailing has joined the GAMMA consortium.",
+        "This marks the first AURELIA Clean Sailing vessel linked with blue charters will serve as the demonstration platform to test and validate advanced fuel conversion technologies in real commercial operations."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
+    },
+    {
+      "id": "SN-CD8CA59EA8",
+      "title": "Hutchison Ports YANTIAN Surpasses 17 Million TEUs in 2026",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/hutchison-ports-yantian-surpasses-million-545320",
+      "publishedAt": "2026-12-23T14:39:53Z",
+      "category": "Ports & Terminals",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "Rotterdam & North Sea",
+        "China & East Asia"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "china"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://images.marinelink.com/images/maritime/w150/yantians-annual-container-throughput-surpassed-175824.jpg",
+      "summary": "Hutchison Ports YANTIAN (YANTIAN), a member of the Hutchison Ports network under CK Hutchison Holdings, has surpassed 17 million TEUs in annual container throughput in 2026, becoming the first single container terminal in Shenzhen to achieve this milestone.",
+      "body": "Hutchison Ports YANTIAN Surpasses 17 Million TEUs in 2026 Maritime Activity Reports, Inc. December 23, 2026 YANTIAN’s annual container throughput surpassed 17 million TEUs for the first time. In the distance is the East Port, which obtained its Port Operation Licence by the Transportation Bureau of Shenzhen Municipality in August 2026. © YANTIAN Hutchison Ports YANTIAN (YANTIAN), a member of the Hutchison Ports network under CK Hutchison Holdings, has surpassed 17 million TEUs in annual container throughput in 2026, becoming the first single container terminal in Shenzhen to achieve this milestone. During the year, YANTIAN welcomed 15 new APEC services. On October 2, it handled 28,684 TEUs for the HAMBURG EXPRESS , a 24,000-TEU-class container vessel and one of the world’s largest of its kind, setting a new national record for the highest container volume handled for a single vessel. Carbon emissions per TEU also fell to a historic low. Cooperation and Connectivity YANTIAN continues to deepen logistics cooperation between Shenzhen and Hong Kong, while strengthening connectivity between the Guangdong-Hong Kong-Macao Greater Bay Area (GBA) and inland regions through water-water transshipment and rail-sea intermodal transport. Feeder services between YANTIAN and Hong Kong have been operating for approximately 33 years, with container volumes recording sustained annual growth. In 2026, YANTIAN’s feeder throughput across the GBA reached a new high. Building on the strong momentum of 2025, laden container volumes on feeder services between YANTIAN and Hong Kong increased by a further 17% this year. As Shenzhen’s only port area with direct on-dock railway access, YANTIAN further expanded its rail-sea network in 2026, adding 10 inland ports to bring the total to 40, supported by 40 rail-sea services. This continued expansion has strengthened its inland logistics network, with annual rail-sea cargo volumes expected to reach approximately 310,000 TEUs, marking eight consecutive years of growth. Export laden container volumes also increased by 48% year on year. In addition, 18 water-water transshipment and port alliance initiatives across the GBA have been integrated with the rail-sea network, providing strong support for sustained container throughput growth. This interconnected network further enhances logistics connectivity among inland regions, Shenzhen and Hong Kong, creating mutually beneficial opportunities for all three. Steady Progress in East Port Expansion The first two berths of Phase 1 of YANTIAN’s East Port development passed the Project Completion and Acceptance in July and obtained a Port Operation Licence from the Transportation Bureau of Shenzhen Municipality in August. With a total investment exceeding RMB 10 billion, the East Port development includes three fully automated 200,000-tonne-class berths designed to accommodate container vessels with capacities of up to 32,000 TEUs, approximately 33% greater than the capacity of the world’s largest container vessels currently in operation. The facility is also equipped with China’s largest domestically developed automated dual-trolley quay cranes. YANTIAN is working closely with the relevant authorities to complete the port inspection and acceptance process as soon as possible. The expansion will further unlock the port's development potential, foster new quality productive forces and support the high-quality development of China’s foreign trade.",
+      "takeaways": [
+        "Hutchison Ports YANTIAN Surpasses 17 Million TEUs in 2026 Maritime Activity Reports, Inc.",
+        "December 23, 2026 YANTIAN’s annual container throughput surpassed 17 million TEUs for the first time.",
+        "In the distance is the East Port, which obtained its Port Operation Licence by the Transportation Bureau of Shenzhen Municipality in August 2026."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
     },
     {
       "id": "SN-E905EDB953",
@@ -1040,6 +1387,107 @@
         "Iraq reports more strikes in its waters as US disables bulker and Nakilat confirms damage to LNG carrier",
         "Operational Area: Global Maritime.",
         "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-2E31740010",
+      "title": "EIB Backs Fincantieri's Digital Shipbuilding Push with $42M",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/eib-backs-fincantieris-digital-545318",
+      "publishedAt": "2026-12-23T13:49:52Z",
+      "category": "Weather & Cyclones",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://images.marinelink.com/images/maritime/w150/credit-fincantieri-175822.jpg",
+      "summary": "Italian shipbuilder Fincantieri has secured a $42.8 million (€40 million) loan from the European Investment Bank (EIB) to develop digital technologies for civilian and military vessels, including artificial intelligence (AI)-based systems for predictive maintenance…",
+      "body": "EIB Backs Fincantieri's Digital Shipbuilding Push with $42M Maritime Activity Reports, Inc. December 23, 2026 (Credit: Fincantieri) Italian shipbuilder Fincantieri has secured a $42.8 million (€40 million) loan from the European Investment Bank (EIB) to develop digital technologies for civilian and military vessels, including artificial intelligence (AI)-based systems for predictive maintenance, energy management and cybersecurity. The financing agreement will support Fincantieri's investment program scheduled for completion by 2030, focusing on the development of an integrated digital infrastructure connecting onboard systems with shore-based facilities. The investments will take place across the Italian regions of Lombardy, Lazio, Friuli-Venezia Giulia and Liguria. A central component of the program is the Fincantieri Digital Ecosystem, a modular infrastructure designed to integrate vessel data and applications while allowing ship capabilities to be expanded and updated throughout their operational lives. The ecosystem has been designed and built by Fincantieri NexTech, which is also responsible for its continued development, coordination and implementation. One of its principal applications, Navis Sapiens, is an open and scalable digital platform incorporating machine learning and artificial intelligence. The system is designed to support predictive maintenance, optimize energy management and strengthen cybersecurity, with the aim of improving vessel reliability while reducing fuel consumption and operating costs. The financing forms part of the EIB Group's broader efforts to support European security and defense capabilities through investments in advanced technologies and strategic infrastructure. \"Digital technologies are transforming the shipbuilding sector, opening up new opportunities for innovation, efficiency and security. With this financing, we are supporting a leading Italian industrial player in developing advanced solutions for both civilian and military applications, helping to strengthen European competitiveness and technological autonomy,\" said Gelsomina Vigliotti, Vice-President of the EIB.",
+      "takeaways": [
+        "EIB Backs Fincantieri's Digital Shipbuilding Push with $42M Maritime Activity Reports, Inc.",
+        "The investments will take place across the Italian regions of Lombardy, Lazio, Friuli-Venezia Giulia and Liguria.",
+        "The ecosystem has been designed and built by Fincantieri NexTech, which is also responsible for its continued development, coordination and implementation."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-159F9931A0",
+      "title": "Gulf Energy Maritime Set for New Ownership in $875M Deal",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/gulf-energy-maritime-set-new-ownership-m-545317",
+      "publishedAt": "2026-12-23T13:44:17Z",
+      "category": "Ports & Terminals",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "port"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.marinelink.com/images/maritime/w150/credit-gem-175821.jpg",
+      "summary": "Abu Dhabi-based investment company EXG has agreed to acquire a controlling 51% stake in Dubai-based tanker owner and operator Gulf Energy Maritime (GEM), in a transaction valuing the company at $875 million.The agreement, announced on December 23…",
+      "body": "Gulf Energy Maritime Set for New Ownership in $875M Deal Maritime Activity Reports, Inc. December 23, 2026 (Credit: GEM) Abu Dhabi-based investment company EXG has agreed to acquire a controlling 51% stake in Dubai-based tanker owner and operator Gulf Energy Maritime (GEM), in a transaction valuing the company at $875 million. The agreement, announced on December 23, will give EXG majority control of GEM, which operates a fleet of 18 product and chemical tankers serving energy companies and commodity traders across regional and international markets. The transaction values GEM at an enterprise value of $875 million (AED 3.21 billion), although the financial consideration for the 51% stake was not disclosed. Founded in 2004, GEM operates five LR1 tankers and 13 chemical/product tankers, with an average fleet age of less than seven years. The company plans to expand its fleet to 28 vessels by 2029 through a newbuilding programme, alongside expansion into new markets. GEM will continue operating under its existing management team, with no changes to its day-to-day operations or customer commitments following the acquisition. “The acquisition of a controlling stake in Gulf Energy Maritime is a strategic step that strengthens EXG's presence in energy shipping, one of the key sectors in our investment portfolio. “GEM has a modern fleet and a strong operating track record of more than twenty years, together with close relationships with leading energy companies and commodity traders around the world. We will support its growth plans to create sustainable value for our partners, and to strengthen EXG's position as an international investment company operating from Abu Dhabi,” said Captain Mohamed Juma Al Shamsi, Executive Chairman of EXG. Completion of the transaction is subject to customary conditions, including regulatory approvals, and is expected towards the end of the first quarter of 2027. The acquisition forms part of EXG's plans to expand its investments in energy shipping and the wider maritime sector.",
+      "takeaways": [
+        "Gulf Energy Maritime Set for New Ownership in $875M Deal Maritime Activity Reports, Inc.",
+        "The transaction values GEM at an enterprise value of $875 million (AED 3.21 billion), although the financial consideration for the 51% stake was not disclosed.",
+        "Founded in 2004, GEM operates five LR1 tankers and 13 chemical/product tankers, with an average fleet age of less than seven years."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-73360A1ADD",
+      "title": "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/van-oord-completes-monopile-installation-545316",
+      "publishedAt": "2026-12-23T13:37:31Z",
+      "category": "Navigation & Safety",
+      "region": "Baltic Sea & Northern Europe",
+      "regions": [
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "port",
+        "safety"
+      ],
+      "coords": [
+        57.5,
+        19.5
+      ],
+      "navarea": "I",
+      "image": "https://images.marinelink.com/images/maritime/w150/credit-van-oord-175820.jpg",
+      "summary": "Dutch marine contractor Van Oord has completed its offshore installation scope for the 1.5 GW Baltica 2 offshore wind farm in Poland, including the installation of 111 monopile foundations, scour protection and more than 400 secondary structures.The project…",
+      "body": "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2 Maritime Activity Reports, Inc. December 23, 2026 (Credit: Van Oord) Dutch marine contractor Van Oord has completed its offshore installation scope for the 1.5 GW Baltica 2 offshore wind farm in Poland, including the installation of 111 monopile foundations, scour protection and more than 400 secondary structures. The project, being developed by Ørsted and PGE Polska Grupa Energetyczna, is expected to generate enough electricity to supply approximately 2.5 million Polish households once operational. Van Oord said on December 23 that its installation campaign involved transporting monopiles from the Port of Rønne in Denmark to the offshore construction site in the Baltic Sea. The company's installation vessels Svanen and Aeolus carried out foundation installation operations in parallel, while the flexible fallpipe vessel Nordnes installed scour protection. The chartered vessel Lone handled the installation of secondary structures, with Subsea Viking supporting supplementary commissioning activities. The work was completed on schedule, following coordinated offshore operations involving Van Oord, the Baltica 2 project team and Polish and international subcontractors. “The Van Oord and Baltica 2 teams put tremendous effort into completing these complex offshore installation campaigns safely and on schedule, working closely together. The teams managed risks carefully, coordinated the offshore work with precision and executed the installations to a high standard. “I want to thank the teams at Van Oord, Ørsted and PGE, as well as our Polish and international subcontractors, for making safety the first priority in every decision. That shared commitment made this milestone possible and brings us another step closer to delivering Baltica 2 on time and ensuring its reliable operation for decades to come”, said Ulrik Lange, Managing Director of Baltica 2 at Ørsted. Van Oord has now completed its installation scopes for both Baltica 2 and Baltic Power in Poland during 2026. Its heavy-lift installation vessel Svanen will remain in Gdynia for the time being, maintaining the company's operational presence in the country.",
+      "takeaways": [
+        "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2 Maritime Activity Reports, Inc.",
+        "The project, being developed by Ørsted and PGE Polska Grupa Energetyczna, is expected to generate enough electricity to supply approximately 2.5 million Polish households once operational.",
+        "Van Oord said on December 23 that its installation campaign involved transporting monopiles from the Port of Rønne in Denmark to the offshore construction site in the Baltic Sea."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1105,108 +1553,6 @@
         "Dry bulk and tanker shipping time charter rates",
         "Operational Area: Global Maritime.",
         "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-246BFFC79F",
-      "title": "X-Press Feeders launches two new intra-Asia services",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/x-press-feeders-launches-two-new-intra-asia-services/",
-      "publishedAt": "2026-12-23T13:00:35Z",
-      "category": "Ports & Terminals",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia",
-        "India & Indian Ocean"
-      ],
-      "tags": [
-        "container",
-        "china"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2025/02/X-Press-Mulhacen-300x180.png",
-      "summary": "X-Press Feeders has announced the launch of two new container services in December 2026, expanding its regional network across Asia. The Kaohsiung–Hong Kong service (KHX) provides a direct connection between Taiwan and Hong Kong, operating on a fixed-day weekly schedule. The service rotation is: Kaohsiung – Hong Kong...",
-      "body": "Services Top Right X-Press Feeders launches two new intra-Asia services December 23, 2026 Facebook X WhatsApp Linkedin Email X-Press Mulhacen / Source: VesselFinder X-Press Feeders has announced the launch of two new container services in December 2026, expanding its regional network across Asia. The Kaohsiung–Hong Kong service (KHX) provides a direct connection between Taiwan and Hong Kong, operating on a fixed-day weekly schedule. The service rotation is: Kaohsiung – Hong Kong Meanwhile, the new MAX 1 shuttle service connects Sri Lanka with India, providing a direct link between Colombo and Chennai. The service rotation is: Colombo – Chennai – Colombo The two services expand X-Press Feeders’ network coverage across East Asia and the Indian Subcontinent. TAGS X-Press Feeders Facebook X WhatsApp Linkedin Email Previous article China launches first container freight rate swap for Middle East trade Next article Explainer: The safe harbour keeps moving Antonia Saratsopoulou Managing Editor Linkedin Mail",
-      "takeaways": [
-        "The Kaohsiung–Hong Kong service (KHX) provides a direct connection between Taiwan and Hong Kong, operating on a fixed-day weekly schedule.",
-        "The service rotation is: Kaohsiung – Hong Kong Meanwhile, the new MAX 1 shuttle service connects Sri Lanka with India, providing a direct link between Colombo and Chennai.",
-        "The service rotation is: Colombo – Chennai – Colombo The two services expand X-Press Feeders’ network coverage across East Asia and the Indian Subcontinent."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-F6ADBABA45",
-      "title": "China launches first container freight rate swap for Middle East trade",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/china-launches-first-container-freight-rate-swap-for-middle-east-trade/",
-      "publishedAt": "2026-12-23T11:37:26Z",
-      "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "china"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/Εμπορευματοκιβώτιο-πλοίο-στο-ηλιοβασίλεμα-cleaned-300x169.webp",
-      "summary": "China has launched its first container freight rate index swap covering the Middle East trade, marking a significant development in the country’s maritime derivatives market. The Maritime Silk Road Container Freight Swap was introduced at a launch ceremony in Sanya, Hainan, as part of a collaborative initiative...",
-      "body": "China has launched its first container freight rate index swap covering the Middle East trade, marking a significant development in the country’s maritime derivatives market. The Maritime Silk Road Container Freight Swap was introduced at a launch ceremony in Sanya, Hainan, as part of a collaborative initiative between Zhejiang and Hainan to develop the international shipping derivatives market. The product uses the Ningbo-Zhoushan export container freight rate index, compiled by the Ningbo Shipping Exchange, as its settlement benchmark. According to China’s Ministry of Transport, the benchmark is the country’s first shipping index to undergo independent assurance against the International Organization of Securities Commissions (IOSCO) Principles for Financial Benchmarks. The swap, introduced by the Hainan International Clearing House, is the first derivative product to use this index for settlement. First contracts traded for January 2027 During the launch ceremony, Ningbo Shenyang Logistics and Ningbo Pengxin International Freight Forwarding completed the inaugural transaction under the Maritime Silk Road Container Freight Swap (Middle East) 2701 contract. The contract enables participants to hedge against potential freight rate fluctuations on the Middle East trade during January 2027. The initiative connects spot freight rate benchmarks with tradable derivatives and clearing services, providing shipping companies, freight forwarders and cargo owners with additional risk management capabilities. A market facing significant volatility The launch comes amid substantial freight rate volatility across the Middle East trade. As previously reported by Container News , container freight rates from Ningbo-Zhoushan to the Middle East averaged US$5,243.69 per 40-foot container in October 2026, representing a year-on-year increase of 453.5%. Meanwhile, the Middle East component of the Ningbo Containerised Freight Index (NCFI) reached 6,249.80 points on 18 December, increasing by 2.4% compared with the previous week. The introduction of the new derivative marks a further step in the development of China’s maritime financial market, extending the role of freight indices beyond market monitoring to financial risk management.",
-      "takeaways": [
-        "China has launched its first container freight rate index swap covering the Middle East trade, marking a significant development in the country’s maritime derivatives market.",
-        "The product uses the Ningbo-Zhoushan export container freight rate index, compiled by the Ningbo Shipping Exchange, as its settlement benchmark.",
-        "The swap, introduced by the Hainan International Clearing House, is the first derivative product to use this index for settlement."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-34EE731918",
-      "title": "Portonave strengthens Asia connectivity with second ESA service call",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/portonave-strengthens-asia-connectivity-with-second-esa-service-call/",
-      "publishedAt": "2026-12-23T11:00:50Z",
-      "category": "Ports & Terminals",
-      "region": "Brazil & South Atlantic",
-      "regions": [
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        -23.96,
-        -46.33
-      ],
-      "navarea": "V",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/45a5eac1956f390877abe1e7597191c95d40a937-3024x4032-1-225x300.webp",
-      "summary": "Brazilian container terminal Portonave will strengthen its shipping connections with Asia from January 2027 through the reinstatement of a second port call on the ESA service. The revised rotation will include two calls at the Navegantes terminal, with separate operations dedicated to imports and exports. Currently,...",
-      "body": "Brazilian container terminal Portonave will strengthen its shipping connections with Asia from January 2027 through the reinstatement of a second port call on the ESA service. The revised rotation will include two calls at the Navegantes terminal, with separate operations dedicated to imports and exports. Currently, the ESA service calls at Portonave for import operations. Under the revised configuration, vessels will return to Navegantes after calling at Buenos Aires, Argentina, to load Brazilian exports, primarily destined for the Far East. The change is expected to particularly benefit Brazil’s agricultural and manufacturing sectors. Brazilian export cargo composition Frozen meat and meat products represented the largest export commodity category carried by the ESA service from Brazil in 2026, followed by textiles and paper. Export commodity Share Frozen meat and meat products 26% Textiles 21% Paper 14% Animal feed 8% Grains 7% Minerals 5% Food products 4% Wood and wood products 4% Metals 4% Animal fat 1% Other or unspecified cargo 6% Asia accounted for 77.8% of the service’s export volumes, followed by the Middle East with 19.1%. Despite its predominantly import-oriented profile, the ESA service also handles a significant share of export cargo. According to 2026 data from Datamar, cited by Portonave, imports accounted for 75.3% of the service’s cargo movements in Brazil, while exports represented 24.7%. The reinstatement of the second call at Navegantes will expand shipping options for Brazilian exporters seeking access to Asian markets.",
-      "takeaways": [
-        "Brazilian container terminal Portonave will strengthen its shipping connections with Asia from January 2027 through the reinstatement of a second port call on the ESA service.",
-        "The revised rotation will include two calls at the Navegantes terminal, with separate operations dedicated to imports and exports.",
-        "Currently, the ESA service calls at Portonave for import operations."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1614,154 +1960,6 @@
       ],
       "readingMinutes": 2,
       "readMinutes": 2
-    },
-    {
-      "id": "SN-45D8623C81",
-      "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/",
-      "publishedAt": "2026-12-22T22:19:27Z",
-      "category": "Ports & Terminals",
-      "region": "US Gulf & Port of Houston",
-      "regions": [
-        "US Gulf & Port of Houston",
-        "US East Coast & New York",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        29.35,
-        -94.78
-      ],
-      "navarea": "IV",
-      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
-      "summary": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of...",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network An oil and gas drilling platform stands offshore in the Gulf of Mexico in Dauphin Island, Alabama, U.S., October 5, 2013. REUTERS/Steve Nesius/File Photo The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of decommissioning aging offshore infrastructure. The Department of the Interior estimates the changes will reduce supplemental financial assurance requirements by approximately $6.2 billion, or 89%, compared with full implementation of the 2024 rule, saving offshore operators an estimated $508 million annually in premiums. The new rule , announced by the Marine Minerals Administration, lowers credit rating thresholds, allows regulators to consider the financial strength of previous leaseholders that remain liable for decommissioning, and reduces the cost estimates used to calculate bonding requirements. The administration says the changes will reduce regulatory burdens and encourage investment in domestic offshore energy production. The move follows the Trump administration’s May 2025 announcement that it would revisit the bonding requirements . The original rule, finalized in April 2024 , sought to ensure offshore operators had sufficient financial resources to plug wells and remove platforms, pipelines and other infrastructure. Ocean conservation group Oceana criticized the rollback, warning that it could leave taxpayers responsible for billions of dollars in cleanup costs. “Oil and gas companies pollute our oceans by abandoning infrastructure, including thousands of pipelines and wells, leaving taxpayers to unfairly pay to remove them,” said Joseph Gordon, campaign manager at Oceana. “Taxpayers shouldn’t be left to foot the multi-billion-dollar bill to clean up the trail of destruction left behind.” While the new rule does not eliminate companies’ legal obligations to decommission offshore infrastructure, it significantly reduces the financial guarantees available to the government should those companies become insolvent. The final rule is scheduled for publication in the Federal Register on December 23 and will take effect 60 days later. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! The Metals Company said Tuesday that NOAA has certified its application to explore and commercially recover mineral-rich nodules from the Pacific seabed, moving the project into environmental review. The decision... New York and seven other states sued the Trump administration Monday over a $1.1 billion agreement to cancel RWE’s Community Offshore Wind lease, expanding the legal challenge to Washington’s strategy... The Trump administration on Thursday completed the first-ever U.S. offshore critical minerals lease auction, drawing $6 million in high bids for more than 31.5 million acres of seabed off American... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "Join the leading maritime news network An oil and gas drilling platform stands offshore in the Gulf of Mexico in Dauphin Island, Alabama, U.S., October 5, 2013.",
-        "The administration says the changes will reduce regulatory burdens and encourage investment in domestic offshore energy production."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
-      "id": "SN-1CB5B3D484",
-      "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
-      "publishedAt": "2026-12-22T21:26:10Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Panama Canal & Caribbean",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "lng",
-        "container",
-        "port",
-        "hormuz"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
-      "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A still from U.S. Central Command footage shows a strike on the Panama-flagged merchant vessel Ken G in the Gulf of Oman on December 22, 2026, during enforcement of the U.S. naval blockade of Iran. Image courtesy of CENTCOM. U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S. naval blockade of Iran. U.S. Central Command (CENTCOM) said a U.S. military aircraft struck the Ken G , fully disabling the vessel’s propulsion without harming its crew. The vessel had previously departed the Iranian port of Bandar Abbas and made multiple attempts to evade U.S. forces, according to CENTCOM. CENTCOM said the ship had already been intercepted for attempting to violate the blockade and escorted into the Gulf of Oman before again attempting to flee regional waters. The Ken G marks the eighth commercial vessel disabled by U.S. forces since July, when Washington reinstated its naval blockade of Iran. CENTCOM said its forces have also redirected 175 commercial vessels attempting to run the blockade. U.S. forces disabled a commercial vessel in the Gulf of Oman, Dec. 22, after the ship’s crew repeatedly attempted to violate the naval blockade against Iran. A U.S. military aircraft disabled Panama-flagged M/V Ken G with precision munitions, fully disabling the ship's propulsion… pic.twitter.com/c16FFHhSer The incident marks at least the third publicly reported U.S. strike on a Panama-flagged merchant vessel during the current phase of blockade enforcement, following similar incidents involving the containership Vela Nova in August and the cargo ship Ocean Molica in October. The latest U.S. strike comes amid a broader escalation in attacks on commercial shipping across the Persian Gulf, Strait of Hormuz and Gulf of Oman as the war with Iran approaches its tenth month. CENTCOM reiterated its warning to mariners operating in regional waters to comply with blockade warnings issued by American forces. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime... Foreign-flagged vessels have transported more than 100 million barrels of energy and fertilizer products between U.S. ports under the Trump administration’s emergency Jones Act waiver, according to a new analysis... A fresh wave of attacks on commercial shipping across the Middle East has seen seven vessels reported struck since Sunday, including an LNG tanker off the United Arab Emirates and... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "Join the leading maritime news network A still from U.S.",
-        "Central Command footage shows a strike on the Panama-flagged merchant vessel Ken G in the Gulf of Oman on December 22, 2026, during enforcement of the U.S."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
-      "id": "SN-9E10CCCF0F",
-      "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
-      "publishedAt": "2026-12-22T20:19:08Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb",
-        "Rotterdam & North Sea"
-      ],
-      "tags": [
-        "tanker",
-        "lng",
-        "port",
-        "hormuz",
-        "safety"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
-      "summary": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A helicopter provides support as boarding teams approach the tanker MD Miranda during Operation Atalanta’s flag-verification boarding in the Gulf of Aden on December 16, 2026. EU naval forces confirmed the sanctioned vessel was flagless. Photo: EUNAVFOR Atalanta The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime beyond individually blacklisted vessels. The restrictions, adopted December 17 as part of the EU’s 22nd sanctions package against Russia , will take effect March 19, 2027, regardless of a vessel’s flag, cargo origin or trading route. The move targets a key pillar of the commercial infrastructure supporting Russia’s shadow fleet, extending existing restrictions on individually sanctioned ships to an entire category of tankers based on their choice of liability insurer. While the EU has previously sanctioned individual Russian insurers and restricted the provision of Western marine insurance in connection with Russian oil shipments, the new measures go considerably further. Under the expanded rules, crude oil tankers, petroleum product tankers and LNG carriers with P&I coverage provided by an entity established in Russia will be subject to existing vessel-related sanctions, even if they have not been individually blacklisted. The restrictions encompass port access, chartering, ship management, financing, bunkering, cargo handling and other maritime services. Existing exemptions for maritime safety, humanitarian purposes and environmental emergencies will continue to apply. The measures could affect tankers operating outside Russian energy trades, with guidance issued by Transport Malta confirming that the restrictions apply irrespective of cargo origin or trading route. Russian insurance providers have become increasingly important to Moscow’s maritime energy exports since Western sanctions restricted access to traditional marine insurance markets following Russia’s invasion of Ukraine in 2022. The number of additional vessels that could be affected by the insurance restrictions remains unclear. Separately, the EU added 74 vessels to its shadow fleet blacklist while removing 11, bringing the total number of individually designated ships to 735. Brussels also imposed sanctions on five ship captains, five shipping companies and two insurers involved in supporting Russia’s shadow fleet operations. The package further expands the legal grounds for targeting vessels and their commercial partners to include ships transporting crude oil and petroleum products into Russia, broadening restrictions previously focused heavily on Russian exports. Two Russian ports accused of facilitating oil price cap evasion were also targeted. Among the newly designated vessels are three LNG carriers previously removed from the EU’s sanctions list that subsequently returned to Russian LNG trades following changes in ownership. The measures build on a November sanctions expansion targeting shadow fleet shipowners, managers and insurers, reflecting a growing focus on the commercial networks that enable sanctioned vessels to remain operational. They also come amid increasingly assertive enforcement at sea. European Union naval forces have conducted two flag-verification boardings of tankers in the Indian Ocean region this month, most recently boarding the sanctioned tanker MD Miranda in the Gulf of Aden on December 16 and confirming it was operating without nationality. The EU also extended its economic sanctions against Russia through the end of 2029. For the international shipping industry, the new insurance restrictions represent a significant shift from vessel-by-vessel designations toward broader restrictions targeting the commercial infrastructure underpinning Russia’s maritime energy trade. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime... European Union naval forces boarded the sanctioned tanker MD Miranda in the Gulf of Aden on December 16 and confirmed it was operating without nationality, marking Operation Atalanta’s second flag-verification boarding this... Britain will continue holding the shadow fleet tanker Smyrtos, Transport Secretary Heidi Alexander said, estimating that six months of detention have cost its owners £24 million in lost earnings. In a written... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "Join the leading maritime news network A helicopter provides support as boarding teams approach the tanker MD Miranda during Operation Atalanta’s flag-verification boarding in the Gulf of Aden on December 16, 2026.",
-        "EU naval forces confirmed the sanctioned vessel was flagless."
-      ],
-      "readingMinutes": 4,
-      "readMinutes": 4
-    },
-    {
-      "id": "SN-998C44713E",
-      "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
-      "source": "gCaptain",
-      "sourceIcon": "⚓",
-      "sourceRegion": "USA / Global",
-      "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
-      "publishedAt": "2026-12-22T20:09:49Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "lng",
-        "port",
-        "hormuz",
-        "china"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
-      "summary": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz.",
-      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network Photo: Shutterstock/Sven Hansche LONDON, Dec 22 (Reuters) – The cost of shipping oil on the largest tankers has stabilized at historically high levels after October’s record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz. Freight rates for very large crude carriers (VLCCs) shipping oil from the Middle East Gulf to China stood at 700 on the Worldscale measure on December 21, nearly 10 times their 2025 average of 73, according to data from shipbroker SSY. Rates peaked at 1,423 in October. Gulf oil exports have recovered to near pre-war levels, aided by workarounds such as ship-to-ship (STS) transfers and so-called dark crossings, when tankers switch off tracking signals to evade detection. While the shuttling allows shipments to take place, it ties up more vessels, reducing fleet efficiency and keeping rates elevated. “As long as cargoes keep moving through the shuttle relay, a large part of the VLCC fleet stays locked up in the region,” said Vortexa analyst Ioannis Papadimitriou. “That keeps a floor under rates.” “Real normalization means ships sailing straight through Hormuz again, as they did before the war.” This year’s surge in freight rates has made the shipping element account for a quarter of some crude shipments’ delivered cost. If elevated shipping costs persist into next year, they could add to inflationary pressures and raise costs for businesses and consumers. “War risk, not vessel supply and demand, set the price this year,” said Kpler analyst Matthew Wright. “We expect rates to stay above pre-war levels but ease from the 2026 peaks and become less volatile.” (Reporting by Enes Tunagur in London, editing by Alex Lawler and Louise Heavens) (c) Copyright Thomson Reuters 2026. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing. From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime... Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
-      "takeaways": [
-        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
-        "Gulf oil exports have recovered to near pre-war levels, aided by workarounds such as ship-to-ship (STS) transfers and so-called dark crossings, when tankers switch off tracking signals to evade detection.",
-        "While the shuttling allows shipments to take place, it ties up more vessels, reducing fleet efficiency and keeping rates elevated."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
     }
   ]
 }
