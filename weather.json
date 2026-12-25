@@ -1,54 +1,28 @@
 {
-  "synopticCycle": "1100 UTC",
-  "lastSyncUtc": "2026-12-25T11:58:41.178107+00:00",
+  "synopticCycle": "1800 UTC",
+  "lastSyncUtc": "2026-12-25T18:38:43.443557+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
-    {
-      "id": "SH-08",
-      "name": "Tropical Storm ZITA",
-      "shortName": "Zita",
-      "category": "Tropical Storm (JTWC)",
-      "center": [
-        -15.3,
-        -148.9
-      ],
-      "centralPressure": 1001,
-      "maxWinds": 35,
-      "gusts": 44,
-      "movement": "S at 4 kts",
-      "dangerRadiusNm": 65,
-      "forecastTrack": [
-        {
-          "tau": 12,
-          "coords": [
-            -16.1,
-            -149.0
-          ],
-          "winds": 30,
-          "radiusNm": 56
-        }
-      ]
-    },
     {
       "id": "SH962026",
       "name": "Invest 96S",
       "shortName": "96S",
       "category": "Tropical Disturbance (Active Invest)",
       "center": [
-        -12.5,
-        90.5
+        -11.1,
+        141.8
       ],
-      "centralPressure": 1008,
+      "centralPressure": 1003,
       "maxWinds": 25,
       "gusts": 32,
-      "movement": "W at 4 kts",
+      "movement": "W at 5 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -12.6,
-            89.7
+            -10.9,
+            140.7
           ],
           "winds": 30,
           "radiusNm": 45
@@ -56,8 +30,8 @@
         {
           "tau": 24,
           "coords": [
-            -13.1,
-            88.9
+            -10.7,
+            141.5
           ],
           "winds": 35,
           "radiusNm": 60
@@ -65,8 +39,8 @@
         {
           "tau": 36,
           "coords": [
-            -13.4,
-            88.2
+            -10.7,
+            142.6
           ],
           "winds": 40,
           "radiusNm": 75
@@ -74,8 +48,8 @@
         {
           "tau": 48,
           "coords": [
-            -13.6,
-            87.5
+            -11.0,
+            143.7
           ],
           "winds": 45,
           "radiusNm": 90
@@ -83,8 +57,8 @@
         {
           "tau": 60,
           "coords": [
-            -14.0,
-            86.7
+            -11.3,
+            144.5
           ],
           "winds": 50,
           "radiusNm": 105
@@ -101,7 +75,7 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 5.0,
+      "waveHeight": 5.5,
       "swellPeriod": 10,
       "swellDir": "W"
     },
@@ -113,40 +87,19 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.0,
+      "waveHeight": 2.9,
       "swellPeriod": 10,
       "swellDir": "SW"
-    },
-    {
-      "id": "WS1",
-      "name": "Zita Cyclonic Wave Field",
-      "center": [
-        -15.3,
-        -148.9
-      ],
-      "radiusNm": 150,
-      "waveHeight": 2.7,
-      "swellPeriod": 8,
-      "swellDir": "S"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 1001,
-      "name": "Tropical Storm ZITA Core Low",
-      "coords": [
-        -15.3,
-        -148.9
-      ]
-    },
-    {
-      "type": "L",
-      "value": 1008,
+      "value": 1003,
       "name": "Invest 96S Core Low",
       "coords": [
-        -12.5,
-        90.5
+        -11.1,
+        141.8
       ]
     },
     {
@@ -180,17 +133,8 @@
   "windVectors": [
     {
       "coords": [
-        -15.0,
-        -148.6
-      ],
-      "dir": 160,
-      "speed": 35,
-      "label": "35 kts (Zita)"
-    },
-    {
-      "coords": [
-        -12.2,
-        90.8
+        -10.8,
+        142.1
       ],
       "dir": 200,
       "speed": 25,
