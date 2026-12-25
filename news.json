@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T18:38:44Z",
-  "generatedAt": "2026-12-25T18:38:44Z",
+  "updatedAt": "2026-12-25T23:20:46Z",
+  "generatedAt": "2026-12-25T23:20:46Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -11,8 +11,40 @@
     "Hellenic Shipping News",
     "Container News"
   ],
-  "totalArticles": 60,
+  "totalArticles": 50,
   "articles": [
+    {
+      "id": "SN-ACEC57E862",
+      "title": "LOGISTEED appoints Kazuhiro Nishikawa as new president",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/logisteed-appoints-kazuhiro-nishikawa-as-new-president/",
+      "publishedAt": "2026-12-25T21:54:26Z",
+      "category": "Navigation & Safety",
+      "region": "Japan & Korea",
+      "regions": [
+        "Japan & Korea"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        35.1,
+        129.04
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/08/Στιγμιότυπο-οθόνης-2026-08-17-104612-300x183.png",
+      "summary": "Japanese logistics group LOGISTEED has announced changes to its senior leadership, scheduled to take effect on 1 April 2027. Kazuhiro Nishikawa will become President and Chief Operating Officer (COO) of LOGISTEED Holdings, while Yasuo Nakatani, currently President and CEO, will assume the position of Chairman and...",
+      "body": "Leadership Moves Top Right LOGISTEED appoints Kazuhiro Nishikawa as new president December 25, 2026 Facebook X WhatsApp Linkedin Email Japanese logistics group LOGISTEED has announced changes to its senior leadership, scheduled to take effect on 1 April 2027. Kazuhiro Nishikawa will become President and Chief Operating Officer (COO) of LOGISTEED Holdings, while Yasuo Nakatani, currently President and CEO, will assume the position of Chairman and CEO. At LOGISTEED Ltd., Nishikawa will also become Representative Director and President, retaining his responsibilities as Chief Japan Business Officer (CJBO). Nakatani will transition to the position of Board Director and Chairman of LOGISTEED Ltd. Nishikawa joined Hitachi Transport System, now LOGISTEED, in 1986 and has held several senior management positions across the group’s Japanese and US operations. He currently serves as Executive Vice President and Executive Officer of LOGISTEED Holdings, alongside his leadership responsibilities at LOGISTEED Ltd. The appointments come as the group continues its international expansion, following its recently announced agreement to acquire Neovia Logistics . TAGS Kazuhiro Nishikawa LOGISTEED Yasuo Nakatani Facebook X WhatsApp Linkedin Email Previous article Klaipėda extends tender deadline in the new southern area Antonia Saratsopoulou Managing Editor Linkedin Mail",
+      "takeaways": [
+        "Kazuhiro Nishikawa will become President and Chief Operating Officer (COO) of LOGISTEED Holdings, while Yasuo Nakatani, currently President and CEO, will assume the position of Chairman and CEO.",
+        "At LOGISTEED Ltd., Nishikawa will also become Representative Director and President, retaining his responsibilities as Chief Japan Business Officer (CJBO).",
+        "Nakatani will transition to the position of Board Director and Chairman of LOGISTEED Ltd."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-ED856FEF50",
       "title": "Klaipėda extends tender deadline in the new southern area",
@@ -80,74 +112,6 @@
       ],
       "readingMinutes": 4,
       "readMinutes": 4
-    },
-    {
-      "id": "SN-5A5F4B8616",
-      "title": "ADNOC L&S To Acquire Four VLGCs in $525M Deal",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/adnoc-ls-acquire-four-vlgcs-m-deal-545351",
-      "publishedAt": "2026-12-25T11:41:36Z",
-      "category": "Ports & Terminals",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "lpg",
-        "port"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.marinelink.com/images/maritime/w150/carabay-adobe-stock-175852.jpeg",
-      "summary": "ADNOC Logistics & Services (ADNOC L&S) has agreed to acquire four very large gas carriers (VLGCs) on the secondhand market for approximately $525 million, expanding its capacity to transport liquefied petroleum gas (LPG) and related products.The…",
-      "body": "ADNOC L&S To Acquire Four VLGCs in $525M Deal Maritime Activity Reports, Inc. December 25, 2026 © Carabay / Adobe Stock ADNOC Logistics & Services (ADNOC L&S) has agreed to acquire four very large gas carriers (VLGCs) on the secondhand market for approximately $525 million, expanding its capacity to transport liquefied petroleum gas (LPG) and related products. The Abu Dhabi-based company announced the agreement on December 25 in a disclosure to the Abu Dhabi Securities Exchange, putting the total investment at approximately $525 million (AED 1.928 billion). The four vessels are expected to enter service immediately upon delivery, providing additional shipping capacity for LPG and related products. ADNOC L&S did not disclose the identities of the vessels, their sellers or expected delivery dates in its announcement.",
-      "takeaways": [
-        "ADNOC L&S To Acquire Four VLGCs in $525M Deal Maritime Activity Reports, Inc.",
-        "The Abu Dhabi-based company announced the agreement on December 25 in a disclosure to the Abu Dhabi Securities Exchange, putting the total investment at approximately $525 million (AED 1.928 billion).",
-        "The four vessels are expected to enter service immediately upon delivery, providing additional shipping capacity for LPG and related products."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-AF22666AC7",
-      "title": "South Korea Battles Oil Spill After Two Tankers Collide",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
-      "publishedAt": "2026-12-25T11:34:39Z",
-      "category": "Navigation & Safety",
-      "region": "Japan & Korea",
-      "regions": [
-        "Japan & Korea"
-      ],
-      "tags": [
-        "tanker",
-        "port",
-        "bunker"
-      ],
-      "coords": [
-        35.1,
-        129.04
-      ],
-      "navarea": "XI",
-      "image": "https://images.marinelink.com/images/maritime/w150/illustration-yellow-boat-adobe-stock-175851.jpeg",
-      "summary": "Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked.Here are the details:The tankers' collision, at 4:20 a.m.",
-      "body": "South Korea Battles Oil Spill After Two Tankers Collide Maritime Activity Reports, Inc. December 25, 2026 Illustration © Yellow Boat / Adobe Stock Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked. Here are the details: The tankers' collision, at 4:20 a.m. (1920 GMT Thursday), tore a 3.5-metre by 2.5-metre (11-foot by 8-foot) hole in a 7,333-ton oil products tanker, which will be difficult to plug immediately, the coast guard said. The ruptured tank held an estimated 648,000 litres (4,076 barrels) of bunker C, a heavy fuel oil. A thin slick has formed near the collision site off Jindo county in the southwest of the Korean peninsula, Yonhap news agency said. More than 20 vessels and two aircraft were responding as winds reached 16 metres per second (52.5 feet per second) and waves rose as high as three metres (9.8 feet), Yonhap said. President Lee Jae Myung ordered officials to mobilise all available resources, protect response crews and alert fishermen. No casualties were reported among the 35 crew aboard the products tanker and the other vessel, a chemical tanker. (Reuters - Reporting by Joyce LeeEditing by Shri Navaratnam)",
-      "takeaways": [
-        "South Korea Battles Oil Spill After Two Tankers Collide Maritime Activity Reports, Inc.",
-        "Here are the details: The tankers' collision, at 4:20 a.m.",
-        "(1920 GMT Thursday), tore a 3.5-metre by 2.5-metre (11-foot by 8-foot) hole in a 7,333-ton oil products tanker, which will be difficult to plug immediately, the coast guard said."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
     },
     {
       "id": "SN-D1E2A00E06",
@@ -392,76 +356,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-9628A2524E",
-      "title": "Oil Prices Slip Further as Trump Turns Down Military Action Against Iran",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/oil-prices-slip-further-trump-turns-down-545345",
-      "publishedAt": "2026-12-24T17:06:10Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb",
-        "US Gulf & Port of Houston"
-      ],
-      "tags": [
-        "tanker",
-        "port",
-        "hormuz"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockquality-stock-arts-175848.jpeg",
-      "summary": "Oil eased on Thursday after US President Donald Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to Middle East supply, though the market remained on track for gains of at least 40% this year.Brent futures were down 12 cents…",
-      "body": "Oil Prices Slip Further as Trump Turns Down Military Action Against Iran Maritime Activity Reports, Inc. December 24, 2026 © Adobe Stock/Quality Stock Arts Oil eased on Thursday after US President Donald Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to Middle East supply, though the market remained on track for gains of at least 40% this year. Brent futures were down 12 cents, or 0.1%, to $90.53 a barrel at 11:24 a.m. ET (1624 GMT), while US West Texas Intermediate futures fell 41 cents, or 0.5%, to $80.88. Both benchmarks dropped more than 3% on Wednesday. The contracts will not trade on Friday for the Christmas holiday. For the year, Brent is set to rise 48%, while WTI is on track to gain 40%. \"Oil prices are unwinding some of the geopolitical risk premium accrued this week following Trump's dismissal of imminent military action against Iran,\" Energy Aspects analyst Richard Price said. \"Yet latent supply risks remain, with Houthis claiming more attacks on Saudi energy infrastructure today and shipping attacks around Hormuz continuing.\" Trump said on Tuesday the US had no \"immediate plan\" for new action on Iran after discussing the topic with visiting Israeli Prime Minister Gadi Eisenkot. Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations agency said on Thursday. The Iran-aligned Houthis said they had attacked the port of Jazan in southwest Saudi Arabia, the Uthmaniyah gas plant in the east of the kingdom and facilities of oil major Saudi Aramco in Riyadh. \"The market is increasingly paying attention to the actual impact of these attacks on global oil supplies. This could make it difficult for oil price rallies driven by geopolitical tensions to last long if oil production and exports are not significantly disrupted,\" said XS.com analyst Linh Tran. Excess supply expectations have pressured prices in recent months, as Middle East Gulf exports nearly recovered to pre-war levels. Adding to pressure on prices, US crude inventories rose by 828,000 barrels to 423.3 million barrels in the week ended December 18, government data showed on Wednesday, against analysts' expectations for a 764,000-barrel draw. \"In the short term, with attacks on energy infrastructure continuing ... I believe it is still too early to expect oil prices to enter a deep and prolonged decline,\" Tran said. (Reuters)",
-      "takeaways": [
-        "Oil Prices Slip Further as Trump Turns Down Military Action Against Iran Maritime Activity Reports, Inc.",
-        "Brent futures were down 12 cents, or 0.1%, to $90.53 a barrel at 11:24 a.m.",
-        "ET (1624 GMT), while US West Texas Intermediate futures fell 41 cents, or 0.5%, to $80.88."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-EEC2099502",
-      "title": "Port Houston posts record November container volumes",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/port-houston-posts-record-november-container-volumes/",
-      "publishedAt": "2026-12-24T17:00:56Z",
-      "category": "Ports & Terminals",
-      "region": "US Gulf & Port of Houston",
-      "regions": [
-        "US Gulf & Port of Houston"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "houston"
-      ],
-      "coords": [
-        29.35,
-        -94.78
-      ],
-      "navarea": "IV",
-      "image": "https://container-news.com/wp-content/uploads/2025/03/Screenshot-2025-03-05-at-12.11.31-300x222.png",
-      "summary": "Strong energy exports and record November container volumes at Port Houston’s public terminals continue to show the Houston Ship Channel’s critical role in supporting American industry, jobs and economic growth. Foreign tonnage moving along the channel rose 15% year to date through October, driven largely by exports...",
-      "body": "Strong energy exports and record November container volumes at Port Houston’s public terminals continue to show the Houston Ship Channel’s critical role in supporting American industry, jobs and economic growth. Foreign tonnage moving along the channel rose 15% year to date through October, driven largely by exports of crude oil and refined petroleum products. Houston now accounts for roughly one-fifth of all US waterborne exports by tonnage, including almost one-third of the nation’s waterborne crude oil and refined product exports. Barge movements are up 6% year to date through November. Domestic cargo, about one-quarter of the channel’s total waterborne tonnage, is also trending upward, although updated federal statistics are still pending. At the public terminals, total container volume grew 13% to 379,407 TEUs, a November record, with record loaded imports and exports for the month. Growth extended beyond containers: November steel tonnage more than doubled, and year-to-date general cargo volumes increased 102% to 1.63 million tons. General cargo imports rose 114%, reflecting strong demand for materials and equipment for major infrastructure projects across Texas. Charlie Jenkins, CEO of Port Houston, said the channel exists to support jobs and that the growth demonstrates its importance to the American economy. To keep American businesses competitive, he said, the port is investing in channel capacity and efficiency, service excellence and the long-term growth of its public terminals at City Docks and its container terminals at Barbours Cut and Bayport. Three factors stand out. On energy competitiveness, Houston’s crude oil and refined product exports each rose 31% through October, outpacing national growth of 13% and 21% respectively. On seasonality, holiday shopping demand and inventory replenishment likely supported strong container imports, and preparations for the coming Lunar New Year may also influence shipping ahead of seasonal manufacturing shutdowns in Asia. On demand, imports increased in 11 of 12 containerised commodity categories through November, led by machinery, appliances and electronics, with apparel, plastics and construction materials also posting double-digit growth.",
-      "takeaways": [
-        "Strong energy exports and record November container volumes at Port Houston’s public terminals continue to show the Houston Ship Channel’s critical role in supporting American industry, jobs and economic growth.",
-        "Foreign tonnage moving along the channel rose 15% year to date through October, driven largely by exports of crude oil and refined petroleum products.",
-        "Houston now accounts for roughly one-fifth of all US waterborne exports by tonnage, including almost one-third of the nation’s waterborne crude oil and refined product exports."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-197D897698",
       "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
       "source": "Splash247",
@@ -633,103 +527,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-07AA29E58B",
-      "title": "Sector88 Introduces Mission Intelligence Technology to Pelagos Vantage AUV",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/sector-introduces-mission-intelligence-545344",
-      "publishedAt": "2026-12-24T15:16:45Z",
-      "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://images.marinelink.com/images/maritime/w150/pelagos-175847.jpg",
-      "summary": "Sector88, which puts AI and compute directly on machines, and Pelagos, maker of the Vantage backpack-portable micro-AUV, announced a collaboration to bring Sector88's mission intelligence on board Vantage. The ocean covers most of the planet and is still almost entirely unwatched.",
-      "body": "Sector88 Introduces Mission Intelligence Technology to Pelagos Vantage AUV Maritime Activity Reports, Inc. December 24, 2026 © Pelagos © Pelagos © Pelagos Sector88, which puts AI and compute directly on machines, and Pelagos, maker of the Vantage backpack-portable micro-AUV, announced a collaboration to bring Sector88's mission intelligence on board Vantage. The ocean covers most of the planet and is still almost entirely unwatched. Ports, subsea cables, pipelines, offshore wind farms and the seabed itself sit in the dark, checked on rarely. Recent cuts and suspected sabotage of subsea cables and pipelines have made seabed security a live issue for navies and operators. Underwater, GPS is unavailable, radio communication is severely limited and the cloud is out of reach. Every decision has to be made where the mission is happening, by a machine that may not hear from a human again until it surfaces. Sector88 runs AI and compute directly on critical infrastructure, on the asset itself, connected or not. Data stays under the operator's authority. Decisions happen where the mission is. Operators stay in command, even when they can't be on the line. The same technology is built for ports, vessels, airfields, aircraft and satellites, and through its collaboration with Pelagos, the companies aim to take it beneath the surface. Vantage is designed to be carried and hand-launched by a single operator for applications including mine countermeasures, hull search, forward reconnaissance and persistent subsea infrastructure monitoring and security. It is small, fast to deploy and built around Pelagos's own control and autonomy architecture, making it the right place to take onboard mission intelligence even further. Starting with Vantage, the companies will explore what happens when a fleet of underwater robots can see, decide and adapt together without calling home. The vehicles will reroute around what they find, hand tasks to each other, and bring back not just data but answers. The work will begin in Pelagos's Vantage V1 simulator, on vehicle health and onboard intelligence, ahead of water trials.",
-      "takeaways": [
-        "Sector88 Introduces Mission Intelligence Technology to Pelagos Vantage AUV Maritime Activity Reports, Inc.",
-        "The ocean covers most of the planet and is still almost entirely unwatched.",
-        "Ports, subsea cables, pipelines, offshore wind farms and the seabed itself sit in the dark, checked on rarely."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-81CEA741B8",
-      "title": "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/sdhi-build-four-methanol-ready-dry-cargo-545343",
-      "publishedAt": "2026-12-24T15:08:56Z",
-      "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "India & Indian Ocean"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://images.marinelink.com/images/maritime/w150/sdhi-175844.jpg",
-      "summary": "Swan Defence and Heavy Industries Limited (SDHI), India’s largest shipbuilding and heavy engineering company, has secured an order from Norwegian short-sea shipping company Wilson ASA to construct four 9,000 DWT dry cargo vessels based on Conoship International’s series CIP9000 design.",
-      "body": "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA Maritime Activity Reports, Inc. December 24, 2026 © SDHI Swan Defence and Heavy Industries Limited (SDHI), India’s largest shipbuilding and heavy engineering company, has secured an order from Norwegian short-sea shipping company Wilson ASA to construct four 9,000 DWT dry cargo vessels based on Conoship International’s series CIP9000 design. The first vessel will be delivered within 27 months, with the sister vessels following at regular intervals. Each vessel will measure about 125 meters in length and 17 meters in moulded breadth, with a cargo hold capacity of about 12,600 cubic meters. Built to DNV class, the vessels will be powered by a dual-fuel main engine running on Marine Gas Oil (MGO), with provisions for future methanol use. Designed for the European dry cargo market, the series will operate in hybrid mode and allows a future shift from diesel-based power generation to methanol fueled or batteries as technology and regulations evolve.",
-      "takeaways": [
-        "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA Maritime Activity Reports, Inc.",
-        "The first vessel will be delivered within 27 months, with the sister vessels following at regular intervals.",
-        "Each vessel will measure about 125 meters in length and 17 meters in moulded breadth, with a cargo hold capacity of about 12,600 cubic meters."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-E56ED5BAAC",
-      "title": "Master Boat Builders to Compete for US Navy Service Craft, Boat Contract",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/master-boat-builders-compete-us-navy-545342",
-      "publishedAt": "2026-12-24T14:37:28Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://images.marinelink.com/images/maritime/w150/master-boat-builders-175843.jpg",
-      "summary": "Master Boat Builders, Inc. (MBB), a Gulf Coast shipbuilder, announced its selection as an awardee under the U.S. Navy's $3.5 billion Service Craft and Boat Multiple Award Contract (MAC), expanding the company's opportunities to support Navy shipbuilding, modernization and maritime operations.",
-      "body": "Master Boat Builders to Compete for US Navy Service Craft, Boat Contract Maritime Activity Reports, Inc. December 24, 2026 © Master Boat Builders Master Boat Builders, Inc. (MBB), a Gulf Coast shipbuilder, announced its selection as an awardee under the U.S. Navy's $3.5 billion Service Craft and Boat Multiple Award Contract (MAC), expanding the company's opportunities to support Navy shipbuilding, modernization and maritime operations. Announced by the Department of War, the firm-fixed-price, indefinite-delivery/indefinite-quantity (IDIQ) contract covers the procurement, construction, modernization, outfitting and support of small boats, large service craft and auxiliary floating dry docks. MBB was selected as one of more than 30 shipbuilders eligible to compete for future orders under the contract’s shared $3.5 billing ceiling. The contract establishes a framework for the Navy to issue future delivery orders to qualified shipbuilders. Funding will be allocated as individual orders are awarded.",
-      "takeaways": [
-        "Master Boat Builders to Compete for US Navy Service Craft, Boat Contract Maritime Activity Reports, Inc.",
-        "December 24, 2026 © Master Boat Builders Master Boat Builders, Inc.",
-        "(MBB), a Gulf Coast shipbuilder, announced its selection as an awardee under the U.S."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-17837694D7",
       "title": "Two Tankers Attacked Off Oman, UKMTO Says",
       "source": "gCaptain",
@@ -801,71 +598,6 @@
       ],
       "readingMinutes": 3,
       "readMinutes": 3
-    },
-    {
-      "id": "SN-F164D5CAD7",
-      "title": "Shearwater to Shed Two Idle Vessels from Global Seismic Fleet",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/shearwater-shed-two-idle-vessels-global-545337",
-      "publishedAt": "2026-12-24T09:45:48Z",
-      "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://images.marinelink.com/images/maritime/w150/illustration-credit-shearwater-geoservices-175838.jpg",
-      "summary": "Norwegian marine geoscience company Shearwater GeoServices has entered into a conditional agreement to sell two cold-stacked seismic vessels that will be converted for use outside the marine seismic industry.The transaction, agreed through wholly owned subsidiaries…",
-      "body": "Shearwater to Shed Two Idle Vessels from Global Seismic Fleet Maritime Activity Reports, Inc. December 24, 2026 Illustration (Credit: Shearwater GeoServices) Norwegian marine geoscience company Shearwater GeoServices has entered into a conditional agreement to sell two cold-stacked seismic vessels that will be converted for use outside the marine seismic industry. The transaction, agreed through wholly owned subsidiaries, involves two vessels currently in lay-up and excluded from Shearwater's active seismic acquisition fleet. Following the sale, the vessels are expected to undergo substantial conversion before being deployed in other sectors, permanently removing them from the global supply of seismic streamer vessels. The divestment is part of Shearwater's efforts to reduce costs and debt while maintaining its existing operational capacity. Shearwater did not disclose the identity of the buyer, the names of the vessels or the transaction value. “The transaction represents further execution of our communicated financial priorities of deleveraging and reducing costs while maintaining full operational capacity. Subject to the remaining conditions being satisfied, the sale will enable us to realize value from long-term inactive vessels, strengthen our financial flexibility and focus resources on our core operations,” said Andreas Hveding Aubert, CFO of Shearwater. Completion of the transaction is planned for the first quarter of 2027, subject to conditions that must be satisfied by both parties.",
-      "takeaways": [
-        "Shearwater to Shed Two Idle Vessels from Global Seismic Fleet Maritime Activity Reports, Inc.",
-        "The transaction, agreed through wholly owned subsidiaries, involves two vessels currently in lay-up and excluded from Shearwater's active seismic acquisition fleet.",
-        "Following the sale, the vessels are expected to undergo substantial conversion before being deployed in other sectors, permanently removing them from the global supply of seismic streamer vessels."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-BD96F48403",
-      "title": "ClassNK Validates MOL's Data-Driven Approach to Cutting Ship Fuel Consumption",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/classnk-validates-mols-datadriven-545334",
-      "publishedAt": "2026-12-24T09:10:28Z",
-      "category": "Weather & Cyclones",
-      "region": "Japan & Korea",
-      "regions": [
-        "Japan & Korea"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        35.1,
-        129.04
-      ],
-      "navarea": "XI",
-      "image": "https://images.marinelink.com/images/maritime/w150/credit-mol-175835.jpg",
-      "summary": "Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K. Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming…",
-      "body": "ClassNK Validates MOL's Data-Driven Approach to Cutting Ship Fuel Consumption Maritime Activity Reports, Inc. December 24, 2026 (Credit: MOL) Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K. Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming the method's validity. The verification covers a method deployed in MOL's DarWIN Project, a digital initiative designed to evaluate ship fuel efficiency improvements by accounting for differences in weather, sea conditions and vessel operations. ClassNK reviewed the method, which is based on ISO 19030-3 and ISO 25817, the latter of which remains under development. The review confirmed the technical appropriateness of procedures covering operational data quality control, corrections for weather and sea conditions, and calculations of fuel savings. ClassNK also verified the reproducibility of the results using representative operational data collected from actual vessels, confirming that the analysis method had been properly implemented in the system. The assessment marks ClassNK's first verification of an energy-saving effect analysis method using actual operational data from hundreds of ships. MOL's DarWIN Project, short for Digital Approach to Reduce GHG With Integrated Network, evaluates energy-saving measures across three areas: specification improvement, condition maintenance and operational optimization. The project uses operational data to assess the effectiveness of measures such as energy-saving devices, hull and propeller maintenance, and improvements to vessel operations. By accounting for variations between voyages, the analysis is intended to provide a more reliable basis for evaluating fuel efficiency improvements and selecting technologies for future investment. ClassNK plans to verify additional analysis methods used in the DarWIN Project as part of its efforts to support independent assessments of maritime energy-saving technologies.",
-      "takeaways": [
-        "ClassNK Validates MOL's Data-Driven Approach to Cutting Ship Fuel Consumption Maritime Activity Reports, Inc.",
-        "December 24, 2026 (Credit: MOL) Japanese classification society ClassNK has verified an analysis method used by Mitsui O.S.K.",
-        "Lines (MOL) to assess the effectiveness of fuel-saving measures using operational data from hundreds of vessels, issuing a Statement of Fact confirming the method's validity."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
     },
     {
       "id": "SN-D17F7F0EE6",
@@ -1399,78 +1131,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-284D0CA730",
-      "title": "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/russian-oil-revenue-set-drop-lowest-545326",
-      "publishedAt": "2026-12-23T19:44:17Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.marinelink.com/images/maritime/w150/credit-adobe-stockle-175830.jpeg",
-      "summary": "Russia's oil and gas revenue is set to fall 6% this year to its lowest since 2020 despite a surge in global oil prices triggered by the Iran war, due to hefty tax rebates for fuel producers and declining oil production following attacks on refineries.The…",
-      "body": "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020 Maritime Activity Reports, Inc. December 23, 2026 Credit: Adobe Stock/le Russia's oil and gas revenue is set to fall 6% this year to its lowest since 2020 despite a surge in global oil prices triggered by the Iran war, due to hefty tax rebates for fuel producers and declining oil production following attacks on refineries. The decline highlights Moscow's struggle to capitalise on soaring energy prices at a time when it needs oil revenue to finance its war in Ukraine. Oil and gas account for roughly a fifth of Russian state revenue, making the drop particularly significant as military spending reaches 8% of gross domestic product. Russian oil and gas revenue is expected to reach 7.94 trillion roubles ($96 billion) in 2026, 11% below the Finance Ministry's initial budget projection of 8.918 trillion roubles, Reuters calculations show. The calculations are based on oil and gas production data, refinery throughput and supplies to domestic and export markets. OIL PRICES SURGE Brent crude futures have surged 50% this year, putting them on track for their biggest annual gain since 2016, driven by fears of supply disruptions following attacks on Middle Eastern energy infrastructure and shipping since the US and Israel began striking Iran in late February. Meanwhile, the price of Russian oil used for tax purposes has risen around 29% this year to $71.94 a barrel. Russia, the world's third-largest oil producer and exporter after the US and Saudi Arabia, relies heavily on oil and gas sales, which help fund its military campaign in Ukraine. Russia's subsidies are expected to more than double this year to a record 2.24 trillion roubles ($27.22 billion), from 882 billion roubles in 2025, according to Reuters calculations, as soaring global fuel prices drive up compensation payments under a government scheme designed to keep domestic prices in check. The so-called fuel damper mechanism, introduced in 2019, compensates refiners to help shield Russian consumers from increases in global gasoline and diesel prices. Russian oil production has declined this year due to Ukrainian drone attacks on energy infrastructure, including refineries. Output is seen falling 3% to a 17-year low of 494 million metric tons. Despite the projected annual decline, Russia's oil and gas revenue is expected to jump 63% in December from a year earlier to 730 billion roubles, an increase of 280 billion roubles, as Russian oil prices rise, Reuters calculations show. The projected annual revenue would exceed the Finance Ministry's revised forecast of 7.6 trillion roubles, issued in September, although it would remain 11% below the ministry's original budget target. The Finance Ministry is due to publish its oil and gas revenue figures for December on January 13. ($1 = 82.3050 roubles) (Reuters)",
-      "takeaways": [
-        "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020 Maritime Activity Reports, Inc.",
-        "The decline highlights Moscow's struggle to capitalise on soaring energy prices at a time when it needs oil revenue to finance its war in Ukraine.",
-        "Oil and gas account for roughly a fifth of Russian state revenue, making the drop particularly significant as military spending reaches 8% of gross domestic product."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-741262278E",
-      "title": "Oil Prices Drop 3% After Trump Confirms No Military Action",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/oil-prices-drop-trump-confirms-military-545327",
-      "publishedAt": "2026-12-23T19:14:38Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med"
-      ],
-      "tags": [
-        "tanker",
-        "port",
-        "hormuz",
-        "red sea",
-        "imo"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.marinelink.com/images/maritime/w150/credit-adobe-stockzulfugar-karimov-175829.jpeg",
-      "summary": "Oil prices were down nearly 3% on Wednesday after US President Donald Trump said no military action against Iran was planned for now, while a firmer dollar and a rise in US crude inventories added to the downward price pressure in thin holiday trading.Brent crude futures were down $2.73…",
-      "body": "Oil Prices Drop 3% After Trump Confirms No Military Action Maritime Activity Reports, Inc. December 23, 2026 Credit: Adobe Stock/Zulfugar Karimov Oil prices were down nearly 3% on Wednesday after US President Donald Trump said no military action against Iran was planned for now, while a firmer dollar and a rise in US crude inventories added to the downward price pressure in thin holiday trading. Brent crude futures were down $2.73, or 2.91%, to $91.17 a barrel at 12:05 p.m. ET (1705 GMT), while US West Texas Intermediate crude futures were down $2.73, or 3.24%, to $81.61. Both benchmarks erased Tuesday's gains, when fears of further supply disruptions from tanker attacks in the Middle East pushed prices to nearly three-week closing highs. On Tuesday, Trump said the US had no \"immediate plan\" to take new action on Iran after discussing the topic with visiting Israeli Prime Minister Gadi Eisenkot. Trump also said he would back Israeli military action against Hamas in Gaza if the Palestinian militant group refused to disarm, and that he expected Israel to return territory to Syria. \"President Trump ruling out immediate military action against Iran has calmed immediate supply panic, while a firm US dollar ... is adding mild pressure by making crude pricier for non-US holders,\" said Tim Waterer, chief market analyst at KCM Trade, as the dollar held near a 21-month high against major currencies on Wednesday. US crude inventories rose last week as imports increased and exports fell, while higher refinery activity boosted fuel stocks, the Energy Information Administration said on Wednesday. Crude stocks rose by 828,000 barrels to 423.3 million barrels in the week ended December 18, above analysts' expectations in a Reuters poll for a 764,000-barrel draw. Gasoline inventories rose less than expected, while diesel stocks climbed more than forecast. Still, geopolitical risks and attacks on Middle Eastern energy infrastructure and shipping are cushioning oil prices against further losses, analysts say. The Iran-aligned Houthis said they had attacked the port of Jazan in southwest Saudi Arabia, the Uthmaniyah gas plant in the east of the kingdom and facilities of oil major Saudi Aramco in Riyadh. Three oil tankers were hit in drone attacks in Iraqi territorial waters near Basra port on Wednesday, according to security and port sources and the Iraqi state security information service. At least four tankers were also hit in separate attacks this week off the United Arab Emirates as well as Iraq, where Prime Minister Ali al-Zaidi is seeking to curb the influence of Iran-backed militias. Attacks near the Strait of Hormuz have pushed global crude exports below their October highs, though increased supply from non-OPEC+ producers such as the United Arab Emirates has partly offset the decline, Vortexa said in a note on Wednesday. The attacks have also disrupted Middle East crude loadings, prompting increased use of alternative export routes, including through the Red Sea, in the first half of December, the report said. \"These headlines are directly affecting short-term sentiment against the prospect of crude returning to the global supply chain,\" Vijay Valecha, chief investment officer at Century Financial, said. Brent prices are on track to rise about 50% this year, their biggest annual jump since 2021. (Reuters)",
-      "takeaways": [
-        "Oil Prices Drop 3% After Trump Confirms No Military Action Maritime Activity Reports, Inc.",
-        "Brent crude futures were down $2.73, or 2.91%, to $91.17 a barrel at 12:05 p.m.",
-        "ET (1705 GMT), while US West Texas Intermediate crude futures were down $2.73, or 3.24%, to $81.61."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
       "id": "SN-F84BEEC92E",
       "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
       "source": "gCaptain",
@@ -1954,6 +1614,144 @@
       ],
       "readingMinutes": 2,
       "readMinutes": 2
+    },
+    {
+      "id": "SN-60735AE578",
+      "title": "UP-NS rail merger could squeeze transpac box backhauls, senator warns",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/containers/up-ns-rail-merger-could-squeeze-transpac-box-backhauls-senator-warns",
+      "publishedAt": "2026-12-23T02:41:56Z",
+      "category": "Ports & Terminals",
+      "region": "US West Coast & Pacific",
+      "regions": [
+        "US West Coast & Pacific"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        33.73,
+        -118.26
+      ],
+      "navarea": "XII",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt05abf61fc6e8068a/6b2b3678d3399ac5eef2adca/114D_Photo_4_NS_204_Cramerton_NC_RT.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
+      "body": "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
+      "takeaways": [
+        "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
+        "Operational Area: US West Coast & Pacific.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-939564DDE5",
+      "title": "Record ship attacks, net zero stalled - Maritime in Minutes December in Review",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/security/record-ship-attacks-net-zero-stalled-maritime-in-minutes-december-in-review",
+      "publishedAt": "2026-12-23T01:58:59Z",
+      "category": "Shipping & Tankers",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "shipping",
+        "global"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltef31229a18ff1ed6/6b2b2d3e797a1237f1f09f00/Maritime-in-Minutes-2026-Dec-article.jpeg?width=720&quality=80&disable=upscale",
+      "summary": "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
+      "body": "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
+      "takeaways": [
+        "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
+        "Operational Area: Global Maritime.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-45D8623C81",
+      "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/",
+      "publishedAt": "2026-12-22T22:19:27Z",
+      "category": "Ports & Terminals",
+      "region": "US Gulf & Port of Houston",
+      "regions": [
+        "US Gulf & Port of Houston",
+        "US East Coast & New York",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        29.35,
+        -94.78
+      ],
+      "navarea": "IV",
+      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
+      "summary": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of...",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network An oil and gas drilling platform stands offshore in the Gulf of Mexico in Dauphin Island, Alabama, U.S., October 5, 2013. REUTERS/Steve Nesius/File Photo The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of decommissioning aging offshore infrastructure. The Department of the Interior estimates the changes will reduce supplemental financial assurance requirements by approximately $6.2 billion, or 89%, compared with full implementation of the 2024 rule, saving offshore operators an estimated $508 million annually in premiums. The new rule , announced by the Marine Minerals Administration, lowers credit rating thresholds, allows regulators to consider the financial strength of previous leaseholders that remain liable for decommissioning, and reduces the cost estimates used to calculate bonding requirements. The administration says the changes will reduce regulatory burdens and encourage investment in domestic offshore energy production. The move follows the Trump administration’s May 2025 announcement that it would revisit the bonding requirements . The original rule, finalized in April 2024 , sought to ensure offshore operators had sufficient financial resources to plug wells and remove platforms, pipelines and other infrastructure. Ocean conservation group Oceana criticized the rollback, warning that it could leave taxpayers responsible for billions of dollars in cleanup costs. “Oil and gas companies pollute our oceans by abandoning infrastructure, including thousands of pipelines and wells, leaving taxpayers to unfairly pay to remove them,” said Joseph Gordon, campaign manager at Oceana. “Taxpayers shouldn’t be left to foot the multi-billion-dollar bill to clean up the trail of destruction left behind.” While the new rule does not eliminate companies’ legal obligations to decommission offshore infrastructure, it significantly reduces the financial guarantees available to the government should those companies become insolvent. The final rule is scheduled for publication in the Federal Register on December 23 and will take effect 60 days later. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! The Metals Company said Tuesday that NOAA has certified its application to explore and commercially recover mineral-rich nodules from the Pacific seabed, moving the project into environmental review. The decision... New York and seven other states sued the Trump administration Monday over a $1.1 billion agreement to cancel RWE’s Community Offshore Wind lease, expanding the legal challenge to Washington’s strategy... The Trump administration on Thursday completed the first-ever U.S. offshore critical minerals lease auction, drawing $6 million in high bids for more than 31.5 million acres of seabed off American... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Join the leading maritime news network An oil and gas drilling platform stands offshore in the Gulf of Mexico in Dauphin Island, Alabama, U.S., October 5, 2013.",
+        "The administration says the changes will reduce regulatory burdens and encourage investment in domestic offshore energy production."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-1CB5B3D484",
+      "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+      "publishedAt": "2026-12-22T21:26:10Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Panama Canal & Caribbean",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "lng",
+        "container",
+        "port",
+        "hormuz"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
+      "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A still from U.S. Central Command footage shows a strike on the Panama-flagged merchant vessel Ken G in the Gulf of Oman on December 22, 2026, during enforcement of the U.S. naval blockade of Iran. Image courtesy of CENTCOM. U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S. naval blockade of Iran. U.S. Central Command (CENTCOM) said a U.S. military aircraft struck the Ken G , fully disabling the vessel’s propulsion without harming its crew. The vessel had previously departed the Iranian port of Bandar Abbas and made multiple attempts to evade U.S. forces, according to CENTCOM. CENTCOM said the ship had already been intercepted for attempting to violate the blockade and escorted into the Gulf of Oman before again attempting to flee regional waters. The Ken G marks the eighth commercial vessel disabled by U.S. forces since July, when Washington reinstated its naval blockade of Iran. CENTCOM said its forces have also redirected 175 commercial vessels attempting to run the blockade. U.S. forces disabled a commercial vessel in the Gulf of Oman, Dec. 22, after the ship’s crew repeatedly attempted to violate the naval blockade against Iran. A U.S. military aircraft disabled Panama-flagged M/V Ken G with precision munitions, fully disabling the ship's propulsion… pic.twitter.com/c16FFHhSer The incident marks at least the third publicly reported U.S. strike on a Panama-flagged merchant vessel during the current phase of blockade enforcement, following similar incidents involving the containership Vela Nova in August and the cargo ship Ocean Molica in October. The latest U.S. strike comes amid a broader escalation in attacks on commercial shipping across the Persian Gulf, Strait of Hormuz and Gulf of Oman as the war with Iran approaches its tenth month. CENTCOM reiterated its warning to mariners operating in regional waters to comply with blockade warnings issued by American forces. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime... Foreign-flagged vessels have transported more than 100 million barrels of energy and fertilizer products between U.S. ports under the Trump administration’s emergency Jones Act waiver, according to a new analysis... A fresh wave of attacks on commercial shipping across the Middle East has seen seven vessels reported struck since Sunday, including an LNG tanker off the United Arab Emirates and... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Join the leading maritime news network A still from U.S.",
+        "Central Command footage shows a strike on the Panama-flagged merchant vessel Ken G in the Gulf of Oman on December 22, 2026, during enforcement of the U.S."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
     }
   ]
 }
