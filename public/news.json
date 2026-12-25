@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T04:56:37Z",
-  "generatedAt": "2026-12-25T04:56:37Z",
+  "updatedAt": "2026-12-25T11:58:43Z",
+  "generatedAt": "2026-12-25T11:58:43Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -11,8 +11,147 @@
     "Hellenic Shipping News",
     "Container News"
   ],
-  "totalArticles": 60,
+  "totalArticles": 50,
   "articles": [
+    {
+      "id": "SN-AF22666AC7",
+      "title": "South Korea Battles Oil Spill After Two Tankers Collide",
+      "source": "MarineLink",
+      "sourceIcon": "🧭",
+      "sourceRegion": "USA / Maritime Tech",
+      "url": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
+      "publishedAt": "2026-12-25T11:34:39Z",
+      "category": "Navigation & Safety",
+      "region": "Japan & Korea",
+      "regions": [
+        "Japan & Korea"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "bunker"
+      ],
+      "coords": [
+        35.1,
+        129.04
+      ],
+      "navarea": "XI",
+      "image": "https://images.marinelink.com/images/maritime/w150/illustration-yellow-boat-adobe-stock-175851.jpeg",
+      "summary": "Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked.Here are the details:The tankers' collision, at 4:20 a.m.",
+      "body": "South Korea Battles Oil Spill After Two Tankers Collide Maritime Activity Reports, Inc. December 25, 2026 Illustration © Yellow Boat / Adobe Stock Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked. Here are the details: The tankers' collision, at 4:20 a.m. (1920 GMT Thursday), tore a 3.5-metre by 2.5-metre (11-foot by 8-foot) hole in a 7,333-ton oil products tanker, which will be difficult to plug immediately, the coast guard said. The ruptured tank held an estimated 648,000 litres (4,076 barrels) of bunker C, a heavy fuel oil. A thin slick has formed near the collision site off Jindo county in the southwest of the Korean peninsula, Yonhap news agency said. More than 20 vessels and two aircraft were responding as winds reached 16 metres per second (52.5 feet per second) and waves rose as high as three metres (9.8 feet), Yonhap said. President Lee Jae Myung ordered officials to mobilise all available resources, protect response crews and alert fishermen. No casualties were reported among the 35 crew aboard the products tanker and the other vessel, a chemical tanker. (Reuters - Reporting by Joyce LeeEditing by Shri Navaratnam)",
+      "takeaways": [
+        "South Korea Battles Oil Spill After Two Tankers Collide Maritime Activity Reports, Inc.",
+        "Here are the details: The tankers' collision, at 4:20 a.m.",
+        "(1920 GMT Thursday), tore a 3.5-metre by 2.5-metre (11-foot by 8-foot) hole in a 7,333-ton oil products tanker, which will be difficult to plug immediately, the coast guard said."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-D1E2A00E06",
+      "title": "MSC warns of unauthorized cargo release risks in Ghana",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/msc-warns-of-unauthorized-cargo-release-risks-in-ghana/",
+      "publishedAt": "2026-12-25T11:20:30Z",
+      "category": "Ports & Terminals",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://container-news.com/wp-content/uploads/2026/09/1-300x200.jpeg",
+      "summary": "MSC has issued a warning to exporters shipping cargo to Ghana following the introduction of interim measures by the country’s Ministry of Finance aimed at easing port congestion. According to MSC, the measures, issued under reference MOF/RPD/RAU/CCP.D1/10/26, prevent shipping lines from releasing delivery orders...",
+      "body": "MSC has issued a warning to exporters shipping cargo to Ghana following the introduction of interim measures by the country’s Ministry of Finance aimed at easing port congestion. According to MSC, the measures, issued under reference MOF/RPD/RAU/CCP.D1/10/26, prevent shipping lines from releasing delivery orders through Ghana’s Integrated Customs Management System (ICUMS). Consequently, terminals may release cargo based solely on customs clearance, without requiring an Original Bill of Lading (OBL) or a valid Delivery Order issued by MSC. The carrier warned that the revised procedures could result in cargo being handed over to unauthorized parties without its knowledge or before exporters have received full payment. MSC has advised exporters to review all shipments destined for Ghana, including cargo already in transit, secure outstanding payments and reassess payment and documentary arrangements with buyers and banks. The carrier has also stated that it will not accept liability for cargo released without its authorization and reserves its contractual and legal rights regarding outstanding charges. Different assessments from shipping lines The warning follows an advisory issued by Ocean Network Express (ONE), reported by Container News on 16 December. At the time, ONE stated that terminal-level cargo release procedures remained unchanged and that valid Delivery Orders issued by shipping lines were still required. MSC’s latest announcement presents a different assessment of the situation, raising concerns over cargo ownership protection and payment security for exporters. MSC continues to engage with the relevant authorities to seek a resolution and will provide further updates as developments emerge.",
+      "takeaways": [
+        "MSC has issued a warning to exporters shipping cargo to Ghana following the introduction of interim measures by the country’s Ministry of Finance aimed at easing port congestion.",
+        "According to MSC, the measures, issued under reference MOF/RPD/RAU/CCP.D1/10/26, prevent shipping lines from releasing delivery orders through Ghana’s Integrated Customs Management System (ICUMS).",
+        "Consequently, terminals may release cargo based solely on customs clearance, without requiring an Original Bill of Lading (OBL) or a valid Delivery Order issued by MSC."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-DAC04AC751",
+      "title": "Maersk revises Rhine low water surcharges amid renewed barge transport concerns",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/maersk-revises-rhine-low-water-surcharges-amid-renewed-barge-transport-concerns/",
+      "publishedAt": "2026-12-25T09:15:28Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/08/nyr5ny-300x168.png",
+      "summary": "Maersk has revised its Low Water Surcharges (LWS) for container transportation along the Rhine River as unexpectedly low water levels continue to affect inland logistics operations. The carrier warned that further deterioration in navigational conditions could make barge transportation operationally unfeasible. Draft...",
+      "body": "Maersk has revised its Low Water Surcharges (LWS) for container transportation along the Rhine River as unexpectedly low water levels continue to affect inland logistics operations. The carrier warned that further deterioration in navigational conditions could make barge transportation operationally unfeasible. Draft restrictions are affecting vessels passing the Kaub measuring point, where low water conditions begin at 1.50 metres or below. Other locations may also experience operational disruptions. Maersk will no longer guarantee cargo loading when water levels fall below 81 cm at Kaub or 181 cm at Duisburg-Ruhrort. The revised surcharges apply exclusively to laden containers and will remain valid until further notice. Duisburg-Ruhrort low water surcharges Water level below 20-foot 40-foot 45-foot 3.00 m €25 €35 €45 2.71 m €40 €55 €75 2.51 m €65 €90 €130 2.26 m €95 €120 €160 2.01 m €125 €150 €205 1.81 m €235 €275 €365 1.71 m €295 €360 €480 1.61 m €385 €465 €675 1.51 m €495 €595 €790 1.41 m €725 €830 €1,185 1.31 m €850 €950 €1,325 Kaub low water surcharges Water level below 20-foot 40-foot 45-foot 1.51 m €50 €60 €85 1.31 m €65 €85 €120 1.11 m €85 €100 €145 1.01 m €105 €160 €220 0.91 m €135 €180 €225 0.81 m €370 €455 €605 0.71 m €425 €510 €605 0.61 m €570 €670 €870 0.51 m €1,065 €1,195 €1,585 0.41 m €1,125 €1,330 €1,570 0.31 m €1,250 €1,330 €1,650 0.21 m €1,400 €1,400 €1,750 Transportation cannot be guaranteed when water levels at Kaub fall below 41 cm. Alternative arrangements through Frankenbach may be available upon request, subject to availability and mutual agreement. Cologne low water surcharges Water level 20-foot 40-foot 45-foot Below 1.95 m €50 €65 €100 Below 1.76 m €75 €100 €150 Below 1.46 m €85 €120 €180 1.26–1.06 m €130 €150 €225 Below 1.06 m €310 €310 €410 Below 0.96 m €480 €480 €635 Below 0.86 m €480 €480 €635 Below 0.81 m €625 €625 €836 Transportation cannot be guaranteed when water levels at Cologne fall below 1.06 metres. Significant reductions at Duisburg-Ruhrort Compared with the previous tariffs reported by Container News on 8 October, Maersk has substantially reduced several surcharges applicable under severe low water conditions at Duisburg-Ruhrort. However, selected surcharge levels at Kaub have increased. Measuring point and threshold Container Previous Revised Change Duisburg below 1.41 m 20-foot €1,250 €725 −42.0% Duisburg below 1.41 m 40-foot €1,490 €830 −44.3% Duisburg below 1.31 m 40-foot €1,560 €950 −39.1% Kaub below 0.51 m 20-foot €885 €1,065 +20.3% Kaub below 0.51 m 40-foot €1,060 €1,195 +12.7% Kaub below 0.21 m 45-foot €2,045 €1,750 −14.4% The published Cologne surcharge levels remain unchanged across comparable water-level thresholds. Application of surcharges The applicable charges will be determined using water-level measurements published through Germany’s Electronic Waterways Information System (ELWIS). For export shipments, Maersk will use the barge departure date from the inland terminal. For imports, the applicable date will be the barge departure from the deep-sea terminal. The carrier said the additional costs incurred from barge operators will be passed directly to customers. Maersk will continue managing affected cargo flows as uncertainty remains over the severity and duration of the low water conditions.",
+      "takeaways": [
+        "Maersk has revised its Low Water Surcharges (LWS) for container transportation along the Rhine River as unexpectedly low water levels continue to affect inland logistics operations.",
+        "The carrier warned that further deterioration in navigational conditions could make barge transportation operationally unfeasible.",
+        "Draft restrictions are affecting vessels passing the Kaub measuring point, where low water conditions begin at 1.50 metres or below."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-4588743B77",
+      "title": "Taiwanese container carriers: Same market, different financial trajectories",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/taiwanese-container-carriers-same-market-different-financial-trajectories/",
+      "publishedAt": "2026-12-25T07:00:01Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "US East Coast & New York",
+      "regions": [
+        "US East Coast & New York",
+        "Singapore & Malacca Strait",
+        "China & East Asia"
+      ],
+      "tags": [
+        "lng",
+        "container",
+        "port",
+        "singapore"
+      ],
+      "coords": [
+        40.5,
+        -73.95
+      ],
+      "navarea": "IV",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/Τρία-πλοία-τρεις-πορείες-cleaned-300x169.webp",
+      "summary": "Evergreen Marine, Yang Ming and Wan Hai Lines experienced markedly different stock market performances in 2026, despite operating within the same industry and trading on the Taiwan Stock Exchange (TWSE). According to Container News’ Global Container Shipping Stocks Report 2026, Evergreen recorded the strongest share...",
+      "body": "Evergreen Marine, Yang Ming and Wan Hai Lines experienced markedly different stock market performances in 2026, despite operating within the same industry and trading on the Taiwan Stock Exchange (TWSE). According to Container News’ Global Container Shipping Stocks Report 2026, Evergreen recorded the strongest share price appreciation among the three carriers, followed by Wan Hai and Yang Ming. However, their financial results reveal a more complex picture. Yang Ming achieved the highest percentage growth in operating profit, while Wan Hai recorded the strongest operating margin. Meanwhile, Evergreen maintained its leadership in absolute earnings. Three carriers, three different stock market performances Company 2025 closing price 18 December 2026 YTD performance Evergreen Marine NT$190.00 NT$251.50 +32.37% Wan Hai Lines NT$78.80 NT$98.50 +25.00% Yang Ming NT$55.70 NT$58.70 +5.39% The performance gap between Evergreen and Yang Ming reached almost 27 percentage points. For comparison, Taiwan’s benchmark TAIEX index increased by 32.71% over the same period. Consequently, Evergreen broadly matched the wider market, while Wan Hai and Yang Ming underperformed it. The third quarter proved particularly important for all three carriers. Between the end of June and the end of September, Wan Hai shares gained 43.94%, Evergreen advanced 29.81%, and Yang Ming increased 14.23%. However, their trajectories diverged again during the final months of the year. From the end of September to 18 December, Evergreen gained another 5.01%. In contrast, Yang Ming declined 1.18%, while Wan Hai lost 13.60%. Financial performance tells a different story All three carriers improved their operating results during the first nine months of 2026. Nevertheless, the scale and composition of their earnings recovery differed considerably. January–September 2026 Evergreen Yang Ming Wan Hai Revenue (NT$ billion) 338.45 148.73 136.16 Revenue growth YoY +15.36% +17.79% +27.28% Operating profit (NT$ billion) 80.19 27.54 43.29 Operating profit growth YoY +21.88% +77.28% +60.98% Operating margin 23.69% 18.52% 31.79% Net profit attributable to shareholders (NT$ billion) 70.95 25.74 41.00 Earnings per share (NT$) 32.77 7.37 14.61 Evergreen generated the highest revenue and operating profit. However, Wan Hai achieved an operating margin exceeding 31%, despite operating a considerably smaller fleet. Yang Ming recorded the strongest percentage increase in operating profit. Nevertheless, its improvement came from a substantially weaker comparison base. The quarterly evolution of operating margins illustrates this distinction. Operating margin Evergreen Yang Ming Wan Hai Q1 2026 10.34% 1.94% 17.32% Q2 2026 18.41% 12.38% 25.95% Q3 2026 35.35% 32.90% 44.17% As previously reported by Container News, Evergreen experienced a significant earnings decline during the first half of 2026 . Similarly, Yang Ming faced considerable pressure on operating profitability early in the year. Meanwhile, Wan Hai nearly doubled its first-half net profit despite weaker operating earnings . Its nine-month results also benefited from non-operating income, including positive currency movements and gains on financial assets. Therefore, the differences extend beyond revenue growth and freight income alone. Freight rates and geographical exposure Although the three carriers operate in overlapping markets, their commercial exposure is not identical. Evergreen participates in the OCEAN Alliance, while Yang Ming operates within the Premier Alliance alongside HMM and Ocean Network Express (ONE). Wan Hai operates outside the major global alliances but maintains individual service partnerships. Furthermore, Wan Hai’s revenue distribution demonstrates its growing exposure beyond its traditional intra-Asia operations. During the first nine months of 2026, the United States and South America accounted for 42.91% of its consolidated revenue. This compares with 37.24% during the corresponding period of 2025. Revenue from these markets increased by 46.66% year-on-year. In contrast, revenue from its Asia geographical segment declined by 5.15%. This distinction becomes particularly relevant when examining freight rate developments. Container News’ freight market analysis published on 2 September identified strengthening Transpacific rates alongside weaker European markets in several major benchmarks. The NYSHEX Freight Index recorded weekly increases of approximately 5.4% on Asia–US West Coast and 4% on Asia–US East Coast. Conversely, its Asia–North Europe component declined by 2.2%. By December, however, the market displayed a different pattern. Container News’ 15 December freight market analysis identified renewed strength on Asia–Europe routes alongside persistent Transpacific weakness. These developments highlight why a recovery in global freight indexes does not necessarily translate into identical financial prospects for every carrier. However, benchmark freight rates should not be confused with the actual rates achieved by individual shipping companies. Fleet expansion and strategic priorities According to Alphaliner data on 18 December 2026, the three carriers operated significantly different levels of container shipping capacity. Company Operated capacity Global ranking Evergreen 2,075,697 TEU 7th Yang Ming 786,880 TEU 9th Wan Hai 619,180 TEU 11th Evergreen’s scale provides access to an extensive global network. At the same time, the company continues to invest in fleet modernisation and geographical diversification. Earlier this year, Evergreen identified emerging markets as an important element of its strategy , while also approving an order for six 24,000 TEU containerships . Yang Ming is pursuing a different strategic objective. On 30 November, its board approved plans to order six 24,000 TEU LNG dual-fuel containerships . As examined in Container News’ analysis of Yang Ming’s megamax strategy , the proposed investment could strengthen the carrier’s operational autonomy within the Premier Alliance. Meanwhile, Wan Hai is investing in both vessel capacity and terminal infrastructure. On 1 December, the carrier inaugurated three new wharves at the Port of Kaohsiung following an NT$15 billion investment. The facility has a designed annual handling capacity of approximately two million TEU. Furthermore, on 17 December, its board approved the acquisition of six additional 2,500 TEU containerships through its Singapore subsidiary. Such investments could support future growth. However, they also increase capital commitments at a time when the global container fleet continues to expand. What stock market valuations reveal Taiwan Stock Exchange data on 18 December revealed further differences in how the three companies were valued relative to their earnings and book value. Company P/E ratio P/B ratio Evergreen 6.85x 0.89x Yang Ming 7.32x 0.59x Wan Hai 5.42x 0.89x Despite recording the weakest share price performance, Yang Ming traded at the highest earnings multiple and the lowest price-to-book ratio among the three carriers. Meanwhile, Wan Hai traded at the lowest earnings multiple, despite achieving the strongest operating margin. These differences are particularly relevant in a cyclical industry. Strong current earnings do not necessarily translate into expectations of equally strong future profitability. The immediate stock market movements following the November financial announcements also differed. Yang Ming gained 1.55% in the trading session following its financial announcement on 10 November. Wan Hai declined 3.60% following its announcement on 11 November, while Evergreen advanced 2.39% following its results on 12 November. Although these movements cannot be attributed exclusively to the announcements, they demonstrate that earnings growth and share price appreciation do not always move together. Different starting points, different expectations The performance of Taiwan’s three major domestically listed container carriers illustrates the complexity of assessing shipping equities. Evergreen combined scale, the highest absolute earnings and the strongest share price appreciation. Wan Hai achieved superior operating margins and substantial revenue growth, supported by its increasingly diversified geographical exposure. Yang Ming, meanwhile, delivered a significant operational recovery but recorded a considerably smaller stock market gain. Looking ahead to 2027, the sustainability of current profitability will depend partly on freight rate developments, vessel deliveries, geopolitical disruptions, network efficiency and capacity management. Operating within the same capital market does not eliminate these differences. Ultimately, the three Taiwanese carriers enter 2027 with distinct financial positions, investment commitments and commercial strategies. Methodology: Share price performance is calculated using closing prices from the final trading session of 2025 to 18 December 2026, in local currency and excluding dividends. Financial comparisons cover the first nine months of 2026.",
+      "takeaways": [
+        "Evergreen Marine, Yang Ming and Wan Hai Lines experienced markedly different stock market performances in 2026, despite operating within the same industry and trading on the Taiwan Stock Exchange (TWSE).",
+        "According to Container News’ Global Container Shipping Stocks Report 2026, Evergreen recorded the strongest share price appreciation among the three carriers, followed by Wan Hai and Yang Ming.",
+        "However, their financial results reveal a more complex picture."
+      ],
+      "readingMinutes": 7,
+      "readMinutes": 7
+    },
     {
       "id": "SN-1D7931597E",
       "title": "Swire Shipping raises terminal handling charges at Port Klang",
@@ -72,11 +211,11 @@
       "navarea": "IV",
       "image": "https://container-news.com/wp-content/uploads/2026/12/Συνδεδεμένο-λιμάνι-ψηφιακές-μεταφορές-cleaned-300x169.png",
       "summary": "Trustline Cargo Alliance has launched Cargo Connect, a free online platform connecting freight forwarders, shippers and trading companies. The platform allows businesses to publish freight enquiries, buying and selling requests, and logistics service offerings. According to the company, listings are published...",
-      "body": "Trustline Cargo Alliance has launched Cargo Connect, a free online platform connecting freight forwarders, shippers and trading companies. The platform allows businesses to publish freight enquiries, buying and selling requests, and logistics service offerings. According to the company, listings are published immediately and screened against sanctions lists, enabling network members to respond directly to business opportunities. “Cargo Connect puts real needs in one place, and the people who answer are companies we have checked,” said Vishwajeet Rajput, founder of Trustline Cargo Alliance. The platform complements the company’s existing digital tools, including its freight quotation and container tracking services. Founded in 2026 and headquartered in Austin, Texas, Trustline Cargo Alliance operates a membership network for independent freight forwarders, NVOCCs and customs brokers. The company does not undertake cargo transportation or guarantee payments between participating businesses.",
+      "body": "News Top Right Trustline Cargo Alliance launches digital freight marketplace December 25, 2026 Facebook X WhatsApp Linkedin Email Trustline Cargo Alliance has launched Cargo Connect, a free online platform connecting freight forwarders, shippers and trading companies. The platform allows businesses to publish freight enquiries, buying and selling requests, and logistics service offerings. According to the company, listings are published immediately and screened against sanctions lists, enabling network members to respond directly to business opportunities. “Cargo Connect puts real needs in one place, and the people who answer are companies we have checked,” said Vishwajeet Rajput, founder of Trustline Cargo Alliance. The platform complements the company’s existing digital tools, including its freight quotation and container tracking services. Founded in 2026 and headquartered in Austin, Texas, Trustline Cargo Alliance operates a membership network for independent freight forwarders, NVOCCs and customs brokers. The company does not undertake cargo transportation or guarantee payments between participating businesses. TAGS Cargo Connect Trustline Cargo Alliance Facebook X WhatsApp Linkedin Email Previous article Freightos Weekly Update: Transpac ocean rates rebounding on possible frontloading Next article Swire Shipping raises terminal handling charges at Port Klang Antonia Saratsopoulou Managing Editor Linkedin Mail",
       "takeaways": [
-        "Trustline Cargo Alliance has launched Cargo Connect, a free online platform connecting freight forwarders, shippers and trading companies.",
         "The platform allows businesses to publish freight enquiries, buying and selling requests, and logistics service offerings.",
-        "According to the company, listings are published immediately and screened against sanctions lists, enabling network members to respond directly to business opportunities."
+        "According to the company, listings are published immediately and screened against sanctions lists, enabling network members to respond directly to business opportunities.",
+        "“Cargo Connect puts real needs in one place, and the people who answer are companies we have checked,” said Vishwajeet Rajput, founder of Trustline Cargo Alliance."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -216,177 +355,6 @@
         "Strong energy exports and record November container volumes at Port Houston’s public terminals continue to show the Houston Ship Channel’s critical role in supporting American industry, jobs and economic growth.",
         "Foreign tonnage moving along the channel rose 15% year to date through October, driven largely by exports of crude oil and refined petroleum products.",
         "Houston now accounts for roughly one-fifth of all US waterborne exports by tonnage, including almost one-third of the nation’s waterborne crude oil and refined product exports."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-197D897698",
-      "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
-      "publishedAt": "2026-12-24T15:44:18Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2025/04/FPSO-Almirante-Barroso-Petrobras-300x180.jpg",
-      "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro,...",
-      "body": "Americas Asia Offshore Yinson adds fourth Brazilian FPSO project with $3.6bn win Bojan Lepic December 24, 2026 0 266 1 minute read Petrobras Petrobras Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro, with first oil slated for 2031. In a Thursday filing with Bursa Malaysia, parent Yinson Holdings said the figure covers the sale of the FPSO and a separate services agreement. Petrobras, whose board has sanctioned the redevelopment, said Yinson submitted the lowest of five bids. Under the build, operate and transfer deal, Petrobras will own the floater. Yinson will operate and maintain it for six years, followed by six months assisting Petrobras with operations. The parties can agree to extend the operating term by up to six years. The FPSO will be able to produce 120,000 barrels of oil and process 6m cu m of gas a day, with storage for 1.24m barrels. Petrobras plans to tie in 22 wells, tapping the Forno pre-salt reservoir alongside existing post-salt production. Yinson has already delivered the Anna Nery and Maria Quitéria FPSOs to Petrobras for the Marlim and Jubarte fields, respectively. As reported by Splash, Petrobras has earmarked about $400m to extend the lives of the P-25 and P-31 , both once due for decommissioning, to keep Albacora producing until the new unit arrives. Tags Brazil Malaysia Bojan Lepic December 24, 2026 0 266 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro, with first oil slated for 2031.",
-        "In a Thursday filing with Bursa Malaysia, parent Yinson Holdings said the figure covers the sale of the FPSO and a separate services agreement.",
-        "Petrobras, whose board has sanctioned the redevelopment, said Yinson submitted the lowest of five bids."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-C44C0BA592",
-      "title": "Eldorado Drilling strikes deal for SFL semisub",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
-      "publishedAt": "2026-12-24T15:40:11Z",
-      "category": "Ports & Terminals",
-      "region": "US East Coast & New York",
-      "regions": [
-        "US East Coast & New York",
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        40.5,
-        -73.95
-      ],
-      "navarea": "IV",
-      "image": "https://splash247.com/wp-content/uploads/2022/05/west-hercules-300x180.jpg",
-      "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions,...",
-      "body": "Europe Middle East Offshore Eldorado Drilling strikes deal for SFL semisub Bojan Lepic December 24, 2026 0 444 1 minute read Lundin Lundin John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end of the rig’s upcoming drilling campaign off eastern Canada. SFL fixed the unit in March for a minimum of 400 days in a deal worth around $170m. Odfjell Drilling will manage the rig for the campaign, which is due to start in the first quarter of 2027. The Norwegian manager said in its third-quarter report that the rig was warm-stacked at Ølen in Norway while preparing for the Canadian job. The semisub will join an Eldorado fleet that includes the drillships Deep Value Driller , Atlantic Zonda , Tungsten Explorer , and Platinum Explorer . SFL said the sale of the debt-free rig should have little impact on its balance sheet. The company plans to disclose more details when it reports fourth-quarter results in February. Tags Norway United Arab Emirates Bojan Lepic December 24, 2026 0 444 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig.",
-        "The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end of the rig’s upcoming drilling campaign off eastern Canada.",
-        "SFL fixed the unit in March for a minimum of 400 days in a deal worth around $170m."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-497FD696F5",
-      "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
-      "publishedAt": "2026-12-24T15:34:37Z",
-      "category": "Shipping & Tankers",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "shipping",
-        "rotterdam"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker-300x180.jpg",
-      "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the...",
-      "body": "Europe Offshore Saipem and Subsea 7 backers extend merger pact into 2027 Bojan Lepic December 24, 2026 0 271 1 minute read Saipem Saipem The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed in February 2025, which was due to expire at the end of this year. It will now run until March 31, 2027, unless the merger takes effect or the deal is called off earlier. The extension keeps restrictions on share sales in place for Eni and CDP Equity, which hold 21.19% and 12.82% of Saipem, respectively. Separate shareholder agreements signed in July last year will take effect when the deal closes. The shareholder groups will each own half of the combined company, to be called Saipem7. The filing came a day after Subsea 7 announced a deal to sell its heavy-lift and pipelay vessel Seven Borealis to Allseas for $260m. Brazil’s competition watchdog Cade made the disposal of a pipelayer a condition of its approval in November. The sale also aims to address concerns raised by the European Commission. The vessel deal hinges on regulatory clearance and completion of the merger. Subsea 7 has arranged to lease the ship back until the end of 2028 to cover existing work. Tags Italy Norway Bojan Lepic December 24, 2026 0 271 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed in February 2025, which was due to expire at the end of this year.",
-        "It will now run until March 31, 2027, unless the merger takes effect or the deal is called off earlier.",
-        "The extension keeps restrictions on share sales in place for Eni and CDP Equity, which hold 21.19% and 12.82% of Saipem, respectively."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-FE9E8F028D",
-      "title": "Shearwater finds buyer for two idle seismic vessels",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/shearwater-finds-buyer-for-two-idle-seismic-vessels/",
-      "publishedAt": "2026-12-24T15:30:36Z",
-      "category": "Ports & Terminals",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://splash247.com/wp-content/uploads/2024/12/Shearwater-300x180.jpg",
-      "summary": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the ships, the buyer or their next...",
-      "body": "Europe Offshore Shearwater finds buyer for two idle seismic vessels Bojan Lepic December 24, 2026 0 498 1 minute read Shearwater Geoservices Shearwater Geoservices Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the ships, the buyer or their next assignment. The sale, for an undisclosed sum, is subject to conditions on both sides and is expected to close in the first quarter of 2027. Neither vessel forms part of Shearwater’s active fleet. The conversions would remove two potential reactivation candidates from the global pool of seismic streamer vessels. Chief financial officer Andreas Hveding Aubert said the sale would help Shearwater cut debt and costs while keeping its operational capacity intact. In April, the company agreed to sell the 2012-built SW Baret above book value for conversion into a dedicated source vessel. Reporting third-quarter results in November, Shearwater said it had no plans to reactivate vessels despite a jump in its orderbook. Fleet utilisation stood at 59% in the three months to September, while backlog rose to $755m, some three and a half times the level at the end of June. The company has three vessels fully booked for 2027. In Brazil, it has lined up the SW Empress to shoot more than 3,800 sq km of 3D seismic data in the Pelotas basin by the end of March. Tags Norway Bojan Lepic December 24, 2026 0 498 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector.",
-        "It did not name the ships, the buyer or their next assignment.",
-        "The sale, for an undisclosed sum, is subject to conditions on both sides and is expected to close in the first quarter of 2027."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-AB4A291FB9",
-      "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
-      "publishedAt": "2026-12-24T15:25:33Z",
-      "category": "Weather & Cyclones",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait",
-        "Australia & Pilbara"
-      ],
-      "tags": [
-        "port",
-        "imo"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://splash247.com/wp-content/uploads/2025/11/SLB-OneSubsea-worker-300x180.jpg",
-      "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and...",
-      "body": "Americas Asia Europe Offshore Finder hands SLB OneSubsea full Timor-Leste contract Bojan Lepic December 24, 2026 0 215 1 minute read SLB OneSubsea SLB OneSubsea Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and orders for long-lead equipment. SLB OneSubsea will now build, integrate and test the equipment, including subsea trees, multiphase pumps, gathering skids and umbilicals. It will also support offshore installation and commissioning. The principal scope is on a fixed-price basis, with earlier payments credited against the contract. Finder has not disclosed the price. The contract took effect on signing, although either party can terminate it within three months if the board of Finder’s Timor-Leste subsidiary has not yet approved it. Finder operates block 19-11 with a 66% stake. State-owned Timor Gap holds the remaining 34%. The partners plan to tie three production wells back to Finder’s Petrojarl I FPSO. The pumps will allow the wells to keep producing at lower reservoir pressures. Together with lower projected operating costs, the technology helped lift estimated gross proved and probable reserves by 11% to 24.6m barrels. Finder is targeting financial close on its senior debt in February. Eneos Drilling’s Hakuryu-5 semisub is lined up to start the three-well campaign in December 2027, with first oil targeted for the second half of 2028. Tags Australia Norway Timor-Leste United States Bojan Lepic December 24, 2026 0 215 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and orders for long-lead equipment.",
-        "SLB OneSubsea will now build, integrate and test the equipment, including subsea trees, multiphase pumps, gathering skids and umbilicals.",
-        "It will also support offshore installation and commissioning."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -631,73 +599,6 @@
       "readMinutes": 7
     },
     {
-      "id": "SN-B52698C014",
-      "title": "Port Everglades and Royal Caribbean Group extend their partnership through 2030",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/port-everglades-and-royal-caribbean-group-extend-their-partnership-through-2030/",
-      "publishedAt": "2026-12-24T11:00:20Z",
-      "category": "Ports & Terminals",
-      "region": "Panama Canal & Caribbean",
-      "regions": [
-        "Panama Canal & Caribbean",
-        "Singapore & Malacca Strait",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        9.08,
-        -79.68
-      ],
-      "navarea": "IV",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/Legend_of_the_Seas_at_Port_Everglades_2026_2U5A1735_ADJ_resized_c79552ec-ef39-430d-a589-010eca61f909-300x88.jpg",
-      "summary": "Port Everglades in Broward County and Royal Caribbean Group have extended their long-standing partnership by four years, prolonging the company’s Passenger Cruise Terminal and Berth User Agreement until 30 September 2030. The Broward County Board of County Commissioners approved the Fifth Amendment to the agreement...",
-      "body": "Port Everglades in Broward County and Royal Caribbean Group have extended their long-standing partnership by four years, prolonging the company’s Passenger Cruise Terminal and Berth User Agreement until 30 September 2030. The Broward County Board of County Commissioners approved the Fifth Amendment to the agreement at a recent meeting. It raises guaranteed annual passenger movements and is projected to generate at least $3.1 billion in economic activity over the four-year term through the group’s Royal Caribbean, Celebrity Cruises and Silversea brands. Joseph M. Morris, CEO and Port Director of Port Everglades, called Royal Caribbean Group an instrumental partner in the port’s rise as one of the world’s leading cruise homeports. He said the extension reflects a shared commitment to an exceptional guest experience, to investment in infrastructure for the next generation of cruise ships and to economic opportunity for the community. Under the amended agreement, the group’s guaranteed minimum annual passenger movements increase by 15%, to 1.5 million. The extension builds on the partnership formalised in 2017 and follows the Fourth Amendment, approved in August 2026, which funded improvements to Cruise Terminal 18 so that it could receive Royal Caribbean’s Icon Class ship Legend of the Seas, which arrived in early November. These terminal enhancements support the changing needs of the cruise industry and improve the guest experience. The company also keeps an additional five-year renewal option, subject to the agreement’s terms, which could extend the partnership to 2035. The agreement comes during a period of record cruise growth at the port, which welcomed 5.38 million cruise guests in Fiscal Year 2026, up 13% on the previous year, with 56% of them sailing on Royal Caribbean brands. The continued commitment underlines the group’s position as the port’s largest cruise partner by number of ships and passengers, and reinforces Port Everglades’ standing as a premier global cruise homeport and a significant economic driver for Broward County and Florida.",
-      "takeaways": [
-        "The Broward County Board of County Commissioners approved the Fifth Amendment to the agreement at a recent meeting.",
-        "It raises guaranteed annual passenger movements and is projected to generate at least $3.1 billion in economic activity over the four-year term through the group’s Royal Caribbean, Celebrity Cruises and Silversea brands.",
-        "Morris, CEO and Port Director of Port Everglades, called Royal Caribbean Group an instrumental partner in the port’s rise as one of the world’s leading cruise homeports."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-CF50C24068",
-      "title": "WiseTech Global introduces digital US Certificates of Origin through CargoWise",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/wisetech-global-introduces-digital-us-certificates-of-origin-through-cargowise/",
-      "publishedAt": "2026-12-24T10:35:56Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "Australia & Pilbara"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/Ψηφιακά-πιστοποιητικά-στο-αμερικανικό-λιμάνι-cleaned-300x169.png",
-      "summary": "WiseTech Global has introduced a digital solution enabling US exporters to obtain Certificates of Origin (COOs) within minutes through its CargoWise logistics platform. Supported by an ICC-accredited US Chamber of Commerce, the service provides round-the-clock application processing and automated data validation. It...",
-      "body": "WiseTech Global has introduced a digital solution enabling US exporters to obtain Certificates of Origin (COOs) within minutes through its CargoWise logistics platform. Supported by an ICC-accredited US Chamber of Commerce, the service provides round-the-clock application processing and automated data validation. It is available at no additional cost to users of the CargoWise Freight Forwarding and Customs Clearance Value Packs. The solution automatically cross-checks certificate applications against existing shipment records, including shipper and consignee details, while verifying the relevant Harmonized System (HS) codes. Repeat applications containing previously approved information are validated immediately, helping reduce processing times and rejected submissions. “Speed and accuracy is critical to the export process,” said Ann-Marie Slevin, Global Certification Program Lead at WiseTech Global. The company aims to reduce manual intervention and improve connectivity between exporters, freight forwarders and regulatory bodies. Applications can be submitted directly through CargoWise or via the integrated global trade management platforms BSM Global and ImpexDocs. WiseTech is already accredited to issue preferential Certificates of Origin in Australia and New Zealand and has been contracted by the New Zealand Customs Service to digitise the country’s tariff system.",
-      "takeaways": [
-        "WiseTech Global has introduced a digital solution enabling US exporters to obtain Certificates of Origin (COOs) within minutes through its CargoWise logistics platform.",
-        "Supported by an ICC-accredited US Chamber of Commerce, the service provides round-the-clock application processing and automated data validation.",
-        "It is available at no additional cost to users of the CargoWise Freight Forwarding and Customs Clearance Value Packs."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-F164D5CAD7",
       "title": "Shearwater to Shed Two Idle Vessels from Global Seismic Fleet",
       "source": "MarineLink",
@@ -761,44 +662,6 @@
       ],
       "readingMinutes": 2,
       "readMinutes": 2
-    },
-    {
-      "id": "SN-B0B2F0E04F",
-      "title": "Geopolitical uncertainty and the resilience of container shipping stocks",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/geopolitical-uncertainty-and-the-resilience-of-container-shipping-stocks/",
-      "publishedAt": "2026-12-24T07:00:19Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med"
-      ],
-      "tags": [
-        "container",
-        "port",
-        "hormuz",
-        "red sea",
-        "suez"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/Παγκόσμιο-εμπόριο-ναυτιλία-και-γεωπολιτική-cleaned-300x169.webp",
-      "summary": "Geopolitical uncertainty dominated the container shipping industry in 2026. Military conflicts, maritime security threats, trade restrictions and disruptions across strategic waterways reshaped global supply chains. Nevertheless, container shipping stocks recorded predominantly positive returns. According to...",
-      "body": "Geopolitical uncertainty dominated the container shipping industry in 2026. Military conflicts, maritime security threats, trade restrictions and disruptions across strategic waterways reshaped global supply chains. Nevertheless, container shipping stocks recorded predominantly positive returns. According to Container News’ Global Container Shipping Stocks Report 2026, 18 of the 21 listed companies examined recorded positive share-price returns. The equally weighted average return reached 22.59% through 18 December. However, these gains conceal considerable volatility throughout the year. They also reveal a fundamental contradiction within the industry. Geopolitical instability can increase operational risks while simultaneously supporting freight rates and vessel demand. Combining the findings of the annual stock report with Container News’ weekly freight index analyses provides a broader perspective on this relationship. The Iran conflict and the Strait of Hormuz The conflict involving Iran, Israel and the United States emerged as a major source of maritime uncertainty following its escalation in late February. Disruptions around the Strait of Hormuz affected container operations, energy supplies and maritime insurance costs. Consequently, carriers faced difficulties maintaining regular connections with Gulf ports. The impact extended beyond the region. Alternative gateways, inland transport arrangements and congestion at transshipment hubs placed additional pressure on shipping networks. Furthermore, the disruption significantly increased marine fuel costs. According to UNCTAD, average Singapore prices for very low-sulphur fuel oil increased from US$473 per tonne during January and February to US$937 in March. This represented an increase of approximately 98%. The effects were also visible in corporate financial results. Hapag-Lloyd reported approximately US$600 million in additional costs associated with the Middle East conflict, primarily due to higher oil prices. However, the initial stock market reaction was not uniformly negative. On 2 March, Maersk’s B shares gained 7.9%, while Hapag-Lloyd increased 6.4%. Matson gained 3.1%, whereas ZIM remained unchanged. By the end of March, however, the picture had changed considerably. Hapag-Lloyd recorded a monthly decline of 7.7%, ZIM fell 8.6%, and Matson declined 1.3%. Maersk retained a more modest gain of 2.4%. Across all 21 companies, March produced an average loss of 3.8%, with only seven stocks recording positive returns. These contrasting movements demonstrate how initial expectations of higher freight rates can coexist with growing concerns over operational costs and broader economic uncertainty. Red Sea, Suez Canal and the Cape of Good Hope The Red Sea crisis remained another defining factor for container shipping stocks in 2026. Diversions around the Cape of Good Hope extended sailing distances, increased fuel consumption and absorbed available vessel capacity. Consequently, carriers required additional tonnage to maintain regular service frequencies. Although these conditions increased operating costs, they also limited effective shipping capacity and supported freight rates. However, the gradual return of container services to the Suez Canal introduced a different set of considerations. In November, Maersk and Hapag-Lloyd announced the return of three additional Gemini services to Suez . Meanwhile, other alliances also began preparing broader network adjustments. During the first half of December, Suez Canal vessel transits increased by 36.7% year-on-year , reaching 726 vessels compared with 531 during the corresponding period of 2025. These figures cover all vessel categories. Therefore, they do not establish that container shipping networks have fully returned to the waterway. Nevertheless, a broader return could release vessel capacity currently absorbed by longer voyages around Africa. This would potentially reduce operating costs while placing downward pressure on freight and charter rates. For listed shipping companies, the financial implications of maritime normalisation are therefore more complex than they initially appear. Freight rates and the second-half stock market recovery The evolution of container freight rates provides important context for the stock market performance recorded throughout 2026. Drewry’s World Container Index stood at US$1,919 per 40-foot container on 19 February. By late June, it had reached US$4,166. Meanwhile, according to UNCTAD’s Review of Maritime Transport 2026 , container spot freight rates more than doubled between January and August. The Shanghai Containerized Freight Index (SCFI) increased from approximately 1,500 points in January to around 3,400 points in August on a monthly-average basis. During the summer, the stock market also experienced a substantial recovery. The 21 companies recorded an average monthly return of 8.7% in July, followed by 13.6% in August. Moreover, 19 companies recorded positive returns during August, making it the strongest month in the report. T.S. Lines gained 55.1% during August alone. Wan Hai Lines followed with 34.6%, while Regional Container Lines recorded an increase of 25.7%. However, Container News’ freight index analysis published on 2 September revealed considerable differences between individual trade lanes. The SCFI reached 3,509.54 points on 28 August. Meanwhile, Drewry’s WCI declined 1% to US$4,473 per 40-foot container in its 27 August assessment. At the same time, the NYSHEX Freight Index (NYFI) recorded increases of approximately 5.4% on Asia–US West Coast and 4% on Asia–US East Coast. In contrast, Asia–North Europe declined approximately 2.2%. This divergence continued during September, as Transpacific rates strengthened while European trades faced downward pressure . Consequently, a carrier’s geographical network and exposure to individual trade lanes became particularly relevant when assessing its financial performance. Corporate earnings also supported the broader recovery. According to Sea-Intelligence’s third-quarter financial analysis , combined revenue across 11 reporting shipping lines increased by 39.1% year-on-year. Their combined operating profit increased by 176.4%. Higher freight rates played a central role in that recovery, rather than comparable growth in transported volumes. Tariffs and the changing geography of global trade Military conflicts were not the only source of geopolitical uncertainty during 2026. Trade relations between the United States and China continued to influence container demand, booking patterns and freight rate expectations. The prospect of higher tariffs encouraged importers to accelerate shipments ahead of potential regulatory changes. However, frontloading can also create subsequent periods of weaker demand. Moreover, US maritime measures targeting China’s shipping and shipbuilding sectors introduced uncertainty for fleet deployment and investment decisions. In November, the United States extended the suspension of the relevant Section 301 maritime fees until 10 January 2027. Meanwhile, additional proposed tariffs raised the prospect of further cargo frontloading heading into 2027. Despite these uncertainties, US container imports increased 2.9% year-on-year during the first eleven months of 2026, reaching approximately 26.6 million TEU, according to Descartes Systems Group . Trade diversification also remained relevant. India’s shipments to the United States increased 28.3% year-on-year in November, while Thailand recorded growth of 11.6%. These developments can create new commercial opportunities for regional container carriers. Nevertheless, the available figures do not isolate the impact of tariffs from other factors influencing trade demand. SITC International provides an interesting example. The regional carrier topped Container News’ annual stock ranking with a gain of 57.45%. During the first nine months, SITC reported revenue growth of 14.2% , alongside higher transported volumes and average freight rates. Russia–Ukraine, Taiwan and strategic maritime infrastructure Beyond the Middle East, several geopolitical risks continued to shape the industry’s operating environment. The Russia–Ukraine war maintained pressure on Black Sea shipping, insurance arrangements and sanctions compliance. In November, CMA CGM introduced a US$35 per TEU war risk surcharge for cargo moving to and from Black Sea countries, illustrating the continuing commercial consequences of regional insecurity. Meanwhile, the militarisation of the Taiwan Strait remained a strategic concern for East Asian shipping networks. Nevertheless, Taiwan’s three listed container carriers recorded positive but substantially different stock performances. Evergreen Marine gained 32.37%, Wan Hai Lines increased 25.00%, and Yang Ming recorded growth of 5.39%. Their contrasting returns demonstrate why geographical exposure alone cannot explain individual stock performances. Geopolitical competition also extended to strategic maritime infrastructure. In January, Panama’s Supreme Court annulled port concessions held by a subsidiary of CK Hutchison , highlighting the political and regulatory risks surrounding ownership of key logistics assets. However, the decision concerned port concessions rather than the closure of the Panama Canal. Container carriers versus containership owners One of the report’s most significant findings concerns the different stock performances of liner operators and containership owners. The 17 container carriers recorded an average return of 25.75%. Meanwhile, the four containership owners achieved an average return of 9.16%. This difference of 16.59 percentage points highlights their different exposure to changing freight market conditions. Liner operators can benefit relatively quickly from rising spot freight rates. However, they also face direct exposure to fuel costs, rerouting expenses and fluctuations in cargo demand. In contrast, containership owners with longer-term charter agreements can secure greater revenue visibility. Nevertheless, geopolitical disruptions do not necessarily translate immediately into higher earnings for vessels already under contract. According to Container News’ containership charter market coverage , the New ConTex assessment reached US$33,877 per day in August. This represented an increase of 26.6% compared with August 2025. Furthermore, Global Ship Lease reported contracted revenue of US$3.4 billion at the end of September, including its newbuilding programme. The company’s charter coverage reached 98% for 2027, illustrating the different financial characteristics of the shipowning business model. Why November reversed the positive momentum Despite the strong summer recovery, November emerged as the weakest month for the 21 stocks examined. The average return reached negative 8.0%. Only three companies recorded gains, while 17 declined and one remained unchanged. The decline coincided with several developments, including expectations of further Suez Canal transits, uncertainty over future freight rates and third-quarter earnings announcements. Container News’ weekly freight index analyses provide additional context for this correction. At the beginning of November, the NYSHEX Freight Index recorded increases across all five monitored trade lanes . Meanwhile, both Drewry’s WCI and the Freightos Baltic Index (FBX) declined. By mid-November, the pressure had become more widespread. Drewry’s WCI declined to US$4,305 per 40-foot container , while the SCFI, CCFI and NCFI also recorded weekly decreases. Later in the month, the Transpacific market experienced further weakness , with NYFI recording substantial declines on both major Asia–US routes. By the end of November, Drewry’s WCI had fallen to US$4,032 , marking its fifth consecutive weekly decrease. Nevertheless, December brought another change in market conditions. Container News’ freight index analysis published on 15 December showed improving composite benchmarks, supported by stronger Asia–Europe pricing. Meanwhile, Transpacific weakness persisted. Across the 21 stocks, the average share-price return recovered to 2.8% between the end of November and 18 December. These developments illustrate the relationship between freight market expectations and shipping equities. However, they do not establish a direct causal relationship between individual freight index movements and stock returns. Corporate developments also remained important. ZIM’s annual gain of 54.59%, for example, occurred against the background of its proposed acquisition by Hapag-Lloyd and the associated regulatory uncertainty. As a result, company-specific factors must remain central to any assessment of geopolitical exposure. Geopolitical uncertainty and container shipping stocks in 2027 The annual distribution of stock price extremes provides a final perspective on the industry’s changing financial environment. Sixteen of the 21 companies recorded their lowest daily closing prices during the first half of 2026. Conversely, sixteen reached their highest closing prices during the second half. However, geopolitical instability remained present throughout both periods. This suggests that the financial market’s assessment of disruption can change over time, depending on freight rates, profitability, vessel availability and expectations of future earnings. As container shipping enters 2027, the central question is not simply whether geopolitical risks will increase or decrease. Rather, it is how changes in those risks will affect the balance between shipping capacity, operating costs and transport demand. The performance of container shipping stocks in 2026 demonstrates that greater geopolitical uncertainty does not necessarily mean weaker share prices. Equally, maritime normalisation does not automatically guarantee stronger financial returns.",
-      "takeaways": [
-        "Geopolitical uncertainty dominated the container shipping industry in 2026.",
-        "Military conflicts, maritime security threats, trade restrictions and disruptions across strategic waterways reshaped global supply chains.",
-        "Nevertheless, container shipping stocks recorded predominantly positive returns."
-      ],
-      "readingMinutes": 10,
-      "readMinutes": 10
     },
     {
       "id": "SN-D17F7F0EE6",
@@ -1153,185 +1016,6 @@
       "readMinutes": 9
     },
     {
-      "id": "SN-32BAF10080",
-      "title": "Sanctions now cover a fifth of global crude tanker capacity",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
-      "publishedAt": "2026-12-23T20:54:21Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Baltic Sea & Northern Europe",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "lng",
-        "port"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://splash247.com/wp-content/uploads/2024/02/Sovcomflot-tanker-300x180.jpg",
-      "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, published on Tuesday, put the proportion of...",
-      "body": "Operations Regulatory Tankers Sanctions now cover a fifth of global crude tanker capacity Adis Ajdin December 24, 2026 0 1,409 1 minute read Sovcomflot Sovcomflot A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, published on Tuesday, put the proportion of global shipping tonnage subject to individual sanctions listings at 5%, with the equivalent figure for crude tankers running four times higher. Despite successive rounds of restrictions, blacklisted tonnage continues to play a significant role in international oil trades. Fresh vessel tracking data from maritime intelligence platform Sanviz showed sanctioned tankers and vessels flagged by Ukrainian military intelligence accounted for 47% of the estimated 14m barrels of oil loaded at Russian terminals covered by its Baltic and Norwegian waters monitoring network in the week to December 20. That was down six percentage points on the previous week, even as estimated loadings jumped 68% over the same period. The figures come just days after Brussels launched another crackdown on Russia’s shadow fleet, adding 74 vessels to its blacklist and removing 11, taking the total number of ships subject to EU port access and maritime service restrictions to 735. The EU’s 22nd sanctions package, adopted on December 17, also targeted five shipping companies, five shipmasters and two insurers involved in shadow fleet operations across Russia, the UAE, Comoros and Chile. The latest measures extend beyond individually designated tonnage, banning the provision of services to oil and LNG tankers insured in Russia. Brussels has also widened the criteria for blacklisting vessels to include ships delivering oil and petroleum products into Russia, expanding a sanctions regime that has largely focused on the country’s seaborne exports. Restrictions have also been extended to Russian energy infrastructure, including the Bukhta Sever and Petersburg oil terminals and the Moscow and Omsk refineries. The growing sanctions exposure comes on top of an increasingly challenging security environment for shipowners. Clarksons recorded nearly 500 vessels attacked and damaged worldwide this year, representing around 1% of global shipping tonnage. Adis Ajdin December 24, 2026 0 1,409 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "Despite successive rounds of restrictions, blacklisted tonnage continues to play a significant role in international oil trades.",
-        "That was down six percentage points on the previous week, even as estimated loadings jumped 68% over the same period.",
-        "The EU’s 22nd sanctions package, adopted on December 17, also targeted five shipping companies, five shipmasters and two insurers involved in shadow fleet operations across Russia, the UAE, Comoros and Chile."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-5EEF15FCDD",
-      "title": "Cuba-bound shipping faces mounting US enforcement risks",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/",
-      "publishedAt": "2026-12-23T20:40:17Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Panama Canal & Caribbean",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "container",
-        "panama"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://splash247.com/wp-content/uploads/2023/04/Mariel-Container-Terminal-TCM-Cuba-300x180.jpg",
-      "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the widening scope of US enforcement...",
-      "body": "Americas Operations Cuba-bound shipping faces mounting US enforcement risks Adis Ajdin December 24, 2026 0 649 1 minute read TCM TCM Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the widening scope of US enforcement activity beyond conventional oil tanker operations to include containerised fuel shipments. Ambrey director of risk analytics Robert Peters noted that while the immediate threat to merchant shipping transiting the wider Caribbean remained limited, vessels engaged in Cuban trade faced greater risks. The company warned that any escalation in hostilities could lead to temporary restrictions on navigation and disruption to commercial shipping operations. Washington has progressively tightened restrictions on Cuba’s maritime supply chains this year, targeting companies and vessels involved in supplying the island with fuel. In November, the US blacklisted five Cuban tankers alongside companies in Cyprus, Panama and Havana involved in their management. The US Treasury also extended its sanctions authority to foreign businesses operating in Cuba’s maritime sector, increasing the compliance burden on international shipping companies. Subsequent Treasury guidance clarified that the measures did not automatically blacklist all businesses operating in the sector and that authorised humanitarian and agricultural trades could continue. Tags Cuba United States Adis Ajdin December 24, 2026 0 649 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "In its latest risk assessment, the UK-based outfit highlighted the widening scope of US enforcement activity beyond conventional oil tanker operations to include containerised fuel shipments.",
-        "Ambrey director of risk analytics Robert Peters noted that while the immediate threat to merchant shipping transiting the wider Caribbean remained limited, vessels engaged in Cuban trade faced greater risks.",
-        "The company warned that any escalation in hostilities could lead to temporary restrictions on navigation and disruption to commercial shipping operations."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-C658A65E68",
-      "title": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/abu-dhabi-investor-swoops-for-control-of-gulf-energy-maritime/",
-      "publishedAt": "2026-12-23T20:37:31Z",
-      "category": "Shipping & Tankers",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Singapore & Malacca Strait",
-        "Japan & Korea"
-      ],
-      "tags": [
-        "tanker"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Gulf-Energy-Maritime-300x180.jpg",
-      "summary": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker specialist, is expected to close towards...",
-      "body": "Middle East Tankers Abu Dhabi investor swoops for control of Gulf Energy Maritime Adis Ajdin December 24, 2026 0 1,016 1 minute read Gulf Energy Maritime Gulf Energy Maritime Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker specialist, is expected to close towards the end of the first quarter of 2027, subject to regulatory approvals. Financial terms for the majority stake have not been disclosed. EXG, led by executive chairman Mohamed Juma Al Shamsi, will steer GEM’s strategic expansion, with the tanker owner retaining its existing management team under chief executive Dereck Wate. The Dubai outfit operates 18 tankers, comprising five LR1s and 13 chemical and product carriers, with another 10 vessels listed on its orderbook. The company is targeting a fleet of 28 ships by 2029. The ownership shake-up follows a significant newbuilding drive at GEM, which earlier this year commissioned six 50,000 dwt product tankers at HD Hyundai’s shipbuilding facilities in South Korea and Vietnam in a deal worth around $300m. In November, shipbuilding sources identified GEM behind a package of up to four 74,000 dwt LR1 tankers at South Korea’s K Shipbuilding, valued at around $264m if all options are exercised. GEM was established in 2004 as a joint venture between Dubai’s Emirates National Oil Company, Abu Dhabi’s former International Petroleum Investment Company, Oman Oil Company and France’s Thales. EXG, which invests across energy, maritime and trade infrastructure in the Middle East, Asia and Africa, has signalled further investments in energy shipping. Tags UAE Adis Ajdin December 24, 2026 0 1,016 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker specialist, is expected to close towards the end of the first quarter of 2027, subject to regulatory approvals.",
-        "Financial terms for the majority stake have not been disclosed.",
-        "EXG, led by executive chairman Mohamed Juma Al Shamsi, will steer GEM’s strategic expansion, with the tanker owner retaining its existing management team under chief executive Dereck Wate."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-10D1FC31B1",
-      "title": "Great Eastern steps up tanker expansion with MR newbuild pair",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair/",
-      "publishedAt": "2026-12-23T20:31:18Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med",
-        "Singapore & Malacca Strait",
-        "India & Indian Ocean"
-      ],
-      "tags": [
-        "tanker",
-        "lpg",
-        "suez",
-        "shipyard"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping-300x180.jpg",
-      "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard. The...",
-      "body": "Asia Tankers Great Eastern steps up tanker expansion with MR newbuild pair Adis Ajdin December 24, 2026 0 996 1 minute read Great Eastern Shipping Great Eastern Shipping India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard. The ships are due in 2030, with Great Eastern planning to fund the acquisitions from internal resources. No price has been disclosed. The deal marks a further shift towards newbuilding tonnage for the Indian owner following a particularly busy year in the secondhand market. In September, Great Eastern contracted to acquire a 157,000 dwt suezmax newbuilding scheduled to join its fleet between October 2028 and March 2029. The latest investment comes just days after the company struck separate deals to buy a 2013-built MR and offload its 2007-built Jag Pushpa , with both transactions expected to be completed in the first quarter of next year. Great Eastern’s secondhand tanker spending this year has also included the $35.5m acquisition of the MR Ardmore Engineer and a $72m deal for the LR2 Seriana . The company currently owns 43 vessels totalling 3.46m dwt, comprising 16 product tankers, five crude carriers, five LPG carriers and 17 bulkers. Tags India Adis Ajdin December 24, 2026 0 996 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard.",
-        "The ships are due in 2030, with Great Eastern planning to fund the acquisitions from internal resources.",
-        "The deal marks a further shift towards newbuilding tonnage for the Indian owner following a particularly busy year in the secondhand market."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-E5062191A2",
-      "title": "Seong Ho ups chemical tanker order at SK Oceanplant",
-      "source": "Splash247",
-      "sourceIcon": "🌊",
-      "sourceRegion": "Singapore / Global",
-      "url": "https://splash247.com/seong-ho-ups-chemical-tanker-order-at-sk-oceanplant/",
-      "publishedAt": "2026-12-23T20:28:21Z",
-      "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "Japan & Korea",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "tanker",
-        "port",
-        "shipyard"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Seong-Ho-Shipping-chemical-tanker-300x180.jpg",
-      "summary": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lifted the value of its contract with the...",
-      "body": "Asia Shipyards Tankers Seong Ho ups chemical tanker order at SK Oceanplant Adis Ajdin December 24, 2026 0 612 1 minute read Seong Ho Shipping Seong Ho Shipping South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lifted the value of its contract with the Busan-based owner from KRW71.8bn to KRW107.7bn ($74.8m), based on the exchange rate at the time of the original agreement. Seong Ho commissioned the first two ships in July, with the latest addition extending the construction programme through to the end of June 2029. The 119.5-m-long newbuildings feature stainless steel cargo tanks designed for chemical and petroleum product transportation. Established in 1965, Seong Ho specialises in regional chemical and product tanker trades, operating vessels ranging from 5,000 dwt to 14,000 dwt across Northeast and Southeast Asia. South Korean maritime employment records list nine chemical tankers under the company’s management. The order strengthens SK Oceanplant’s commercial shipbuilding business, which includes smaller specialised tankers alongside its more recent push into larger merchant tonnage. Tags South Korea Adis Ajdin December 24, 2026 0 612 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
-      "takeaways": [
-        "Seong Ho commissioned the first two ships in July, with the latest addition extending the construction programme through to the end of June 2029.",
-        "The 119.5-m-long newbuildings feature stainless steel cargo tanks designed for chemical and petroleum product transportation.",
-        "Established in 1965, Seong Ho specialises in regional chemical and product tanker trades, operating vessels ranging from 5,000 dwt to 14,000 dwt across Northeast and Southeast Asia."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
       "id": "SN-284D0CA730",
       "title": "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020",
       "source": "MarineLink",
@@ -1622,40 +1306,6 @@
       ],
       "readingMinutes": 4,
       "readMinutes": 4
-    },
-    {
-      "id": "SN-A78F1B3991",
-      "title": "AURELIA Clean Sailing Joins GAMMA Consortium",
-      "source": "MarineLink",
-      "sourceIcon": "🧭",
-      "sourceRegion": "USA / Maritime Tech",
-      "url": "https://www.marinelink.com/news/aurelia-clean-sailing-joins-gamma-545321",
-      "publishedAt": "2026-12-23T15:30:53Z",
-      "category": "Weather & Cyclones",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med"
-      ],
-      "tags": [
-        "port",
-        "safety",
-        "imo"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://images.marinelink.com/images/maritime/w150/aurelia-clean-sailing-175827.jpeg",
-      "summary": "AURELIA Clean Sailing has joined the GAMMA consortium. This marks the first AURELIA Clean Sailing vessel linked with blue charters will serve as the demonstration platform to test and validate advanced fuel conversion technologies in real commercial…",
-      "body": "AURELIA Clean Sailing Joins GAMMA Consortium Maritime Activity Reports, Inc. December 23, 2026 © AURELIA Clean Sailing AURELIA Clean Sailing has joined the GAMMA consortium. This marks the first AURELIA Clean Sailing vessel linked with blue charters will serve as the demonstration platform to test and validate advanced fuel conversion technologies in real commercial operations. AURELIA Clean Sailing enters the GAMMA project to lead the demonstration phase, integrating the fuel systems on board one of our vessels operating in the Mediterranean Sea. Participation in this EU-backed initiative strengthens the vessel’s long-term positioning under evolving IMO and EU regulatory frameworks while providing tangible proof of technology performance for future fleet decisions. The GAMMA project represents a step towards decarbonizing the maritime industry through the integration of advanced fuel processing and clean energy technologies. This USD$18.1 million (€17 million) project, funded by the European Union, tests both methanol and ammonia as hydrogen carriers on board a vessel in the Mediterranean Sea. At the heart of this concept lies a fuel pathway, using stored ammonia and methanol as primary energy carriers. Ammonia is safely stored onboard and directed to an ammonia cracker, where it is converted into hydrogen-rich gas. In parallel, methanol is processed through a reformer, producing hydrogen through catalytic conversion. The generated hydrogen is then refined using two PSA purification units, ensuring the high purity required for optimal fuel cell performance. This clean hydrogen feeds the fuel cell modules, where electrochemical reactions generate up to 1 MW of clean electrical power. All components are seamlessly integrated within the vessel, balancing safety, efficiency and spatial optimisation. For owners, private equity sponsors and shipping lenders, the value of GAMMA lies in de-risking the energy transition at asset level. Successful demonstration of these systems supports residual value protection, improves CII and GHG intensity trajectories, and creates a clearer pathway for future financing and charter attractiveness under tightening regulatory and counterparty requirements.",
-      "takeaways": [
-        "AURELIA Clean Sailing Joins GAMMA Consortium Maritime Activity Reports, Inc.",
-        "December 23, 2026 © AURELIA Clean Sailing AURELIA Clean Sailing has joined the GAMMA consortium.",
-        "This marks the first AURELIA Clean Sailing vessel linked with blue charters will serve as the demonstration platform to test and validate advanced fuel conversion technologies in real commercial operations."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
     },
     {
       "id": "SN-E905EDB953",
@@ -1954,6 +1604,144 @@
       ],
       "readingMinutes": 2,
       "readMinutes": 2
+    },
+    {
+      "id": "SN-60735AE578",
+      "title": "UP-NS rail merger could squeeze transpac box backhauls, senator warns",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/containers/up-ns-rail-merger-could-squeeze-transpac-box-backhauls-senator-warns",
+      "publishedAt": "2026-12-23T02:41:56Z",
+      "category": "Ports & Terminals",
+      "region": "US West Coast & Pacific",
+      "regions": [
+        "US West Coast & Pacific"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        33.73,
+        -118.26
+      ],
+      "navarea": "XII",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt05abf61fc6e8068a/6b2b3678d3399ac5eef2adca/114D_Photo_4_NS_204_Cramerton_NC_RT.jpg?width=720&quality=80&disable=upscale",
+      "summary": "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
+      "body": "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
+      "takeaways": [
+        "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
+        "Operational Area: US West Coast & Pacific.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-939564DDE5",
+      "title": "Record ship attacks, net zero stalled - Maritime in Minutes December in Review",
+      "source": "Seatrade Maritime",
+      "sourceIcon": "🚢",
+      "sourceRegion": "UK / Global",
+      "url": "https://www.seatrade-maritime.com/security/record-ship-attacks-net-zero-stalled-maritime-in-minutes-december-in-review",
+      "publishedAt": "2026-12-23T01:58:59Z",
+      "category": "Shipping & Tankers",
+      "region": "Global Maritime",
+      "regions": [
+        "Global Maritime"
+      ],
+      "tags": [
+        "shipping",
+        "global"
+      ],
+      "coords": [
+        25.0,
+        -40.0
+      ],
+      "navarea": "GLOBAL",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltef31229a18ff1ed6/6b2b2d3e797a1237f1f09f00/Maritime-in-Minutes-2026-Dec-article.jpeg?width=720&quality=80&disable=upscale",
+      "summary": "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
+      "body": "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
+      "takeaways": [
+        "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
+        "Operational Area: Global Maritime.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-45D8623C81",
+      "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/",
+      "publishedAt": "2026-12-22T22:19:27Z",
+      "category": "Ports & Terminals",
+      "region": "US Gulf & Port of Houston",
+      "regions": [
+        "US Gulf & Port of Houston",
+        "US East Coast & New York",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port"
+      ],
+      "coords": [
+        29.35,
+        -94.78
+      ],
+      "navarea": "IV",
+      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
+      "summary": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of...",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network An oil and gas drilling platform stands offshore in the Gulf of Mexico in Dauphin Island, Alabama, U.S., October 5, 2013. REUTERS/Steve Nesius/File Photo The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of decommissioning aging offshore infrastructure. The Department of the Interior estimates the changes will reduce supplemental financial assurance requirements by approximately $6.2 billion, or 89%, compared with full implementation of the 2024 rule, saving offshore operators an estimated $508 million annually in premiums. The new rule , announced by the Marine Minerals Administration, lowers credit rating thresholds, allows regulators to consider the financial strength of previous leaseholders that remain liable for decommissioning, and reduces the cost estimates used to calculate bonding requirements. The administration says the changes will reduce regulatory burdens and encourage investment in domestic offshore energy production. The move follows the Trump administration’s May 2025 announcement that it would revisit the bonding requirements . The original rule, finalized in April 2024 , sought to ensure offshore operators had sufficient financial resources to plug wells and remove platforms, pipelines and other infrastructure. Ocean conservation group Oceana criticized the rollback, warning that it could leave taxpayers responsible for billions of dollars in cleanup costs. “Oil and gas companies pollute our oceans by abandoning infrastructure, including thousands of pipelines and wells, leaving taxpayers to unfairly pay to remove them,” said Joseph Gordon, campaign manager at Oceana. “Taxpayers shouldn’t be left to foot the multi-billion-dollar bill to clean up the trail of destruction left behind.” While the new rule does not eliminate companies’ legal obligations to decommission offshore infrastructure, it significantly reduces the financial guarantees available to the government should those companies become insolvent. The final rule is scheduled for publication in the Federal Register on December 23 and will take effect 60 days later. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! The Metals Company said Tuesday that NOAA has certified its application to explore and commercially recover mineral-rich nodules from the Pacific seabed, moving the project into environmental review. The decision... New York and seven other states sued the Trump administration Monday over a $1.1 billion agreement to cancel RWE’s Community Offshore Wind lease, expanding the legal challenge to Washington’s strategy... The Trump administration on Thursday completed the first-ever U.S. offshore critical minerals lease auction, drawing $6 million in high bids for more than 31.5 million acres of seabed off American... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Join the leading maritime news network An oil and gas drilling platform stands offshore in the Gulf of Mexico in Dauphin Island, Alabama, U.S., October 5, 2013.",
+        "The administration says the changes will reduce regulatory burdens and encourage investment in domestic offshore energy production."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-1CB5B3D484",
+      "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+      "source": "gCaptain",
+      "sourceIcon": "⚓",
+      "sourceRegion": "USA / Global",
+      "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+      "publishedAt": "2026-12-22T21:26:10Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Panama Canal & Caribbean",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "tanker",
+        "lng",
+        "container",
+        "port",
+        "hormuz"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
+      "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
+      "body": "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe. Join the leading maritime news network A still from U.S. Central Command footage shows a strike on the Panama-flagged merchant vessel Ken G in the Gulf of Oman on December 22, 2026, during enforcement of the U.S. naval blockade of Iran. Image courtesy of CENTCOM. U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S. naval blockade of Iran. U.S. Central Command (CENTCOM) said a U.S. military aircraft struck the Ken G , fully disabling the vessel’s propulsion without harming its crew. The vessel had previously departed the Iranian port of Bandar Abbas and made multiple attempts to evade U.S. forces, according to CENTCOM. CENTCOM said the ship had already been intercepted for attempting to violate the blockade and escorted into the Gulf of Oman before again attempting to flee regional waters. The Ken G marks the eighth commercial vessel disabled by U.S. forces since July, when Washington reinstated its naval blockade of Iran. CENTCOM said its forces have also redirected 175 commercial vessels attempting to run the blockade. U.S. forces disabled a commercial vessel in the Gulf of Oman, Dec. 22, after the ship’s crew repeatedly attempted to violate the naval blockade against Iran. A U.S. military aircraft disabled Panama-flagged M/V Ken G with precision munitions, fully disabling the ship's propulsion… pic.twitter.com/c16FFHhSer The incident marks at least the third publicly reported U.S. strike on a Panama-flagged merchant vessel during the current phase of blockade enforcement, following similar incidents involving the containership Vela Nova in August and the cargo ship Ocean Molica in October. The latest U.S. strike comes amid a broader escalation in attacks on commercial shipping across the Persian Gulf, Strait of Hormuz and Gulf of Oman as the war with Iran approaches its tenth month. CENTCOM reiterated its warning to mariners operating in regional waters to comply with blockade warnings issued by American forces. Sign up for gCaptain’s newsletter and never miss an update Essential maritime and offshore news, insights, and updates delivered daily straight to your inbox Dive into a sea of curated content with our weekly ‘Dispatch’ email. Your personal maritime briefing awaits! From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime... Foreign-flagged vessels have transported more than 100 million barrels of energy and fertilizer products between U.S. ports under the Trump administration’s emergency Jones Act waiver, according to a new analysis... A fresh wave of attacks on commercial shipping across the Middle East has seen seven vessels reported struck since Sunday, including an LNG tanker off the United Arab Emirates and... Subscribe to gCaptain Daily and stay informed with the latest global maritime and offshore news Stay informed with the latest maritime and offshore news, delivered daily straight to your inbox Stay informed with the latest maritime and offshore news, delivered straight to your inbox For general inquiries and to contact us, please email: [email protected] To submit a story idea or contact our editors, please email: [email protected] For advertising opportunities contact Email: [email protected] Phone: +1.805.704.2536. Essential news coupled with the finest maritime content sourced from across the globe.",
+      "takeaways": [
+        "Advertise Forum Jobs Subscribe Grab a Seat at the Captain’s Table Essential news coupled with the finest maritime content sourced from across the globe.",
+        "Join the leading maritime news network A still from U.S.",
+        "Central Command footage shows a strike on the Panama-flagged merchant vessel Ken G in the Gulf of Oman on December 22, 2026, during enforcement of the U.S."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
     }
   ]
 }
