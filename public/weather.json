@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "0400 UTC",
-  "lastSyncUtc": "2026-12-26T04:48:44.568361+00:00",
+  "synopticCycle": "1100 UTC",
+  "lastSyncUtc": "2026-12-26T11:28:37.308561+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,58 +9,58 @@
       "shortName": "96S",
       "category": "Tropical Disturbance (Active Invest)",
       "center": [
-        -11.6,
-        143.5
+        -11.4,
+        144.5
       ],
       "centralPressure": 1002,
-      "maxWinds": 30,
-      "gusts": 39,
-      "movement": "NNW at 2 kts",
+      "maxWinds": 25,
+      "gusts": 32,
+      "movement": "SSE at 6 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -11.2,
-            143.4
+            -12.5,
+            144.9
           ],
-          "winds": 35,
+          "winds": 30,
           "radiusNm": 45
         },
         {
           "tau": 24,
           "coords": [
-            -11.4,
-            144.2
+            -12.9,
+            145.2
           ],
-          "winds": 40,
+          "winds": 35,
           "radiusNm": 60
         },
         {
           "tau": 36,
           "coords": [
-            -11.6,
-            145.1
+            -13.6,
+            145.4
           ],
-          "winds": 45,
+          "winds": 40,
           "radiusNm": 75
         },
         {
           "tau": 48,
           "coords": [
-            -11.9,
-            145.8
+            -14.4,
+            145.2
           ],
-          "winds": 50,
+          "winds": 45,
           "radiusNm": 90
         },
         {
           "tau": 60,
           "coords": [
-            -12.6,
-            146.1
+            -14.6,
+            144.6
           ],
-          "winds": 55,
+          "winds": 50,
           "radiusNm": 105
         }
       ]
@@ -89,19 +89,7 @@
       "radiusNm": 300,
       "waveHeight": 2.5,
       "swellPeriod": 10,
-      "swellDir": "SW"
-    },
-    {
-      "id": "WS1",
-      "name": "96S Cyclonic Wave Field",
-      "center": [
-        -11.6,
-        143.5
-      ],
-      "radiusNm": 150,
-      "waveHeight": 2.5,
-      "swellPeriod": 3,
-      "swellDir": "SSE"
+      "swellDir": "WSW"
     }
   ],
   "pressureCenters": [
@@ -110,8 +98,8 @@
       "value": 1002,
       "name": "Invest 96S Core Low",
       "coords": [
-        -11.6,
-        143.5
+        -11.4,
+        144.5
       ]
     },
     {
@@ -145,12 +133,12 @@
   "windVectors": [
     {
       "coords": [
-        -11.3,
-        143.8
+        -11.1,
+        144.8
       ],
       "dir": 200,
-      "speed": 30,
-      "label": "30 kts (96S)"
+      "speed": 25,
+      "label": "25 kts (96S)"
     }
   ]
 }
