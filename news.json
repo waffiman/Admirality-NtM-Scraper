@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T11:28:38Z",
-  "generatedAt": "2026-12-26T11:28:38Z",
+  "updatedAt": "2026-12-26T17:25:01Z",
+  "generatedAt": "2026-12-26T17:25:01Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,72 @@
   ],
   "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-E005BF1261",
+      "title": "SOGESTER reports up to 15% cargo turnover growth after terminal digitalisation",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/sogester-reports-up-to-15-cargo-turnover-growth-after-terminal-digitalisation/",
+      "publishedAt": "2026-12-26T16:00:54Z",
+      "category": "Weather & Cyclones",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/CABINDA-300x169.jpg",
+      "summary": "Angolan terminal operator SOGESTER has reported an increase of up to 15% in cargo turnover following the deployment of the Solvo.TOS terminal operating system at its multipurpose terminals in Soyo and Cabinda. The project was implemented in cooperation with Netherlands-based technology provider Solvo Europe B.V.,...",
+      "body": "Angolan terminal operator SOGESTER has reported an increase of up to 15% in cargo turnover following the deployment of the Solvo.TOS terminal operating system at its multipurpose terminals in Soyo and Cabinda. The project was implemented in cooperation with Netherlands-based technology provider Solvo Europe B.V., following SOGESTER’s expansion into the two terminals under 20-year concessions in 2026. The operator extended its existing terminal operating system to both facilities, integrating container, general cargo and Ro-Ro operations, alongside passenger and baggage recordkeeping. Both terminals went live between May and July 2026, using SOGESTER’s existing server infrastructure in Luanda without requiring customised software development for the initial rollout. Measurable operational improvements According to the companies, the digitalisation project delivered the following results: Performance indicator Reported improvement Cargo turnover growth 5–15% Staff performance improvement 65–80% Reduction in fines and returns 50–65% Faster truck turnaround 20–30% Reduction in paper documentation 70–75% An internal assessment also found that approximately 95% of operational processes across the two terminals are now managed digitally. “By digitalising our operations, we are strengthening the competitiveness of our terminals and creating greater value for our customers and business partners,” said Frans Jol, CEO of SOGESTER. While Cabinda serves international shipping lines, Soyo supports coastal shipping and passenger transport. The project aims to strengthen the competitiveness of both facilities while allowing SOGESTER to expand its operations without developing separate IT infrastructure for each terminal.",
+      "takeaways": [
+        "Angolan terminal operator SOGESTER has reported an increase of up to 15% in cargo turnover following the deployment of the Solvo.TOS terminal operating system at its multipurpose terminals in Soyo and Cabinda.",
+        "The project was implemented in cooperation with Netherlands-based technology provider Solvo Europe B.V., following SOGESTER’s expansion into the two terminals under 20-year concessions in 2026.",
+        "The operator extended its existing terminal operating system to both facilities, integrating container, general cargo and Ro-Ro operations, alongside passenger and baggage recordkeeping."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-3EEB37D99B",
+      "title": "Explainer: Oman sets a new layer on its maritime strategy",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/explainer-oman-sets-a-new-layer-on-its-maritime-strategy/",
+      "publishedAt": "2026-12-26T13:00:52Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf"
+      ],
+      "tags": [
+        "hormuz"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2025/07/IMAGE_Yeoman-Bank-300x169.png",
+      "summary": "Bahrain’s ASRY is setting up on the Gulf of Oman. The deal is small on paper, but it suggests that industry is starting to follow the cargo out of the Strait of Hormuz.",
+      "body": "Bahrain’s ASRY is setting up on the Gulf of Oman. The deal is small on paper, but it suggests that industry is starting to follow the cargo out of the Strait of Hormuz. This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register",
+      "takeaways": [
+        "Bahrain’s ASRY is setting up on the Gulf of Oman.",
+        "The deal is small on paper, but it suggests that industry is starting to follow the cargo out of the Strait of Hormuz.",
+        "This content is locked Select a CN Premium Subscription Package To Unlock The Content!"
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-DE0BF9CF87",
       "title": "DHL Express doubles sustainable aviation fuel commitment with SAF One",
@@ -330,7 +396,9 @@
         "Japan & Korea"
       ],
       "tags": [
-        "tanker"
+        "tanker",
+        "port",
+        "bunker"
       ],
       "coords": [
         35.1,
@@ -339,81 +407,14 @@
       "navarea": "XI",
       "image": "https://images.marinelink.com/images/maritime/w150/illustration-yellow-boat-adobe-stock-175851.jpeg",
       "summary": "Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked.Here are the details:The tankers' collision, at 4:20 a.m.",
-      "body": "Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked.Here are the details:The tankers' collision, at 4:20 a.m.",
+      "body": "South Korea Battles Oil Spill After Two Tankers Collide Maritime Activity Reports, Inc. December 25, 2026 Illustration © Yellow Boat / Adobe Stock Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked. Here are the details: The tankers' collision, at 4:20 a.m. (1920 GMT Thursday), tore a 3.5-metre by 2.5-metre (11-foot by 8-foot) hole in a 7,333-ton oil products tanker, which will be difficult to plug immediately, the coast guard said. The ruptured tank held an estimated 648,000 litres (4,076 barrels) of bunker C, a heavy fuel oil. A thin slick has formed near the collision site off Jindo county in the southwest of the Korean peninsula, Yonhap news agency said. More than 20 vessels and two aircraft were responding as winds reached 16 metres per second (52.5 feet per second) and waves rose as high as three metres (9.8 feet), Yonhap said. President Lee Jae Myung ordered officials to mobilise all available resources, protect response crews and alert fishermen. No casualties were reported among the 35 crew aboard the products tanker and the other vessel, a chemical tanker. (Reuters - Reporting by Joyce LeeEditing by Shri Navaratnam)",
       "takeaways": [
-        "Operational Area: Japan & Korea.",
-        "Watchkeepers transiting affected waters should cross-check active NAVAREA & UKMTO advisories on SetChart."
+        "South Korea Battles Oil Spill After Two Tankers Collide Maritime Activity Reports, Inc.",
+        "Here are the details: The tankers' collision, at 4:20 a.m.",
+        "(1920 GMT Thursday), tore a 3.5-metre by 2.5-metre (11-foot by 8-foot) hole in a 7,333-ton oil products tanker, which will be difficult to plug immediately, the coast guard said."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
-    },
-    {
-      "id": "SN-D1E2A00E06",
-      "title": "MSC warns of unauthorized cargo release risks in Ghana",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/msc-warns-of-unauthorized-cargo-release-risks-in-ghana/",
-      "publishedAt": "2026-12-25T11:20:30Z",
-      "category": "Ports & Terminals",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://container-news.com/wp-content/uploads/2026/09/1-300x200.jpeg",
-      "summary": "MSC has issued a warning to exporters shipping cargo to Ghana following the introduction of interim measures by the country’s Ministry of Finance aimed at easing port congestion. According to MSC, the measures, issued under reference MOF/RPD/RAU/CCP.D1/10/26, prevent shipping lines from releasing delivery orders...",
-      "body": "MSC has issued a warning to exporters shipping cargo to Ghana following the introduction of interim measures by the country’s Ministry of Finance aimed at easing port congestion. According to MSC, the measures, issued under reference MOF/RPD/RAU/CCP.D1/10/26, prevent shipping lines from releasing delivery orders through Ghana’s Integrated Customs Management System (ICUMS). Consequently, terminals may release cargo based solely on customs clearance, without requiring an Original Bill of Lading (OBL) or a valid Delivery Order issued by MSC. The carrier warned that the revised procedures could result in cargo being handed over to unauthorized parties without its knowledge or before exporters have received full payment. MSC has advised exporters to review all shipments destined for Ghana, including cargo already in transit, secure outstanding payments and reassess payment and documentary arrangements with buyers and banks. The carrier has also stated that it will not accept liability for cargo released without its authorization and reserves its contractual and legal rights regarding outstanding charges. Different assessments from shipping lines The warning follows an advisory issued by Ocean Network Express (ONE), reported by Container News on 16 December. At the time, ONE stated that terminal-level cargo release procedures remained unchanged and that valid Delivery Orders issued by shipping lines were still required. MSC’s latest announcement presents a different assessment of the situation, raising concerns over cargo ownership protection and payment security for exporters. MSC continues to engage with the relevant authorities to seek a resolution and will provide further updates as developments emerge.",
-      "takeaways": [
-        "MSC has issued a warning to exporters shipping cargo to Ghana following the introduction of interim measures by the country’s Ministry of Finance aimed at easing port congestion.",
-        "According to MSC, the measures, issued under reference MOF/RPD/RAU/CCP.D1/10/26, prevent shipping lines from releasing delivery orders through Ghana’s Integrated Customs Management System (ICUMS).",
-        "Consequently, terminals may release cargo based solely on customs clearance, without requiring an Original Bill of Lading (OBL) or a valid Delivery Order issued by MSC."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-DAC04AC751",
-      "title": "Maersk revises Rhine low water surcharges amid renewed barge transport concerns",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/maersk-revises-rhine-low-water-surcharges-amid-renewed-barge-transport-concerns/",
-      "publishedAt": "2026-12-25T09:15:28Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Singapore & Malacca Strait",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/08/nyr5ny-300x168.png",
-      "summary": "Maersk has revised its Low Water Surcharges (LWS) for container transportation along the Rhine River as unexpectedly low water levels continue to affect inland logistics operations. The carrier warned that further deterioration in navigational conditions could make barge transportation operationally unfeasible. Draft...",
-      "body": "Maersk has revised its Low Water Surcharges (LWS) for container transportation along the Rhine River as unexpectedly low water levels continue to affect inland logistics operations. The carrier warned that further deterioration in navigational conditions could make barge transportation operationally unfeasible. Draft restrictions are affecting vessels passing the Kaub measuring point, where low water conditions begin at 1.50 metres or below. Other locations may also experience operational disruptions. Maersk will no longer guarantee cargo loading when water levels fall below 81 cm at Kaub or 181 cm at Duisburg-Ruhrort. The revised surcharges apply exclusively to laden containers and will remain valid until further notice. Duisburg-Ruhrort low water surcharges Water level below 20-foot 40-foot 45-foot 3.00 m €25 €35 €45 2.71 m €40 €55 €75 2.51 m €65 €90 €130 2.26 m €95 €120 €160 2.01 m €125 €150 €205 1.81 m €235 €275 €365 1.71 m €295 €360 €480 1.61 m €385 €465 €675 1.51 m €495 €595 €790 1.41 m €725 €830 €1,185 1.31 m €850 €950 €1,325 Kaub low water surcharges Water level below 20-foot 40-foot 45-foot 1.51 m €50 €60 €85 1.31 m €65 €85 €120 1.11 m €85 €100 €145 1.01 m €105 €160 €220 0.91 m €135 €180 €225 0.81 m €370 €455 €605 0.71 m €425 €510 €605 0.61 m €570 €670 €870 0.51 m €1,065 €1,195 €1,585 0.41 m €1,125 €1,330 €1,570 0.31 m €1,250 €1,330 €1,650 0.21 m €1,400 €1,400 €1,750 Transportation cannot be guaranteed when water levels at Kaub fall below 41 cm. Alternative arrangements through Frankenbach may be available upon request, subject to availability and mutual agreement. Cologne low water surcharges Water level 20-foot 40-foot 45-foot Below 1.95 m €50 €65 €100 Below 1.76 m €75 €100 €150 Below 1.46 m €85 €120 €180 1.26–1.06 m €130 €150 €225 Below 1.06 m €310 €310 €410 Below 0.96 m €480 €480 €635 Below 0.86 m €480 €480 €635 Below 0.81 m €625 €625 €836 Transportation cannot be guaranteed when water levels at Cologne fall below 1.06 metres. Significant reductions at Duisburg-Ruhrort Compared with the previous tariffs reported by Container News on 8 October, Maersk has substantially reduced several surcharges applicable under severe low water conditions at Duisburg-Ruhrort. However, selected surcharge levels at Kaub have increased. Measuring point and threshold Container Previous Revised Change Duisburg below 1.41 m 20-foot €1,250 €725 −42.0% Duisburg below 1.41 m 40-foot €1,490 €830 −44.3% Duisburg below 1.31 m 40-foot €1,560 €950 −39.1% Kaub below 0.51 m 20-foot €885 €1,065 +20.3% Kaub below 0.51 m 40-foot €1,060 €1,195 +12.7% Kaub below 0.21 m 45-foot €2,045 €1,750 −14.4% The published Cologne surcharge levels remain unchanged across comparable water-level thresholds. Application of surcharges The applicable charges will be determined using water-level measurements published through Germany’s Electronic Waterways Information System (ELWIS). For export shipments, Maersk will use the barge departure date from the inland terminal. For imports, the applicable date will be the barge departure from the deep-sea terminal. The carrier said the additional costs incurred from barge operators will be passed directly to customers. Maersk will continue managing affected cargo flows as uncertainty remains over the severity and duration of the low water conditions.",
-      "takeaways": [
-        "Maersk has revised its Low Water Surcharges (LWS) for container transportation along the Rhine River as unexpectedly low water levels continue to affect inland logistics operations.",
-        "The carrier warned that further deterioration in navigational conditions could make barge transportation operationally unfeasible.",
-        "Draft restrictions are affecting vessels passing the Kaub measuring point, where low water conditions begin at 1.50 metres or below."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
     },
     {
       "id": "SN-9628A2524E",
@@ -426,11 +427,14 @@
       "category": "Geopolitics & Chokepoints",
       "region": "Strait of Hormuz & Persian Gulf",
       "regions": [
-        "Strait of Hormuz & Persian Gulf"
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "US Gulf & Port of Houston"
       ],
       "tags": [
-        "geopolitics",
-        "strait"
+        "tanker",
+        "port",
+        "hormuz"
       ],
       "coords": [
         26.56,
@@ -439,10 +443,11 @@
       "navarea": "IX",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockquality-stock-arts-175848.jpeg",
       "summary": "Oil eased on Thursday after US President Donald Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to Middle East supply, though the market remained on track for gains of at least 40% this year.Brent futures were down 12 cents…",
-      "body": "Oil eased on Thursday after US President Donald Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to Middle East supply, though the market remained on track for gains of at least 40% this year.Brent futures were down 12 cents…",
+      "body": "Oil Prices Slip Further as Trump Turns Down Military Action Against Iran Maritime Activity Reports, Inc. December 24, 2026 © Adobe Stock/Quality Stock Arts Oil eased on Thursday after US President Donald Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to Middle East supply, though the market remained on track for gains of at least 40% this year. Brent futures were down 12 cents, or 0.1%, to $90.53 a barrel at 11:24 a.m. ET (1624 GMT), while US West Texas Intermediate futures fell 41 cents, or 0.5%, to $80.88. Both benchmarks dropped more than 3% on Wednesday. The contracts will not trade on Friday for the Christmas holiday. For the year, Brent is set to rise 48%, while WTI is on track to gain 40%. \"Oil prices are unwinding some of the geopolitical risk premium accrued this week following Trump's dismissal of imminent military action against Iran,\" Energy Aspects analyst Richard Price said. \"Yet latent supply risks remain, with Houthis claiming more attacks on Saudi energy infrastructure today and shipping attacks around Hormuz continuing.\" Trump said on Tuesday the US had no \"immediate plan\" for new action on Iran after discussing the topic with visiting Israeli Prime Minister Gadi Eisenkot. Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations agency said on Thursday. The Iran-aligned Houthis said they had attacked the port of Jazan in southwest Saudi Arabia, the Uthmaniyah gas plant in the east of the kingdom and facilities of oil major Saudi Aramco in Riyadh. \"The market is increasingly paying attention to the actual impact of these attacks on global oil supplies. This could make it difficult for oil price rallies driven by geopolitical tensions to last long if oil production and exports are not significantly disrupted,\" said XS.com analyst Linh Tran. Excess supply expectations have pressured prices in recent months, as Middle East Gulf exports nearly recovered to pre-war levels. Adding to pressure on prices, US crude inventories rose by 828,000 barrels to 423.3 million barrels in the week ended December 18, government data showed on Wednesday, against analysts' expectations for a 764,000-barrel draw. \"In the short term, with attacks on energy infrastructure continuing ... I believe it is still too early to expect oil prices to enter a deep and prolonged decline,\" Tran said. (Reuters)",
       "takeaways": [
-        "Operational Area: Strait of Hormuz & Persian Gulf.",
-        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
+        "Oil Prices Slip Further as Trump Turns Down Military Action Against Iran Maritime Activity Reports, Inc.",
+        "Brent futures were down 12 cents, or 0.1%, to $90.53 a barrel at 11:24 a.m.",
+        "ET (1624 GMT), while US West Texas Intermediate futures fell 41 cents, or 0.5%, to $80.88."
       ],
       "readingMinutes": 2,
       "readMinutes": 2

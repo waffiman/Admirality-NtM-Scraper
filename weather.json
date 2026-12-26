@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "1100 UTC",
-  "lastSyncUtc": "2026-12-26T11:28:37.308561+00:00",
+  "synopticCycle": "1700 UTC",
+  "lastSyncUtc": "2026-12-26T17:24:59.526854+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,20 +9,20 @@
       "shortName": "96S",
       "category": "Tropical Disturbance (Active Invest)",
       "center": [
-        -11.4,
-        144.5
+        -11.9,
+        145.5
       ],
-      "centralPressure": 1002,
+      "centralPressure": 1005,
       "maxWinds": 25,
       "gusts": 32,
-      "movement": "SSE at 6 kts",
+      "movement": "SSE at 4 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -12.5,
-            144.9
+            -12.6,
+            145.9
           ],
           "winds": 30,
           "radiusNm": 45
@@ -30,8 +30,8 @@
         {
           "tau": 24,
           "coords": [
-            -12.9,
-            145.2
+            -13.3,
+            146.0
           ],
           "winds": 35,
           "radiusNm": 60
@@ -39,8 +39,8 @@
         {
           "tau": 36,
           "coords": [
-            -13.6,
-            145.4
+            -14.0,
+            145.9
           ],
           "winds": 40,
           "radiusNm": 75
@@ -48,8 +48,8 @@
         {
           "tau": 48,
           "coords": [
-            -14.4,
-            145.2
+            -14.3,
+            145.7
           ],
           "winds": 45,
           "radiusNm": 90
@@ -57,8 +57,8 @@
         {
           "tau": 60,
           "coords": [
-            -14.6,
-            144.6
+            -14.7,
+            145.4
           ],
           "winds": 50,
           "radiusNm": 105
@@ -75,9 +75,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 6.4,
+      "waveHeight": 6.1,
       "swellPeriod": 11,
-      "swellDir": "WNW"
+      "swellDir": "W"
     },
     {
       "id": "W2",
@@ -95,11 +95,11 @@
   "pressureCenters": [
     {
       "type": "L",
-      "value": 1002,
+      "value": 1005,
       "name": "Invest 96S Core Low",
       "coords": [
-        -11.4,
-        144.5
+        -11.9,
+        145.5
       ]
     },
     {
@@ -133,8 +133,8 @@
   "windVectors": [
     {
       "coords": [
-        -11.1,
-        144.8
+        -11.6,
+        145.8
       ],
       "dir": 200,
       "speed": 25,
