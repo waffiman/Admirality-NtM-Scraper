@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "2100 UTC",
-  "lastSyncUtc": "2026-12-26T21:27:24.556089+00:00",
+  "synopticCycle": "0100 UTC",
+  "lastSyncUtc": "2026-12-27T01:14:08.095836+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -15,14 +15,14 @@
       "centralPressure": 1004,
       "maxWinds": 30,
       "gusts": 39,
-      "movement": "WNW at 4 kts",
+      "movement": "S at 4 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -12.3,
-            145.4
+            -13.3,
+            146.0
           ],
           "winds": 35,
           "radiusNm": 45
@@ -30,8 +30,8 @@
         {
           "tau": 24,
           "coords": [
-            -12.9,
-            145.5
+            -14.0,
+            145.7
           ],
           "winds": 40,
           "radiusNm": 60
@@ -39,8 +39,8 @@
         {
           "tau": 36,
           "coords": [
-            -13.3,
-            145.5
+            -14.4,
+            145.4
           ],
           "winds": 45,
           "radiusNm": 75
@@ -48,8 +48,8 @@
         {
           "tau": 48,
           "coords": [
-            -13.5,
-            145.1
+            -14.5,
+            144.9
           ],
           "winds": 50,
           "radiusNm": 90
@@ -57,7 +57,7 @@
         {
           "tau": 60,
           "coords": [
-            -13.7,
+            -14.6,
             144.5
           ],
           "winds": 55,
@@ -75,7 +75,7 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 5.7,
+      "waveHeight": 5.3,
       "swellPeriod": 10,
       "swellDir": "W"
     },
