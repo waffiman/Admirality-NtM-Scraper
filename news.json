@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T20:25:15Z",
-  "generatedAt": "2026-12-27T20:25:15Z",
+  "updatedAt": "2026-12-28T00:39:48Z",
+  "generatedAt": "2026-12-28T00:39:48Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,407 @@
   ],
   "totalArticles": 60,
   "articles": [
+    {
+      "id": "SN-1915D50802",
+      "title": "Global Ship Recycling Markets Remain Subdued Despite India’s Resilient Performance",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/global-ship-recycling-markets-remain-subdued-despite-indias-resilient-performance/",
+      "publishedAt": "2026-12-27T22:00:59Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "tanker",
+        "container",
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "summary": "Ship recycling markets across the Indian subcontinent and Türkiye presented a mixed picture, with India retaining positive momentum, while weak steel demand, economic pressures and limited purchasing capacity constrained activity elsewhere. In its latest weekly report, Best Oasis (www.best-oasis.com), a leading cash...",
+      "body": "Global Ship Recycling Markets Remain Subdued Despite India’s Resilient Performance in Hellenic Shipping News 28/12/2026 S hip recycling markets across the Indian subcontinent and Türkiye presented a mixed picture, with India retaining positive momentum, while weak steel demand, economic pressures and limited purchasing capacity constrained activity elsewhere. In its latest weekly report, Best Oasis (www.best-oasis.com), a leading cash buyer of ships said that “the Indian ship recycling market remains buoyant, with limited vessel availability over the past two weeks and buyers keen to acquire new assets. Vessel supply is expected to remain limited as tanker freight markets have rebounded amid the ongoing conflict, with freight rates likely to remain elevated until the conflict subsides. Following some fluctuations during the week, domestic 8 ANI steel plate prices have stabilised within the range of INR 40,000 to 42,000/MT (approximately USD 431 to 452/MT). Market reports suggest that another vessel has been sold to an EU-listed Indian ship recycling facility”. Meanwhile, “the Bangladeshi ship recycling market remains firm in terms of vessel prices, despite subdued domestic steel demand. Domestic steel plate prices have marginally declined from BDT 66,400 to BDT 66,200/MT. The anticipated seasonal recovery in construction activity and steel consumption has yet to materialise, with limited progress on announced infrastructure projects. Sluggish sales of recovered steel and slow capital recovery continue to restrict the purchasing capacity of local ship recyclers. The Pakistani ship recycling market remains largely unchanged, with domestic market conditions continuing to be depressed. Limited vessel availability continues to support prevailing recycling prices, although local recyclers struggle to maintain profit margins. Buying activity remains predominantly focused on container vessels, with recycling prices unchanged across all vessel categories. Finally, in Turkiye, both imported and domestic scrap markets remain subdued, with import prices declining by approximately USD 4/MT during the week. Domestic market sentiment remains bearish, with further downward pressure on steel prices anticipated in the near term. Despite weak market fundamentals, ship recycling prices remain unchanged, supported by the scarcity of available tonnage”, Best Oasis concluded. In a separate weekly report, shipbroker Intermodal added that “the major recycling hubs were largely subdued last week, besides Alang. India maintained a positive tone, while the rest of the recycling destinations held back by soft steel demand and wider economic and political headwinds. Alang sentiment remained positive. Domestic steel prices eased following the previous week’s rebound, a movement seen more as a price adjustment than a sign of weakening sentiment. The Indian Rupee appreciated against the USD. Candidates from dry bulk, tanker and offshore segments were circulated, including a sanctioned VLCC. On the policy side, while the formal adoption of the last revision of the EU List supports India’s standing, it doesn’t open the door for the wider sector, as any further approvals will rest on yard-specific inspections rather than any broader recognition. Chattogram was muted. Local steel demand was slow, with the seasonal pick-up in construction demand yet to materialize. Domestic steel prices edged up, tracking firmer imported scrap, rather than stronger sales. The Taka held steady against the USD. On the waterfront, a few candidates from offshore, tanker and dry bulk segments were circulated. Political uncertainty and security concerns upon former prime minister’s return are further weighing on the business outlook. Gadani continued to be subdued. The local steel market was stable, with steel prices unchanged. Local currency weakened further against the USD, while the SBP held its interest rates unchanged, at 12%, stating contained inflation. Concerning recycling activity, a few bulkers were circulated to the market, with recyclers showing measured appetite. Aliaga remained cautious. Local steel prices stayed under pressure, with mills favouring domestic scrap. The Turkish lira’s continued slide reflects persistent concerns over its economy, while projections suggest that Turkish yards will have recycled 25% less tonnage by the end of 2026, compared to last year”, Intermodal concluded. Nikos Roussanoglou, Hellenic Shipping News Worldwide Tops 2026-12-28 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Vessel supply is expected to remain limited as tanker freight markets have rebounded amid the ongoing conflict, with freight rates likely to remain elevated until the conflict subsides.",
+        "Following some fluctuations during the week, domestic 8 ANI steel plate prices have stabilised within the range of INR 40,000 to 42,000/MT (approximately USD 431 to 452/MT).",
+        "Market reports suggest that another vessel has been sold to an EU-listed Indian ship recycling facility”."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-F381D48CA0",
+      "title": "US chem tanker freight rates to remain strong while Asia-US container rates should fall, but volatility remains",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/",
+      "publishedAt": "2026-12-27T22:00:58Z",
+      "category": "Weather & Cyclones",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
+      ],
+      "tags": [
+        "tanker",
+        "container",
+        "port",
+        "hormuz",
+        "red sea"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
+      "summary": "Asia-US container rates are expected to be mostly lower in 2027 after a short rise ahead of Lunar New Year, while liquid tanker rates are poised to remain strong as the Middle East conflict and geopolitical issues continue to challenge global supply and demand. Liquid chem tanker rates ex-US Gulf to remain strong...",
+      "body": "US chem tanker freight rates to remain strong while Asia-US container rates should fall, but volatility remains in International Shipping News 28/12/2026 Asia-US container rates are expected to be mostly lower in 2027 after a short rise ahead of Lunar New Year, while liquid tanker rates are poised to remain strong as the Middle East conflict and geopolitical issues continue to challenge global supply and demand. Liquid chem tanker rates ex-US Gulf to remain strong Asia-US container rates should fall but remain above pre-war levels Carriers keeping eye on Panama Canal amid strong El Nino LIQUID TANKER RATES The chemical tanker market continues to be impacted with ongoing structural inefficiencies further exacerbated by the closure of the Strait of Hormuz. These issues are expected to continue to carry over well into 2027, with most charterers and owners expecting it to last throughout the year. Typically, rates tend to surge with more cargoes being moved; however, in this case it is due to lack of available space, mainly because fleets have become far less efficient. Longer waiting times and transiting via longer, safer routes, and ship-to-ship transfers have all contributed to the lack of prompt space. In most cases, owners are unwilling to enter the strait at all, in turn, leaving fewer available vessels. As fewer products moved, ships also became increasingly scarce, pressuring rates higher. Cargo volumes for both clean and chemical tankers are down significantly year on year, especially in terms of cargo size and distances traveled. Although there seems to be as if there is no end in sight for the war in the Middle East and most ship owners believe that if the conflict came to an immediate end, it would take at least six months for trade flows to normalize. The Middle East war is not the only concern; the conflict between Russia and Ukraine also continues with no end in sight. As a result, owners and charterers will continue to face higher logistics costs for an indeterminate time. Overall, while the entire chemical tanker market will be challenged by a tighter spot market, volatile bunker fuel prices and weaker demand, any chance of support will likely be driven by an end to the geopolitical uncertainty. CONTAINER SHIPPING Container shipping consultants expect effective capacity to grow in 2027, but amid geopolitical and other outside factors, they suggest that volatility is the new normal. Analysts at freight forwarder Flexport said their overall expectation for 2027 is for cheaper rates, but amid increased service risks. Nerijus Poskus, VP of global ocean procurement at Flexport, said he anticipates rates may rise slightly over the next two to four weeks but thinks average 2027 rates will be lower. Poskus said during a Flexport webinar that futures forecasts show decreases of 14-30% for 2027. Flexport set out three scenarios it will be watching for in 2027. In the base case, Flexport sees a full return to the Suez Canal route by Q2, with rates easing with spikes before Lunar New Year and peak season. The second scenario sees a tighter market, where one strike, storm, rail outage or a shipping hub backed up because of bunched Suez arrivals and subsequent delays spread across the network. In the third scenario, a softer market with the Strait of Hormuz reopening, an extension of the US-China truce and easing port congestion. DEMAND COULD SLOW, FLEET TO GROW Peter Sand, chief analyst at ocean and freight rates and analytics firm Xeneta, projects global demand growth slowing to between 2.5-4%, global fleet growth around 6.8% – a decrease of 30% in average spot rates, and a decrease of 5% in global average long-term rates. “This is a timely reminder to shippers that the path to forecasted falling freight rates in 2027 will not be plain sailing,” Sand said. “The general direction for rates will be downward, but the situation in the Red Sea remains fragile, so it is likely there will be unexpected spikes along the way.” Both rate forecasts are full-year 2027 averages against a Q3 2026 baseline. Sand said a full return of container shipping to the Red Sea and Suez Canal is central to the forecast for 2027. “The return of networks to the Suez Canal releases capacity absorbed by longer diversions around the Cape of Good Hope, with 599,000 TEU (20-foot equivalent units) already released,” Sand noted. Market intelligence group Linerlytica said the surge in newbuilds entering the market in 2027 raises the risk of oversupply. The containership orderbook has risen to a record high of 16.8 million TEU, representing 48.1% of the current fleet following the latest round of new orders confirmed in the last two weeks by Yang Ming Marine Transport Corp and global container shipping major Maersk, as shown in the following chart. The last time that the orderbook soared past 45%, in 2007, it was followed by a decade long down-cycle that started in 2009 and lasted until 2020, Linerlytica said. FRONTLOADING DUE TO NEW TARIFFS? New Section 301 tariffs are set to take effect after 25 January, when the US Trade Representative (USTR) is scheduled to hold hearings on the duties. This, combined with Lunar New Year – which is 10 weeks away – could lead to a demand surge as imports rush to frontload volumes before the duties are assessed. Judah Levine, head of research at online shipping marketplace and platform provider Freightos, said that in the previous two years, container rates started climbing about nine weeks before the holiday as ex-China shippers began frontloading ahead of the logistics slowdown over the festival period. Levine anticipates continued upward pressure on transpacific rates in the near term. “As carriers have so far prevented a post peak season price collapse, and with pre-Lunar New Year demand likely to pick up soon, rates are likely to stay highly elevated through Lunar New Year,” Levine said. According to the Global Port Tracker from the National Retail Federation (NRF) and Hackett Associates, Q1 import volumes are expected to top Q1 2026 totals. January 2027 is forecast at 2.27 million TEUs (20-foot equivalent units), up by 7.6% year over year; February at 2.04 million TEU, up by 7.3%; March at 2.01 million TEU, down 6.7%; and April at 2.15 million TEU, up 5.5%, the NRF said. PANAMA CANAL Shippers will need to stay up to date on conditions at the Panama Canal. The Panama Canal Authority (PCA) will lower the maximum authorized draft for vessels transiting the Neopanamax locks to 49ft (14.94m) effective 27 December after the dryest November on record. But because of the current El Nino, which was previously expected to be one of the strongest on record but now only has an 81% chance of being strong to very strong, the PCA may need to take further action in the first part of the year. On 3 September, the PCA reduced the number of daily transits to 34 from 38, with a plan to lower transits to 31 midmonth. As conditions improved in Gatun Lake, the freshwater lake used to operate the canal’s locks, officials increased transits gradually to the 34 allowed at present. Ilya Espino de Marotta, Panama Canal administrator, said on a public radio program that transits may need to be reduced again, to 32/day, in January or February. The US is the largest user of the Panama Canal. In 2024, 52% of transits through the canal had ports of origin or destinations in the US. More than 76% of the cargo that transited the canal had the US as its origin or destination. The Panama Canal remains the primary route for trade between Asia and the US Gulf and East Coast. Container ships and costs for shipping containers are relevant to the chemical industry because while most chemicals are liquids and are shipped in tankers, container ships transport polymers, such as polyethylene (PE) and polypropylene (PP), are shipped in pellets. They also transport liquid chemicals in isotanks. Source: ICIS by Adam Yanelli and Kevin Callahan, https://www.icis.com/explore/resources/news/2026/12/15/11245762/outlook-27-us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/ 2026-12-28 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "These issues are expected to continue to carry over well into 2027, with most charterers and owners expecting it to last throughout the year.",
+        "Typically, rates tend to surge with more cargoes being moved; however, in this case it is due to lack of available space, mainly because fleets have become far less efficient.",
+        "Longer waiting times and transiting via longer, safer routes, and ship-to-ship transfers have all contributed to the lack of prompt space."
+      ],
+      "readingMinutes": 7,
+      "readMinutes": 7
+    },
+    {
+      "id": "SN-03B446BC60",
+      "title": "Bulkers: Vessel Values Climb, Led by Capesize and Panamax Sectors",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/bulkers-vessel-values-climb-led-by-capesize-and-panamax-sectors/",
+      "publishedAt": "2026-12-27T22:00:58Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Suez Canal & Eastern Med",
+        "Panama Canal & Caribbean"
+      ],
+      "tags": [
+        "lng",
+        "port",
+        "hormuz",
+        "panama",
+        "singapore"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
+      "summary": "The Bulker market in 2026 has been shaped by heightened geopolitical disruption, with the crisis at the Strait of Hormuz the dominant theme of the year. Conflict in the Middle East left Bulkers trapped in the Gulf, pushed up bunker costs, and disrupted Gulf commodity flows, including fertiliser and grain liftings,...",
+      "body": "Bulkers: Vessel Values Climb, Led by Capesize and Panamax Sectors in International Shipping News 28/12/2026 T he Bulker market in 2026 has been shaped by heightened geopolitical disruption, with the crisis at the Strait of Hormuz the dominant theme of the year. Conflict in the Middle East left Bulkers trapped in the Gulf, pushed up bunker costs, and disrupted Gulf commodity flows, including fertiliser and grain liftings, with the smaller segments most directly exposed. Capesizes, which do not trade significantly through the strait, instead benefited from a tightening of effective fleet supply, and freight rates in the segment ended the year at their highest levels since 2021. A sharp fall in Chinese domestic iron ore output increased the country’s reliance on imported ore, and the segment was further supported by the ramp-up of iron ore exports from Guinea’s Simandou mine, which began shipping at the end of 2025. Simandou cargoes, almost all bound for China, travel considerably further than the average iron ore shipment, adding to Capesize ton-mile demand, and Guinea became the world’s third-largest seaborne iron ore exporter in October. Chinese owners have been well positioned for this shift, accounting for 39% of all Capesize newbuilding orders since 2024. An ageing fleet and an orderbook that entered the year at low levels provided further support, although the Capesize orderbook has since grown significantly. Record Brazilian soybean exports provided steady employment for Panamaxes and Supramaxes, whilst the return of US soybean shipments to China, after Chinese buying paused for much of 2025, added further long-haul cargoes. China’s minor bulk exports also continued to surge, providing strong support for Supramax and Handysize demand. The disruption to LNG flows through Hormuz also revived the coal trade, as Asian utilities switched back to coal for power generation, reversing the decline in seaborne coal volumes seen in 2025. However, Indonesia’s coal export ban and weak Chinese coal demand pulled volumes away from Panamaxes, with Panamax earnings often lagging behind those of the smaller sizes, although they remained solid overall. Despite renewed attacks on shipping in the strait in the final weeks of the year, asset values remained firm across almost all segments. This end-of-year review analyses market developments across each Bulker segment, examining the fundamental drivers that shaped asset values, transaction volumes, and fleet renewal trends throughout the year. Asset Values Age -3 0 5 10 15 20 25 Cape Ncmax 3.4% 12.0% 13.9% 20.7% 29.4% 36.3% 40.1% Cape 2.6% 11.0% 12.9% 19.8% 28.4% 35.4% 39.1% Pmax -4.9% 17.7% 19.8% 24.4% 30.8% 39.7% 50.0% Ultra/Supra 7.8% 16.6% 23.4% 29.7% 32.6% 28.4% 17.6% Handy 1.5% 13.2% 23.3% 26.3% 22.2% 13.6% 4.2% Bulker values strengthened across almost all segments during 2026, with gains recorded across every vessel type and the vast majority of age sectors from the start of this year until now. The Panamax sector delivered the strongest performance at the older end of the fleet, with 25-year-old vessels of 75,000 DWT appreciating by 50% year on year, whilst 20-year-old units gained 39.7%. The Capesize sector also recorded robust growth, with gains increasing progressively with age: 5-year-old vessels of 180,000 DWT rose by 12.9% year on year, 10-year-old units by 19.8% and 25-year-old units by 39.1%. With newbuilding values at 17-year highs and delivery slots for new orders stretching into 2030, buyers increasingly turned to older tonnage that could be deployed immediately, driving the strongest gains at the older end of the Capesize and Panamax fleets. The Supramax and Handysize segments also posted gains across all age categories, although appreciation peaked in the mid-age sectors, with 15-year-old Supramax vessels of 60,000 DWT up 32.6% and 10-year-old Handysize vessels of 35,000 DWT up 26.3%. Top 5 Bulker Owning Countries Country Live On Order China 3,249 505 Greece 2,443 224 Japan 1,951 105 Hong Kong, China 778 93 Singapore 623 116 China maintains the leading position as the world’s largest Bulker owner, with a live fleet of 3,249 vessels and an orderbook of 505 units, up 49.9% year on year, reflecting the nation’s dominant role in both seaborne commodity trade and shipbuilding activity. Greece follows as the second-largest owner with 2,443 live vessels and a more modest orderbook of 224 ships, demonstrating the traditional strength of Greek shipping interests in the Bulker sector. Japan ranks third with 1,951 vessels in operation and 105 on order, maintaining its longstanding presence in Bulker shipping. Fleet sizes drop sharply beyond the top three, with Hong Kong, China controlling 778 vessels and 93 on order, whilst Singapore’s fleet comprises 623 live vessels with 116 units on order. Singapore has the highest orderbook-to-fleet ratio of the five at 18.6%, followed by China at 15.5%, whilst Japan’s is the lowest at 5.4%. China’s orderbook, the largest of the five in absolute terms, points to continued investment in newbuilding tonnage, supported by domestic shipyard capacity and ongoing fleet renewal. Newbuildings Bulker newbuilding orders declined in 2026, with 561 contracts placed during the year, down c.15.4% from 663 in 2025 and the lowest annual total since 2022. Ordering started the year strongly, but momentum slowed sharply from March as the escalating crisis at the Strait of Hormuz weighed on owner confidence, with operators assessing the duration and impact of the disruption on Bulker trade flows. Elevated newbuilding prices also remained a deterrent for prospective buyers, with Capesize newbuilding values reaching 17-year highs this year, and vessels of 180,000 DWT currently valued at USD 78.16 mil, up 2.6% year on year. High orderbook levels across the wider shipping market have also made it harder for owners to secure delivery slots, with shipyards prioritising other, higher-value vessel types. Bulker NB Orders Ordering across segments was led by the Ultra/Supra/Handymax category, which attracted the most contracts at around 227 units, followed by Panamax at approximately 158 vessels. Capesize was the only segment to record an increase in ordering, rising to 148 vessels from 128 in 2025, as owners positioned for the growth in long-haul iron ore trade. In contrast, Handysize ordering roughly halved, reflecting more cautious sentiment in the smaller segments, which were most directly exposed to the Middle East Gulf disruption. Top 5 Bulker Ordering Countries Chinese owners continued to lead Bulker ordering in 2026 with around 159 contracts, accounting for approximately 28% of all orders, down from 213 units in 2025. Once again, COSCO Shipping was behind much of this activity, placing c.39% of the nation’s Bulker orders this year. This included 15 Newcastlemaxes contracted in July, split between Shanghai Waigaoqiao and Nantong Xiangyu. Greece was the second most-active orderer with around 101 vessels, a sharp increase from 30 in 2025 and its highest level since 2023. Hong Kong, China placed around 46 orders and Singapore around 34, whilst Japan’s ordering fell to around 20 contracts, the lowest of the top five and well below its 2022 peak of around 160. Whilst China remains the dominant orderer, the gap has narrowed considerably, with Greek owners significantly stepping up newbuilding activity. Top Bulker Builder Countries Chinese yards maintained their leading position in Bulker construction in 2026, securing 469 orders and accounting for c.83.6% of total contracting, broadly in line with the 478 orders received in 2025 but still below the 2024 peak of 619. Japanese yards received 77 contracts, less than half the 171 recorded in 2025, as Chinese yards continued to win market share through competitive pricing and increased yard capacity, supported by strong ordering from domestic buyers. The Philippines remained in third place with 12 orders, whilst Saudi Arabia and Vietnam secured two and one contracts respectively. The data underscores China’s continued dominance in Bulker shipbuilding, whilst other nations have seen their share of the market decline further. Notable newbuilding contracts include: – 10 x 210,000 DWT Capesizes (Newcastlemax) by COSCO Shipping Development, set to be built at Shanghai Waigaoqiao and delivered between 2030-31. Contracted for USD 78.03 mil each en bloc, VV Value USD 85.19 mil each. – 6 x 325,000 DWT Capesizes (VLOC) by Shandong Shipping Corporation, set to be built at Qingdao Beihai and delivered in 2030. Contracted for USD 150 mil each en bloc, VV Value USD 138.72 mil each. S&P Sale and purchase activity has eased c.15% year on year but remains solid, with owners transacting across all segments while asset values sit at 18-year highs. Year-on-year, secondhand values for Bulkers increased across every size sector and almost all age ranges. Capesize values rose progressively with age, with 5-year-old vessels of 180,000 DWT up 12.9% and 10-year-old units up 19.8%, whilst the Panamax sector recorded strong gains, with values for 5-year-old vessels of 82,000 DWT rising by 19.8% year on year. Supramax and Handysize values also rose across all age categories, in contrast to the declines seen for older tonnage last year. Bulker Transactions Bulker sale and purchase transactions declined by c.14.7% year on year in 2026, with total activity falling to 1,295 deals compared to 1,518 in 2025. The Ultra/Supra/Handymax sector remained the most active category with 423 transactions, representing c.32.7% of the market. Post/Panamax activity moved ahead of Handysize this year, in line with strong demand for Panamax tonnage on long-haul grain trades. Capesize activity saw the sharpest decline, falling from 206 transactions in 2025 to 161 in 2026, representing just c.12.4% of total deals. With Capesize earnings firm throughout the year, owners were more inclined to hold on to their vessels, limiting the tonnage available for sale. Top Bulker Buyer Countries Chinese buyers maintained their position as the most active acquirers, purchasing 272 vessels, although this represents a sharp decline of c.38.9% from 2025’s peak of 445 purchases. Greek interests placed second with 180 acquisitions, down from 221 in 2025. Japan ranked third with 58 purchases, whilst Turkey and Hong Kong, China completed 48 and 44 transactions respectively. Chinese buyers accounted for c.21% of all transactions, and all five of the top buying countries scaled back acquisition activity year on year, in line with the wider slowdown in S&P volumes. Headline sales include: – 2x Capesizes (180,000 DWT, 2011-12, Daehan) sold in an en bloc deal to Beks Shipmanagement and Trading for USD 82 mil, VV Value USD 79.26 mil. – 3x scrubber-fitted Post Panamaxes (95,300 DWT, 2014-15, Oshima) sold in an en bloc deal to Hayfin Capital Management for USD 88 mil, VV Value USD 83.36 mil. – 1x Capesize (183,000 DWT, 2019, Namura) sold to Seanergy Maritime Corp for USD 73 mil, VV Value USD 72.83 mil. Demolition Bulker demolition activity held broadly steady in 2026, with 73 vessels sent to the breakers yard, a marginal increase of c.1.4% on the 72 vessels scrapped in 2025. Demolition volumes remain well below the 88 vessels scrapped in 2023, as strong asset values and firm freight markets continue to incentivise owners to extend the trading lives of older tonnage. The average age of demolished vessels stood at 30 years, confirming that only the oldest and least economically viable units are being withdrawn from service. Looking ahead, the Bulker fleet faces a significant age profile challenge, with an increased number of vessels 15 years old and above. This ageing fleet dynamic could drive increased demolition activity in the coming years, particularly as regulatory pressures around emissions intensify and older tonnage becomes less competitive in securing employment. Bulker Demolition Sales The composition of Bulker demolition activity shifted towards the smaller end of the fleet in 2026. Handysize scrapping rose by c.54.5% year on year to 34 vessels, the highest level for the segment in the past five years and the largest share of total demolitions. As one of the largest segments by vessel count, the Handysize fleet naturally provides a bigger pool of candidates for demolition. Ultra/Supra/Handymax demolitions edged up to 25 vessels from 23 in 2025. In contrast, Post/Panamax Bulker scrapping fell to 12 vessels from 21, whilst Capesize demolitions dropped to just two vessels, the lowest level across the five years shown. The shift is consistent with movements in asset values: older Handysize vessels recorded the weakest appreciation of any segment, reducing the incentive to keep them trading, whilst strong gains for older Panamax tonnage encouraged owners to retain them. The scarcity of Capesize demolitions is in line with the firm earnings seen in the segment throughout the year. Below are some notable recent demolition sales for Bulkers: – Handymax Vikan (49,100 DWT, Sep 1995, Oshima). Demo price: 505 USD/LDT, LDT 7,800 MT which equates to a VV Demo Value of USD 3.94 mil. Delivery location: Pakistan. – Handysize Man Sheng (28,400 DWT, Nov 1995, Imabari). Demo price: 570 USD/LDT, LDT 6,135 MT which equates to a VV Demo Value of USD 3.50 mil. Delivery location: Bangladesh. Conclusion The Bulker market in 2026 proved resilient in the face of significant geopolitical disruption, with the crisis at the Strait of Hormuz shaping trade flows, earnings, and investment decisions throughout the year. Asset values strengthened across almost all segments and age categories, with older Capesize and Panamax tonnage recording the strongest gains, and Capesize newbuilding values reaching 17-year highs. Whilst sale and purchase volumes declined c.14.7% year on year to 1,295 deals, activity remained in line with 2022 levels, confirming that owners continued to transact despite elevated pricing. Newbuilding ordering slowed to 561 contracts as the Hormuz crisis weighed on confidence and yard slots remained limited, with Chinese yards securing the vast majority of orders. Demolition activity held broadly steady at 73 vessels, as firm asset values and earnings encouraged owners to keep older tonnage trading. Looking ahead to 2027, the near-term demand outlook is positive, supported by the continued ramp-up of Simandou iron ore exports, falling Chinese domestic iron ore output, and steady bauxite demand. Coal demand should also hold up, as geopolitical tensions keep energy security a priority. The main risk lies in grain, where El Niño, high fertiliser prices, and limited Black Sea exports could weigh on volumes. On the supply side, fleet growth is expected to pick up, particularly in the larger segments, but with most deliveries scheduled for the second half of 2027 or later, supply should remain tight in the short term. However, with the Strait of Hormuz yet to return to normal operations, disruption to Middle East Gulf trades and bunker costs is likely to remain a key influence on the Bulker market. Source: By: Rebecca Galanopoulos, Senior Content Analyst, Veson Nautical Tops 2026-12-28 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Conflict in the Middle East left Bulkers trapped in the Gulf, pushed up bunker costs, and disrupted Gulf commodity flows, including fertiliser and grain liftings, with the smaller segments most directly exposed.",
+        "Capesizes, which do not trade significantly through the strait, instead benefited from a tightening of effective fleet supply, and freight rates in the segment ended the year at their highest levels since 2021.",
+        "Chinese owners have been well positioned for this shift, accounting for 39% of all Capesize newbuilding orders since 2024."
+      ],
+      "readingMinutes": 13,
+      "readMinutes": 13
+    },
+    {
+      "id": "SN-991296347C",
+      "title": "Bio-LNG: Accelerating The Transition Towards Sustainable Shipping",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/bio-lng-accelerating-the-transition-towards-sustainable-shipping/",
+      "publishedAt": "2026-12-27T22:00:57Z",
+      "category": "Weather & Cyclones",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "lng",
+        "container",
+        "port",
+        "hormuz",
+        "singapore"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
+      "summary": "LNG has established a significant presence in the maritime fuel mix, supported by a growing fleet of LNG-capable vessels, which account for 75% of the alternative-fuel-capable fleet (in terms of dwt) on average. A similar trend is reflected in the orderbook, with the share of LNG-capable vessels averaging around 75%....",
+      "body": "Bio-LNG: Accelerating The Transition Towards Sustainable Shipping in International Shipping News 28/12/2026 L NG has established a significant presence in the maritime fuel mix, supported by a growing fleet of LNG-capable vessels, which account for 75% of the alternative-fuel-capable fleet (in terms of dwt) on average. A similar trend is reflected in the orderbook, with the share of LNG-capable vessels averaging around 75%. According to the IMO DCS, LNG consumption has risen from 4.9% to 6.8% between 2019 and 2025. The maritime industry has increasingly adopted a life-cycle approach to assessing marine fuel emissions since 2023, following the IMO’s adoption of its 2023 GHG Strategy and Life Cycle Assessment (LCA) Guidelines. This approach considers emissions generated throughout a fuel’s production, distribution and onboard use, rather than solely during combustion. In this context, low-GHG methane alternatives, such as Bio-LNG and e-LNG (e-methane[1]), offer opportunities to reduce overall life-cycle GHG emissions compared with conventional fossil LNG. Additionally, Bio-LNG uses existing LNG-capable vessels, storage systems and bunkering infrastructure as a drop-in fuel rather than replacing the growing LNG ecosystem. The EU continues to lead the development and implementation of maritime GHG regulations, making it a key market for observing the industry’s progress in this domain. For this purpose, Drewry analysed historical data from the EU Monitoring, Reporting and Verification (MRV) system to assess the growing presence of LNG dual-fuel vessels (excluding LNG carriers[2]) operating in European waters. The analysis revealed that their share increased from 1.4% in 2023 to 2.4% in 2025. This growth can partly be attributed to LNG’s lower tank-to-wake (TtW) CO₂ emissions compared with conventional marine fuels, which can help shipowners reduce their EU ETS and FuelEU compliance costs. Origin, use, initiatives and market dynamics of Bio-LNG Bio-LNG can be produced through various fuel production pathways, including animal manure, agricultural residues, organic waste and other qualifying biomass. Qualifying bio-based fuels need certification through a European Commission-recognised scheme to demonstrate feedstock origin, traceability and lifecycle GHG performance. For EU-related voyages, the transition could begin with blending low-GHG methane with fossil LNG, followed by a gradual increase in the share of low-GHG methane. The suggested pathway results in lowering emissions without carrying out retrofit measures[3] on LNG dual-fuel vessels. Bio-LNG production relies on the availability of organic waste materials, which may be inconsistent or insufficient in certain regions. However, according to the IEA’s World Energy Outlook, the present use is only a fraction of the potential feedstock. According to the IEA, global biogas and biomethane production reached 1,785 petajoules (PJ) in 2025, with biomethane accounting for approximately 22% (393 PJ). Despite this relatively limited production, it continues to increase in most countries/regions, with global output of biogases (biogas and biomethane) forecast to grow 18% over 2026-31 in the base case and 35% in the accelerated case; Bio-LNG output is projected to almost double between 2025 and 2031. The increase in demand can be attributed to various factors, such as stringent regulatory frameworks, nations’ priorities for energy security, decarbonising of hard-to-abate sectors, mitigating methane emissions from livestock and organic waste, fostering rural development[4] and improving waste management practices. The sharp increase in Bio-LNG bunkering volumes at Rotterdam reflects its growing adoption as a marine fuel. Sales rose more than sixfold, from 2,775 m³ in 2024 to 17,644 m³ in 2025. This momentum continued into 2026, with 46,379 m³ supplied in the first three quarters alone, equivalent to approximately 162.86% of the total volume sold in 2025. Historical bunker fuel prices indicate that fossil LNG has generally remained competitive with VLSFO, although the price differential has fluctuated considerably. However, Bio-LNG continues to command a substantial premium over both fossil fuels. In October 2026, Bio-LNG bunker prices in Rotterdam reached approximately three times compared with around USD 700/t for VLSFO, highlighting the significant cost disadvantage of Bio-LNG. While fossil LNG prices have risen sharply in recent months, Bio-LNG remains considerably more expensive, limiting its commercial attractiveness to shipowners. This price differential underscores the importance of carbon pricing mechanisms, emissions-related compliance costs and financial incentives in narrowing the price gap. In the absence of sufficiently strong regulatory support, particularly a globally harmonised GHG pricing framework, Bio-LNG uptake is likely to remain limited to markets where regional regulations and incentives improve its competitiveness. Various existing directives and regulations support the uptake of Bio-LNG The EU has taken initiatives under the Fit-for-55 package that support low-emission fuels. Initiatives that impact the uptake of Bio-LNG are mentioned below: • EU Emissions Trading System (EU ETS): Bio-LNG reduces GHG emissions and therefore eases vessels’ EU ETS exposure[5], as lower reportable combustion emissions translate directly into fewer EUAs to surrender, thereby reducing carbon compliance costs. • FuelEU Maritime: Bio-LNG can achieve a significantly lower lifecycle GHG intensity than fossil LNG, strengthening its value as a compliance fuel. Its low GHG intensity can generate a compliance surplus[6] that may be pooled with other vessels, helping offset compliance deficits elsewhere in the fleet and providing shipowners with greater flexibility in managing their FuelEU obligations. As the GHG intensity targets tighten beyond 2030, some LNG engine configurations will no longer generate surplus, whereas, Bio-LNG’s GHG intensity of 60 gCO2eq/MJ (on the upper side) will ensure vessel’s compliance till at least 2044. As a result, LNG-capable vessels will be required to gradually increase the use of low-GHG methane to achieve FuelEU compliance. New proposed regulatory development to support uptake of sustainable maritime fuels (Bio-LNG) Globally, the IMO and the EU have proposed a framework and mechanism to support the drive towards decarbonisation. These proposed instruments at global and regional levels are discussed below: • IMO Net-Zero Framework (IMO NZF): Under the proposed IMO NZF, Bio-LNG could help vessels meet GHG intensity targets and reduce compliance costs. • Sustainable Maritime Alternative Propulsion (SMAP) mechanism: The mechanism, proposed during the July 2026 EU ETS review, would reserve up to 110 million allowances until 2040 to help bridge the price gap between fossil and sustainable marine fuels. Beyond existing regulations such as the EU ETS and FuelEU Maritime, emerging global and regional regulatory proposals could provide additional financial incentives for Bio-LNG adoption by rewarding lower lifecycle emissions and narrowing the price gap with conventional marine fuels. Methane slip challenge still persists Although Bio-LNG offers substantial lifecycle decarbonisation potential, the challenge of methane slip[7] remains relevant irrespective of whether the LNG originates from fossil or renewable sources. Methane slip can undermine the climate benefits of all types of LNG. The regulatory implications of methane slip are also becoming increasingly important. Methane has a substantially higher global warming impact than CO₂ and is incorporated into the greenhouse-gas accounting methodology under FuelEU Maritime; it also entered the EU ETS maritime scope from 2026. As a result, higher methane slip can directly increase the compliance burden associated with LNG-fuelled vessels. Importantly, methane slip is primarily an engine technology and operating performance issue rather than a fuel-origin issue. Engine manufacturers have continued to introduce technical improvements[8] that can reduce methane slip considerably. EU MRV reporting suggests that total reported methane emissions per LNG dual-fuelled vessel increased from approximately 47.56 in 2024 to 56.84 tonnes per vessel in 2025, representing an increase of around 19.5%; this increase underscores why methane emissions warrant growing attention as the LNG dual-fuelled fleet expands. As FuelEU Maritime requirements progressively tighten and methane emissions are financially exposed under the EU ETS, the commercial attractiveness of Bio-LNG will increasingly depend not only on its favourable lifecycle GHG intensity, but also on methane slip of the engines. The combination of sustainably produced Bio-LNG with modern low-methane-slip LNG engines and methane slip abatement technologies could provide a considerably stronger compliance proposition. To summarise, EU ETS increases the cost of GHG emissions, FuelEU Maritime progressively tightens lifecycle GHG-intensity requirements and the proposed SMAP mechanism could further narrow the price premium for eligible sustainable fuels. Together, these measures could shift the value proposition of LNG dual-fuelled vessels from dependence on fossil LNG to low-GHG methane. Bio-LNG Gains Momentum Through Strategic Shipping Corridors and Market-Led Initiative The decarbonisation opportunity for Bio-LNG extends beyond individual vessels to some of the world’s most strategically important shipping routes. The Rotterdam-Singapore Green and Digital Shipping Corridor (GDSC) has conducted a successful pilot for the bunkering of mass-balanced[9] Bio-LNG at the Port of Rotterdam. A total of 100 tonnes of mass-balanced Bio-LNG was supplied by Shell on 19 October to the CMA CGM container ship CMA CGM TIVOLI. Shenergy Group completed Shanghai’s first Bio-LNG delivery (with ISCC EU certification) and bunkering operation on 12 November 2026. Together, these developments point towards the emergence of a potential Shanghai–Singapore[10]–Rotterdam Bio-LNG supply corridor. Additionally, the Zero Emission Maritime Buyers Alliance (ZEMBA) is helping create demand for lower-emission shipping through collective procurement by major cargo owners. Under its first tender, Hapag-Lloyd secured the contract to provide ocean freight services using waste-based Bio-LNG capable of achieving at least a 90% lifecycle GHG emissions reduction. To support the commitment, Gasum will supply Hapag-Lloyd with 20,000 tonnes of Bio-LNG during 2025–26 for vessels operating on the Rotterdam–Singapore route. Together, the 2026 Strait of Hormuz crisis, GDSC preferential bunkering services for Bio-LNG, the first Bio-LNG bunkering in Shanghai with ISCC EU certification and its uptake through ZEMBA can act as an additional enabler of the green transition, complementing regional regulations and directives, the proposed global regulatory framework, and support mechanisms such as SMAP. Conclusion The growing LNG-capable vessel orderbook and fleet provide a strong foundation for Bio-LNG adoption, enabling a gradual transition from fossil LNG without significant modifications to existing vessels and bunkering infrastructure. Established shipping corridors, particularly those connecting European ports, offer opportunities to expand Bio-LNG bunkering, while the EU ETS and FuelEU Maritime could strengthen its commercial attractiveness through reduced compliance costs and potential compliance surpluses. However, its long-term competitiveness will depend on scaling sustainable feedstock availability, narrowing the price premium over fossil LNG and addressing methane slip. Despite these challenges, Bio-LNG presents a practical pathway towards lower-emission shipping. Source: Drewry Tops 2026-12-28 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "A similar trend is reflected in the orderbook, with the share of LNG-capable vessels averaging around 75%.",
+        "According to the IMO DCS, LNG consumption has risen from 4.9% to 6.8% between 2019 and 2025.",
+        "The maritime industry has increasingly adopted a life-cycle approach to assessing marine fuel emissions since 2023, following the IMO’s adoption of its 2023 GHG Strategy and Life Cycle Assessment (LCA) Guidelines."
+      ],
+      "readingMinutes": 9,
+      "readMinutes": 9
+    },
+    {
+      "id": "SN-0C4D38895E",
+      "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban/",
+      "publishedAt": "2026-12-27T22:00:56Z",
+      "category": "Ports & Terminals",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "Rotterdam & North Sea",
+        "Baltic Sea & Northern Europe"
+      ],
+      "tags": [
+        "tanker",
+        "lng",
+        "port"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
+      "summary": "Tankers carrying Russian liquefied natural gas are racing to reach European Union ports before New Year’s Eve ahead of the bloc’s Jan. 1 ban on seaborne Russian LNG supplies, Bloomberg News reported on Saturday. Ship-tracking data compiled by Bloomberg shows two vessels that recently departed Russia’s Arctic Yamal...",
+      "body": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban in International Shipping News 28/12/2026 Tankers carrying Russian liquefied natural gas are racing to reach European Union ports before New Year’s Eve ahead of the bloc’s Jan. 1 ban on seaborne Russian LNG supplies, Bloomberg News reported on Saturday. Ship-tracking data compiled by Bloomberg shows two vessels that recently departed Russia’s Arctic Yamal LNG plant may be the final cargoes to arrive before the restrictions take effect: In total, 18 cargoes had departed the Yamal LNG facility in December as of Saturday, nearly matching the 19 tankers recorded during the same period a year earlier, according to Bloomberg data. Another vessel, the Nikolay Zubov, left the plant earlier this week without naming a destination and is signaling a Jan. 3 arrival, pointing to a likely delivery at a non-EU port near Europe, such as Turkey. Low inventories keep traders on edge Energy traders are closely monitoring the cutoff because Russia remains Europe’s second-largest supplier of the super-chilled fuel. The ban arrives at a vulnerable juncture for the continent, where unusually low gas inventories have left markets exposed to potential price spikes if supplies tighten. While a December surge in overall European LNG imports has helped calm near-term nerves, risks persist for the remainder of the winter heating season should cold spells drive up demand. In theory, the EU ban is expected to reroute rather than eliminate global supply, diverting Russian cargoes to Asia, Turkey, and other markets while freeing up U.S. and other non-Russian LNG for Europe. In practice, however, long winter voyages to Asia and a shortage of specialized ice-class tankers could temporarily pull some Russian volumes off the market for weeks, Bloomberg noted. Further complicating Russian exports is a parallel crackdown by Britain, which is tightening its ban on insuring and providing maritime services for Russian LNG starting Jan. 1. While some Russian ice-class tankers have recently secured alternative insurance coverage, the status of others remains uncertain and several empty vessels have paused operations for now, Russian newspaper Kommersant reported this week, citing shipping databases. Source: Investing.com 2026-12-28 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "1 ban in International Shipping News 28/12/2026 Tankers carrying Russian liquefied natural gas are racing to reach European Union ports before New Year’s Eve ahead of the bloc’s Jan.",
+        "1 ban on seaborne Russian LNG supplies, Bloomberg News reported on Saturday.",
+        "Another vessel, the Nikolay Zubov, left the plant earlier this week without naming a destination and is signaling a Jan."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-56ECAF779D",
+      "title": "The human cost of global shipping",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/the-human-cost-of-global-shipping/",
+      "publishedAt": "2026-12-27T22:00:54Z",
+      "category": "Ports & Terminals",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Baltic Sea & Northern Europe",
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "port",
+        "china",
+        "imo"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80",
+      "summary": "Nearly 100 people die every day from exposure to fine particulate matter (PM2.5) emissions from ships. This is according to an ICCT study estimating that shipping-related PM2.5 exposure was responsible for nearly 36,000 premature deaths worldwide in 2023. This equates to more than $160 billion in economic costs, not...",
+      "body": "The human cost of global shipping in International Shipping News , Shipping: Emission Possible 28/12/2026 Nearly 100 people die every day from exposure to fine particulate matter (PM2.5) emissions from ships. This is according to an ICCT study estimating that shipping-related PM2.5 exposure was responsible for nearly 36,000 premature deaths worldwide in 2023. This equates to more than $160 billion in economic costs, not including the non-fatal health effects of air pollution, like illness-related productivity losses. PM2.5 is released directly from fossil fuel-burning ships and can also be formed secondarily when their sulfur emissions react in the atmosphere. To reduce the health impacts of shipping, the International Maritime Organization (IMO) sets limits on the maximum allowable sulfur content of marine fuels, with a current global limit of 0.5% mass by mass (m/m) and a limit of 0.1% m/m in designated Emission Control Areas (ECAs). But more can be done. According to our estimates, reducing the global maximum fuel sulfur content limit from 0.5% to 0.1% m/m could avoid 3,900–4,500 premature deaths annually, yielding an estimated $9–$11 billion in health-related economic benefits globally. Yet countries shouldn’t just wait for IMO to act: there is no current proposal to lower the sulfur limit, which has been tightened only sporadically over the past 20 years. In the meantime, targeted local and regional measures can save lives and money by reducing emissions near shore. Air pollution from shipping activity harms the health of people worldwide, but is not distributed evenly around the globe The figure below shows modeled PM2.5-attributable premature deaths from 2023 shipping emissions. PM2.5 from shipping was estimated to be responsible for nearly 36,000 premature deaths globally in 2023, concentrated near areas with high ship activity. Table 1 presents the same data using ICCT regional classifications to aggregate countries included in our analysis. Any country estimated to have more than 50 premature deaths is listed alphabetically under the designated region. Several European countries, including the United Kingdom, Germany, the Netherlands, France, and Belgium, were estimated to suffer some of the highest levels of shipping-related deaths. There are already ECAs in waters around these countries, suggesting that the current sulfur limits could be further lowered to yield additional health benefits. European and Asian countries are disproportionately affected by high PM2.5 concentrations from shipping Table 2 shows national population-weighted PM2.5 exposure attributable to shipping and the maximum PM2.5 concentration averaged over a year. These metrics help identify locations with disproportionately high air pollution exposure from global shipping. For our population-weighted estimate, we first modeled shipping-attributable PM2.5 concentrations across a global grid at 0.01° x 0.01° resolution, multiplied each grid cell’s PM2.5 concentration by its population, added up the values of all grid cells in a country, and then divided by the country’s total population. This produced a single exposure value reflecting what the average resident breathes, rather than treating heavily populated and sparsely populated grid cells the same. This methodology helps explain why China ranks high in maximum PM2.5 exposure but lower in population-weighted exposure: China’s highest concentrations occur near the coastline, where a relatively small share of its large population lives, so the maximum concentration doesn’t carry the same weight in the national average. Despite IMO ECAs along their coasts, several European countries like the Netherlands, Denmark, Belgium, and the United Kingdom rank high in both metrics. The World Health Organization recommends that annual mean PM2.5 exposure not exceed a limit of 5 µg/m3 from all sources. In some European countries, annual population-weighted PM2.5 exposure from shipping activity made up a quarter to half of this annual guideline. In the worst affected regions of some of these countries—typically major ports and their surrounding coastal areas—shipping alone reached nearly three-quarters of the annual guideline. Reducing the global fuel sulfur content limit can save lives in some of the most impacted countries Lowering the IMO global fuel sulfur content limit from 0.5% to 0.1% m/m could avoid up to 4,500 premature deaths annually, but benefits would not be felt equally across the globe. Table 3 shows the 10 countries that we estimated would have the highest number of avoided premature deaths with a 0.1% m/m limit. Countries not shown may also benefit if the global limit was lowered. Ships could pursue various strategies to lower their sulfur emissions; Table 3 shows the most likely scenario we modeled, in which ships equipped with exhaust gas cleaning systems, also known as scrubbers, use them to comply. Greater annual health benefits would be possible if scrubbers were not allowed, but cumulative benefits accrue over time under any scenario. The highest number of avoided deaths was estimated to occur in countries without existing IMO ECAs nearby, although these countries may have national standards or local regulations in place. Countries can act to reduce health impacts from shipping Lowering the global sulfur limit is critical to addressing the health impacts of shipping, but it is likely to take time. The global 0.5% limit was adopted in 2008, but did not take effect until 2020, with a potential deferral to 2025 that did not ultimately occur. There is currently no proposal at IMO to reduce the global limit, although Canada submitted a paper at the 13th session of the Sub-Committee on Pollution Prevention and Response in 2025 citing our analysis. If IMO does reduce the global limit to 0.1%, ECA limits would also need to be lowered so stronger regulations remain in these designated areas. Countries can also individually or jointly propose that IMO implement new ECAs, which would take less time than lowering the global limit while still yielding meaningful health benefits near shore. The North-East Atlantic ECA, approved by IMO in 2025 and slated to take full effect in 2028, could prevent up to 4,300 premature deaths and save up to €29 billion in health-related cost between 2030 and 2050. Countries with ECAs nearby can also propose that IMO tighten the current ECA standards. But governments need not wait on IMO. Countries can establish domestic emission control areas (DECAs) or other fuel sulfur content limits within regulated waters and at ports to reduce shipping-related emissions without requiring IMO approval. China, for example, has a national DECA in place with its own standards. A previous ICCT analysis found that nearly 40% of sulfur oxides emitted by vessels within 200 nautical miles (nm) of China’s coastline could be covered by a DECA extending out 12 nm from shore, jumping up to 76% coverage at 100 nm. Global shipping has local impacts. Addressing them will require countries to work together and on their own to reduce emissions near shore. In the meantime, the cost of inaction—in premature deaths and lost economic benefit—will continue to mount. Source: International Council on Clean Transportation 2026-12-28 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "The human cost of global shipping in International Shipping News , Shipping: Emission Possible 28/12/2026 Nearly 100 people die every day from exposure to fine particulate matter (PM2.5) emissions from ships.",
+        "This is according to an ICCT study estimating that shipping-related PM2.5 exposure was responsible for nearly 36,000 premature deaths worldwide in 2023.",
+        "This equates to more than $160 billion in economic costs, not including the non-fatal health effects of air pollution, like illness-related productivity losses."
+      ],
+      "readingMinutes": 6,
+      "readMinutes": 6
+    },
+    {
+      "id": "SN-3146462215",
+      "title": "ClassNK’s Third-Party Verification of an Analysis Method for Energy-Saving Effects Using Actual Operational Data from Hundreds of Vessels",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/classnks-third-party-verification-of-an-analysis-method-for-energy-saving-effects-using-actual-operational-data-from-hundreds-of-vessels/",
+      "publishedAt": "2026-12-27T22:00:52Z",
+      "category": "Weather & Cyclones",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Japan & Korea",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "port",
+        "imo"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=900&q=80",
+      "summary": "ClassNK has verified the validity of the analysis method used to evaluate the effects of energy-saving measures in the “DarWIN Project”*1, which Mitsui O.S.K. Lines, Ltd. (MOL) is promoting to improve fuel efficiency. ClassNK has issued a Statement of Fact for this method. Third-party verification of the method used...",
+      "body": "ClassNK’s Third-Party Verification of an Analysis Method for Energy-Saving Effects Using Actual Operational Data from Hundreds of Vessels in International Shipping News 28/12/2026 ClassNK has verified the validity of the analysis method used to evaluate the effects of energy-saving measures in the “DarWIN Project”*1, which Mitsui O.S.K. Lines, Ltd. (MOL) is promoting to improve fuel efficiency. ClassNK has issued a Statement of Fact for this method. Third-party verification of the method used to calculate energy-saving effects is one way to support the use of evaluation results as a basis for selecting energy-saving technologies and making investment decisions. It also helps companies present these results externally. In the maritime industry, a wide range of energy-saving measures is being introduced against the backdrop of the IMO GHG Strategy and the tightening of GHG emission regulations in Europe. These measures include the installation of energy-saving devices, maintenance of hull and propeller performance, and optimization of vessel operations. However, weather and sea conditions, loading conditions and operational conditions vary from voyage to voyage. Accurately understanding the effects of these measures therefore requires a reliable analysis method that properly accounts for these differences. The DarWIN Project is an initiative in which MOL uses a large amount of actual operational data to evaluate the effects of various energy-saving measures, taking into account voyage-to-voyage differences in weather, sea and operational conditions. It then applies the results to the next measures. ClassNK reviewed an analysis method currently in operational use in the project, based on ISO 19030-3*2 and ISO 25817 (under development)*3. ClassNK confirmed that the series of procedures in the method is technically appropriate, from operational data quality control and correction for the effects of weather and sea conditions to the calculation of fuel savings. In addition, ClassNK verified the reproducibility of the calculation results using representative operational data obtained from actual ships, confirming that the method has been properly implemented in the system. This marks ClassNK’s first verification of an energy-saving effect analysis method that uses actual operational data from hundreds of vessels. ClassNK also plans to verify other analysis methods used in the project. ClassNK will continue to support the selection of investment in and adoption of energy-saving technologies by providing third-party verification for companies that wish to objectively demonstrate the effects of energy-saving technologies and measures. *1 DarWIN Project (Digital Approach to Reduce GHG With Integrated Network): MOL’s initiative to promote a wide range of energy-saving measures from three perspectives, “specification improvement,” “condition maintenance” and “operation optimization,” based on fuel efficiency analysis using digital technologies. *2 ISO 19030: An international standard for measuring changes in the hull and propeller performance of ships. The analysis method covered by this verification is based on the principles and related provisions of ISO 19030-3, with adjustments made according to its application. *3 ISO 25817: An international standard for evaluating the fuel consumption and propulsion performance of ships under actual sea conditions. It specifies evaluation methods that use operational data measured onboard and design data, and is currently being developed under ISO/TC 8/SC 2. Source: ClassNK 2026-12-28 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "(MOL) is promoting to improve fuel efficiency.",
+        "ClassNK has issued a Statement of Fact for this method.",
+        "Third-party verification of the method used to calculate energy-saving effects is one way to support the use of evaluation results as a basis for selecting energy-saving technologies and making investment decisions."
+      ],
+      "readingMinutes": 3,
+      "readMinutes": 3
+    },
+    {
+      "id": "SN-CD443C70F2",
+      "title": "2026 broke the budget. 2027 gives buyers a window to rebuild it",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/2026-broke-the-budget-2027-gives-buyers-a-window-to-rebuild-it/",
+      "publishedAt": "2026-12-27T22:00:50Z",
+      "category": "Weather & Cyclones",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "hormuz",
+        "red sea",
+        "suez"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
+      "summary": "Freight buyers who signed contracts in early 2026 priced them for a falling market. As we now know, the market changed direction on 27 February. The philosopher Søren Kierkegaard once wrote that “life can only be understood backwards; but it must be lived forwards.” Freight works the same way. At this year’s Xeneta...",
+      "body": "2026 broke the budget. 2027 gives buyers a window to rebuild it in International Shipping News 28/12/2026 Freight buyers who signed contracts in early 2026 priced them for a falling market. As we now know, the market changed direction on 27 February. The philosopher Søren Kierkegaard once wrote that “life can only be understood backwards; but it must be lived forwards.” Freight works the same way. At this year’s Xeneta summit, I presented “Decoding the Data: 2026, the Year the Budget Broke” with Erik Devetak, our Chief Technology and Data Officer, and we spent that session making sense of the year behind us. Last week, I had the pleasure of joining Charlotte Goldstone and my colleague Oskar Wiese on The Loadstar podcast to do the other half: to look forward at what our 2027 outlooks mean for the tenders now under way. This post brings the two together, and invites you to take what 2026 taught us into your planning for 2027. 2026 in review: the budget broke on 27 February The year opened as the industry predicted. Far East short-term rates fell for eight consecutive weeks. By 27 February, Far East to US West Coast sat at $1,327 per FEU (forty-foot equivalent unit), down 42% since the start of January. Carriers had spare capacity and buyers had leverage. Then the US-Iran war began and the Strait of Hormuz closed. By late October, spot rates on Far East to US East Coast were 423% above their 27 February level and Far East to North Europe was up 64%. Asia to North America reached rate levels we last saw during the pandemic. With the Strait of Hormuz closed, global trade had two chokepoints disrupted at once. Red Sea traffic was still largely diverted around the Cape, with capacity at only 23% of its pre-crisis level as late as August, so carriers lost a second route while they were still rebuilding the first. That is why the effect has a long tail. Even when a chokepoint reopens, networks take months to rebuild. Three forces drove the damage. Capacity vanished at the Gulf. Jebel Ali, the largest transshipment hub in the Middle East, scheduled 459,000 TEU (twenty-foot equivalent units) per week before the war. It now schedules about 12,000, a 97% reduction. Neighbouring ports added 168,000 TEU a week, which covers only 38% of what Jebel Ali lost. Fuel surcharges decoupled from fuel. Singapore bunker prices rose 84% after February, then stayed largely flat from late April. Surcharges kept climbing. Supply and demand set those surcharges, and fuel cost explains only half of the movement. Reliability collapsed. Middle East on-time arrivals fell to 12% in October, the lowest reading in our data for the region. Four typhoons then hit the Far East. From January to June, Far East to Europe averaged 31% on time. By October only 5% of arrivals were on time, with an average delay of 9.5 days. Air freight took its own hit. Gulf airspace closures and the fuel shock lifted Middle East air spot rates by more than 50% from February. Jet fuel rose 79% while global air spot rates rose 31%, so airlines largely passed on costs. Ocean unreliability pushed cargo from ocean to air. The cost landed unevenly, and the data shows who paid. • Forwarders sat 17 percentage points above carrier rates on average, because carriers squeezed them for space. • Large shippers secured much better rates than small ones. • Industries split by what a delay costs. Pharma and life sciences pays 4% to 8% above the market by choice, while automotive flipped from beating the market to paying above it. Within every industry, shippers sit up to 40% either side of the market. What is in the box sets the tendency, and how well a team buys decides where in that range it lands. Tanguy explains why the cargo matters to the business in How to get your team to care about the box. Perhaps unsurprisingly, with so much volatility, buyers have also shortened their air contracts. In Q3 2025, around 25% of air contracts ran three months or less and 40% ran 12 months. Today, over 60% run three months or less and 25% run 12 months, and almost none run longer. The 2027 outlook: more supply, softer rates Our outlook rests on supply and demand fundamentals, and 2027 tilts toward supply. Ocean We forecast global average spot rates 30% lower and long-term rates 5% lower than in Q3 2026. Fleet growth of 6.8% meets demand growth of 2.5% to 4%, and the Red Sea adds to that pressure. Scheduled weekly capacity through the Red Sea has climbed from 8% of its August 2023 level in August 2024 to 23% in August 2026. Our latest Red Sea update, with data to 1 December, shows 74% of the pre-crisis baseline. The shorter Suez routings free about 3% of the global container fleet, on top of the new ships. The transit-time gain is smaller than the capacity gain. On paper, Far East to Europe transits via Suez are 5 to 17 days shorter, 8.8 days on average. In practice, delays absorb part of it: on Gemini’s Asia-Med loop 2 from Shanghai to Valencia, the filed saving was 7.0 days and actual sailings delivered 4.8. Far East to Europe on-time arrivals were 4% in November against 25% a year earlier. A buyer can lose the Suez gain before the ship reaches the canal. Freed capacity has not softened every trade yet. China Main to North Europe spot is up 14% since 1 October, while long-term rates have barely moved. China Main to the Mediterranean spot is up 60% since 1 October, and the two US lanes have come off their peaks by about 19% each. The routing is concentrated among a few carriers. Gemini now schedules all nine of its services via Suez, and MSC routes 95% of its Far East to Europe capacity that way. Jeddah shows the strain: on-time arrivals there fell from 33% in January and February to 4% in September and October. The global average hides large differences between trades. Front-haul trades will see the biggest drops. Back-haul trades sit close to pre-COVID levels and will move far less. Far East to North Europe is still 27% below its July peak, despite rising in December, and gives buyers the most room to negotiate. Far East to the Mediterranean is still rising, because carriers are squeezing it while they can, and a full Red Sea return should end that. Far East to US East Coast costs just under $9,000 per FEU against about $4,000 to North Europe. Ocean trades, lane by lane Several risks sit on the other side. A strong El Niño could lower water levels at the Panama Canal. We used the 2023 drought as our baseline for modelling the effect on transit times and capacity, and we expect any upward pressure to fade within Q1. Typhoon backlogs and the next unforeseen event can also push rates up. Our outlook held this year until the Middle East war began, and nobody can model that kind of shock. A 5% fall in long-term rates describes where the market moves. A shipper will not capture all of it in one tender. Congestion is a big question mark over how much of the new capacity reaches the market. Global schedule reliability was just 22% in November, the lowest since 2022, with late vessels averaging 6.4 days of delay. If that persists into 2027, it could soak up much of the new tonnage and delay the downturn. Air We forecast air rates 5% to 10% lower. Supply will grow faster than demand, the reverse of 2026, and supply and demand drive air rates far more directly than they drive ocean rates. Mode shift matters here. 2026 pushed cargo from ocean to air, and a recovery in ocean reliability will pull some of it back, which weakens air demand further. AI-related shipments will keep growing at a slower pace – something covered in more detail during a recent interview with an automotive veteran – and a bursting AI investment bubble would push Asia to North America rates lower still. E-commerce growth will return after the US and EU duty changes, though well below the double-digit pace of earlier years. Lunar New Year: consider holding the signature while the tender keeps moving Lunar New Year falls early in 2027, on 6 February, in the middle of tender season for many shippers. Charlotte asked the question: do buyers risk locking in elevated rates around the holiday? My recommendation is that shippers with a tender already running, and negotiations ongoing into early next year, should consider pushing final nominations until after Lunar New Year. Based on where we stand today, I expect a significant drop in the market after the holiday. Buyers who wait can capture those last movements before they sign. Five facts support that view. 1. Far East to North Europe is 27% below its July peak, and Far East to US East Coast is already 19% off its peak. 2. Scheduled Red Sea capacity has reached 74% of its pre-crisis level, and many carriers plan a full return in Q1. 3. The shorter routings free about 3% of the global fleet, and fleet growth of 6.8% arrives on top of that. 4. Long-term rates to North Europe have barely moved since October, so a contract signed before the holiday may price in a level that spot has already left. 5. Every one of those pushes rates down, and the holiday usually brings a short rate bump before that pressure shows. That said, my colleague Oskar raised a strong counterpoint: since 2019 the spot and long-term curves show no reliable seasonality. This is why I do not base this view on the calendar. I base it on supply. He also points out that a buyer who delays into a falling market may still fail to secure space, since buyers negotiate for capacity as well as price. I agree. Prices fall on some trades and not others. China Main to North Europe spot is up 14% since 1 October and Mediterranean spot is up 60%, while the two US lanes have come off their peaks by about 19% each and back-haul rates barely move. Waiting works lane by lane. So my recommendation separates the date a tender finishes from the date a buyer signs. Keep the tender calendar. Run the rounds, collect the bids and settle space priorities. On lanes where the data points to falling rates, consider holding the final nominations until after 6 February. On lanes where space is the risk, signing on schedule may be the better option. Oskar also recommends indexed contracts and surcharge triggers written into the terms and conditions. Those mechanisms can protect a shipper from being rolled and still let them share in a market that turns, which lowers the cost of getting the signing date wrong. In short: our recommendations for 2027 tenders To recap, here is what we recommend buyers consider as tenders run into 2027: 1Hold final ocean nominations until after 6 February on lanes where rates are falling, mainly Far East to North Europe, while the tender keeps running. 2Put space first. Consider indexing and clear surcharge triggers, so the contract shares in a falling market and a lower rate never costs you capacity. 3Ask carriers to name the string and routing in every RFQ, and award on delivered results, not filed transit times. 4On air, consider removing fuel adjustment mechanisms and keeping contracts short for now, since supply and demand set the rate and most buyers expect the market to soften. 5Run at least three rounds, benchmark against peers in your industry and invest in carrier relationships. Kierkegaard’s line holds in tender season too – while you can draw lessons from the past, decisions must be made in the present. Or Q1. Whichever one suits your tender calendar best! If you’d like a deeper look at the forecast, the 2027 Ocean and Air outlooks carry the trade-by-trade detail behind this post, and our Red Sea update carries the string-level data. Xeneta Advisory (my team) is also on hand, working with shippers, forwarders and carriers on tender strategy, from a single workshop to multi-year partnerships. We’d love to say hello (I’m the guy looking thoughtful in the banner photo!). Source: Xeneta 2026-12-28 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "2027 gives buyers a window to rebuild it in International Shipping News 28/12/2026 Freight buyers who signed contracts in early 2026 priced them for a falling market.",
+        "As we now know, the market changed direction on 27 February.",
+        "The philosopher Søren Kierkegaard once wrote that “life can only be understood backwards; but it must be lived forwards.” Freight works the same way."
+      ],
+      "readingMinutes": 11,
+      "readMinutes": 11
+    },
+    {
+      "id": "SN-BD72B7B46F",
+      "title": "IMO submission on practical implementation of local restrictions on grey water discharges",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/imo-submission-on-practical-implementation-of-local-restrictions-on-grey-water-discharges/",
+      "publishedAt": "2026-12-27T22:00:48Z",
+      "category": "Ports & Terminals",
+      "region": "India & Indian Ocean",
+      "regions": [
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "port",
+        "imo"
+      ],
+      "coords": [
+        13.08,
+        80.29
+      ],
+      "navarea": "VIII",
+      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
+      "summary": "A growing number of ports and coastal areas ban grey water discharges, even though the IMO does not regulate them. Many existing ships can’t hold grey water on board. In a paper to PPR 14, India and BIMCO call for local rules that allow realistic retention planning and are backed by adequate reception facilities....",
+      "body": "IMO submission on practical implementation of local restrictions on grey water discharges in International Shipping News 28/12/2026 A growing number of ports and coastal areas ban grey water discharges, even though the IMO does not regulate them. Many existing ships can’t hold grey water on board. In a paper to PPR 14, India and BIMCO call for local rules that allow realistic retention planning and are backed by adequate reception facilities. Grey water discharges are not regulated globally, yet it can still make a port call difficult. Grey water, the drainage from galleys, showers, laundries and washbasins, is outside the scope of IMO regulation. That gap is being filled locally, as a growing number of ports and coastal areas ban grey water discharges outright. For some ships, this creates a practical challenge. Some send grey water through their sewage treatment plant before discharging it. Others pipe it straight overboard. Many existing ships have no tank capacity to hold it until they reach a port reception facility or leave the restricted area. In a paper submitted to IMO’s Sub-Committee on Pollution Prevention and Response (PPR), India and BIMCO draw attention to this practical challenge. The paper argues that local requirements can only be implemented effectively if they allow realistic shipboard retention planning and are backed by adequate reception facilities. It also points out that fragmented piping and tank systems on some existing ships may make it very difficult to collect grey water for discharge ashore. India and BIMCO invite the IMO to consider this and to gather operational evidence to inform any further work authorised by the Marine Environment Protection Committee. PPR 14 will meet in the last week of January 2027 and BIMCO will continue to follow the issue at the IMO and encourages members to share their experiences with local grey water restrictions. Source: BIMCO, https://www.bimco.org/news-insights/bimco-news/2026/12/18-imo-grey-water/ 2026-12-28 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "Many existing ships can’t hold grey water on board.",
+        "In a paper to PPR 14, India and BIMCO call for local rules that allow realistic retention planning and are backed by adequate reception facilities.",
+        "Grey water discharges are not regulated globally, yet it can still make a port call difficult."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-FB29BF98E3",
+      "title": "GNSS Jamming and Spoofing: What We Need to Know",
+      "source": "Hellenic Shipping News",
+      "sourceIcon": "📊",
+      "sourceRegion": "Greece / Markets",
+      "url": "https://www.hellenicshippingnews.com/gnss-jamming-and-spoofing-what-we-need-to-know/",
+      "publishedAt": "2026-12-27T22:00:46Z",
+      "category": "Weather & Cyclones",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
+      ],
+      "tags": [
+        "port",
+        "hormuz",
+        "red sea",
+        "china",
+        "safety"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80",
+      "summary": "Global Navigation Satellite Systems (GNSS) have transformed modern navigation. Continuous position, navigation and timing information (PNT) now supports much of the equipment found on a modern bridge, providing navigators with accurate information almost instantaneously. Convenience and reliability of this...",
+      "body": "GNSS Jamming and Spoofing: What We Need to Know in Marine Insurance P&I Club News 28/12/2026 Global Navigation Satellite Systems (GNSS) have transformed modern navigation. Continuous position, navigation and timing information (PNT) now supports much of the equipment found on a modern bridge, providing navigators with accurate information almost instantaneously. Convenience and reliability of this information has inevitably meant that traditional methods of position fixing are less practised. GNSS has never been without limitations and navigators have always been taught the sources of potential errors. These include atmospheric effects, which can delay signals, and multipath errors, which occur when signals bounce off nearby objects or surfaces before reaching the receiver’s antenna. Accuracy is also affected by Dilution of Precision, or DOP, which is a measure of how the geometry of the satellites in view of the receiver affects the calculated position. When satellites are widely spread across the sky, their range measurements intersect at wider angles and produce a more clearly defined position, and a low DOP value. When satellites are closely grouped, their measurements intersect at shallower angles, resulting in greater positional uncertainty and a high DOP value. These limitations are not new. What has become increasingly prominent in recent years is the more complex and potentially dangerous risk of deliberate interference. Verified reports of GNSS disruption have become increasingly common, particularly in the Persian Gulf, Strait of Hormuz, Gulf of Oman, Red Sea, Black Sea, Baltic Sea and Eastern Mediterranean and parts of East Asia. On 1 October 2026, the Maritime and Coastguard Agency published MGN 719 (M+F): Operating in GNSS Denied and Degraded Environments, highlighting the increasing risks arising from jamming, spoofing and signal loss. What is GNSS? GNSS is the general term for satellite systems providing position and timing information. It includes the United States’ GPS, the European Union’s Galileo, Russia’s GLONASS and China’s BeiDou, together with other regional systems. A GNSS receiver compares precisely timed signals received from multiple satellites. By measuring how long each signal has taken to arrive, it can calculate the receiver’s distance from each satellite. Signals from at least four satellites are normally required to calculate latitude, longitude and altitude while also resolving the receiver’s time offset. Onboard a vessel, this information is used to establish the ship’s position, calculate its course and speed over ground and provide an accurate time reference to connected bridge and communication systems. What is the difference between jamming and spoofing? Jamming occurs when GNSS signals are blocked or degraded by radio wave interference. Because signals arriving from satellites in space are extremely weak, a stronger transmission on or close to the same frequency can prevent the receiver from distinguishing and tracking them. The equipment may lose the satellite position completely or continue operating with reduced accuracy. Jamming equipment is reported to be widely available. Comparatively low-powered devices may cause localised interference onboard or near a vessel, port or coastal area, while more sophisticated transmitters can disrupt GNSS reception across a much wider area. (2) Spoofing is the deliberate transmission of false satellite signals which aim to trick a receiver into calculating a false position. This may be more difficult to identify and therefore much more dangerous because the equipment can appear to be functioning normally and alarms may not activate. Unlike jamming, spoofing may present the navigator with information that appears valid but is wrong. The absence of a GNSS alarm should not be taken as confirmation that positional information is reliable. Spoofing may cause bridge equipment to display an incorrect but apparently credible position, course or speed. Bridge teams should therefore remain alert to inconsistencies between GNSS-derived information and independent sources, particularly radar, visual observations, speed log, gyro heading and echo sounder data. A complete loss of position should attract attention. A plausible but false position may continue to move convincingly across the ECDIS while also being distributed to other connected systems. How deeply is GNSS integrated into bridge systems? Over the last few decades, satellite positioning and timing have transformed from basic position-fixing plotters into inputs used throughout integrated systems on the bridge. Many of the primary systems at a bridge officer’s fingertips rely on GNSS for PNT information. The most recognisable example of this reliance is ECDIS (Electronic Chart Display and Information System). ECDIS when operating in its normal configuration, relies on GNSS input to display the vessel’s live position on the electronic chart. In the event of spoofing, the vessel symbol may continue to move convincingly across an otherwise accurate electronic chart while being displayed in the wrong location. The chart may be accurate, but the navigational picture can still be dangerously misleading. The bridge’s reliance on GNSS extends far beyond ECDIS. Modern radar displays may use GNSS-derived position, course and speed for functions such as ground stabilisation, true-motion presentation, target vectors and chart or route overlays. A gyrocompass unit can use GNSS latitude and speed data to apply corrections, while track-control systems use GNSS-derived position to follow a pre-programmed route. The effect extends beyond navigation itself. Electronic logbooks are becoming more common and may automatically record the vessel’s position, course, distance travelled and time using GNSS-derived information. If that information is false or degraded, incorrect data may pass directly into the vessel’s records and remain unnoticed. Global Maritime Distress and Safety System (GMDSS) equipment may also receive the vessel’s position and time automatically from GNSS for inclusion in a Digital Selective Calling (DSC) distress alert. During a spoofing event, apparently valid but incorrect coordinates could therefore be transmitted in an emergency situation. How would a navigator know the position was wrong? A spoofed position may not be immediately obvious. Recognition therefore depends upon comparing the displayed position with genuinely independent information. In coastal waters, this may be easier because the navigator has more opportunities to compare the GNSS position against such as radar ranges and bearings, visual fixes and transits, parallel indexing, perhaps even expected echo-sounder readings Possible signs of jamming or spoofing may include: • sudden or unexplained jumps in position; • unexpected changes in speed, • visual bearings or transits not agreeing with the electronic position; • an established parallel index not aligning with the vessels position; • differences between the speed log and GNSS calculated speed over ground; • mismatch between radar echoes and AIS targets or charted objects. Further, AIS information should be treated cautiously during regional interference because other vessels may be experiencing the same GNSS corruption. The underlying principle is not new. Navigators have always been expected to question information that is inconsistent with what they can see, measure or reasonably expect. What has changed is the increasing risk of malicious interference and its potential impact across the bridge equipment. Are traditional navigation skills about to become important again? They never stopped being important, but the growing risk of GNSS interference may make their practical exercise increasingly necessary. The MCA encourages mariners to maintain practical competence to navigate safely using alternative sources of information, including radar and visual navigation, celestial navigation, dead reckoning and estimated positions.1 The difficulty is that traditional methods do not ordinarily provide the same continuous combination of speed, convenience and precision as GNSS data. Standard GNSS positioning can typically achieve accuracy within a few metres under suitable conditions, while specialist dual-frequency and augmentation services can achieve centimetre-level precision. However, even if an independent radar, visual, celestial or dead-reckoning check does not reproduce the precision of GNSS data, its immediate value is to verify whether the electronic position is plausible and, in the event of jamming or spoofing, alert the bridge team that the information being displayed may be compromised. For those who have questioned why they still need to learn these traditional methods, we are increasingly living in a world that demonstrates exactly why. The challenge is ensuring that these skills are practised often enough to provide a credible alternative when GNSS can no longer be trusted. So, although a sextant is not required to even be carried by some Flag States, the growing risk of GNSS interference arguably shows that celestial navigation still has a place in the modern navigator’s skill set. Is new technology going to solve the problem anyway? Possibly, but not immediately. Modern positioning services are already becoming more sophisticated and may include interference monitoring or spoofing-detection functions. However, their exact performance depends upon the equipment and service used, and increased precision does not make a system immune to interference. GNSS providers are beginning to introduce authentication features intended to improve spoofing detection. Galileo Open Service Navigation Message Authentication, known as OSNMA, became operational on 24 July 2025. It allows compatible receivers to authenticate data originated from Galileo and verify that it has not been altered. However, OSNMA does not prevent jamming and does not eliminate every form of spoofing. Rather, it makes certain spoofing attacks more difficult and improves the receiver’s ability to detect them. A vessel only benefits if its receiver is OSNMA-enabled. 3 Other alternatives are being developed, including eLORAN, VDES R-mode, 5G-based positioning, automatic visual fixing, automatic celestial fixing, and inertial navigation systems. Nevertheless, the MCA acknowledges that widespread availability of many of these alternatives remains some way off. 1 Conclusion New technology may ultimately provide part of the solution, but until independent alternatives are widely available, the navigator remains an essential part of the back-up system. A traditional fix may not match the precision or convenience of modern GNSS, but it may provide something more important at a critical moment: an independent indication that the position being displayed cannot be trusted. Maintaining effective contingency arrangements and competence in alternative methods of navigation therefore remains essential. Source: Steamship Mutual P&I Club 2026-12-28 hellenicshippingnews... tweet Share",
+      "takeaways": [
+        "GNSS Jamming and Spoofing: What We Need to Know in Marine Insurance P&I Club News 28/12/2026 Global Navigation Satellite Systems (GNSS) have transformed modern navigation.",
+        "Continuous position, navigation and timing information (PNT) now supports much of the equipment found on a modern bridge, providing navigators with accurate information almost instantaneously.",
+        "Convenience and reliability of this information has inevitably meant that traditional methods of position fixing are less practised."
+      ],
+      "readingMinutes": 8,
+      "readMinutes": 8
+    },
+    {
+      "id": "SN-4CF22DBCA6",
+      "title": "Explainer:Berbera’s politics outrun its cargo",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/explainerberberas-politics-outrun-its-cargo/",
+      "publishedAt": "2026-12-27T21:00:32Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Red Sea & Bab el-Mandeb",
+      "regions": [
+        "Red Sea & Bab el-Mandeb",
+        "China & East Asia"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "red sea",
+        "imo"
+      ],
+      "coords": [
+        13.5,
+        42.8
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/cleaned_Χάρτης-του-Κέρατος-της-Αφρικής-και-Λιμάνι-Μπερμπέρα-300x169.png",
+      "summary": "Berbera sits on the Gulf of Aden, but its strategy faces inland. Its commercial ambition is to become landlocked Ethiopia’s main transit hub, served by a road corridor to the border at Tog Wajaale. Its money and management come from the Gulf, and its political purpose is set in Hargeisa. These three orientations...",
+      "body": "CN Premium Articles Top News Explainer:Berbera’s politics outrun its cargo December 27, 2026 Facebook X WhatsApp Linkedin Email Berbera sits on the Gulf of Aden, but its strategy faces inland. Its commercial ambition is to become landlocked Ethiopia’s main transit hub, served by a road corridor to the border at Tog Wajaale. Its money and management come from the Gulf, and its political purpose is set in Hargeisa. These three orientations explain why the port matters so much more in diplomacy than it does, so far, in cargo. This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register TAGS Berbera Ethiopia geopolitical risks Red Sea crisis SOMALILAND Facebook X WhatsApp Linkedin Email Previous article Explainer: The fleet COSCO doesn’t need to own Alexandros Itimoudis https://container-news.com/ Shipping Analyst Linkedin Mail",
+      "takeaways": [
+        "CN Premium Articles Top News Explainer:Berbera’s politics outrun its cargo December 27, 2026 Facebook X WhatsApp Linkedin Email Berbera sits on the Gulf of Aden, but its strategy faces inland.",
+        "Its commercial ambition is to become landlocked Ethiopia’s main transit hub, served by a road corridor to the border at Tog Wajaale.",
+        "Its money and management come from the Gulf, and its political purpose is set in Hargeisa."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-DE76DF9498",
       "title": "Explainer: The fleet COSCO doesn’t need to own",
@@ -40,7 +441,7 @@
       "navarea": "III",
       "image": "https://container-news.com/wp-content/uploads/2025/07/1753174812888-300x169.jpg",
       "summary": "After a year of ordering ships, China’s state carrier is building something less visible: a single desk to direct them. That pairing, cars out and crops back, explains COSCO’s latest move.",
-      "body": "CN Premium Articles Top News Explainer: The fleet COSCO doesn’t need to own December 27, 2026 Facebook X WhatsApp Linkedin Email Source: COSCO SHIPPING Europe After a year of ordering ships, China’s state carrier is building something less visible: a single desk to direct them. That pairing, cars out and crops back, explains COSCO’s latest move. This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register TAGS China Cosco Shipping fleet capacity fleet ownership maritime strategy Facebook X WhatsApp Linkedin Email Previous article Suez Canal Authority accelerates efforts to restore full shipping traffic Alexandros Itimoudis https://container-news.com/ Shipping Analyst Linkedin Mail",
+      "body": "CN Premium Articles Top News Explainer: The fleet COSCO doesn’t need to own December 27, 2026 Facebook X WhatsApp Linkedin Email Source: COSCO SHIPPING Europe After a year of ordering ships, China’s state carrier is building something less visible: a single desk to direct them. That pairing, cars out and crops back, explains COSCO’s latest move. This content is locked Select a CN Premium Subscription Package To Unlock The Content! Remember Me Lost your password? Don't have an account? Register TAGS China Cosco Shipping fleet capacity fleet ownership maritime strategy Facebook X WhatsApp Linkedin Email Previous article Suez Canal Authority accelerates efforts to restore full shipping traffic Next article Explainer:Berbera’s politics outrun its cargo Alexandros Itimoudis https://container-news.com/ Shipping Analyst Linkedin Mail",
       "takeaways": [
         "That pairing, cars out and crops back, explains COSCO’s latest move.",
         "This content is locked Select a CN Premium Subscription Package To Unlock The Content!",
@@ -123,314 +524,6 @@
       ],
       "readingMinutes": 4,
       "readMinutes": 4
-    },
-    {
-      "id": "SN-1D34CFBA21",
-      "title": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/",
-      "publishedAt": "2026-12-27T18:00:58Z",
-      "category": "Navigation & Safety",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "port"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80",
-      "summary": "A projectile struck a tanker 66 nautical miles off Al Jubail, Saudi Arabia, on Friday, causing a fire that was later extinguished, the United Kingdom Maritime Trade Operations (UKMTO) said. The incident adds to maritime security concerns in the region, with vessels operating in nearby waters facing risks from...",
-      "body": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says in International Shipping News 27/12/2026 A projectile struck a tanker 66 nautical miles off Al Jubail, Saudi Arabia, on Friday, causing a fire that was later extinguished, the United Kingdom Maritime Trade Operations (UKMTO) said. The incident adds to maritime security concerns in the region, with vessels operating in nearby waters facing risks from projectile attacks. UKMTO said it was investigating the incident. All crew members were safe and no environmental impact had been reported, UKMTO said, as maritime security risks in the region remain a concern for commercial shipping. Source: Investing.com 2026-12-27 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "The incident adds to maritime security concerns in the region, with vessels operating in nearby waters facing risks from projectile attacks.",
-        "UKMTO said it was investigating the incident.",
-        "All crew members were safe and no environmental impact had been reported, UKMTO said, as maritime security risks in the region remain a concern for commercial shipping."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-A0770966E5",
-      "title": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz/",
-      "publishedAt": "2026-12-27T18:00:56Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "tanker",
-        "port",
-        "hormuz",
-        "autonomous"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
-      "summary": "Iran’s Revolutionary Guards also announced in the early hours of Thursday the “destruction of the fourth unmanned US vessel” in the Strait of Hormuz. Four more oil tankers in the eastern waters of the Strait of Hormuz caught fire due to “collisions with sea mines” between Wednesday evening and Thursday morning, Iran...",
-      "body": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz in International Shipping News 27/12/2026 Iran’s Revolutionary Guards also announced in the early hours of Thursday the “destruction of the fourth unmanned US vessel” in the Strait of Hormuz. Four more oil tankers in the eastern waters of the Strait of Hormuz caught fire due to “collisions with sea mines” between Wednesday evening and Thursday morning, Iran announced. Iran said the tankers’ route went through a “prohibited zone” and described the damaged vessels as “non-compliant tankers”. The Iranian army said in a statement that the tankers had switched off their identification and positioning systems and, because they had “ignored” the requirements set by Iran for passage through the Strait of Hormuz, they struck sea mines. With these four vessels included, the total number of tankers and other craft that have hit sea mines and caught fire in the eastern Strait of Hormuz and the western Gulf of Oman in the past two days has reached 11, according to Iran. Media close to Iran’s Revolutionary Guards have reported that at least one person was killed and four others were injured after a tanker was targeted near the coast of Oman. Iranian domestic media have also published an image of tankers on fire in the waters of the Gulf. Euronews is not independently able to verify this video. Destruction of a fourth US unmanned vessel Iran’s Revolutionary Guards also announced in the early hours of Thursday the “destruction of the fourth unmanned US vessel” in the Strait of Hormuz. According to a statement from the public relations office of the Guards’ navy, the unmanned surface vessel, a Global Autonomous Reconnaissance Craft (GARC), was destroyed. Repeated drone attacks on tankers in Iraqi waters Iraq’s “Security Media Cell”, which operates under the prime minister’s office, also reported a “drone attack” on three oil tankers in Iraqi territorial waters on Wednesday. These attacks took place south of the Basra oil terminal two hours apart. The statement said there were no casualties and only minor material damage. However, the attacks meant Iraq was not able to export oil on Wednesday. Iran has threatened that if Iraqi Prime Minister Ali al-Zaidi continues to curb Iran’s influence, Tehran will continue its attacks on ships carrying Iraqi oil, the Institute for the Study of War (ISW) reported. According to the ISW’s report, Iranian officials have told Badr Organisation chief Hadi al-Amiri that the recent attacks on tankers were carried out in response to Iraq’s trade and border restrictions and its efforts to reduce the influence of the pro-Iran Kata’ib Hezbollah group, an Iraqi Shia militia, in Jurf al-Sakhar in central Iraq. They said they will stop only if these policies are halted. Nevertheless, the institute writes that Iran’s attacks have so far failed to force the Iraqi prime minister to change his policies, including on the expulsion of Kata’ib Hezbollah forces from Jurf al-Sakhar and the closure of Iran-Iraq border crossings. The ISW adds that Iran’s threat shows the strategic importance of Iraq for Tehran as it seeks to evade US sanctions and cope with the intense economic pressure on the Iranian government. Kpler, a Belgian company that tracks global commodity flows, used statistical data on ship movements in the Strait of Hormuz in January, June and December 2026 to illustrate changes in maritime traffic in one of the world’s most strategic waterways. In its analysis, the company wrote that although overall traffic in the Strait of Hormuz has improved since June, traffic in December remains below the baseline of January. Source: Euronews 2026-12-27 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "Four more oil tankers in the eastern waters of the Strait of Hormuz caught fire due to “collisions with sea mines” between Wednesday evening and Thursday morning, Iran announced.",
-        "Iran said the tankers’ route went through a “prohibited zone” and described the damaged vessels as “non-compliant tankers”.",
-        "Media close to Iran’s Revolutionary Guards have reported that at least one person was killed and four others were injured after a tanker was targeted near the coast of Oman."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
-      "id": "SN-2E9187237F",
-      "title": "Pakistan eyes Oman as gateway to Gulf, African markets, signs port and ferry deals",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/pakistan-eyes-oman-as-gateway-to-gulf-african-markets-signs-port-and-ferry-deals/",
-      "publishedAt": "2026-12-27T18:00:54Z",
-      "category": "Weather & Cyclones",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Singapore & Malacca Strait",
-        "China & East Asia"
-      ],
-      "tags": [
-        "port",
-        "hormuz",
-        "china",
-        "imo"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=900&q=80",
-      "summary": "Prime Minister Shehbaz Sharif identified Oman as a potential trade gateway for Pakistan to Gulf and African markets this week, as the two countries signed agreements on ferry services, port cooperation and transport connectivity. The announcements came on Tuesday at the Pakistan-Oman Business Forum in Muscat, where...",
-      "body": "Pakistan eyes Oman as gateway to Gulf, African markets, signs port and ferry deals in Port News 27/12/2026 Prime Minister Shehbaz Sharif identified Oman as a potential trade gateway for Pakistan to Gulf and African markets this week, as the two countries signed agreements on ferry services, port cooperation and transport connectivity. The announcements came on Tuesday at the Pakistan-Oman Business Forum in Muscat, where Sharif outlined his vision for expanding the two countries’ commercial reach beyond bilateral trade by leveraging their geographical locations, economic strengths and access to international markets. The visit comes as Oman seeks to diversify its economy beyond hydrocarbons under its Vision 2040 strategy, while Pakistan is looking to expand exports, attract foreign investment and strengthen commercial partnerships with Gulf economies. “Pakistan can use Oman as an important gateway to the Gulf Cooperation Council, Africa and other global markets, while Pakistan can also become a gateway for Oman to South Asia, Central Asia, China and other global markets,” Sharif said, according to state-run Associated Press of Pakistan (APP). The prime minister highlighted Oman’s strategic geographical location, modern logistics infrastructure and industrial zones, alongside Pakistan’s large consumer market, extensive agricultural base, skilled workforce and industrial and technological capabilities. He said stronger supply chains could be established between Pakistani agricultural producers and Omani markets, with the sultanate serving as a commercial hub for access to other regional and international markets. Oman Chamber of Commerce and Industry Chairman Faisal bin Abdullah Al-Rawas also emphasized the potential for linking Pakistan’s agricultural and industrial capabilities with Oman’s ports and free zones, calling for greater private-sector cooperation and joint investment. Pakistan and Oman signed 15 memorandums of understanding (MoUs) during Sharif’s two-day visit, which coincided with the 55th anniversary of diplomatic relations between the two countries. The maritime agreements included the establishment of passenger and cargo ferry services, the development of an international multimodal transport corridor, a port-twinning arrangement between Pakistan’s Gwadar and Oman’s Sohar ports, and cooperation on maritime certification, qualifications and training. Gwadar, a Chinese-operated deep-sea port on Pakistan’s southwestern coast, is a central component of the China-Pakistan Economic Corridor, while Sohar is a major Omani industrial and logistics hub located outside the Strait of Hormuz. No implementation timelines, investment figures or operational details for the ferry services and transport corridor were announced. The maritime agreements come amid renewed disruptions to shipping through the Strait of Hormuz and Bab Al-Mandab, two strategic waterways critical to global energy supplies and international commerce. Other agreements covered the establishment of a rice milling, processing and storage facility in Oman, cooperation in agriculture, livestock and fisheries, the promotion of halal trade and certification, and strategic cooperation in semiconductors. Sharif also invited Omani companies to participate in Pakistan’s privatization program, including the planned privatization of electricity distribution companies, and explore joint investment opportunities in the country’s mineral sector. Separately, during a meeting with Oman’s Deputy Prime Minister for Economic Affairs Sayyid Theyazin bin Haitham bin Tarik Al Said, Sharif discussed cooperation in food security, agriculture, logistics, artificial intelligence and oil and gas. “The two sides reaffirmed the importance of enhancing connectivity between Pakistan and Oman to facilitate the flow of goods,” Sharif’s office said in a statement. Pakistan and Oman also signed the terms of reference for a preferential trade agreement on Tuesday, with Sharif proposing an increase in bilateral trade to $4 billion while narrowing Pakistan’s trade imbalance with the Gulf country. Omani exports to Pakistan amounted to 205 million Omani rials ($533 million) in the first nine months of 2026, while imports from Pakistan totaled 63 million rials ($164 million), according to Oman’s foreign ministry. Net foreign direct investment from Oman into Pakistan stood at $1.5 million during the July-September quarter of the current financial year, compared with $1.3 million during the corresponding period last year, according to Pakistan’s central bank. The two countries also maintain extensive labor ties, with around 366,000 Pakistanis living in Oman and sending home approximately $1.3 billion in annual remittances, according to Pakistan’s Ambassador to Oman Syed Naveed Safdar Bukhari. A high-level Omani delegation is scheduled to visit Pakistan on Jan. 27 to discuss bilateral investment projects and trade expansion. Source: Arab News 2026-12-27 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "He said stronger supply chains could be established between Pakistani agricultural producers and Omani markets, with the sultanate serving as a commercial hub for access to other regional and international markets.",
-        "Pakistan and Oman signed 15 memorandums of understanding (MoUs) during Sharif’s two-day visit, which coincided with the 55th anniversary of diplomatic relations between the two countries.",
-        "No implementation timelines, investment figures or operational details for the ferry services and transport corridor were announced."
-      ],
-      "readingMinutes": 4,
-      "readMinutes": 4
-    },
-    {
-      "id": "SN-DABF2ADB77",
-      "title": "Ctg port sets record in container handling in 2026",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/ctg-port-sets-record-in-container-handling-in-2026/",
-      "publishedAt": "2026-12-27T18:00:52Z",
-      "category": "Ports & Terminals",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80",
-      "summary": "Bangladesh’s principal gateway for import and export trade, Chattogram Port, has achieved a historic milestone in container handling in 2026. Eight days before the year ended, on December 23, the port surpassed its total container handling volume of the previous year, setting a new record, the Ministry of Shipping...",
-      "body": "Ctg port sets record in container handling in 2026 in Port News 27/12/2026 Bangladesh’s principal gateway for import and export trade, Chattogram Port, has achieved a historic milestone in container handling in 2026. Eight days before the year ended, on December 23, the port surpassed its total container handling volume of the previous year, setting a new record, the Ministry of Shipping said. The information was disclosed on Thursday evening by Kazi Arif Billah, public relations officer of the Ministry of Shipping. According to statistics from the Chattogram Port Authority, the port handled a total of 3,409,069 TEUs of containers from January to December 2025. In 2026, it handled 3,418,600 TEUs in just 11 months and 23 days, up to December 23. As a result, the port has already handled 9,531 TEUs more than the previous year’s total, eight days before the end of the year. The volume is expected to increase further during the remaining days of the year. Despite the global situation, Chattogram Port is poised to set a new annual record by the end of 2026, reflecting the country’s economic growth and the momentum of its foreign trade. The ministry said the achievement was made possible by the overall guidance of the Ministry of Shipping, visionary leadership of the port chairman and board of directors, and the tireless efforts, efficient management and timely initiatives of officials and employees at all levels. The continuous operations and coordinated efforts of berth operators, terminal operators, shipping agents, freight forwarders, C&F agents, importers, exporters, transport owners and workers, along with the cooperation of all port users and stakeholders, also played a significant role in the achievement. Source: Daily Observer 2026-12-27 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "Ctg port sets record in container handling in 2026 in Port News 27/12/2026 Bangladesh’s principal gateway for import and export trade, Chattogram Port, has achieved a historic milestone in container handling in 2026.",
-        "Eight days before the year ended, on December 23, the port surpassed its total container handling volume of the previous year, setting a new record, the Ministry of Shipping said.",
-        "The information was disclosed on Thursday evening by Kazi Arif Billah, public relations officer of the Ministry of Shipping."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-7D540CDD3D",
-      "title": "China securities group urges coordinated support to stabilize stock market: report",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report/",
-      "publishedAt": "2026-12-27T18:00:50Z",
-      "category": "Ports & Terminals",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port",
-        "china"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80",
-      "summary": "China’s securities industry association has proposed closer coordination between state-backed stock market stabilization funds and central bank liquidity facilities to contain sharp market volatility, Securities Times reported on Sunday. The Securities Association of China recommended that stabilization funds...",
-      "body": "China securities group urges coordinated support to stabilize stock market: report in Stock News 27/12/2026 China’s securities industry association has proposed closer coordination between state-backed stock market stabilization funds and central bank liquidity facilities to contain sharp market volatility, Securities Times reported on Sunday. The Securities Association of China recommended that stabilization funds intervene during periods of market disorder or when systemic risks threaten to spread, rather than in response to routine price fluctuations, the newspaper said, citing recommendations published in the group’s internal journal. The association also called for clearer rules governing central bank liquidity facilities, including collateral requirements, maturities and disclosure arrangements, according to the report. It recommended gradually withdrawing emergency support as market conditions improve, beginning with a halt to new central bank operations before suspending additional purchases by stabilization funds. State-backed investors held about 1.53 trillion yuan ($229 billion) in exchange-traded funds at the end of 2025, while their 10 largest direct stock holdings totalled around 3.95 trillion yuan, the report estimated. Source: Investing.com 2026-12-27 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "The association also called for clearer rules governing central bank liquidity facilities, including collateral requirements, maturities and disclosure arrangements, according to the report.",
-        "It recommended gradually withdrawing emergency support as market conditions improve, beginning with a halt to new central bank operations before suspending additional purchases by stabilization funds.",
-        "State-backed investors held about 1.53 trillion yuan ($229 billion) in exchange-traded funds at the end of 2025, while their 10 largest direct stock holdings totalled around 3.95 trillion yuan, the report estimated."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-F208890B9B",
-      "title": "China Industrial Profits Rise 14.8% YoY in Jan-Nov",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/china-industrial-profits-rise-14-8-yoy-in-jan-nov/",
-      "publishedAt": "2026-12-27T18:00:48Z",
-      "category": "Shipping & Tankers",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "china"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://images.unsplash.com/photo-1605281317010-fe5ffe798166?auto=format&fit=crop&w=900&q=80",
-      "summary": "China’s industrial profits rose 14.8% year-on-year to CNY 7.45 trillion in January-November 2026, slowing from 16.0% growth in the first ten-month period. High-tech, AI-related manufacturing and electronics continued to underpin gains, although subdued domestic demand weighed on some traditional industries. By...",
-      "body": "China Industrial Profits Rise 14.8% YoY in Jan-Nov in World Economy News 27/12/2026 China’s industrial profits rose 14.8% year-on-year to CNY 7.45 trillion in January-November 2026, slowing from 16.0% growth in the first ten-month period. High-tech, AI-related manufacturing and electronics continued to underpin gains, although subdued domestic demand weighed on some traditional industries. By ownership, profits at state-owned enterprises increased 12.1% to CNY 2.27 trillion, while joint-stock firms recorded the strongest growth, up 19.6% to CNY 5.80 trillion. Private firms’ profits rose 8.8% to CNY 1.98 trillion. By sector, mining profits surged 38.3%, and manufacturing gains reached 16.4%, while utilities fell 17.6%. Among industries, computers and communications led with a 100.0% increase, followed by non-ferrous metal smelting and rolling (62.4%), coal mining (61.0%), and chemicals (47.2%). In November alone, industrial profits grew 4.9% year-on-year, sharply slowing from October’s 20.1% jump. Source: Trading Economics 2026-12-27 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "High-tech, AI-related manufacturing and electronics continued to underpin gains, although subdued domestic demand weighed on some traditional industries.",
-        "By ownership, profits at state-owned enterprises increased 12.1% to CNY 2.27 trillion, while joint-stock firms recorded the strongest growth, up 19.6% to CNY 5.80 trillion.",
-        "Private firms’ profits rose 8.8% to CNY 1.98 trillion."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-F8F3E77B89",
-      "title": "Chan: Hong Kong economy outperformed expectations in 2026",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/chan-hong-kong-economy-outperformed-expectations-in-2026/",
-      "publishedAt": "2026-12-27T18:00:46Z",
-      "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
-        "China & East Asia",
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port",
-        "china"
-      ],
-      "coords": [
-        1.26,
-        103.82
-      ],
-      "navarea": "XI",
-      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=900&q=80",
-      "summary": "Hong Kong’s economy performed better than expected in 2026, Financial Secretary Paul Chan Mo-po said on Sunday, while cautioning that the global outlook remained uncertain heading into 2027. Writing in his weekly blog, Chan credited support from the central government and joint efforts by the Hong Kong Special...",
-      "body": "Chan: Hong Kong economy outperformed expectations in 2026 in World Economy News 27/12/2026 Hong Kong’s economy performed better than expected in 2026, Financial Secretary Paul Chan Mo-po said on Sunday, while cautioning that the global outlook remained uncertain heading into 2027. Writing in his weekly blog, Chan credited support from the central government and joint efforts by the Hong Kong Special Administrative Region government and the wider community for the stronger-than-expected performance. The economy grew 5.1 percent year-on-year in the first nine months — its fastest pace for that period in five years. The HKSAR government has raised its full-year growth forecast to 4.8 percent. Demand for artificial intelligence-related products helped lift both the volume and value of exports, Chan said. Air cargo volumes rose 3 percent in the first three quarters from a year earlier, while the value of goods shipped by air jumped more than 40 percent. He said the figures reflected a shift toward higher-value, time-sensitive goods among shipments flown through Hong Kong. The SAR ranked second globally for initial public offerings in the first 11 months of the year, raising HK$410 billion ($52.3 billion). Many of the listings came from companies in sectors such as AI and semiconductors. Bank deposits rose by HK$1.57 trillion in the first 10 months from the end of 2025, while Hong Kong-domiciled retail funds recorded net inflows of HK$159 billion. Moreover, the city’s efforts to attract businesses and investment are beginning to translate into a wider range of high-quality jobs, Chan said. The Hong Kong Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone this month announced the winners of its first two rounds of tenders for technology development sites. He said the successful bidders are expected to create more than 7,600 jobs in their first three years of operation. Hong Kong will mark the 30th anniversary of its return to the motherland next year. “Over the past 30 years, our country has made tremendous strides, with achievements that have drawn worldwide attention. Under ‘one country, two systems’, Hong Kong has played to its strengths, steadily becoming more competitive and deepening its international ties. It has also strengthened its role and standing as a ‘super connector’ and a ‘super value-adder’,” Chan said. The finance chief said the New Year’s Eve fireworks display will be themed around the 30th anniversary of the establishment of the HKSAR. He said it will be Hong Kong’s largest fireworks display to date, with more than 50,000 fireworks set off over the Victoria Harbour. However, Chan cautioned that the external outlook is expected to remain uncertain next year. “We will prepare for worst-case scenarios, manage risks and work with all sectors of society to seize opportunities, help enterprises reach new markets and create more career opportunities for residents,” he said. Source: China Daily 2026-12-27 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "The economy grew 5.1 percent year-on-year in the first nine months — its fastest pace for that period in five years.",
-        "The HKSAR government has raised its full-year growth forecast to 4.8 percent.",
-        "Demand for artificial intelligence-related products helped lift both the volume and value of exports, Chan said."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-22D1C2948A",
-      "title": "China’s trade built on mutual benefits, not zero-sum games",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/chinas-trade-built-on-mutual-benefits-not-zero-sum-games/",
-      "publishedAt": "2026-12-27T18:00:44Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia"
-      ],
-      "tags": [
-        "port",
-        "china"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
-      "summary": "When it comes to China’s economy and its trade with the rest of the world, some Western observers dig into centuries-old theories to spin a mercantilist narrative. In their view, behind China’s trade surplus and rising manufacturing prowess lies a deliberate push to boost exports, restrict imports, and pursue...",
-      "body": "China’s trade built on mutual benefits, not zero-sum games in World Economy News 27/12/2026 When it comes to China’s economy and its trade with the rest of the world, some Western observers dig into centuries-old theories to spin a mercantilist narrative. In their view, behind China’s trade surplus and rising manufacturing prowess lies a deliberate push to boost exports, restrict imports, and pursue economic growth at others’ expense. Yet mercantilist policies, historically adopted by many of today’s developed economies, are fundamentally different from China’s approach to international trade. A closer examination of China’s trade practices and its broader economic engagement with the world shows that the mercantilist label is biased and distorts the truth. One strand of this argument centers on the drivers behind China’s export growth. It is by no means a deliberate effort to expand exports for trade surpluses. The strength of China’s exports is fundamentally rooted in the competitiveness of its products and their alignment with global demand, as well as the country’s deeper integration into global industrial and supply chains. Far less attention, however, has been paid to China’s role as a major market for the rest of the world. China has been the world’s second-largest import market for 17 consecutive years. In the first 11 months of 2026, China’s imports of goods surged 24.6 percent year on year to 20.93 trillion yuan (about 3.12 trillion U.S. dollars), considerably outpacing the growth in exports. Contrary to what some analysts have alleged, China is not suppressing imports. It has taken active steps to expand imports and seek more balanced development of trade. These include hosting annual expos, granting zero-tariff treatment for goods from 63 countries, and advancing Belt and Road cooperation. China could import substantially more if some of its trading partners relaxed restrictions on goods Chinese buyers seek. This is particularly evident in the AI-fueled global semiconductor market, where China faces strict curbs on advanced chip purchases from several Western economies. Another important but often overlooked category of international trade is trade in services. In the first 10 months of 2026, China’s services trade deficit hit 1.36 trillion yuan (about 203 billion U.S. dollars), according to the Ministry of Commerce. The European Union and the United States maintain a considerable surplus in services trade with China. According to its 15th Five-Year Plan (2026-2030) for economic and social development, China will strengthen coordination between imports and exports, and give equal weight to goods and services. This debunks another mercantilist claim that China focuses on the industrial sector and ignores the services industry. A national conference on the service sector in April 2026 called for breaking new ground in high-quality development of the services industry. In recent years, China has doubled down on expanding domestic demand with the aim of building a strong domestic market. China’s annual Central Economic Work Conference held early this month urged properly addressing a number of major issues, with cultivating and unleashing the potential of domestic demand topping the list. The Chinese economy has maintained rapid growth along with its reform and opening-up policy starting in 1978. China’s opening-up strategy is defined by mutual benefits. Upholding the vision of a community with a shared future for humanity, China firmly supports free trade and promotes a universally beneficial and inclusive economic globalization, creating new opportunities for shared growth with other countries through its development and high-standard opening up. In the course of its development, China has never engaged in the zero-sum games or beggar-thy-neighbor policies that are the hallmarks of mercantilism. What China has been practicing in its economic and trade relations with the rest of the world is multilateralism and win-win outcomes. This aligns well with the vision of common, comprehensive, cooperative and sustainable security, which China has advocated and upheld. China has never sought unilateral security or put its own interests above others’. Global economic imbalances are systemic and complex, which could be attributed to market factors such as savings and investment and division of labor along industrial and supply chains, and institutional factors including the international financial system and macroeconomic policy interactions. The International Monetary Fund and other institutions believe that the macroeconomic policies of countries, fiscal policies in particular, are the dominant driver of global imbalances. Zero-sum thinking and protectionism do little to address the economic challenges facing individual countries or regions. Nor do misleading narratives about China’s economy help resolve global trade and economic imbalances. The way forward lies not in restricting trade flows or erecting barriers, but in expanding two-way trade, strengthening international cooperation and pursuing mutually beneficial development. Source: Xinhua 2026-12-27 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "In their view, behind China’s trade surplus and rising manufacturing prowess lies a deliberate push to boost exports, restrict imports, and pursue economic growth at others’ expense.",
-        "Yet mercantilist policies, historically adopted by many of today’s developed economies, are fundamentally different from China’s approach to international trade.",
-        "A closer examination of China’s trade practices and its broader economic engagement with the world shows that the mercantilist label is biased and distorts the truth."
-      ],
-      "readingMinutes": 4,
-      "readMinutes": 4
-    },
-    {
-      "id": "SN-4D17935A7E",
-      "title": "China Slams US Trade Restrictions in WTO Report",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/china-slams-us-trade-restrictions-in-wto-report/",
-      "publishedAt": "2026-12-27T18:00:42Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "China & East Asia",
-      "regions": [
-        "China & East Asia"
-      ],
-      "tags": [
-        "port",
-        "china"
-      ],
-      "coords": [
-        30.6,
-        122.1
-      ],
-      "navarea": "XI",
-      "image": "https://images.unsplash.com/photo-1519074069444-1ba4ea16e66c?auto=format&fit=crop&w=900&q=80",
-      "summary": "China accused the United States of abusing trade remedies and export controls in its 2026 report on U.S. compliance with World Trade Organization (WTO) obligations, released Thursday. Beijing urged Washington to honor its international commitments, adhere to multilateral trade rules, and return to an open,...",
-      "body": "China Slams US Trade Restrictions in WTO Report in World Economy News 27/12/2026 China accused the United States of abusing trade remedies and export controls in its 2026 report on U.S. compliance with World Trade Organization (WTO) obligations, released Thursday. Beijing urged Washington to honor its international commitments, adhere to multilateral trade rules, and return to an open, rules-based trading system, pledging to continue monitoring U.S. compliance. The report follows China’s November opposition to proposed U.S. Section 301 tariffs targeting industrial overcapacity across 14 economies, warning that unilateral trade measures could disrupt global supply chains and increase costs for businesses and consumers. Source: Trading Economics 2026-12-27 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "China Slams US Trade Restrictions in WTO Report in World Economy News 27/12/2026 China accused the United States of abusing trade remedies and export controls in its 2026 report on U.S.",
-        "compliance with World Trade Organization (WTO) obligations, released Thursday.",
-        "Beijing urged Washington to honor its international commitments, adhere to multilateral trade rules, and return to an open, rules-based trading system, pledging to continue monitoring U.S."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
     },
     {
       "id": "SN-202E58D354",
@@ -611,28 +704,25 @@
       "url": "https://container-news.com/western-australia-confirms-funding-for-the-kwinana-bulk-terminal-redevelopment/",
       "publishedAt": "2026-12-27T03:30:19Z",
       "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
+      "region": "Australia & Pilbara",
       "regions": [
-        "Singapore & Malacca Strait",
         "Australia & Pilbara"
       ],
       "tags": [
-        "container",
-        "port",
-        "imo"
+        "port"
       ],
       "coords": [
-        1.26,
-        103.82
+        -20.31,
+        118.58
       ],
-      "navarea": "XI",
+      "navarea": "X",
       "image": "https://container-news.com/wp-content/uploads/2026/12/Στιγμιότυπο-οθόνης-2026-12-23-104914-300x168.png",
       "summary": "State Government funding has been confirmed for the redevelopment of the Kwinana Bulk Terminal. It includes US$96.4 million for the marine component, which Westport will take through detailed design and early procurement of long-lead items ahead of planned marine construction in 2028. Fremantle Ports has also been...",
-      "body": "News Port News Top Right Western Australia confirms funding for the Kwinana bulk terminal redevelopment December 27, 2026 Facebook X WhatsApp Linkedin Email State Government funding has been confirmed for the redevelopment of the Kwinana Bulk Terminal. It includes US$96.4 million for the marine component, which Westport will take through detailed design and early procurement of long-lead items ahead of planned marine construction in 2028. Fremantle Ports has also been allocated a further US$38 million to advance the landside component. These works are central to how the new terminal will operate, and the funding allows planning and design to proceed alongside the marine works. The redevelopment will preserve essential bulk trade capacity for the industries that depend on the Kwinana port and will support the State’s construction industry. It will also create procurement, employment and business opportunities in the Kwinana area as the project moves towards construction. Further updates will be provided as the project progresses. TAGS bulk terminal port of Kwinana Facebook X WhatsApp Linkedin Email Previous article Hapag-Lloyd updates “No Manifest, No Load” requirements in Malaysia Next article MSC backs Hambantota’s container expansion Alexandros Itimoudis https://container-news.com/ Shipping Analyst Linkedin Mail",
+      "body": "State Government funding has been confirmed for the redevelopment of the Kwinana Bulk Terminal. It includes US$96.4 million for the marine component, which Westport will take through detailed design and early procurement of long-lead items ahead of planned marine construction in 2028. Fremantle Ports has also been allocated a further US$38 million to advance the landside component. These works are central to how the new terminal will operate, and the funding allows planning and design to proceed alongside the marine works. The redevelopment will preserve essential bulk trade capacity for the industries that depend on the Kwinana port and will support the State’s construction industry. It will also create procurement, employment and business opportunities in the Kwinana area as the project moves towards construction. Further updates will be provided as the project progresses.",
       "takeaways": [
+        "State Government funding has been confirmed for the redevelopment of the Kwinana Bulk Terminal.",
         "It includes US$96.4 million for the marine component, which Westport will take through detailed design and early procurement of long-lead items ahead of planned marine construction in 2028.",
-        "Fremantle Ports has also been allocated a further US$38 million to advance the landside component.",
-        "These works are central to how the new terminal will operate, and the funding allows planning and design to proceed alongside the marine works."
+        "Fremantle Ports has also been allocated a further US$38 million to advance the landside component."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -876,40 +966,6 @@
         "Boluda Towage, the towage division of Spain’s Boluda Corporación Marítima, has acquired Ukrainian harbour towage operator LBSH, marking its entry into the Black Sea market.",
         "Based in Odesa, LBSH operates a fleet of tugboats providing harbour towage services in Ukraine.",
         "Founded in 2017 by Ukrainian entrepreneurs associated with private port group TIS, the company has provided services across five Ukrainian ports: Pivdennyi, Chornomorsk, Odesa, Mykolaiv and Kherson."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-E005BF1261",
-      "title": "SOGESTER reports up to 15% cargo turnover growth after terminal digitalisation",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/sogester-reports-up-to-15-cargo-turnover-growth-after-terminal-digitalisation/",
-      "publishedAt": "2026-12-26T16:00:54Z",
-      "category": "Weather & Cyclones",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/CABINDA-300x169.jpg",
-      "summary": "Angolan terminal operator SOGESTER has reported an increase of up to 15% in cargo turnover following the deployment of the Solvo.TOS terminal operating system at its multipurpose terminals in Soyo and Cabinda. The project was implemented in cooperation with Netherlands-based technology provider Solvo Europe B.V.,...",
-      "body": "Angolan terminal operator SOGESTER has reported an increase of up to 15% in cargo turnover following the deployment of the Solvo.TOS terminal operating system at its multipurpose terminals in Soyo and Cabinda. The project was implemented in cooperation with Netherlands-based technology provider Solvo Europe B.V., following SOGESTER’s expansion into the two terminals under 20-year concessions in 2026. The operator extended its existing terminal operating system to both facilities, integrating container, general cargo and Ro-Ro operations, alongside passenger and baggage recordkeeping. Both terminals went live between May and July 2026, using SOGESTER’s existing server infrastructure in Luanda without requiring customised software development for the initial rollout. Measurable operational improvements According to the companies, the digitalisation project delivered the following results: Performance indicator Reported improvement Cargo turnover growth 5–15% Staff performance improvement 65–80% Reduction in fines and returns 50–65% Faster truck turnaround 20–30% Reduction in paper documentation 70–75% An internal assessment also found that approximately 95% of operational processes across the two terminals are now managed digitally. “By digitalising our operations, we are strengthening the competitiveness of our terminals and creating greater value for our customers and business partners,” said Frans Jol, CEO of SOGESTER. While Cabinda serves international shipping lines, Soyo supports coastal shipping and passenger transport. The project aims to strengthen the competitiveness of both facilities while allowing SOGESTER to expand its operations without developing separate IT infrastructure for each terminal.",
-      "takeaways": [
-        "Angolan terminal operator SOGESTER has reported an increase of up to 15% in cargo turnover following the deployment of the Solvo.TOS terminal operating system at its multipurpose terminals in Soyo and Cabinda.",
-        "The project was implemented in cooperation with Netherlands-based technology provider Solvo Europe B.V., following SOGESTER’s expansion into the two terminals under 20-year concessions in 2026.",
-        "The operator extended its existing terminal operating system to both facilities, integrating container, general cargo and Ro-Ro operations, alongside passenger and baggage recordkeeping."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1425,44 +1481,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-D17F7F0EE6",
-      "title": "Clean Tanker Freight Remains Elevated On Fragile Foundations",
-      "source": "Hellenic Shipping News",
-      "sourceIcon": "📊",
-      "sourceRegion": "Greece / Markets",
-      "url": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/",
-      "publishedAt": "2026-12-23T22:00:59Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Strait of Hormuz & Persian Gulf",
-      "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb",
-        "Suez Canal & Eastern Med"
-      ],
-      "tags": [
-        "tanker",
-        "port",
-        "hormuz",
-        "red sea",
-        "suez"
-      ],
-      "coords": [
-        26.56,
-        56.25
-      ],
-      "navarea": "IX",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
-      "summary": "The refined products tanker market is closing 2026 with a firmer undertone, but the apparent strength is uneven and does not necessarily signal a synchronized recovery. The Platts Clean Tanker Global Index stood above $155,000/day in mid-December — nearly five times its year-ago level in the low-$30,000s/day — yet...",
-      "body": "Clean Tanker Freight Remains Elevated On Fragile Foundations in International Shipping News 24/12/2026 The refined products tanker market is closing 2026 with a firmer undertone, but the apparent strength is uneven and does not necessarily signal a synchronized recovery. The Platts Clean Tanker Global Index stood above $155,000/day in mid-December — nearly five times its year-ago level in the low-$30,000s/day — yet the headline number conceals a sharp divergence between segments. LR2 earnings have been elevated but rangebound since October, while MR rates surged dramatically in December after a dismal November, and the Aframax dirty market has retreated sharply from its autumn peak, altering the crossover calculus that has defined LR2 fleet deployment all year. The market appears to be reading this cautiously, as vessel supply is tight in some locations, but cargo demand is neither broad nor durable enough to remove the downside risk. “Market is moving down a bit on tankers, the main reason being getting closer to end-of-year holidays,” said an Italy-based shipbrokerin late December. “The paper market is not aligned yet on 2027 start of the year, so we will see which direction the market will take during the next days”. “Geopolitics remains one of the main drivers of clean petroleum product freight rates, particularly through changes in trading patterns, ton-mile demand and regional tonnage availability. Hormuz, the Red Sea and Russian sanctions are probably the clearest examples of how geopolitical developments can completely reshape traditional trade flows,” said a Spain-based shipbroker. “Looking ahead to 2027, even if we see a gradual normalization of Hormuz transits, I think geopolitics will continue to play a significant role. The market has become increasingly sensitive to supply disruptions, particularly given the geographical mismatch between refining capacity and product demand,”the source said. LR2 market slips from highs The LR2 market presents the clearest contradiction. The Platts Global LR2 Clean Tanker Index approached the $300,000/day level by mid-December, up 8% from the start of the month but still 7.5% below its late-October peak of over $321,000/day. Physical availability around the Middle East Gulf is restricted — only 21 LR2 ballasters were heading toward the region in mid-December, compared with a five-year average of 50, according to S&P Global Commodities at Sea(opens in a new tab) — yet chartering demand remains subdued because regional refiners are not consistently supplying enough product to assemble full cargoes of up to 90,000 metric tons. Traders have consequently favored smaller parcels, often employing MRs rather than waiting to aggregate an LR2-sized stem. The Platts Aframax Dirty Tanker Index has collapsed from its October peak of over $317,000/day to less than $188,000/day by mid-December, a decline of 41%. That erosion has widened the LR2 clean premium over Aframax dirty to about $110,000/day, a spread that was negligible or even negative for much of October. More than 75% of LR2s were employed in dirty trades during week 50, despite close to 100 newbuildings being delivered between January 2025 and July 2026, Commodities at Sea data showed. This dirty-trade migration removes nominal capacity from the clean market, but is reversible. Any further deterioration in Aframax economics — and the trajectory since October suggests that risk is real — could return LR2 tonnage to clean service and potentially alter the balance. Still, not everyone is certain about the speed of the adjustment. “Dirty switching is happening mostly West of Suez, as East of Suez LR2 rates are much higher, and this is happening for specific trades,” said a Greece-based clean tanker operator. “Washing back requires many trips or a full cleaning programme, because you have slops, and these must be discharged under MARPOL limits”, they added, referring to pollution prevention regulations. On the demand side, Asian refining and petrochemical economics remain the principal restraint. Singapore refining margins had fallen to some $2/barrel by mid-December, Platts data showed, while elevated feedstock and product prices discouraged discretionary purchases. Consequently, tight vessel supply alone cannot guarantee sustained market strength. LR2 employment requires regular Middle East export programs, workable naphtha arbitrage and buyers willing to commit to large parcels. LR1s provide operational balance LR1sbenefit from meeting a market preference for cargoes larger than an MR stem but smaller than a full LR2 lifting, flexibility that is particularly valuable when refinery availability is fragmented. Eastbound naphtha requirements and limited prompt tonnage have supported employment, with South Korean buyers seeking replacement cargoes around steam-cracker maintenance, and Middle East Gulf and Indian suppliers generating short-haul business. Transport costs also impose a natural limit. Expensive freight increases the delivered cost of replacement naphtha and erodes petrochemical producers’ margins, particularly when sourcing barrels from distant locations. LR1 demand therefore depends less on nominal product shortages than on cracker operating rates, naphtha cracks and the competitiveness of Middle Eastern or Indian supply after freight. MR index soars Platts’ Global MR Index surged from roughly $41,000/day on 1 December to over $87,000/day by Dec. 18, a gain of more than 114% in less than three weeks. To put that in perspective, MR earnings had been languishing near $40,600/day at the end of November, barely above the summer trough of $21,800/day recorded in August. The December rally has been sharp, but it started from a deeply depressed base. Higher US diesel output, exports to Europe and continuing Latin American import requirements have increased competition for US Gulf vessels. Longer transatlantic voyages have also delayed ships returning to the prompt US Gulf position list, temporarily increasing voyage duration and reducing effective supply. The year-on-year comparison — MR earnings up roughly 247% from $25,100/day last December — is striking but should be read cautiously, as last year’s base was exceptionally weak. MR rates remain volatile and basin-dependent, and the December spike could prove seasonal and Atlantic-concentrated rather than a durable shift in global MR economics. Platts is part of S&P Global Energy. Source: Platts 2026-12-24 hellenicshippingnews... tweet Share",
-      "takeaways": [
-        "The Platts Clean Tanker Global Index stood above $155,000/day in mid-December — nearly five times its year-ago level in the low-$30,000s/day — yet the headline number conceals a sharp divergence between segments.",
-        "The market appears to be reading this cautiously, as vessel supply is tight in some locations, but cargo demand is neither broad nor durable enough to remove the downside risk.",
-        "“Market is moving down a bit on tankers, the main reason being getting closer to end-of-year holidays,” said an Italy-based shipbrokerin late December."
-      ],
-      "readingMinutes": 5,
-      "readMinutes": 5
-    },
-    {
       "id": "SN-32BAF10080",
       "title": "Sanctions now cover a fifth of global crude tanker capacity",
       "source": "Splash247",
@@ -1596,7 +1614,7 @@
       "navarea": "III",
       "image": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping-300x180.jpg",
       "summary": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard. The...",
-      "body": "Asia Tankers Great Eastern steps up tanker expansion with MR newbuild pair Adis Ajdin December 24, 2026 0 1,391 1 minute read Great Eastern Shipping Great Eastern Shipping India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard. The ships are due in 2030, with Great Eastern planning to fund the acquisitions from internal resources. No price has been disclosed. The deal marks a further shift towards newbuilding tonnage for the Indian owner following a particularly busy year in the secondhand market. In September, Great Eastern contracted to acquire a 157,000 dwt suezmax newbuilding scheduled to join its fleet between October 2028 and March 2029. The latest investment comes just days after the company struck separate deals to buy a 2013-built MR and offload its 2007-built Jag Pushpa , with both transactions expected to be completed in the first quarter of next year. Great Eastern’s secondhand tanker spending this year has also included the $35.5m acquisition of the MR Ardmore Engineer and a $72m deal for the LR2 Seriana . The company currently owns 43 vessels totalling 3.46m dwt, comprising 16 product tankers, five crude carriers, five LPG carriers and 17 bulkers. Tags India Adis Ajdin December 24, 2026 0 1,391 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Asia Tankers Great Eastern steps up tanker expansion with MR newbuild pair Adis Ajdin December 24, 2026 0 1,412 1 minute read Great Eastern Shipping Great Eastern Shipping India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard. The ships are due in 2030, with Great Eastern planning to fund the acquisitions from internal resources. No price has been disclosed. The deal marks a further shift towards newbuilding tonnage for the Indian owner following a particularly busy year in the secondhand market. In September, Great Eastern contracted to acquire a 157,000 dwt suezmax newbuilding scheduled to join its fleet between October 2028 and March 2029. The latest investment comes just days after the company struck separate deals to buy a 2013-built MR and offload its 2007-built Jag Pushpa , with both transactions expected to be completed in the first quarter of next year. Great Eastern’s secondhand tanker spending this year has also included the $35.5m acquisition of the MR Ardmore Engineer and a $72m deal for the LR2 Seriana . The company currently owns 43 vessels totalling 3.46m dwt, comprising 16 product tankers, five crude carriers, five LPG carriers and 17 bulkers. Tags India Adis Ajdin December 24, 2026 0 1,412 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard.",
         "The ships are due in 2030, with Great Eastern planning to fund the acquisitions from internal resources.",
@@ -1632,7 +1650,7 @@
       "navarea": "XI",
       "image": "https://splash247.com/wp-content/uploads/2026/12/Seong-Ho-Shipping-chemical-tanker-300x180.jpg",
       "summary": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lifted the value of its contract with the...",
-      "body": "Asia Shipyards Tankers Seong Ho ups chemical tanker order at SK Oceanplant Adis Ajdin December 24, 2026 0 853 1 minute read Seong Ho Shipping Seong Ho Shipping South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lifted the value of its contract with the Busan-based owner from KRW71.8bn to KRW107.7bn ($74.8m), based on the exchange rate at the time of the original agreement. Seong Ho commissioned the first two ships in July, with the latest addition extending the construction programme through to the end of June 2029. The 119.5-m-long newbuildings feature stainless steel cargo tanks designed for chemical and petroleum product transportation. Established in 1965, Seong Ho specialises in regional chemical and product tanker trades, operating vessels ranging from 5,000 dwt to 14,000 dwt across Northeast and Southeast Asia. South Korean maritime employment records list nine chemical tankers under the company’s management. The order strengthens SK Oceanplant’s commercial shipbuilding business, which includes smaller specialised tankers alongside its more recent push into larger merchant tonnage. Tags South Korea Adis Ajdin December 24, 2026 0 853 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "body": "Asia Shipyards Tankers Seong Ho ups chemical tanker order at SK Oceanplant Adis Ajdin December 24, 2026 0 868 1 minute read Seong Ho Shipping Seong Ho Shipping South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800 dwt vessel had lifted the value of its contract with the Busan-based owner from KRW71.8bn to KRW107.7bn ($74.8m), based on the exchange rate at the time of the original agreement. Seong Ho commissioned the first two ships in July, with the latest addition extending the construction programme through to the end of June 2029. The 119.5-m-long newbuildings feature stainless steel cargo tanks designed for chemical and petroleum product transportation. Established in 1965, Seong Ho specialises in regional chemical and product tanker trades, operating vessels ranging from 5,000 dwt to 14,000 dwt across Northeast and Southeast Asia. South Korean maritime employment records list nine chemical tankers under the company’s management. The order strengthens SK Oceanplant’s commercial shipbuilding business, which includes smaller specialised tankers alongside its more recent push into larger merchant tonnage. Tags South Korea Adis Ajdin December 24, 2026 0 868 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
         "Seong Ho commissioned the first two ships in July, with the latest addition extending the construction programme through to the end of June 2029.",
         "The 119.5-m-long newbuildings feature stainless steel cargo tanks designed for chemical and petroleum product transportation.",

@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "2000 UTC",
-  "lastSyncUtc": "2026-12-27T20:25:12.350302+00:00",
+  "synopticCycle": "0000 UTC",
+  "lastSyncUtc": "2026-12-28T00:39:46.255095+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -77,14 +77,14 @@
       "centralPressure": 1003,
       "maxWinds": 30,
       "gusts": 39,
-      "movement": "WSW at 2 kts",
+      "movement": "SSW at 1 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -14.4,
-            145.2
+            -14.5,
+            145.5
           ],
           "winds": 35,
           "radiusNm": 45
@@ -92,8 +92,8 @@
         {
           "tau": 24,
           "coords": [
-            -14.5,
-            144.8
+            -14.4,
+            145.2
           ],
           "winds": 40,
           "radiusNm": 60
@@ -101,8 +101,8 @@
         {
           "tau": 36,
           "coords": [
-            -14.4,
-            144.3
+            -13.9,
+            144.9
           ],
           "winds": 45,
           "radiusNm": 75
@@ -111,7 +111,7 @@
           "tau": 48,
           "coords": [
             -14.2,
-            143.8
+            144.1
           ],
           "winds": 50,
           "radiusNm": 90
@@ -119,7 +119,7 @@
         {
           "tau": 60,
           "coords": [
-            -14.4,
+            -13.8,
             143.5
           ],
           "winds": 55,
@@ -137,7 +137,7 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 5.1,
+      "waveHeight": 4.9,
       "swellPeriod": 11,
       "swellDir": "W"
     },
@@ -149,7 +149,7 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 2.8,
+      "waveHeight": 2.7,
       "swellPeriod": 8,
       "swellDir": "SSW"
     },
@@ -161,7 +161,7 @@
         -43.5
       ],
       "radiusNm": 150,
-      "waveHeight": 4.9,
+      "waveHeight": 4.2,
       "swellPeriod": 11,
       "swellDir": "NNE"
     },
@@ -175,7 +175,7 @@
       "radiusNm": 150,
       "waveHeight": 2.5,
       "swellPeriod": 6,
-      "swellDir": "SSE"
+      "swellDir": "ENE"
     }
   ],
   "pressureCenters": [
