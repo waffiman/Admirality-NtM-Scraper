@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "0000 UTC",
-  "lastSyncUtc": "2026-12-28T00:39:46.255095+00:00",
+  "synopticCycle": "0700 UTC",
+  "lastSyncUtc": "2026-12-28T07:46:46.793967+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,58 +9,58 @@
       "shortName": "95L",
       "category": "Tropical Disturbance (Formation Chance 10%)",
       "center": [
-        25.9,
-        -43.5
+        24.9,
+        -43.1
       ],
-      "centralPressure": 992,
-      "maxWinds": 40,
-      "gusts": 52,
-      "movement": "ESE at 1 kts",
+      "centralPressure": 997,
+      "maxWinds": 35,
+      "gusts": 46,
+      "movement": "NNE at 9 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            25.8,
-            -43.3
+            26.7,
+            -42.7
           ],
-          "winds": 45,
+          "winds": 40,
           "radiusNm": 45
         },
         {
           "tau": 24,
           "coords": [
-            27.4,
-            -43.0
+            28.7,
+            -44.3
           ],
-          "winds": 50,
+          "winds": 45,
           "radiusNm": 60
         },
         {
           "tau": 36,
           "coords": [
-            29.4,
-            -44.4
+            29.2,
+            -46.4
           ],
-          "winds": 55,
+          "winds": 50,
           "radiusNm": 75
         },
         {
           "tau": 48,
           "coords": [
-            30.4,
-            -46.3
+            29.4,
+            -48.0
           ],
-          "winds": 60,
+          "winds": 55,
           "radiusNm": 90
         },
         {
           "tau": 60,
           "coords": [
-            31.7,
-            -48.3
+            29.7,
+            -49.4
           ],
-          "winds": 65,
+          "winds": 60,
           "radiusNm": 105
         }
       ]
@@ -77,14 +77,14 @@
       "centralPressure": 1003,
       "maxWinds": 30,
       "gusts": 39,
-      "movement": "SSW at 1 kts",
+      "movement": "W at 7 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -14.5,
-            145.5
+            -14.3,
+            144.1
           ],
           "winds": 35,
           "radiusNm": 45
@@ -92,8 +92,8 @@
         {
           "tau": 24,
           "coords": [
-            -14.4,
-            145.2
+            -14.3,
+            143.8
           ],
           "winds": 40,
           "radiusNm": 60
@@ -101,8 +101,8 @@
         {
           "tau": 36,
           "coords": [
-            -13.9,
-            144.9
+            -14.5,
+            143.3
           ],
           "winds": 45,
           "radiusNm": 75
@@ -110,8 +110,8 @@
         {
           "tau": 48,
           "coords": [
-            -14.2,
-            144.1
+            -14.7,
+            142.7
           ],
           "winds": 50,
           "radiusNm": 90
@@ -119,8 +119,8 @@
         {
           "tau": 60,
           "coords": [
-            -13.8,
-            143.5
+            -14.3,
+            142.0
           ],
           "winds": 55,
           "radiusNm": 105
@@ -137,8 +137,8 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 4.9,
-      "swellPeriod": 11,
+      "waveHeight": 4.5,
+      "swellPeriod": 10,
       "swellDir": "W"
     },
     {
@@ -149,21 +149,21 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 2.7,
+      "waveHeight": 2.5,
       "swellPeriod": 8,
-      "swellDir": "SSW"
+      "swellDir": "SW"
     },
     {
       "id": "WS1",
       "name": "95L Cyclonic Wave Field",
       "center": [
-        25.9,
-        -43.5
+        24.9,
+        -43.1
       ],
       "radiusNm": 150,
-      "waveHeight": 4.2,
-      "swellPeriod": 11,
-      "swellDir": "NNE"
+      "waveHeight": 3.5,
+      "swellPeriod": 10,
+      "swellDir": "N"
     },
     {
       "id": "WS2",
@@ -181,11 +181,11 @@
   "pressureCenters": [
     {
       "type": "L",
-      "value": 992,
+      "value": 997,
       "name": "Invest 95L Core Low",
       "coords": [
-        25.9,
-        -43.5
+        24.9,
+        -43.1
       ]
     },
     {
@@ -228,12 +228,12 @@
   "windVectors": [
     {
       "coords": [
-        26.2,
-        -43.2
+        25.2,
+        -42.8
       ],
       "dir": 160,
-      "speed": 40,
-      "label": "40 kts (95L)"
+      "speed": 35,
+      "label": "35 kts (95L)"
     },
     {
       "coords": [
