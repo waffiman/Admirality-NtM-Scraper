@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "1800 UTC",
-  "lastSyncUtc": "2026-12-28T18:39:03.920594+00:00",
+  "synopticCycle": "0200 UTC",
+  "lastSyncUtc": "2026-12-29T02:12:51.622988+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [
     {
@@ -9,120 +9,58 @@
       "shortName": "95L",
       "category": "Tropical Disturbance (Formation Chance 0%)",
       "center": [
-        27.3,
-        -41.4
-      ],
-      "centralPressure": 997,
-      "maxWinds": 35,
-      "gusts": 46,
-      "movement": "NW at 14 kts",
-      "dangerRadiusNm": 65,
-      "forecastTrack": [
-        {
-          "tau": 12,
-          "coords": [
-            29.6,
-            -43.4
-          ],
-          "winds": 40,
-          "radiusNm": 45
-        },
-        {
-          "tau": 24,
-          "coords": [
-            29.7,
-            -45.9
-          ],
-          "winds": 45,
-          "radiusNm": 60
-        },
-        {
-          "tau": 36,
-          "coords": [
-            29.2,
-            -47.3
-          ],
-          "winds": 50,
-          "radiusNm": 75
-        },
-        {
-          "tau": 48,
-          "coords": [
-            29.2,
-            -48.5
-          ],
-          "winds": 55,
-          "radiusNm": 90
-        },
-        {
-          "tau": 60,
-          "coords": [
-            29.2,
-            -49.3
-          ],
-          "winds": 60,
-          "radiusNm": 105
-        }
-      ]
-    },
-    {
-      "id": "SH962026",
-      "name": "Invest 96S",
-      "shortName": "96S",
-      "category": "Tropical Disturbance (Active Invest)",
-      "center": [
-        -14.3,
-        145.6
+        29.3,
+        -43.0
       ],
       "centralPressure": 1003,
-      "maxWinds": 30,
-      "gusts": 39,
-      "movement": "W at 7 kts",
+      "maxWinds": 35,
+      "gusts": 46,
+      "movement": "WNW at 13 kts",
       "dangerRadiusNm": 65,
       "forecastTrack": [
         {
           "tau": 12,
           "coords": [
-            -14.3,
-            144.1
+            30.4,
+            -45.6
           ],
-          "winds": 35,
+          "winds": 40,
           "radiusNm": 45
         },
         {
           "tau": 24,
           "coords": [
-            -14.3,
-            143.8
+            30.0,
+            -47.5
           ],
-          "winds": 40,
+          "winds": 45,
           "radiusNm": 60
         },
         {
           "tau": 36,
           "coords": [
-            -14.5,
-            143.3
+            29.7,
+            -48.9
           ],
-          "winds": 45,
+          "winds": 50,
           "radiusNm": 75
         },
         {
           "tau": 48,
           "coords": [
-            -14.7,
-            142.7
+            29.6,
+            -50.0
           ],
-          "winds": 50,
+          "winds": 55,
           "radiusNm": 90
         },
         {
           "tau": 60,
           "coords": [
-            -14.3,
-            142.0
+            29.7,
+            -50.6
           ],
-          "winds": 55,
+          "winds": 60,
           "radiusNm": 105
         }
       ]
@@ -138,8 +76,8 @@
       ],
       "radiusNm": 240,
       "waveHeight": 4.4,
-      "swellPeriod": 10,
-      "swellDir": "WNW"
+      "swellPeriod": 9,
+      "swellDir": "W"
     },
     {
       "id": "W2",
@@ -149,52 +87,31 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 2.5,
-      "swellPeriod": 8,
-      "swellDir": "W"
+      "waveHeight": 2.8,
+      "swellPeriod": 7,
+      "swellDir": "N"
     },
     {
       "id": "WS1",
       "name": "95L Cyclonic Wave Field",
       "center": [
-        27.3,
-        -41.4
+        29.3,
+        -43.0
       ],
       "radiusNm": 150,
       "waveHeight": 3.9,
-      "swellPeriod": 9,
-      "swellDir": "ESE"
-    },
-    {
-      "id": "WS2",
-      "name": "96S Cyclonic Wave Field",
-      "center": [
-        -14.3,
-        145.6
-      ],
-      "radiusNm": 150,
-      "waveHeight": 2.5,
-      "swellPeriod": 5,
+      "swellPeriod": 10,
       "swellDir": "E"
     }
   ],
   "pressureCenters": [
     {
       "type": "L",
-      "value": 997,
+      "value": 1003,
       "name": "Invest 95L Core Low",
       "coords": [
-        27.3,
-        -41.4
-      ]
-    },
-    {
-      "type": "L",
-      "value": 1003,
-      "name": "Invest 96S Core Low",
-      "coords": [
-        -14.3,
-        145.6
+        29.3,
+        -43.0
       ]
     },
     {
@@ -228,21 +145,12 @@
   "windVectors": [
     {
       "coords": [
-        27.6,
-        -41.1
+        29.6,
+        -42.7
       ],
       "dir": 160,
       "speed": 35,
       "label": "35 kts (95L)"
-    },
-    {
-      "coords": [
-        -14.0,
-        145.9
-      ],
-      "dir": 200,
-      "speed": 30,
-      "label": "30 kts (96S)"
     }
   ]
 }
