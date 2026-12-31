@@ -1,6 +1,6 @@
 {
-  "synopticCycle": "0200 UTC",
-  "lastSyncUtc": "2026-12-31T02:13:14.895377+00:00",
+  "synopticCycle": "1000 UTC",
+  "lastSyncUtc": "2026-12-31T10:16:34.778692+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
   "storms": [],
   "waves": [
@@ -12,9 +12,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 5.9,
-      "swellPeriod": 11,
-      "swellDir": "NW"
+      "waveHeight": 4.8,
+      "swellPeriod": 10,
+      "swellDir": "WNW"
     },
     {
       "id": "W2",
@@ -24,9 +24,9 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 3.5,
-      "swellPeriod": 10,
-      "swellDir": "W"
+      "waveHeight": 3.2,
+      "swellPeriod": 9,
+      "swellDir": "WNW"
     }
   ],
   "pressureCenters": [
