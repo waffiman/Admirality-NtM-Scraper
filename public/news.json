@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T06:34:05Z",
-  "generatedAt": "2027-01-01T06:34:05Z",
+  "updatedAt": "2027-01-01T15:38:28Z",
+  "generatedAt": "2027-01-01T15:38:28Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,111 @@
   ],
   "totalArticles": 59,
   "articles": [
+    {
+      "id": "SN-3ABBB0B73F",
+      "title": "Samudera orders two new containerships from Naikai Zosen",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/samudera-orders-two-new-containerships-from-naikai-zosen/",
+      "publishedAt": "2027-01-01T15:00:06Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Japan & Korea"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "singapore"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/08/samudera-ship-300x169.webp",
+      "summary": "Samudera Shipping Line has entered into two shipbuilding contracts with Japanese shipbuilder Naikai Zosen Corporation for the construction and acquisition of two new 2,900 TEU containerships. According to a Singapore Exchange (SGX) filing dated 28 December 2026, the first vessel is expected to be delivered by the end...",
+      "body": "Samudera Shipping Line has entered into two shipbuilding contracts with Japanese shipbuilder Naikai Zosen Corporation for the construction and acquisition of two new 2,900 TEU containerships. According to a Singapore Exchange (SGX) filing dated 28 December 2026, the first vessel is expected to be delivered by the end of 2029, while the second is scheduled for delivery in 2030, subject to the terms and conditions of the respective shipbuilding contracts. The acquisition forms part of Samudera’s ongoing fleet renewal and expansion strategy, aimed at increasing its container carrying capacity and supporting its long-term operational requirements. The company stated that the transaction falls within the ordinary course of its existing business and is therefore not classified as a transaction under Chapter 10 of the Singapore Exchange Listing Manual. Samudera does not expect the acquisition to have any material impact on the group’s net tangible assets or earnings per share for the financial year ending 31 December 2026. The company also confirmed that none of its directors or controlling shareholders has any direct or indirect interest in the transaction, other than through their respective interests in the company. The financial terms of the shipbuilding contracts were not disclosed.",
+      "takeaways": [
+        "Samudera Shipping Line has entered into two shipbuilding contracts with Japanese shipbuilder Naikai Zosen Corporation for the construction and acquisition of two new 2,900 TEU containerships.",
+        "The acquisition forms part of Samudera’s ongoing fleet renewal and expansion strategy, aimed at increasing its container carrying capacity and supporting its long-term operational requirements.",
+        "The company stated that the transaction falls within the ordinary course of its existing business and is therefore not classified as a transaction under Chapter 10 of the Singapore Exchange Listing Manual."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-0691B09E61",
+      "title": "Maersk revises Container Protect Essential rates in South America",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/maersk-revises-container-protect-essential-rates-in-south-america/",
+      "publishedAt": "2027-01-01T12:41:02Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Brazil & South Atlantic",
+      "regions": [
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "container"
+      ],
+      "coords": [
+        -23.96,
+        -46.33
+      ],
+      "navarea": "V",
+      "image": "https://container-news.com/wp-content/uploads/2025/08/Marie-Maersk1-22082025-300x157.jpg",
+      "summary": "Maersk has announced an adjustment to its Container Protect Essential (CP1) rates for shipments destined for Brazil, Argentina, Uruguay and Paraguay, effective 1 February 2027. The revised tariff includes increases in existing charges for Brazil, Argentina and Uruguay, alongside the introduction of the CP1 charge in...",
+      "body": "Maersk has announced an adjustment to its Container Protect Essential (CP1) rates for shipments destined for Brazil, Argentina, Uruguay and Paraguay, effective 1 February 2027. The revised tariff includes increases in existing charges for Brazil, Argentina and Uruguay, alongside the introduction of the CP1 charge in Paraguay. All charges are mandatory, apply per container and cover shipments originating from worldwide destinations. The revised rates are detailed below: Destination Container type Current rate New rate Brazil Dry BRL 195 BRL 215 Brazil Reefer BRL 215 BRL 230 Argentina All USD 100 USD 105 Uruguay All USD 100 USD 105 Paraguay All Not applicable USD 40 In Paraguay, Maersk will introduce the Container Protect Essential charge at USD 40 per container, covering all container types.",
+      "takeaways": [
+        "Maersk has announced an adjustment to its Container Protect Essential (CP1) rates for shipments destined for Brazil, Argentina, Uruguay and Paraguay, effective 1 February 2027.",
+        "The revised tariff includes increases in existing charges for Brazil, Argentina and Uruguay, alongside the introduction of the CP1 charge in Paraguay.",
+        "All charges are mandatory, apply per container and cover shipments originating from worldwide destinations."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-83AF34D654",
+      "title": "The Middle East freight premium: A new reality for container shipping in 2027?",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/the-middle-east-freight-premium-a-new-reality-for-container-shipping-in-2027/",
+      "publishedAt": "2027-01-01T09:36:22Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Suez Canal & Eastern Med"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "hormuz",
+        "red sea",
+        "china"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/Κοντέινερ-σε-στενό-θαλάσσιο-πέρασμα-cleaned-300x169.png",
+      "summary": "Container shipping enters 2027 facing an increasingly fragmented freight market, where the cost of transportation is shaped not only by global supply and demand but also by the specific operational and geopolitical conditions of individual trade lanes. The Middle East emerged during 2026 as one of the most prominent...",
+      "body": "Container shipping enters 2027 facing an increasingly fragmented freight market, where the cost of transportation is shaped not only by global supply and demand but also by the specific operational and geopolitical conditions of individual trade lanes. The Middle East emerged during 2026 as one of the most prominent examples of this divergence. Elevated freight rates, alternative routing arrangements, additional surcharges and inland logistics challenges have raised an important question for the industry: could regional freight premiums become a structural feature of container shipping? A widening geographical divide According to Dynamar’s December 2026 edition of DynaLiners Monthly, the China Containerized Freight Index (CCFI) for the Persian Gulf and Red Sea trade averaged 3,967.45 points in November 2026, compared with 1,197.42 points in November 2025. The resulting increase of 231.3% substantially exceeded the 74.5% annual increase recorded by the composite CCFI. A similar pattern emerged in the Ningbo Containerised Freight Index (NCFI). The Middle East component averaged 5,275.34 points in November 2026, representing a year-on-year increase of 329.5%, against 144.1% for the overall index. Middle East freight indices significantly outpaced their respective overall benchmarks in November 2026. Although the two indices differ in geographical coverage and methodology, both demonstrate that the increase in freight pricing on Middle East trades significantly outpaced their respective composite benchmarks. This divergence highlights the limitations of global and composite freight indices as indicators of the transportation costs faced by individual shippers. The economics of Gulf-bound cargo The regional premium is also visible in actual spot freight quotations. According to the Shanghai Shipping Exchange’s November 2026 market report , the average spot freight rate from Shanghai to Persian Gulf base ports reached US$6,650 per TEU. The corresponding averages for European and Mediterranean base ports stood at US$2,326 and US$3,738 per TEU, respectively. Average spot freight rates from Shanghai to Persian Gulf base ports substantially exceeded those to European and Mediterranean destinations in November 2026. The Persian Gulf rate was approximately 2.9 times the European rate and 1.8 times the Mediterranean rate. Differences in demand, service structures and available capacity prevent this entire price gap from being attributed to geopolitical risk. Nevertheless, the comparison illustrates the exceptional pricing environment surrounding Gulf-bound cargo during the period examined. Furthermore, the elevated pricing was not confined to Chinese exports. Container Trades Statistics data, presented in DynaLiners Monthly, show that the freight price index for European exports to the Middle East and Indian Subcontinent increased by 140.4% year on year in October 2026, while the corresponding import index rose by 88.2%. Freight price indices between Europe and the Middle East and Indian Subcontinent increased substantially in both trade directions between October 2025 and October 2026. Although this geographical classification also includes the Indian Subcontinent, the figures demonstrate that substantial freight rate increases extended beyond Asian exports and affected both directions of European trade with the wider region. Beyond ocean freight One of the defining characteristics of the Middle East shipping market during 2026 was the growing complexity of total transportation costs. In its 23 December operational update , Maersk listed emergency freight charges within a specified geographical scope of US$1,800 per 20-foot dry container, US$3,000 per 40-foot dry container and US$3,800 for reefer, special and dangerous goods containers. The carrier also outlined an additional US$1,000 per container for vessels transiting the Strait of Hormuz, covering expenses including insurance and crew risk compensation. Maersk’s update additionally documented congestion at Khor Fakkan, extended truck waiting times and the relocation of containers to inland facilities. Separately, MSC announced a regional cost recovery surcharge for European shipments to the UAE and Upper Gulf, effective from 1 October 2026, citing sustained demand growth. These examples illustrate how regional shipping costs can be influenced by several interconnected factors: Maritime security and insurance expenses. Alternative maritime and inland routing. Port and terminal congestion. Container equipment availability and repositioning. Additional handling, storage and transportation requirements. For cargo owners, the implications extend beyond higher freight rates. Longer and less predictable delivery times can also increase inventory requirements, working capital needs and overall supply chain costs. From operational disruption to financial risk management Another significant development came in December 2026, when China introduced its first container freight rate index swap covering the Middle East trade. As previously reported by Container News , the product uses a freight index compiled by the Ningbo Shipping Exchange as its settlement benchmark. China’s Ministry of Transport confirmed on 23 December that the first contract had been concluded for January 2027. While the introduction of a single product does not establish widespread market adoption, it represents an additional mechanism through which market participants can manage their exposure to regional freight volatility. The development illustrates how uncertainty surrounding transportation costs can extend beyond operational planning and into commercial and financial risk management. Three possible scenarios for 2027 The direction of Middle East freight pricing in 2027 will depend on several interconnected developments. Under a normalisation scenario, improvements in maritime security, the restoration of regular services and the easing of inland logistics constraints could support a gradual reduction in regional freight premiums. Under a prolonged uncertainty scenario, carriers could continue to rely on alternative transportation arrangements and risk-related charges, maintaining elevated costs across affected trade lanes. A renewed disruption scenario could place additional pressure on effective vessel capacity, terminal infrastructure, equipment availability and transportation costs. These scenarios are not mutually exclusive throughout the year. Conditions could improve in certain parts of the region while remaining challenging in others. A structural lesson for container shipping The experience of 2026 demonstrated that the expansion of global containership capacity does not necessarily translate into lower transportation costs across every trade lane. Vessel availability represents only one component of an increasingly complex pricing environment. The ability to provide secure maritime access, reliable port calls, predictable inland connections and timely cargo delivery can be equally important in determining the cost of serving a particular market. Whether the Middle East freight premium persists throughout 2027 remains uncertain. However, the experience of 2026 suggests that regional risk, operational complexity and supply chain resilience will continue to be important considerations in container shipping economics. The industry may increasingly need to evaluate freight markets not as a single global system, but as a collection of regional markets with distinct operational cost structures and risk profiles.",
+      "takeaways": [
+        "The Middle East emerged during 2026 as one of the most prominent examples of this divergence.",
+        "The resulting increase of 231.3% substantially exceeded the 74.5% annual increase recorded by the composite CCFI.",
+        "A similar pattern emerged in the Ningbo Containerised Freight Index (NCFI)."
+      ],
+      "readingMinutes": 6,
+      "readMinutes": 6
+    },
     {
       "id": "SN-C812E80E4C",
       "title": "Kazakhstan expects container traffic growth across Caspian Sea ports",
@@ -57,28 +162,31 @@
       "url": "https://www.marinelink.com/news/trump-imposes-tariff-refined-copper-545441",
       "publishedAt": "2026-12-31T17:22:47Z",
       "category": "Geopolitics & Chokepoints",
-      "region": "China & East Asia",
+      "region": "US East Coast & New York",
       "regions": [
-        "China & East Asia"
+        "US East Coast & New York",
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait"
       ],
       "tags": [
         "port",
         "china"
       ],
       "coords": [
-        30.6,
-        122.1
+        40.5,
+        -73.95
       ],
-      "navarea": "XI",
+      "navarea": "IV",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockfreshidea-175928.jpeg",
       "summary": "US President Donald Trump imposed a 15% tariff on refined copper imports from January 1, a move that sent global prices surging and is likely to deepen shortages in China and other markets as the metal piles up in the United States.The levies…",
-      "body": "US President Donald Trump imposed a 15% tariff on refined copper imports from January 1, a move that sent global prices surging and is likely to deepen shortages in China and other markets as the metal piles up in the United States.The levies…",
+      "body": "Trump Imposes 15% Tariff on Refined Copper Imports Starting January 1 Maritime Activity Reports, Inc. December 31, 2026 © Adobe Stock/freshidea US President Donald Trump imposed a 15% tariff on refined copper imports from January 1, a move that sent global prices surging and is likely to deepen shortages in China and other markets as the metal piles up in the United States. The levies, which will double after one year, are aimed at cutting the United States' dependence on overseas supply and expanding its domestic refining industry, a process that industry analysts say would take years. \"Ultimately, the tariffs won't create more copper. They will redistribute existing supply, potentially leaving the US well stocked while other regions face tighter availability and higher prices,\" said Ewa Manthey, commodities strategist at ING. The duty could improve the economics of US mining, smelting and refining projects by making imported copper more expensive. But it risks raising costs for US manufacturers that rely on the metal, including producers of electrical equipment, cars and other industrial goods, analysts said. \"The global competition for this strategically important metal is set to intensify,\" said Ole Hansen, head of commodity strategy at Saxo Bank. The White House announcement late on Wednesday caught investors off guard on the last trading day of the year and ended long-standing speculation over whether Trump would follow through with the duties. Trump has used tariffs as a pillar of his foreign and trade policies despite judicial setbacks and concerns over their inflationary impact. The prospect of tariffs had pulled refined copper into the US for nearly two years, leaving supplies of the metal, which is critical for electrification, tight in top consumer China and keeping prices high for most of this year. \"At a time when demand for electrification is growing, regional physical supply is already tight, major miners are struggling to meet production targets, and new mining projects face lengthy development timelines, the introduction of tariffs risks further restricting the free flow of available metal,\" Hansen said. US copper prices surged as much as 19% on Thursday, while London and Shanghai copper jumped as much as 9%, with the prospect of even higher tariffs in 2028 sustaining expectations for tight supply outside the US. Analysts were more concerned about the sharp divide in supplies between the US, which holds 95% of global inventories monitored by exchanges, and the rest of the world, than about the tariff's potential inflationary effects. Despite Thursday's rise in prices, the benchmark LME price CMCU3 is still several hundred dollars below its September record peak of $14,875. Trump launched a national security probe into copper imports in February 2025, directing Commerce Secretary Howard Lutnick to report to the White House on copper refining capacity and markets by June 30 this year to determine if additional duties should be imposed. Lutnick advised him to take this action, Trump said. \"I determine that it is necessary and appropriate to impose an import duty on refined copper of 15 percent starting on January 1, 2027, and of 30 percent starting on January 1, 2028,\" Trump said in the proclamation released by the White House. IMPORT SURGE Trump is pushing ahead with the tariff despite inflation that many voters blamed in part on his trade policies, contributing to a crushing midterm election defeat for his Republican Party. Economists and futures markets expect stubborn inflation to prompt the US Federal Reserve to raise interest rates again in January. For now, the US has ample refined copper supplies totaling around 1.7 million metric tons, enough for one year of domestic consumption, said Craig Lang, principal analyst at commodities consultancy CRU. Chile accounts for 46% of US refined copper imports, followed by Canada, Democratic Republic of Congo, Peru and Mexico. Lang said he expects Chile and other suppliers to seek tariff exemptions. \"The decision to impose a 30% tariff from 2028 is likely to continue to incentivise refined copper flows to the US in 2027, keeping availability relatively tight in the rest of the world and placing upward pressure on prices,\" Lang said. The US imports roughly half of its copper needs each year and has only two operational copper smelters, owned by Freeport-McMoRan and Rio Tinto. Anticipation of the tariffs had reshaped global copper trade, with US imports hitting an annual record in just the first 10 months of the year and supplies in China so tight that traders had recently begun shipping refined copper from the US West Coast to China. \"It clearly has China's refining dominance in its crosshairs,\" said Tim Waterer, chief market analyst at KCM Trade in Sydney. \"Because price spreads between New York and London had calmed down over the past few months, the market had grown pretty complacent that refined copper was safe,\" he said. (Reuters)",
       "takeaways": [
-        "Operational Area: China & East Asia.",
-        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
+        "Trump Imposes 15% Tariff on Refined Copper Imports Starting January 1 Maritime Activity Reports, Inc.",
+        "The levies, which will double after one year, are aimed at cutting the United States' dependence on overseas supply and expanding its domestic refining industry, a process that industry analysts say would take years.",
+        "\"Ultimately, the tariffs won't create more copper."
       ],
-      "readingMinutes": 2,
-      "readMinutes": 2
+      "readingMinutes": 4,
+      "readMinutes": 4
     },
     {
       "id": "SN-9285145287",
@@ -128,10 +236,13 @@
       "region": "Strait of Hormuz & Persian Gulf",
       "regions": [
         "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb"
+        "Red Sea & Bab el-Mandeb",
+        "Singapore & Malacca Strait"
       ],
       "tags": [
-        "red sea"
+        "port",
+        "red sea",
+        "safety"
       ],
       "coords": [
         26.56,
@@ -140,10 +251,11 @@
       "navarea": "IX",
       "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockgrispb-175925.jpeg",
       "summary": "Yemen's Houthis have begun deploying drifting naval mines in the southern Red Sea, threatening commercial shipping and global supply chains, the Saudi-led coalition said on Thursday.The coalition fighting the Iran-aligned Houthis in Yemen said in a statement that its naval forces had detected and re",
-      "body": "Yemen's Houthis have begun deploying drifting naval mines in the southern Red Sea, threatening commercial shipping and global supply chains, the Saudi-led coalition said on Thursday.The coalition fighting the Iran-aligned Houthis in Yemen said in a statement that its naval forces had detected and re",
+      "body": "Houthis Lay Naval Mines in Southern Red Sea Maritime Activity Reports, Inc. December 31, 2026 © Adobe Stock/Grispb Yemen's Houthis have begun deploying drifting naval mines in the southern Red Sea, threatening commercial shipping and global supply chains, the Saudi-led coalition said on Thursday. The coalition fighting the Iran-aligned Houthis in Yemen said in a statement that its naval forces had detected and removed 26 mines it said the Houthis had deliberately laid along international shipping routes. It described the deployment of the mines as \" maritime terrorism\" aimed at undermining maritime security and freedom of navigation, adding that it would continue to detect and remove naval mines to ensure the safety of shipping lanes and the free flow of maritime traffic. Separately, Yemen's government forces said on Thursday their navy had found four Houthi naval mines that had washed ashore on an island off the port of Midi. It was unclear whether the four mines were among the 26 reported by the coalition. The Houthis declared a naval blockade on Saudi Arabia in July, warning shipping companies against loading or unloading cargo at Saudi ports. Houthi attacks on vessels in the Red Sea, which began in November 2023 in what the group said was solidarity with Palestinians in Gaza, prompted major shipping companies to divert vessels around Africa's Cape of Good Hope, adding weeks to journeys between Asia and Europe. (Reuters)",
       "takeaways": [
-        "Operational Area: Strait of Hormuz & Persian Gulf, Red Sea & Bab el-Mandeb.",
-        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
+        "Houthis Lay Naval Mines in Southern Red Sea Maritime Activity Reports, Inc.",
+        "The coalition fighting the Iran-aligned Houthis in Yemen said in a statement that its naval forces had detected and removed 26 mines it said the Houthis had deliberately laid along international shipping routes.",
+        "Separately, Yemen's government forces said on Thursday their navy had found four Houthi naval mines that had washed ashore on an island off the port of Midi."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -227,30 +339,33 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/redeploy-retire-inside-ageing-floating-545437",
       "publishedAt": "2026-12-31T13:40:07Z",
-      "category": "Shipping & Tankers",
-      "region": "Global Maritime",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Rotterdam & North Sea",
       "regions": [
-        "Global Maritime"
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait",
+        "China & East Asia"
       ],
       "tags": [
-        "shipping",
-        "global"
+        "lng",
+        "port",
+        "shipyard"
       ],
       "coords": [
-        25.0,
-        -40.0
+        51.95,
+        4.14
       ],
-      "navarea": "GLOBAL",
+      "navarea": "I",
       "image": "https://images.marinelink.com/images/maritime/w150/copyright-julianadobestock-175924.jpeg",
       "summary": "Intelatus Global Partners identifies 460 installed units worldwide, 246 planned or on order, and another five available . Among these 711 units, 584 have a recorded construction type: 250 are classified as conversions (42.8%), and 334 fall into the newbuilt category (57.2%)…",
-      "body": "Intelatus Global Partners identifies 460 installed units worldwide, 246 planned or on order, and another five available . Among these 711 units, 584 have a recorded construction type: 250 are classified as conversions (42.8%), and 334 fall into the newbuilt category (57.2%)…",
+      "body": "Redeploy or Retire? Inside the Ageing Floating Production Fleet Maritime Activity Reports, Inc. Alisa Reiner , Contributor Alisa Reiner is an independent contributor. Alisa brings experience in both... December 31, 2026 Copyright Julian/AdobeStock Intelatus Global Partners identifies 460 installed units worldwide, 246 planned or on order, and another five available . Among these 711 units, 584 have a recorded construction type: 250 are classified as conversions (42.8%), and 334 fall into the newbuilt category (57.2%), including refurbished and upgraded units (Figure 1). Among FPSOs, 129 are conversions (54.2%), and 109 are newbuilt-category floaters (45.8%). Conversions are also more numerous among FSOs (50 versus 33), while newbuilt units predominate among FLNG vessels (23 versus three), FSRUs (42 versus 16), and SEMIs (39 versus eight). The industry's replacement cycle is therefore as important as its new-project pipeline, with significant commercial opportunities arising not only from new orders but also from the fleet already at sea. Figure 1. Converted and newbuilt-category units by type Source: Intelatus Global Partners. “Other” combines TLPs, SPARs, MOPUs, barges, and other floating unit types. Contract Expiry Is Not the End of Life An FPSO's original design life is not a fixed retirement deadline. Continued operation depends on structural integrity, class and regulatory approvals, remaining reserves, production economics, and the investment required to keep the unit reliable. Equally, an initial lease expiry may lead to an extension, a transfer of ownership, or a new operating agreement rather than decommissioning. For FPSO owners and shipyards, each route creates a different combination of capital expenditure, downtime, and offshore work (Table 1). Table 1. Examples of floating production asset lifecycle decisions in 2026 Asset example Pathway Documented result / status Baobab Ivoirien Extend on existing field Restarted June 2026 after being upgraded; 15-year design-life extension targeted. John Agyekum Kufuor Upgrade and extend Gas export design 210–220 → 355 MMscf/d; firm lease to 2036; ~$600m added backlog. BW Catcher Extend while marketing Contract end window Dec. 2030 ± 6 months; ~$490m added operating cash-flow backlog. Petrojarl Rosebank Redeploy to new field Moored on station in June 2026; first production expected H1 2027, subject to regulatory approval. Cidade de Santos Retire and decommission Ceased production in January 2025; decommissioning ongoing as of October 2026. Sources: MODEC, VAALCO, Yinson Production, BW Offshore, Adura/Ithaca Energy. Recent operator disclosures underline the distinction. Just recently SBM Offshore extended the leases and operations of Angola's FPSOs Mondo and Saxi Batuque to 2032, and N'Goma to December 2028. BW Offshore, meanwhile, restructured BW Catcher's contract to an end-of-term window of December 2030, adding approximately $490 million to firm operating cash-flow backlog. Unlike a series of annual options, that defined window also lets BW Offshore market the vessel for its next assignment. The Value of Staying Put For a producing field, keeping the incumbent FPSO is often the least disruptive choice. Existing export systems, moorings, wells, and operating procedures are already integrated. Replacement would introduce disconnection, tow-out, installation, and commissioning risks at the very moment production may be declining. But life extension is not simply postponing drydock work. In Côte d'Ivoire, the FPSO Baobab Ivoirien illustrates the scale of a major intervention. The unit stopped operations in January 2025, underwent refurbishment, and restarted production in June 2026. Drydocks World, the refurbishment contractor, states that the work was designed to extend the vessel's operational life by another 15 years while Vaalco, a non-operating partner in the field, links the work to additional drilling at Baobab, where the license runs through 2038. The commercial rationale is not the vessel's residual steel value, but the production that its restored capacity can support. An extension can also change what an asset does. In October 2026, Yinson Production agreed with Eni to expand gas compression on Ghana's FPSO John Agyekum Kufuor, raising designed gas export capacity from roughly 210–220 to 355 MMscf/d. The amendment extends the firm lease by four years to 2036 and adds approximately $600 million to Yinson Production's firm backlog through a higher day rate and longer tenure. Redeployment: Reuse the Hull, Rebuild the Project Among 72 FPSO awards in 2015–2025, 18 are recorded as redeployments (25%). Redeployment offers a second life when the next field is technically compatible and sufficiently large to justify adaptation. Yet it rarely means simply towing a floater from one reservoir to another. Mooring and turret loads, hull fatigue, water depth, metocean conditions, hydrocarbon properties along with processing and emissions requirements all have to be reassessed. New anchor spreads, risers, and other subsea infrastructure can turn a reused hull into a substantial engineering and offshore installation campaign. Given these technical requirements, the most attractive candidates for redeployment are not necessarily the oldest units leaving service, but relatively modern, high-specification vessels with sufficient remaining operational life. For example, the former Petrojarl Knarr, built in 2014 and previously deployed offshore Norway, underwent life extension, was repurposed as Petrojarl Rosebank, and was moored at Rosebank in June 2026. When Retirement Wins Some assets cannot be economically repurposed. Ageing hull structure, corrosion, fatigue, obsolete topsides, rising maintenance intensity, or a poor match with prospective fields can overwhelm the advantage of an existing hull. Harsh-environment FPSOs, SEMIs, SPARs, and TLPs present additional removal and redeployment challenges, as their structural configurations and station-keeping systems are designed for specific environmental and operating conditions. Beyond technical considerations, retirement decisions also depend on remaining field economics and contractual arrangements. MODEC discloses in its November 2026 investor presentation that its deep-water FPSO Cidade de Santos finished production after approximately 15 years of service and began decommissioning in January 2025, while another unit, FPSO Cidade de Angra dos Reis, secured a five-year charter extension to 2030. This also shows that a fleet can be simultaneously retiring some assets while extending others. No single age marks when the entire installed base turns into replacement orders. Recycling Becomes Part of Project Execution Retirement still creates work: disconnecting and recovering moorings and risers, cleaning, transport, safe dismantling, and material processing. Since the International Maritime Organization's Hong Kong ship-recycling convention entered into force in June 2025, waste handling, hazardous-material inventories, and yard qualification have become increasingly central to disposal planning, subject to each vessel's applicable legal regime. As an example, Petrobras estimates $9.7 billion of expenditure over 2026–2030 for sustainable equipment disposal and well abandonment across its portfolio. Where the Next Cycle Creates Value For shipyards and contractors, the lifecycle market divides into several distinct sources of demand. Field-life extension supports inspection, steel renewal, equipment replacement, topsides integration, and sometimes drydock work. Redeployment adds engineering, moorings, subsea construction, and hook-up, even without a new hull. Retirement generates decommissioning, marine logistics, and recycling work, while replacement creates demand for new construction and installation campaigns. The commercial rationale also differs depending on who owns the floater. When an exploration and production (E&P) company owns the unit serving its field, refurbishment is primarily assessed against recoverable production, avoided downtime, and remaining field value. For specialist floating unit contractors, the vessel is itself an income-generating asset, so an upgrade must be justified by firm charter payments, capital allocation and execution risks, and its potential next assignment. For both ownership models, the shorter the remaining operating horizon, the harder it is to justify a major upgrade. In the redeployment case, the investment must also cover adaptation, mobilization, and recommissioning costs before revenue resumes. The Commercial Outlook The key point is that the floating oil and gas production sector should be viewed in terms of an evolving fleet of assets, not simply an accumulation of newly sanctioned projects. Contract extensions preserve earning capacity and delay removal; redeployments convert an old hull into a new offshore development; retirement releases steel but creates another specialized marine campaign. An optional charter year is not equivalent to a guaranteed year, a vessel with usable hull life may have no commercially viable field, and a viable project can still be delayed by permitting or subsea work. The strongest opportunities will go to companies that can assess remaining field economics alongside structural integrity, contractual certainty, and fit with new projects. The next cycle will be measured not only by how many floaters are delivered, but also by how intelligently the industry decides which existing ones deserve another decade at sea. Glossary Unit type | Full name FPSO | Floating Production, Storage and Offloading unit FLNG | Floating Liquefied Natural Gas unit FSO | Floating Storage and Offloading unit FSRU | Floating Storage and Regasification unit SEMI | Semisubmersible Production Platform “Other” unit types Barge | Flat-bottomed Floating Vessel or Platform FNPP | Floating Nuclear Power Plant FPP | Floating Power Plant FSIU | Floating Storage and Injection unit FSRP | Floating Storage, Regasification, and Power Generation Unit FSU LNG | Floating Storage Unit for Liquefied Natural Gas MOPU | Mobile Offshore Production Unit SPAR | Spar-type Floating Production Platform TLP | Tension-Leg Platform Note: Barge and SPAR are unit-type designations rather than abbreviations.",
       "takeaways": [
-        "Intelatus Global Partners identifies 460 installed units worldwide, 246 planned or on order, and another five available .",
-        "Among these 711 units, 584 have a recorded construction type: 250 are classified as conversions (42.8%), and 334 fall into the newbuilt category (57.2%)…",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
+        "Inside the Ageing Floating Production Fleet Maritime Activity Reports, Inc.",
+        "Alisa Reiner , Contributor Alisa Reiner is an independent contributor.",
+        "December 31, 2026 Copyright Julian/AdobeStock Intelatus Global Partners identifies 460 installed units worldwide, 246 planned or on order, and another five available ."
       ],
-      "readingMinutes": 2,
-      "readMinutes": 2
+      "readingMinutes": 8,
+      "readMinutes": 8
     },
     {
       "id": "SN-5FE0741367",
@@ -260,29 +375,34 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/offshore-energy-turning-washingtons-545436",
       "publishedAt": "2026-12-31T13:26:18Z",
-      "category": "Ports & Terminals",
-      "region": "Global Maritime",
+      "category": "Weather & Cyclones",
+      "region": "Panama Canal & Caribbean",
       "regions": [
-        "Global Maritime"
+        "Panama Canal & Caribbean",
+        "Singapore & Malacca Strait",
+        "China & East Asia"
       ],
       "tags": [
-        "port"
+        "port",
+        "china",
+        "safety",
+        "shipyard"
       ],
       "coords": [
-        25.0,
-        -40.0
+        9.08,
+        -79.68
       ],
-      "navarea": "GLOBAL",
+      "navarea": "IV",
       "image": "https://images.marinelink.com/images/maritime/w150/erika-adobe-stock-175923.jpg",
       "summary": "The American offshore energy industry enters 2027 with something it has sought for years: meaningful bipartisan reform of the federal permitting system. The passage and signing of the Bipartisan American Affordability and Jobs Act (BAAJA) represent…",
-      "body": "The American offshore energy industry enters 2027 with something it has sought for years: meaningful bipartisan reform of the federal permitting system. The passage and signing of the Bipartisan American Affordability and Jobs Act (BAAJA) represent…",
+      "body": "Offshore Energy in 2027: Turning Washington's Progress into Offshore Opportunity Maritime Activity Reports, Inc. Erik Milito , Contributor A veteran energy industry association executive Erik Milito is president of... December 31, 2026 © Erika / Adobe Stock The American offshore energy industry enters 2027 with something it has sought for years: meaningful bipartisan reform of the federal permitting system. The passage and signing of the Bipartisan American Affordability and Jobs Act (BAAJA) represent a generational accomplishment that could fundamentally improve the investment environment for major energy and infrastructure projects in the United States. Offshore development requires years of engineering, environmental reviews, equipment procurement, and coordination among federal agencies before construction or drilling can begin. Companies understand the technical and commercial risks inherent in offshore development. What has become increasingly difficult to manage is uncertainty surrounding federal decisions, particularly when projects that have completed extensive regulatory reviews face prolonged litigation or the prospect of having previously issued approvals overturned. BAAJA addresses many of these challenges through substantive reforms to the National Environmental Policy Act (NEPA), including greater clarity regarding the scope of environmental reviews, enforceable permitting timelines, stronger lead agency coordination, and improvements to electronic permitting. These provisions can help reduce duplicative work and give project developers greater visibility into when federal decisions will be made. Equally important are the reforms to judicial review, including provisions addressing when courts may invalidate federal approvals or halt project activities. Companies that have invested substantial resources in satisfying federal requirements need confidence that an agency decision represents a meaningful milestone in project development. The legislation also addresses regulatory processes under the Endangered Species Act and Clean Water Act, both of which can have significant implications for offshore development. Taken together, these reforms address multiple sources of regulatory uncertainty while preserving meaningful environmental protections and judicial review. Achieving these reforms through bipartisan legislation is particularly significant. Offshore investment decisions require a degree of policy durability that executive actions alone cannot always provide. The broad bipartisan support also reflects a shared recognition that the cost and difficulty of building in America have consequences for household budgets, domestic manufacturing, and the competitiveness of the entire economy. The focus in 2027 will increasingly shift toward implementation. How federal agencies incorporate these reforms into their regulations, guidance, and day-to-day decision-making will determine their practical value. The industry should see tangible improvements in agency coordination, review timelines, and the predictability of federal decisions. The benefits should extend throughout the offshore supply chain. Greater confidence in project timelines helps drilling contractors plan vessel deployments, manufacturers schedule production, and engineering firms allocate personnel. It also helps companies justify investments in new technologies, equipment, and workforce development. Building on America's Offshore Advantages Another consequential development in 2027 will be the advancement of the next five-year federal offshore oil and gas leasing program. The Gulf of America produces roughly two million barrels of oil per day, providing a substantial source of domestic energy and helping insulate the United States from international supply disruptions. Sustained investment in American offshore production strengthens our ability to meet future energy demand while reducing our exposure to geopolitical instability overseas. The regular Gulf of America lease sales mandated by the One Big Beautiful Bill Act have restored an important degree of predictability to offshore leasing. Those sales should serve as the floor, not the ceiling, for future offshore opportunities. The administration has an opportunity to build on that foundation by expanding access to prospective areas, particularly the South-Central Gulf of America. A study commissioned by NOIA and the American Petroleum Institute estimates that development in this area could, by 2040, support more than 133,000 jobs nationwide, contribute $11.3 billion annually to U.S. GDP, and produce more than 470,000 barrels of oil equivalent per day. While far from the Gulf and Floridian coastline, the area's proximity to existing offshore infrastructure is a significant advantage. Future projects could draw upon the established supply chain, experienced workforce, and engineering and safety expertise developed through decades of operations elsewhere in the Gulf. The United States competes for offshore investment with Brazil, Guyana, West Africa, and other producing regions. America's world-class resources, established infrastructure, and technological capabilities provide substantial competitive advantages. However, the decline in the number of active Gulf operators and drilling activity over the past decade warrants attention, even as technological advances have improved productivity. A priority in 2027 should be ensuring that America's offshore fiscal and regulatory framework remains competitive with other global basins and encourages new exploration and development. Where that investment occurs matters to American national security. Investment in domestic offshore projects supports American energy production while sustaining the shipyards, manufacturers, engineering firms, and maritime capabilities that also serve our broader industrial and defense needs. Improving the fiscal and regulatory framework for energy production in the U.S. Gulf will also improve affordability for Americans. New Opportunities for Offshore Technology The coming year could also bring important developments for emerging ocean industries, particularly offshore critical minerals. The administration's emphasis on securing American critical mineral supply chains and reducing dependence on China for strategically important materials creates opportunities for companies with expertise in subsea engineering, ocean mapping, marine robotics, environmental monitoring, and specialized vessel operations. Many of the technologies needed to evaluate and potentially develop ocean mineral resources build upon capabilities established through decades of offshore oil and gas activity. By taking steps to “in-source” critical mineral development, we can counter China’s near monopoly and play an active role in securing the resources our economy needs, while also mitigating inflationary impacts. There are also opportunities for further bipartisan progress in Congress, even with divided government. Offshore workforce development, maritime credentialing, and conservation initiatives such as Rigs-to-Reefs offer areas of potential cooperation. Ultimately, the success of 2027 should be measured by how effectively recent policy accomplishments translate into commercial activity. More predictable regulatory processes and expanded access to offshore resources can encourage exploration, support new project commitments, and create opportunities for American workers and businesses well into the 2030s and 2040s. Energy affordability and national security are ultimately long-term investment issues. The decisions made in 2027 can help ensure that future generations of Americans benefit from abundant domestic energy, secure supply chains, and a globally competitive offshore industry.",
       "takeaways": [
-        "The American offshore energy industry enters 2027 with something it has sought for years: meaningful bipartisan reform of the federal permitting system.",
-        "The passage and signing of the Bipartisan American Affordability and Jobs Act (BAAJA) represent…",
-        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
+        "Offshore Energy in 2027: Turning Washington's Progress into Offshore Opportunity Maritime Activity Reports, Inc.",
+        "Erik Milito , Contributor A veteran energy industry association executive Erik Milito is president of...",
+        "December 31, 2026 © Erika / Adobe Stock The American offshore energy industry enters 2027 with something it has sought for years: meaningful bipartisan reform of the federal permitting system."
       ],
-      "readingMinutes": 2,
-      "readMinutes": 2
+      "readingMinutes": 5,
+      "readMinutes": 5
     },
     {
       "id": "SN-76B3976E28",
@@ -399,28 +519,34 @@
       "url": "https://www.marinelink.com/news/armada-technologies-taking-friction-545433",
       "publishedAt": "2026-12-31T12:59:23Z",
       "category": "Weather & Cyclones",
-      "region": "Global Maritime",
+      "region": "Strait of Hormuz & Persian Gulf",
       "regions": [
-        "Global Maritime"
+        "Strait of Hormuz & Persian Gulf",
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait"
       ],
       "tags": [
         "tanker",
-        "lng"
+        "lng",
+        "container",
+        "port",
+        "china"
       ],
       "coords": [
-        25.0,
-        -40.0
+        26.56,
+        56.25
       ],
-      "navarea": "GLOBAL",
+      "navarea": "IX",
       "image": "https://images.marinelink.com/images/maritime/w150/image-courtesy-armada-technologies-175916.jpg",
       "summary": "With its compressor-free air lubrication system delivering measured net power savings of 4.5% to 5.6%, UK-based Armada Technologies is looking to expand from its first LNG carrier installation into the cruise, tanker and bulk carrier markets.",
-      "body": "With its compressor-free air lubrication system delivering measured net power savings of 4.5% to 5.6%, UK-based Armada Technologies is looking to expand from its first LNG carrier installation into the cruise, tanker and bulk carrier markets.",
+      "body": "Armada Technologies: Taking the Friction Out of Shipping Maritime Activity Reports, Inc. Greg Trauthwein , Editor Gregory R. Trauthwein has covered the global maritime market for more than 25... December 31, 2026 Image courtesy Armada Technologies With its compressor-free air lubrication system delivering measured net power savings of 4.5% to 5.6%, UK-based Armada Technologies is looking to expand from its first LNG carrier installation into the cruise, tanker and bulk carrier markets. CEO Alex Routledge discusses the technology, the importance of performance verification and the challenges of bringing a new efficiency solution to commercial shipping. For shipowners evaluating the growing menu of technologies promising improved fuel efficiency, the conversation inevitably comes down to performance. Not what a system might deliver under ideal conditions, but what it actually saves during everyday commercial operations. That distinction is central to the strategy of Armada Technologies, a UK-based maritime technology company founded in 2021. Speaking with Maritime Reporter TV at SMM 2026 in Hamburg, CEO Alex Routledge outlined how the company is working to establish its place in the air lubrication market through a combination of engineering, extensive testing and a growing network of industry partners. Armada has developed what Routledge describes as a second-generation air lubrication system. While conventional systems generally rely on compressors to deliver air beneath a vessel's hull, Armada employs a solid-state Venturi ejector to draw air into the system. The principle behind air lubrication is straightforward. Introducing air bubbles into the boundary layer between the hull and surrounding water reduces frictional resistance. Less resistance means less propulsion power is required to maintain speed, potentially reducing fuel consumption and emissions. Armada's distinction is eliminating the compressors and their associated electrical demand. \"If you don't have compressors, you don't have the same power demand, the parasitic power demand to drive the system,\" Routledge explained. \"Therefore, your net performance is both higher and broader.\" \"If you don't have compressors, you don't have the same power demand, the parasitic power demand to drive the system,\" Routledge explained. \"Therefore, your net performance is both higher and broader.\" Image courtesy Armada Technologies Proving the Numbers Armada installed its first pilot system aboard a 160,000-cu.-m. LNG carrier in China in late 2024. The vessel, operated by CoolCo, provided the opportunity to evaluate performance under actual commercial conditions. Following more than 18 months of testing and the collection of over 500,000 paired datasets comparing operation with the system switched on and off, Armada reports net shaft power reductions ranging from 4.5% to 5.6%. Routledge emphasized the importance of distinguishing shaft power reductions from fuel savings, as equipment suppliers cannot control the efficiency of a vessel's entire propulsion plant. The company's development program has included approximately $3 million in research and development, encompassing computational fluid dynamics, cavitation tunnel testing, towing tank trials and full-scale vessel measurements. That work is intended to answer a critical question: how consistently can an air lubrication system perform as vessel draft, speed, trim and sea conditions change? Routledge acknowledged that the industry faces a credibility challenge following instances where earlier systems failed to deliver anticipated performance. \"The systems have been fantastic at proving the concept,\" he said. The next challenge is improving net savings across a wider range of operating conditions. Image courtesy Armada Technologies Image courtesy Armada Technologies A Market with Room to Grow According to Routledge, approximately 650 to 700 vessels have air lubrication systems installed or on order, representing roughly 1% of the global merchant fleet. He sees considerable opportunity in tankers and bulk carriers, alongside established applications in container shipping, LNG carriers, cruise ships and ferries. However, regulatory uncertainty remains an obstacle. Greater clarity around emissions requirements and carbon pricing would help owners calculate investment returns and determine when efficiency upgrades become economically necessary. Armada is also addressing the commercial realities of installation and lifecycle support. A strategic partnership with ERMA TECH GROUP provides international sales, engineering and aftersales capabilities. Shipyard agreements include Gibdock in Gibraltar, targeting ferries, RoPax vessels and smaller containerships, and Qatar Shipyard, supporting expansion in the LNG carrier sector. The company's first commercial order, with TUI Cruises, is scheduled for installation in March 2027. Additional orders are anticipated as the company develops opportunities in other vessel segments. For Routledge, the immediate priority is building a body of independently credible operating data while expanding the company's installed base. The opportunity for air lubrication is substantial, but shipowners will ultimately judge the technology by measurable reductions in power demand, dependable performance across operating conditions and the economics of installation. Armada is betting that removing the compressor, and demonstrating the resulting savings at sea, will give it a competitive advantage. Watch the full interview with Armada Technologies’ CEO Alex Routledge on Maritime Reporter TV:",
       "takeaways": [
-        "Operational Area: Global Maritime.",
-        "Cross-check live NOAA NHC / JMA / JTWC tropical cyclone cones and ECMWF wave heights on SetChart."
+        "Armada Technologies: Taking the Friction Out of Shipping Maritime Activity Reports, Inc.",
+        "Greg Trauthwein , Editor Gregory R.",
+        "Trauthwein has covered the global maritime market for more than 25..."
       ],
-      "readingMinutes": 2,
-      "readMinutes": 2
+      "readingMinutes": 4,
+      "readMinutes": 4
     },
     {
       "id": "SN-6DAD5D335A",
@@ -647,26 +773,28 @@
       "url": "https://container-news.com/maersk-reduces-dry-port-export-surcharge-from-hoshangabad/",
       "publishedAt": "2026-12-31T08:30:04Z",
       "category": "Geopolitics & Chokepoints",
-      "region": "India & Indian Ocean",
+      "region": "Suez Canal & Eastern Med",
       "regions": [
+        "Suez Canal & Eastern Med",
         "India & Indian Ocean"
       ],
       "tags": [
         "container",
-        "port"
+        "port",
+        "suez"
       ],
       "coords": [
-        13.08,
-        80.29
+        30.58,
+        32.34
       ],
-      "navarea": "VIII",
+      "navarea": "III",
       "image": "https://container-news.com/wp-content/uploads/2025/05/Maersk-containers-in-new-style-300x194.jpeg",
       "summary": "Maersk has announced a reduction in its Dry Port Surcharge – Export (DPS) for shipments originating from Hoshangabad, India, via the port of Jawaharlal Nehru to worldwide destinations. The revised surcharge will take effect on 1 January 2027, covering both regulated and non-regulated countries. The charge applies to...",
-      "body": "Maersk has announced a reduction in its Dry Port Surcharge – Export (DPS) for shipments originating from Hoshangabad, India, via the port of Jawaharlal Nehru to worldwide destinations. The revised surcharge will take effect on 1 January 2027, covering both regulated and non-regulated countries. The charge applies to 40-foot standard and high-cube dry containers, with the rate decreasing from INR 16,600 to INR 14,000 per container. The revised tariff is detailed below: Origin Port of loading Container type Old rate (INR) New rate (INR) Hoshangabad (INHBD) Jawaharlal Nehru (INJHT) 40DRY / 40HDRY 16,600 14,000 Maersk said the adjustment forms part of its efforts to maintain its service portfolio and operational reliability.",
+      "body": "Rates & Surcharges Top Right Maersk reduces dry port export surcharge from Hoshangabad December 31, 2026 Facebook X WhatsApp Linkedin Email Maersk has announced a reduction in its Dry Port Surcharge – Export (DPS) for shipments originating from Hoshangabad, India, via the port of Jawaharlal Nehru to worldwide destinations. The revised surcharge will take effect on 1 January 2027, covering both regulated and non-regulated countries. The charge applies to 40-foot standard and high-cube dry containers, with the rate decreasing from INR 16,600 to INR 14,000 per container. The revised tariff is detailed below: Origin Port of loading Container type Old rate (INR) New rate (INR) Hoshangabad (INHBD) Jawaharlal Nehru (INJHT) 40DRY / 40HDRY 16,600 14,000 Maersk said the adjustment forms part of its efforts to maintain its service portfolio and operational reliability. TAGS A.P. Moeller-Maersk Facebook X WhatsApp Linkedin Email Previous article YILPORT advances electrification and automation across Nordic terminals Next article Suez Canal Authority raises transit surcharges from March 2027 Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
       "takeaways": [
-        "Maersk has announced a reduction in its Dry Port Surcharge – Export (DPS) for shipments originating from Hoshangabad, India, via the port of Jawaharlal Nehru to worldwide destinations.",
         "The revised surcharge will take effect on 1 January 2027, covering both regulated and non-regulated countries.",
-        "The charge applies to 40-foot standard and high-cube dry containers, with the rate decreasing from INR 16,600 to INR 14,000 per container."
+        "The charge applies to 40-foot standard and high-cube dry containers, with the rate decreasing from INR 16,600 to INR 14,000 per container.",
+        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -713,61 +841,27 @@
       "url": "https://container-news.com/maersk-announces-post-lunar-new-year-blank-sailings-on-asia-shuttle-services/",
       "publishedAt": "2026-12-31T01:54:59Z",
       "category": "Ports & Terminals",
-      "region": "Brazil & South Atlantic",
+      "region": "Japan & Korea",
       "regions": [
-        "Brazil & South Atlantic"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        -23.96,
-        -46.33
-      ],
-      "navarea": "V",
-      "image": "https://container-news.com/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-10-at-2.50.19-PM-1.jpeg-300x200.jpg",
-      "summary": "Maersk has announced two blank sailings across its Asia shuttle services in February 2027, in response to an anticipated seasonal decline in demand following the Lunar New Year. The Danish carrier is adjusting its network to minimise disruptions and provide customers with greater predictability before, during and...",
-      "body": "Maersk has announced two blank sailings across its Asia shuttle services in February 2027, in response to an anticipated seasonal decline in demand following the Lunar New Year. The Danish carrier is adjusting its network to minimise disruptions and provide customers with greater predictability before, during and after the holiday period. The cancellations will affect the A14 and A02 services during week 7 of 2027. Service Vessel Voyage SB/NB First loading port Scheduled departure A14 MALIAKOS 707S/708N Xingang 17 February 2027 A02 RHINE MAERSK 707S/708N Vung Tau 15 February 2027 Maersk advised customers that bookings remain available on adjacent sailings through the usual booking channels.",
-      "takeaways": [
-        "Maersk has announced two blank sailings across its Asia shuttle services in February 2027, in response to an anticipated seasonal decline in demand following the Lunar New Year.",
-        "The Danish carrier is adjusting its network to minimise disruptions and provide customers with greater predictability before, during and after the holiday period.",
-        "The cancellations will affect the A14 and A02 services during week 7 of 2027."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-59975C5ED8",
-      "title": "CLdN and HD Hyundai launch battery-hybrid RoRo development project",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/cldn-and-hd-hyundai-launch-battery-hybrid-roro-development-project/",
-      "publishedAt": "2026-12-30T22:12:56Z",
-      "category": "Ports & Terminals",
-      "region": "Singapore & Malacca Strait",
-      "regions": [
-        "Singapore & Malacca Strait",
         "Japan & Korea",
         "Brazil & South Atlantic"
       ],
       "tags": [
         "container",
-        "port",
-        "shipyard"
+        "port"
       ],
       "coords": [
-        1.26,
-        103.82
+        35.1,
+        129.04
       ],
       "navarea": "XI",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/filters-quality70-300x200.webp",
-      "summary": "CLdN and three HD Hyundai companies have launched a joint development project to assess battery-electric propulsion solutions for two of the European shipping operator’s newest hybrid RoRo vessels. The nine-month project will focus on Chaumine and Leonine, two G9e-class vessels with a capacity of 8,000 lane metres...",
-      "body": "CLdN and three HD Hyundai companies have launched a joint development project to assess battery-electric propulsion solutions for two of the European shipping operator’s newest hybrid RoRo vessels. The nine-month project will focus on Chaumine and Leonine , two G9e-class vessels with a capacity of 8,000 lane metres each. Both ships were built with two 6 MW electric propulsion motors and equipment allowing batteries to be installed at a later stage. The memorandum launching the project was signed on 1 December 2026 in Zeebrugge, Belgium. The initiative brings together CLdN, HD Hyundai Europe R&D Center, HD Korea Shipbuilding & Offshore Engineering and HD Hyundai Marine Solution. Using actual vessel operating data, the partners will evaluate different battery configurations, ranging from systems covering auxiliary power requirements to fully electric propulsion. The assessment will consider battery capacity, weight, installation requirements, vessel stability and potential reductions in cargo capacity. Port charging infrastructure will also play a key role in determining the commercial viability of the different configurations. Alternative solutions, including interchangeable containerised batteries and off-grid charging, will be examined. The partners will assess each configuration against different fuel, electricity, carbon and battery cost scenarios to determine the most economically viable solution and the optimal timing for a potential retrofit. “Now that both ships are in operation, we can use real data to decide which battery configuration makes sense, and whether to install it now or at a later stage,” said David Vermeulen, Chief Technical Officer, CLdN. The project builds on more than a decade of cooperation between CLdN and HD Hyundai, whose shipyards have built 16 RoRo vessels for the operator. HD Hyundai is also constructing four 1,100 TEU container vessels for CLdN, scheduled for delivery in 2027, while two additional 6,700 lane-metre RoRo vessels are due for delivery in 2029.",
+      "image": "https://container-news.com/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-10-at-2.50.19-PM-1.jpeg-300x200.jpg",
+      "summary": "Maersk has announced two blank sailings across its Asia shuttle services in February 2027, in response to an anticipated seasonal decline in demand following the Lunar New Year. The Danish carrier is adjusting its network to minimise disruptions and provide customers with greater predictability before, during and...",
+      "body": "Services Sticky News Maersk announces post-Lunar New Year blank sailings on Asia shuttle services December 31, 2026 Facebook X WhatsApp Linkedin Email ASTRID MAERSK Maersk has announced two blank sailings across its Asia shuttle services in February 2027, in response to an anticipated seasonal decline in demand following the Lunar New Year. The Danish carrier is adjusting its network to minimise disruptions and provide customers with greater predictability before, during and after the holiday period. The cancellations will affect the A14 and A02 services during week 7 of 2027. Service Vessel Voyage SB/NB First loading port Scheduled departure A14 MALIAKOS 707S/708N Xingang 17 February 2027 A02 RHINE MAERSK 707S/708N Vung Tau 15 February 2027 Maersk advised customers that bookings remain available on adjacent sailings through the usual booking channels. TAGS A.P. Moeller-Maersk Facebook X WhatsApp Linkedin Email Previous article CLdN and HD Hyundai launch battery-hybrid RoRo development project Next article YILPORT advances electrification and automation across Nordic terminals Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
       "takeaways": [
-        "CLdN and three HD Hyundai companies have launched a joint development project to assess battery-electric propulsion solutions for two of the European shipping operator’s newest hybrid RoRo vessels.",
-        "The nine-month project will focus on Chaumine and Leonine , two G9e-class vessels with a capacity of 8,000 lane metres each.",
-        "Both ships were built with two 6 MW electric propulsion motors and equipment allowing batteries to be installed at a later stage."
+        "The Danish carrier is adjusting its network to minimise disruptions and provide customers with greater predictability before, during and after the holiday period.",
+        "The cancellations will affect the A14 and A02 services during week 7 of 2027.",
+        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1246,39 +1340,6 @@
       "readMinutes": 3
     },
     {
-      "id": "SN-81D4D428E6",
-      "title": "Maersk announces new UK import and export port charges",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/maersk-announces-new-uk-import-and-export-port-charges/",
-      "publishedAt": "2026-12-30T19:00:09Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Rotterdam & North Sea",
-      "regions": [
-        "Rotterdam & North Sea"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        51.95,
-        4.14
-      ],
-      "navarea": "I",
-      "image": "https://container-news.com/wp-content/uploads/2026/01/1-300x225.jpg",
-      "summary": "Maersk has announced new import and export port charges across the United Kingdom, effective 1 January 2027. The Danish carrier said the charges have been introduced by several UK ports and will be passed on to customers for whom Maersk provides customs clearance services. The updated tariffs cover port inventory,...",
-      "body": "Maersk has announced new import and export port charges across the United Kingdom, effective 1 January 2027. The Danish carrier said the charges have been introduced by several UK ports and will be passed on to customers for whom Maersk provides customs clearance services. The updated tariffs cover port inventory, infrastructure, security, energy transition, fuel-related charges and border controls, depending on the port and direction of shipment. Maersk will invoice customers accordingly, with charges applied retrospectively where applicable. Export port charges A standard port inventory charge of GBP 0.47 per container will apply across all UK ports listed in Maersk’s export advisory. Additional charges will apply at selected ports, as detailed below. Port Charge Rate (GBP) Grangemouth Energy Transition Levy 6.21 Grangemouth Port Infrastructure 13.50 Greenock Port Infrastructure 34.30 Liverpool Port Security 46.20 Teesport Port Security / ISPS 10.65 Teesport Port Infrastructure 2.34 Thamesport Port Entry 8.58 Tilbury Port Infrastructure 12.95 Tilbury Energy Infrastructure 6.22 Import port charges For imports, port inventory charges vary depending on the port and inventory system used. Port Port inventory charge (GBP) Aberdeen 2.00 Barking 3.09 Belfast 3.09 Bristol 2.00 Dover – MCP 2.00 Dover – CNS 3.09 Felixstowe 2.00 Grangemouth 2.00 Greenock 2.00 Harwich 2.00 Hull 2.00 Immingham 2.00 Killingholme 2.00 Liverpool 2.00 London Gateway 3.09 Manchester 3.09 Newhaven 2.00 Plymouth 3.09 Poole 3.09 Portsmouth 3.09 Purfleet 2.00 South Shields 2.00 Southampton 3.09 Teesport 2.00 Thamesport 2.00 Tilbury – MCP 2.84 Tilbury – CNS 3.09 Additional import charges include port security and infrastructure fees, emergency fuel surcharges, energy-related levies and border control charges. Liverpool will apply a port security charge of GBP 79.19 per container, while London Gateway and Southampton will apply corresponding charges of GBP 32.30 and GBP 29.96, respectively. Emergency fuel surcharges will also apply at Felixstowe and Thamesport, while Hull and Immingham will introduce UK border control charges of GBP 14.18 per container. The complete schedule of additional import charges is as follows: Port Charge Rate (GBP) Bristol – Extended Port Security / ISPS 10.70 Bristol – Extended Port Infrastructure 7.50 Felixstowe Emergency Fuel Surcharge 3.97 Grangemouth BCP Common User Charge 15.50 Grangemouth Energy Transition Levy 6.21 Grangemouth Port Infrastructure 13.50 Greenock Port Entry 28.28 Greenock Port Infrastructure 32.97 Hull UK Border Controls 14.18 Immingham UK Border Controls 14.18 Liverpool Port Entry 28.28 Liverpool Port Security / ISPS 79.19 Liverpool Port Infrastructure 22.39 London Gateway Port Entry 24.40 London Gateway Port Security / ISPS 32.30 London Gateway Port Infrastructure 19.07 London Gateway Energy Adjustment Mechanism 19.75 Portsmouth Energy Adjustment Mechanism 2.40 Portsmouth Energy Transition Contribution 2.00 Portsmouth Fuel Duty Recovery Fee 4.50 Portsmouth Port Infrastructure 7.50 Portsmouth Port Security / ISPS 11.00 Southampton Port Security / ISPS 29.96 Southampton Port Entry 24.40 Southampton Port Infrastructure 21.56 Teesport Port Entry 23.57 Teesport Port Infrastructure 2.34 Teesport Port Security 10.65 Thamesport Port Entry 17.84 Thamesport Port Security / ISPS 11.86 Thamesport Emergency Fuel Surcharge 4.87 Tilbury – MCP Port Entry 34.18 Tilbury – MCP Port Security / ISPS 11.39 Tilbury – MCP Port Infrastructure 12.95 / 15.54 Tilbury – MCP Energy Transition Levy 6.22 Tilbury – CNS Port Entry 34.19 Tilbury – CNS Energy Transition Levy 6.00 Tilbury – CNS Port Security / ISPS 11.40 Tilbury – CNS Port Infrastructure 12.95 Maersk clarified that the two port infrastructure rates listed under Tilbury MCP depend on whether cargo is handled at London Container Terminal or the Port of Tilbury Riverside RoRo Berth T2R. The carrier also noted that some import charges remain pending. All charges are valid at the time of shipment and remain subject to change. Port entry charges apply per entry rather than per container.",
-      "takeaways": [
-        "Maersk has announced new import and export port charges across the United Kingdom, effective 1 January 2027.",
-        "The Danish carrier said the charges have been introduced by several UK ports and will be passed on to customers for whom Maersk provides customs clearance services.",
-        "The updated tariffs cover port inventory, infrastructure, security, energy transition, fuel-related charges and border controls, depending on the port and direction of shipment."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
       "id": "SN-B9E035E117",
       "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
       "source": "gCaptain",
@@ -1350,39 +1411,6 @@
       ],
       "readingMinutes": 4,
       "readMinutes": 4
-    },
-    {
-      "id": "SN-F0D9BB5AAD",
-      "title": "Yang Ming partners with WaveBL and CargoX to launch eBL services",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/yang-ming-partners-with-wavebl-and-cargox-to-launch-ebl-services/",
-      "publishedAt": "2026-12-30T16:25:05Z",
-      "category": "Ports & Terminals",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://container-news.com/wp-content/uploads/2025/02/Yang-Ming-container-vessel-300x168.jpg",
-      "summary": "Yang Ming Marine Transport Corporation has partnered with WaveBL and CargoX to introduce electronic bill of lading (eBL) services, effective 28 December 2026. Aligned with the Digital Container Shipping Association’s (DCSA) standards, the initiative enables secure, real-time exchange of electronic trade documents,...",
-      "body": "Yang Ming Marine Transport Corporation has partnered with WaveBL and CargoX to introduce electronic bill of lading (eBL) services, effective 28 December 2026. Aligned with the Digital Container Shipping Association’s (DCSA) standards, the initiative enables secure, real-time exchange of electronic trade documents, reducing processing times from days to minutes. The introduction of eBL services is expected to streamline documentation processes for carriers, shippers and consignees, improve data accuracy and reduce operating costs associated with traditional paper-based documentation. “By introducing eBL services, we can streamline operations, improve data accuracy, and further fulfill our commitment to sustainability,” said Johnny Chang, Chief Information Officer of Yang Ming. The collaboration also promotes interoperability across digital platforms, facilitating standardised document exchange throughout the global logistics supply chain. “No paper. No delays. No lost documents,” said Noam Rosenfeld, CEO of WaveBL. Meanwhile, CargoX highlighted the partnership as an important step towards integrating electronic trade documentation with trade finance and customs processing systems. As a founding member of DCSA, Yang Ming continues to support the development and adoption of common digital standards across the container shipping industry.",
-      "takeaways": [
-        "Yang Ming Marine Transport Corporation has partnered with WaveBL and CargoX to introduce electronic bill of lading (eBL) services, effective 28 December 2026.",
-        "Aligned with the Digital Container Shipping Association’s (DCSA) standards, the initiative enables secure, real-time exchange of electronic trade documents, reducing processing times from days to minutes.",
-        "“By introducing eBL services, we can streamline operations, improve data accuracy, and further fulfill our commitment to sustainability,” said Johnny Chang, Chief Information Officer of Yang Ming."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
     },
     {
       "id": "SN-F2B1EBDF11",
