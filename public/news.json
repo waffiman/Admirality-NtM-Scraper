@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T21:59:12Z",
-  "generatedAt": "2027-01-01T21:59:12Z",
+  "updatedAt": "2027-01-02T02:35:48Z",
+  "generatedAt": "2027-01-02T02:35:48Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -11,8 +11,42 @@
     "Hellenic Shipping News",
     "Container News"
   ],
-  "totalArticles": 49,
+  "totalArticles": 59,
   "articles": [
+    {
+      "id": "SN-CB57A42C53",
+      "title": "Port Freeport handles heavy-lift shipment for Texas power project",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/port-freeport-handles-heavy-lift-shipment-for-texas-power-project/",
+      "publishedAt": "2027-01-02T00:54:19Z",
+      "category": "Navigation & Safety",
+      "region": "US Gulf & Port of Houston",
+      "regions": [
+        "US Gulf & Port of Houston",
+        "Rotterdam & North Sea"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        29.35,
+        -94.78
+      ],
+      "navarea": "IV",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/Port-Freeport-SAL-Wiebke-300x169.jpg",
+      "summary": "Port Freeport has handled a major heavy-lift shipment comprising six natural gas-fired power generation engines and associated equipment for a new power plant near Rock Island, Texas. The cargo arrived aboard the SAL Wiebke in November 2026 for the Kerrville Public Utility Board (KPUB). Manufactured by Everllence,...",
+      "body": "Port Freeport has handled a major heavy-lift shipment comprising six natural gas-fired power generation engines and associated equipment for a new power plant near Rock Island, Texas. The cargo arrived aboard the SAL Wiebke in November 2026 for the Kerrville Public Utility Board (KPUB). Manufactured by Everllence, formerly MAN Energy Solutions, each engine weighs approximately 245 metric tonnes, with a combined weight exceeding 1,600 US short tons. The engines were shipped from Saint-Nazaire, France, while six alternators and nearly 50 containers carrying auxiliary equipment were loaded in Antwerp, Belgium. The discharge and inland transportation of the oversized cargo involved coordination between Port Freeport, Everllence, 7 Worldwide Logistics, C.H. Robinson and other maritime and logistics partners. Once operational, the new power generation facility in Colorado County will provide up to 122 MW of dispatchable electricity to the Texas power grid. “The successful handling of this shipment reflects the expertise of our maritime workforce and the strength of our industry partnerships,” said Phyllis Saathoff, Executive Director and CEO of Port Freeport. The operation highlights Port Freeport’s capabilities in handling breakbulk, heavy-lift and project cargo, supported by its terminal infrastructure, storage facilities and inland road and rail connectivity.",
+      "takeaways": [
+        "Port Freeport has handled a major heavy-lift shipment comprising six natural gas-fired power generation engines and associated equipment for a new power plant near Rock Island, Texas.",
+        "The cargo arrived aboard the SAL Wiebke in November 2026 for the Kerrville Public Utility Board (KPUB).",
+        "Manufactured by Everllence, formerly MAN Energy Solutions, each engine weighs approximately 245 metric tonnes, with a combined weight exceeding 1,600 US short tons."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-68E6A0EC44",
       "title": "Maersk announces blank sailing on Asia–Oceania Qilin service",
@@ -38,10 +72,10 @@
       "navarea": "XI",
       "image": "https://container-news.com/wp-content/uploads/2026/06/Maersk-Baltimore-300x225.jpg",
       "summary": "Maersk has announced a blank sailing on its Qilin service connecting Asia and Oceania, citing operational adjustments within its ocean network. The cancellation affects the containership JPO Aquarius and its southbound and northbound voyages scheduled for January 2027. The affected sailings are detailed below: Vessel...",
-      "body": "Services Sticky News Maersk announces blank sailing on Asia–Oceania Qilin service January 1, 2027 Facebook X WhatsApp Linkedin Email Maersk has announced a blank sailing on its Qilin service connecting Asia and Oceania, citing operational adjustments within its ocean network. The cancellation affects the containership JPO Aquarius and its southbound and northbound voyages scheduled for January 2027. The affected sailings are detailed below: Vessel Voyage First loading port Scheduled departure JPO Aquarius 701S Ningbo 9 January 2027 JPO Aquarius 703N Melbourne 27 January 2027 According to Maersk’s announcement on 29 December 2026, all affected bookings will be transferred to alternative vessels within the carrier’s network. TAGS A.P. Moeller-Maersk Facebook X WhatsApp Linkedin Email Previous article Tropical Shipping maintains sailing schedule amid Cuba developments Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "body": "Maersk has announced a blank sailing on its Qilin service connecting Asia and Oceania, citing operational adjustments within its ocean network. The cancellation affects the containership JPO Aquarius and its southbound and northbound voyages scheduled for January 2027. The affected sailings are detailed below: Vessel Voyage First loading port Scheduled departure JPO Aquarius 701S Ningbo 9 January 2027 JPO Aquarius 703N Melbourne 27 January 2027 According to Maersk’s announcement on 29 December 2026, all affected bookings will be transferred to alternative vessels within the carrier’s network.",
       "takeaways": [
+        "Maersk has announced a blank sailing on its Qilin service connecting Asia and Oceania, citing operational adjustments within its ocean network.",
         "The cancellation affects the containership JPO Aquarius and its southbound and northbound voyages scheduled for January 2027.",
-        "Moeller-Maersk Facebook X WhatsApp Linkedin Email Previous article Tropical Shipping maintains sailing schedule amid Cuba developments Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
         "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
       ],
       "readingMinutes": 2,
@@ -62,7 +96,6 @@
         "Singapore & Malacca Strait"
       ],
       "tags": [
-        "container",
         "port"
       ],
       "coords": [
@@ -72,11 +105,11 @@
       "navarea": "IV",
       "image": "https://container-news.com/wp-content/uploads/2026/12/images-61-300x180.jpg",
       "summary": "Tropical Shipping has confirmed that it continues to closely monitor developments in Cuba, with no changes to its sailing schedule to and from the Port of Palm Beach. In a customer advisory issued on 28 December 2026, the carrier stated that its sailing schedule remains unchanged at this time. Tropical Shipping also...",
-      "body": "Services Sticky News Tropical Shipping maintains sailing schedule amid Cuba developments January 1, 2027 Facebook X WhatsApp Linkedin Email Tropical Shipping has confirmed that it continues to closely monitor developments in Cuba, with no changes to its sailing schedule to and from the Port of Palm Beach. In a customer advisory issued on 28 December 2026, the carrier stated that its sailing schedule remains unchanged at this time. Tropical Shipping also reaffirmed its commitment to maintaining close relationships with customers across the Bahamas and the Caribbean, highlighting its more than 60-year operating history. Customers requiring further information have been advised to contact their local sales representatives or the company’s customer service team. TAGS Tropical Shipping Facebook X WhatsApp Linkedin Email Previous article Samudera orders two new containerships from Naikai Zosen Next article Maersk announces blank sailing on Asia–Oceania Qilin service Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
+      "body": "Tropical Shipping has confirmed that it continues to closely monitor developments in Cuba, with no changes to its sailing schedule to and from the Port of Palm Beach. In a customer advisory issued on 28 December 2026, the carrier stated that its sailing schedule remains unchanged at this time. Tropical Shipping also reaffirmed its commitment to maintaining close relationships with customers across the Bahamas and the Caribbean, highlighting its more than 60-year operating history. Customers requiring further information have been advised to contact their local sales representatives or the company’s customer service team.",
       "takeaways": [
+        "Tropical Shipping has confirmed that it continues to closely monitor developments in Cuba, with no changes to its sailing schedule to and from the Port of Palm Beach.",
         "In a customer advisory issued on 28 December 2026, the carrier stated that its sailing schedule remains unchanged at this time.",
-        "Tropical Shipping also reaffirmed its commitment to maintaining close relationships with customers across the Bahamas and the Caribbean, highlighting its more than 60-year operating history.",
-        "Customers requiring further information have been advised to contact their local sales representatives or the company’s customer service team."
+        "Tropical Shipping also reaffirmed its commitment to maintaining close relationships with customers across the Bahamas and the Caribbean, highlighting its more than 60-year operating history."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -734,64 +767,100 @@
       "sourceRegion": "Europe / Liner & Ports",
       "url": "https://container-news.com/suez-canal-authority-raises-transit-surcharges-from-march-2027/",
       "publishedAt": "2026-12-31T11:00:42Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
+      "category": "Ports & Terminals",
+      "region": "Suez Canal & Eastern Med",
       "regions": [
-        "Red Sea & Bab el-Mandeb",
         "Suez Canal & Eastern Med"
       ],
       "tags": [
         "tanker",
         "lng",
         "container",
-        "port",
-        "red sea"
+        "suez"
       ],
       "coords": [
-        13.5,
-        42.8
+        30.58,
+        32.34
       ],
-      "navarea": "IX",
+      "navarea": "III",
       "image": "https://container-news.com/wp-content/uploads/2026/12/Νηοπομπή-στη-Διώρυγα-του-Σουέζ-cleaned-300x169.png",
       "summary": "The Suez Canal Authority (SCA) has announced an increase in temporary transit surcharges for 12 vessel categories, effective 15 March 2027. According to Egypt’s State Information Service (SIS), the revised charges range from five to ten percentage points above existing surcharge levels, depending on vessel type. For...",
-      "body": "News Sticky News Suez Canal Authority raises transit surcharges from March 2027 December 31, 2026 Facebook X WhatsApp Linkedin Email The Suez Canal Authority (SCA) has announced an increase in temporary transit surcharges for 12 vessel categories, effective 15 March 2027. According to Egypt’s State Information Service (SIS), the revised charges range from five to ten percentage points above existing surcharge levels, depending on vessel type. For containerships transiting the canal in either direction, the surcharge will increase from 12% to 17%. The revised charges will also affect other shipping segments, including: Vessel category Current surcharge New surcharge Containerships 12% 17% Dry bulk vessels 22% 27% LNG carriers 19% 29% Chemical and other liquid bulk tankers 32% 42% RoRo vessels 26% 31% General cargo vessels 26% 31% The surcharges are applied in addition to the standard transit dues and remain temporary, subject to further adjustment or cancellation depending on maritime market conditions. The revised pricing comes as the Suez Canal continues to experience a recovery in vessel traffic, with major container shipping lines gradually restoring services through the waterway. Earlier in December, the SCA projected annual revenues of US$6.4 billion for 2026. TAGS Red Sea Suez Canal Suez Canal Authority Facebook X WhatsApp Linkedin Email Previous article Maersk reduces dry port export surcharge from Hoshangabad Next article Maersk and Hapag-Lloyd: The hidden cost of Rhine container transport Antonia Saratsopoulou Managing Editor Linkedin Mail",
+      "body": "The Suez Canal Authority (SCA) has announced an increase in temporary transit surcharges for 12 vessel categories, effective 15 March 2027. According to Egypt’s State Information Service (SIS), the revised charges range from five to ten percentage points above existing surcharge levels, depending on vessel type. For containerships transiting the canal in either direction, the surcharge will increase from 12% to 17%. The revised charges will also affect other shipping segments, including: Vessel category Current surcharge New surcharge Containerships 12% 17% Dry bulk vessels 22% 27% LNG carriers 19% 29% Chemical and other liquid bulk tankers 32% 42% RoRo vessels 26% 31% General cargo vessels 26% 31% The surcharges are applied in addition to the standard transit dues and remain temporary, subject to further adjustment or cancellation depending on maritime market conditions. The revised pricing comes as the Suez Canal continues to experience a recovery in vessel traffic, with major container shipping lines gradually restoring services through the waterway. Earlier in December, the SCA projected annual revenues of US$6.4 billion for 2026.",
       "takeaways": [
+        "The Suez Canal Authority (SCA) has announced an increase in temporary transit surcharges for 12 vessel categories, effective 15 March 2027.",
         "According to Egypt’s State Information Service (SIS), the revised charges range from five to ten percentage points above existing surcharge levels, depending on vessel type.",
-        "For containerships transiting the canal in either direction, the surcharge will increase from 12% to 17%.",
-        "The revised pricing comes as the Suez Canal continues to experience a recovery in vessel traffic, with major container shipping lines gradually restoring services through the waterway."
+        "For containerships transiting the canal in either direction, the surcharge will increase from 12% to 17%."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
     },
     {
-      "id": "SN-357E2B85B2",
-      "title": "Maersk reduces dry port export surcharge from Hoshangabad",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/maersk-reduces-dry-port-export-surcharge-from-hoshangabad/",
-      "publishedAt": "2026-12-31T08:30:04Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "India & Indian Ocean",
+      "id": "SN-0ECD0D11ED",
+      "title": "COSCO rounds off year with $1bn boxship order",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
+      "publishedAt": "2026-12-31T10:07:46Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
       "regions": [
-        "India & Indian Ocean"
+        "Singapore & Malacca Strait",
+        "China & East Asia",
+        "Brazil & South Atlantic"
       ],
       "tags": [
+        "lng",
         "container",
-        "port"
+        "china",
+        "shipyard"
       ],
       "coords": [
-        13.08,
-        80.29
+        1.26,
+        103.82
       ],
-      "navarea": "VIII",
-      "image": "https://container-news.com/wp-content/uploads/2025/05/Maersk-containers-in-new-style-300x194.jpeg",
-      "summary": "Maersk has announced a reduction in its Dry Port Surcharge – Export (DPS) for shipments originating from Hoshangabad, India, via the port of Jawaharlal Nehru to worldwide destinations. The revised surcharge will take effect on 1 January 2027, covering both regulated and non-regulated countries. The charge applies to...",
-      "body": "Maersk has announced a reduction in its Dry Port Surcharge – Export (DPS) for shipments originating from Hoshangabad, India, via the port of Jawaharlal Nehru to worldwide destinations. The revised surcharge will take effect on 1 January 2027, covering both regulated and non-regulated countries. The charge applies to 40-foot standard and high-cube dry containers, with the rate decreasing from INR 16,600 to INR 14,000 per container. The revised tariff is detailed below: Origin Port of loading Container type Old rate (INR) New rate (INR) Hoshangabad (INHBD) Jawaharlal Nehru (INJHT) 40DRY / 40HDRY 16,600 14,000 Maersk said the adjustment forms part of its efforts to maintain its service portfolio and operational reliability.",
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2019/11/Cosco-Shipping-300x191.jpg",
+      "summary": "China’s COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000 teu vessels through wholly owned subsidiary COSCO Asset...",
+      "body": "Containers Greater China COSCO rounds off year with $1bn boxship order Adis Ajdin December 31, 2026 0 1,836 1 minute read China’s COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000 teu vessels through wholly owned subsidiary COSCO Asset Management. The contracts, signed with the CSSC-controlled shipyard and China Shipbuilding Trading, are worth $83.99m per vessel, taking the combined investment to just over $1bn (RMB6.75bn). The ships are slated for completion between 2029 and 2030, with the investment requiring no further shareholder approval. The deal adds another 72,000 teu to the Chinese group’s newbuilding commitments and comes less than three weeks after its Hong Kong-based liner arm OOCL unveiled a $4.2bn fleet expansion package covering 27 containerships through direct orders and long-term charters. COSCO kicked off the year with a $2.7bn ordering spree spanning 12 LNG dual-fuel 18,000 teu vessels and six smaller 3,000 teu ships. Huangpu Wenchong also landed an order for six 2,500 teu containerships from Taiwanese carrier Wan Hai Lines earlier this month. Adis Ajdin December 31, 2026 0 1,836 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
       "takeaways": [
-        "Maersk has announced a reduction in its Dry Port Surcharge – Export (DPS) for shipments originating from Hoshangabad, India, via the port of Jawaharlal Nehru to worldwide destinations.",
-        "The revised surcharge will take effect on 1 January 2027, covering both regulated and non-regulated countries.",
-        "The charge applies to 40-foot standard and high-cube dry containers, with the rate decreasing from INR 16,600 to INR 14,000 per container."
+        "The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000 teu vessels through wholly owned subsidiary COSCO Asset Management.",
+        "The contracts, signed with the CSSC-controlled shipyard and China Shipbuilding Trading, are worth $83.99m per vessel, taking the combined investment to just over $1bn (RMB6.75bn).",
+        "The ships are slated for completion between 2029 and 2030, with the investment requiring no further shareholder approval."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-293E8A13EC",
+      "title": "Saipem lands $3bn offshore deal in Africa",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/saipem-lands-3bn-offshore-deal-in-africa/",
+      "publishedAt": "2026-12-31T10:00:00Z",
+      "category": "Shipping & Tankers",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "shipping",
+        "singapore"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2023/06/Saipem-worker-300x180.jpg",
+      "summary": "Italian offshore engineering and construction giant Saipem has landed a contract worth around $3bn in Sub-Saharan Africa from a company jointly controlled by compatriot energy major Eni. The Milan-listed contractor has received a limited notice to proceed covering up to $600m of engineering, procurement, construction...",
+      "body": "Africa Europe Offshore Saipem lands $3bn offshore deal in Africa Adis Ajdin December 31, 2026 0 2,846 1 minute read Saipem Saipem Italian offshore engineering and construction giant Saipem has landed a contract worth around $3bn in Sub-Saharan Africa from a company jointly controlled by compatriot energy major Eni. The Milan-listed contractor has received a limited notice to proceed covering up to $600m of engineering, procurement, construction and installation work. The balance of the contract, which is expected to run for around five years, remains subject to a final investment decision and the necessary government and regulatory approvals. Saipem stopped short of identifying the client, country or development involved, disclosing the Eni connection under Italian related-party transaction rules. The award adds to a string of offshore contracts secured by the Italian contractor in Africa this year. In September, Saipem picked up a $350m deal from Azule Energy, the Angolan joint venture between Eni and BP, for the West Hub Tails project, part of the wider Agogo Integrated West Hub development. That contract covers the installation of some 62 km of flowlines, risers and umbilicals tied back to the Agogo floating production, storage and offloading unit in water depths of up to 1,750 m. Saipem operates a fleet of 17 owned offshore construction vessels and seven drilling rigs, six of which it owns. Tags Italy Adis Ajdin December 31, 2026 0 2,846 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The Milan-listed contractor has received a limited notice to proceed covering up to $600m of engineering, procurement, construction and installation work.",
+        "The balance of the contract, which is expected to run for around five years, remains subject to a final investment decision and the necessary government and regulatory approvals.",
+        "Saipem stopped short of identifying the client, country or development involved, disclosing the Eni connection under Italian related-party transaction rules."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -1380,6 +1449,115 @@
       "readMinutes": 3
     },
     {
+      "id": "SN-9A6CBDAD3A",
+      "title": "Evergreen promotes company veteran to president",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
+      "publishedAt": "2026-12-30T11:00:00Z",
+      "category": "Ports & Terminals",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea",
+        "Singapore & Malacca Strait",
+        "China & East Asia"
+      ],
+      "tags": [
+        "container",
+        "port",
+        "china"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://splash247.com/wp-content/uploads/2024/09/Evergreen-1-300x180.jpg",
+      "summary": "Taiwanese liner giant Evergreen Marine has named company veteran Lin Wen-kuei as its next president, succeeding the retiring Wu Kuang-hui. Lin, currently chief executive vice president, will take over at the world’s seventh-largest containerline on February 1 next year, following board approval this week. He will...",
+      "body": "Containers Greater China Evergreen promotes company veteran to president Adis Ajdin December 30, 2026 0 1,278 1 minute read Evergreen Evergreen Taiwanese liner giant Evergreen Marine has named company veteran Lin Wen-kuei as its next president, succeeding the retiring Wu Kuang-hui. Lin, currently chief executive vice president, will take over at the world’s seventh-largest containerline on February 1 next year, following board approval this week. He will also assume the role of company spokesman. Lin joined Evergreen in 1983, working his way up through the ranks across vessel operations, planning and intermodal transport. His more than four decades with the group have included postings in Germany, the US and the Netherlands, where he headed Evergreen’s local operations. Lin, who was promoted to his current position in 2024, also sits on the board of Taipei Port Container Terminal. He takes over from another Evergreen long-timer in Wu, who joined the group in 1987 and held positions across both its shipping and aviation businesses before taking the helm of the containerline in January 2024. Tags Taiwan Adis Ajdin December 30, 2026 0 1,278 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "Lin, currently chief executive vice president, will take over at the world’s seventh-largest containerline on February 1 next year, following board approval this week.",
+        "He will also assume the role of company spokesman.",
+        "Lin joined Evergreen in 1983, working his way up through the ranks across vessel operations, planning and intermodal transport."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-71C5EEE7F4",
+      "title": "CDB Leasing puts GasLog LNG carrier up for auction",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
+      "publishedAt": "2026-12-30T10:30:00Z",
+      "category": "Shipping & Tankers",
+      "region": "Suez Canal & Eastern Med",
+      "regions": [
+        "Suez Canal & Eastern Med",
+        "China & East Asia",
+        "Australia & Pilbara"
+      ],
+      "tags": [
+        "lng",
+        "china"
+      ],
+      "coords": [
+        30.58,
+        32.34
+      ],
+      "navarea": "III",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/GasLog-Skagen-300x180.jpg",
+      "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange with a starting price of $97.33m....",
+      "body": "Europe Finance and Insurance Gas Greater China CDB Leasing puts GasLog LNG carrier up for auction Adis Ajdin December 30, 2026 0 897 1 minute read Gianluca Balloni / Marine Traffic Gianluca Balloni / Marine Traffic China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange with a starting price of $97.33m. Bidding for the 155,000 cu m vessel is scheduled for January 22, with prospective buyers required to lodge a deposit of $1m. The successful bidder will take over the ship between late March and mid-May, coinciding with the end of its original five-year leaseback period. GasLog sold the tri-fuel diesel-electric LNG carrier to a subsidiary of the Chinese lessor for $126m in March 2022, chartering it back under a bareboat agreement without a repurchase option or obligation. The deal followed similar arrangements struck in October 2021 involving the GasLog Shanghai and GasLog Salem , which fetched a combined $248m. CDB Leasing deepened its ties with the Greek LNG shipping heavyweight in 2023, picking up the GasLog Saratoga and GasLog Sydney for a combined $284m under further five-year sale-and-leaseback arrangements. GasLog continues to list the GasLog Skagen among its bareboat-chartered and technically managed vessels. Tags Greece Adis Ajdin December 30, 2026 0 897 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange with a starting price of $97.33m.",
+        "Bidding for the 155,000 cu m vessel is scheduled for January 22, with prospective buyers required to lodge a deposit of $1m.",
+        "The successful bidder will take over the ship between late March and mid-May, coinciding with the end of its original five-year leaseback period."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-F6ED79A40D",
+      "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
+      "publishedAt": "2026-12-30T10:08:00Z",
+      "category": "Ports & Terminals",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Panama Canal & Caribbean",
+        "US East Coast & New York"
+      ],
+      "tags": [
+        "lng",
+        "port",
+        "panama",
+        "singapore",
+        "shipyard"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Seatrium-Amigo-FLNG-300x180.jpg",
+      "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG Alliance through its subsidiary Amigo...",
+      "body": "Americas Asia Gas Shipyards Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal Adis Ajdin December 30, 2026 0 985 1 minute read Seatrium Seatrium Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG Alliance through its subsidiary Amigo LNG Holdings to take over the engineering, procurement, construction, installation and commissioning of the two units. The award follows a letter of intent signed earlier this month, with work set to kick off in the first quarter of 2027 and delivery earmarked for the final quarter of 2029. The barges will form the core of a 6m tonnes per annum facility in Guaymas, on Mexico’s Pacific coast, featuring three liquefaction trains of 2m tonnes each and a gas treatment barge. The development will tap gas from the US Permian Basin via existing cross-border pipelines for export to Asia and Latin America, giving LNG carriers heading to Asian markets a route that bypasses the Panama Canal. The award marks a change of shipyard for the project, which had previously been lined up for Dubai’s Drydocks World. In August last year, the DP World-owned yard landed a contract to build two FLNG barges and convert a pair of LNG carriers into floating storage units under an earlier scheme targeting more than 4.2m tonnes of annual production capacity from 2028. The latest announcement made no mention of the fate of the storage conversion contracts. LNG Alliance chief executive Muthu Chezhian said key regulatory approvals had been secured in both Mexico and the US, with the latest award marking a further step towards a final investment decision. For Seatrium, the deal takes its floating liquefaction business beyond conversions, having previously delivered the world’s first two FLNG vessel conversions, Hilli Episeyo and Gimi, for New York-listed Golar LNG. Tags Mexico Singapore Adis Ajdin December 30, 2026 0 985 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The award follows a letter of intent signed earlier this month, with work set to kick off in the first quarter of 2027 and delivery earmarked for the final quarter of 2029.",
+        "The barges will form the core of a 6m tonnes per annum facility in Guaymas, on Mexico’s Pacific coast, featuring three liquefaction trains of 2m tonnes each and a gas treatment barge.",
+        "The development will tap gas from the US Permian Basin via existing cross-border pipelines for export to Asia and Latin America, giving LNG carriers heading to Asian markets a route that bypasses the Panama Canal."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
       "id": "SN-F821D9BA75",
       "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
       "source": "gCaptain",
@@ -1414,6 +1592,187 @@
       ],
       "readingMinutes": 4,
       "readMinutes": 4
+    },
+    {
+      "id": "SN-72C7845CA7",
+      "title": "Houthis demand evacuation of Saudi Red Sea ports",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+      "publishedAt": "2026-12-30T09:44:25Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Strait of Hormuz & Persian Gulf",
+      "regions": [
+        "Strait of Hormuz & Persian Gulf",
+        "Red Sea & Bab el-Mandeb",
+        "Rotterdam & North Sea"
+      ],
+      "tags": [
+        "tanker",
+        "port",
+        "hormuz",
+        "red sea"
+      ],
+      "coords": [
+        26.56,
+        56.25
+      ],
+      "navarea": "IX",
+      "image": "https://splash247.com/wp-content/uploads/2022/06/Jeddah-Islamic-Port-Saudi-Arabia-300x180.jpg",
+      "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Houthi-run Humanitarian Operations...",
+      "body": "Middle East Operations Ports and Logistics Houthis demand evacuation of Saudi Red Sea ports Adis Ajdin December 30, 2026 0 1,797 2 minutes read Mawani Mawani Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Houthi-run Humanitarian Operations Coordination Center (HOCC) warned that the ports would become a “theatre of military operations” in retaliation for Saudi strikes on Yemeni ports and commercial vessels. The warning covers Jeddah, King Abdullah Port, Yanbu Commercial Port, King Fahd Industrial Port in Yanbu, Rabigh, Jizan and the Port of NEOM. “Maritime shipping companies must exercise due diligence and cancel the voyages of vessels bound for the Saudi ports on the Red Sea, since failure to cancel such voyages will expose them to risks,” the HOCC said. The Sana’a-based organisation warned that vessels failing to comply could be targeted, adding that confirmation of delivery of the notice would be considered acknowledgement of receipt even if recipients failed to respond. Within hours of the evacuation call, a tanker was struck by an unidentified projectile at Saudi Aramco’s Jazan refinery in the south of the kingdom. The UK Maritime Trade Operations (UKMTO) said the incident took place at 0146 UTC on Wednesday, with all crew reported safe and no environmental damage identified. The vessel has yet to be named. Saudi civil defence authorities also issued a warning of potential danger in the Jazan region early on Wednesday, giving the all-clear minutes later. Houthi military spokesman Yahya Saree claimed late on Tuesday that the group had carried out four attacks on Saudi Arabia, targeting energy storage facilities in Najran and Al-Madaya in Jazan province, an Aramco pumping station east of Yanbu and Abha International Airport. Saree claimed the strikes had sparked fires at both storage facilities and warned that attacks would continue until Saudi Arabia halted its military operations and lifted its blockade of Yemen. Riyadh has yet to confirm the strikes, while the Houthis have not specifically claimed responsibility for Wednesday’s attack on the tanker at Jazan. The escalation follows a series of strikes by the Saudi-led coalition on tankers at the Houthi-controlled oil terminal of Ras Isa in western Yemen. Satellite imagery obtained by maritime intelligence specialist Windward showed damage to three product tankers, the Atlantis MZ , Albarraq Z and Voyager Haven , along with a fourth unidentified vessel. Yemeni sources have also named the Flora B , formerly known as White Whale, among the tankers targeted, although its involvement in the latest round of strikes could not be independently confirmed. The crews of the Flora B and Atlantis MZ were reportedly evacuated to hotels in Hodeidah, while one seafarer aboard the Albarraq Z sustained a minor hand injury. The attacks came a week after three other sanctioned vessels, the Lavine, Meer Gas and Anaya , were hit at Ras Isa. Saudi-led coalition spokesman Major General Turki al-Maliki confirmed on Saturday that four vessels had been targeted, accusing them of smuggling supplies to the Houthis, bypassing the United Nations verification and inspection mechanism and entering Yemeni territorial waters without clearance. The threat against Yanbu comes at a particularly sensitive time for global oil markets, with tankers facing attacks on both sides of the Arabian Peninsula. Saudi Arabia’s East-West pipeline allows the kingdom to bypass the Strait of Hormuz by pumping crude from its eastern oilfields to export terminals on the Red Sea. Saudi shipping giant Bahri has already fallen victim to the Houthi campaign off the export hub. In August, its 320,926 dwt VLCC Amzan was struck by a projectile some 63 nautical miles west of Yanbu, sparking a fire on the main deck. All crew escaped unharmed. Tags Saudi Arabia Yemen Adis Ajdin December 30, 2026 0 1,797 2 minutes read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The warning covers Jeddah, King Abdullah Port, Yanbu Commercial Port, King Fahd Industrial Port in Yanbu, Rabigh, Jizan and the Port of NEOM.",
+        "“Maritime shipping companies must exercise due diligence and cancel the voyages of vessels bound for the Saudi ports on the Red Sea, since failure to cancel such voyages will expose them to risks,” the HOCC said.",
+        "Within hours of the evacuation call, a tanker was struck by an unidentified projectile at Saudi Aramco’s Jazan refinery in the south of the kingdom."
+      ],
+      "readingMinutes": 4,
+      "readMinutes": 4
+    },
+    {
+      "id": "SN-CDECE04C9E",
+      "title": "Shipping Corp of India locks in five-year boxship charter",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/shipping-corp-of-india-locks-in-five-year-boxship-charter/",
+      "publishedAt": "2026-12-30T09:30:00Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "India & Indian Ocean"
+      ],
+      "tags": [
+        "tanker",
+        "lng",
+        "container"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2026/08/Shipping-Corp-of-India-boxship-300x180.jpg",
+      "summary": "State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five years, with the vessel expected to join its fleet in the...",
+      "body": "Asia Containers Shipping Corp of India locks in five-year boxship charter Adis Ajdin December 30, 2026 0 4,384 1 minute read SCI SCI State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five years, with the vessel expected to join its fleet in the second half of 2027. The ship’s identity, owner and daily hire rate were not disclosed in a stock exchange filing. The deal comes alongside SCI’s push to expand its relatively modest container fleet through newbuildings and secondhand acquisitions. The company last month launched tenders covering up to 22 newbuildings across the container, tanker and gas carrier segments in a procurement programme valued at an estimated $3.2bn. Its container ambitions include six 18,000 teu vessels, four earmarked for the proposed Bharat Container Shipping Line, and up to six LNG-ready 8,000 teu ships. SCI has also sought offers for two firm and two optional secondhand containerships of between 1,500 teu and 2,500 teu. The Indian shipping heavyweight lists 58 vessels in its fleet, including just two owned containerships. Tags India Adis Ajdin December 30, 2026 0 4,384 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five years, with the vessel expected to join its fleet in the second half of 2027.",
+        "The ship’s identity, owner and daily hire rate were not disclosed in a stock exchange filing.",
+        "The deal comes alongside SCI’s push to expand its relatively modest container fleet through newbuildings and secondhand acquisitions."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-971E758F63",
+      "title": "PIL adds to Hudong-Zhonghua newbuild series",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
+      "publishedAt": "2026-12-29T16:40:28Z",
+      "category": "Navigation & Safety",
+      "region": "Panama Canal & Caribbean",
+      "regions": [
+        "Panama Canal & Caribbean",
+        "Singapore & Malacca Strait",
+        "China & East Asia"
+      ],
+      "tags": [
+        "lng",
+        "container",
+        "port",
+        "panama",
+        "singapore"
+      ],
+      "coords": [
+        9.08,
+        -79.68
+      ],
+      "navarea": "IV",
+      "image": "https://splash247.com/wp-content/uploads/2024/11/PIL-LNG-boxship-300x180.jpg",
+      "summary": "Singapore’s Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week’s agreement involving the Shanghai yard and China Shipbuilding...",
+      "body": "Asia Containers Greater China Shipyards PIL adds to Hudong-Zhonghua newbuild series Adis Ajdin December 30, 2026 0 1,781 1 minute read PIL PIL Singapore’s Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week’s agreement involving the Shanghai yard and China Shipbuilding Trading, adding to four sister vessels contracted in January. No price or delivery schedule has been disclosed for the latest pair, which would take PIL’s ordering tally for the neo-panamax series to 15 vessels. The Lars Kastrup-led carrier kicked off the programme in August 2024 with five ships at Hudong-Zhonghua before returning to the newbuilding market at the start of this year for eight more, split evenly between the Chinese yard and South Korea’s HD Hyundai Heavy Industries. PIL subsequently confirmed the eight-ship investment in its annual results in April, bringing its LNG dual-fuel newbuilding commitments since 2022 to 28 vessels. The latest deal would give Hudong-Zhonghua 11 of PIL’s 15 ships in the 13,000 teu series. The yard is also building seven 9,000 teu LNG-powered vessels for the Singapore liner. The 335 m neo-panamaxes feature 12,000 cu m type B LNG fuel tanks and capacity for around 2,200 reefers. PIL has deployed the first two ships in the series on its Asia–South America service. Hudong-Zhonghua has enjoyed a bumper year for boxship contracting, buoyed by two orders from OOCL covering 24 vessels worth a combined $3.9bn. The latest PIL deal reportedly lifts the Chinese shipbuilder’s containership order intake for 2026 to 43 units. Tags Singapore Adis Ajdin December 30, 2026 0 1,781 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "Chinese shipbuilding sources identified this week’s agreement involving the Shanghai yard and China Shipbuilding Trading, adding to four sister vessels contracted in January.",
+        "No price or delivery schedule has been disclosed for the latest pair, which would take PIL’s ordering tally for the neo-panamax series to 15 vessels.",
+        "PIL subsequently confirmed the eight-ship investment in its annual results in April, bringing its LNG dual-fuel newbuilding commitments since 2022 to 28 vessels."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-2F0CF8080F",
+      "title": "Samudera extends newbuild push with Japanese boxship deal",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
+      "publishedAt": "2026-12-29T16:35:35Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait",
+        "China & East Asia",
+        "Japan & Korea"
+      ],
+      "tags": [
+        "tanker",
+        "container",
+        "singapore",
+        "china",
+        "imo"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://splash247.com/wp-content/uploads/2023/06/Samudera-Shipping-Line-300x169.jpg",
+      "summary": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,900 teu vessels, with the first scheduled for completion...",
+      "body": "Asia Containers Samudera extends newbuild push with Japanese boxship deal Adis Ajdin December 30, 2026 0 1,203 1 minute read Samudera Shipping Line Samudera Shipping Line Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,900 teu vessels, with the first scheduled for completion by the end of 2029 and the second in 2030. No price or propulsion specifications have been disclosed. The deal takes Samudera’s confirmed newbuilding commitments since November to four containerships totalling 11,800 teu. The company last month booked two 3,000 teu vessels at Jiangsu New Yangzi Shipbuilding and Jiangsu Yangzi-Mitsui Shipbuilding, both part of China’s Yangzijiang Shipbuilding group, for completion by 2030. Naikai Zosen is a familiar yard for Samudera, having built several vessels employed by the carrier, including the 2024-built Sinar Sumatera and Sinar Sulawesi . Samudera has also been reshaping its diversified fleet through tanker disposals while expanding its presence in Japanese coastal shipping through Blue Ocean Shipping, its joint venture with Imoto Corporation. The venture placed its first newbuilding order in August, contracting a 696 teu feeder at China’s Zhejiang Xinle Shipbuilding for 2028. Tags Indonesia Adis Ajdin December 30, 2026 0 1,203 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,900 teu vessels, with the first scheduled for completion by the end of 2029 and the second in 2030.",
+        "No price or propulsion specifications have been disclosed.",
+        "The deal takes Samudera’s confirmed newbuilding commitments since November to four containerships totalling 11,800 teu."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-E8360CDD65",
+      "title": "Aker Solutions scores Equinor platform revamp work",
+      "source": "Splash247",
+      "sourceIcon": "🌊",
+      "sourceRegion": "Singapore / Global",
+      "url": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
+      "publishedAt": "2026-12-29T16:32:44Z",
+      "category": "Shipping & Tankers",
+      "region": "Rotterdam & North Sea",
+      "regions": [
+        "Rotterdam & North Sea"
+      ],
+      "tags": [
+        "shipping",
+        "rotterdam"
+      ],
+      "coords": [
+        51.95,
+        4.14
+      ],
+      "navarea": "I",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Asgard-B-Aker-Solutions-300x180.jpg",
+      "summary": "Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to the platform’s processing facilities to handle production...",
+      "body": "Europe Offshore Aker Solutions scores Equinor platform revamp work Adis Ajdin December 30, 2026 0 1,443 1 minute read Aker Solutions Aker Solutions Norwegian offshore engineering contractor Aker Solutions has secured work from Equinor to prepare the Åsgard B platform for production from two gas discoveries in the Norwegian Sea. The front-end engineering and design (FEED) contract covers modifications to the platform’s processing facilities to handle production from the Linnorm and Mistral Sør subsea developments at Haltenbanken. The deal includes an option for Aker Solutions to take on the subsequent engineering, procurement, construction, installation and commissioning assistance package. Engineering and project management will be handled from Trondheim, with fabrication work earmarked for the contractor’s Egersund yard. Linnorm, where Equinor took over operatorship in 2023, has been identified by the Norwegian energy major as the country’s largest undeveloped offshore gas discovery. The nearby Mistral Sør discovery was made in 2025 by Odfjell Drilling’s semisubmersible Deepsea Atlantic. Equinor operates the licence with a 50% interest alongside Okea and Pandion Energy, which hold 30% and 20%, respectively. Aker Solutions has previously undertaken modification work associated with the Berling, Halten Øst and Smørbukk Nord tiebacks to Åsgard B. Engineering work will begin immediately, with the wider construction and installation scope subject to a final investment decision and exercise of the contractual option. Financial terms were not disclosed. Tags Norway Adis Ajdin December 30, 2026 0 1,443 1 minute read Follow Us Facebook X LinkedIn Tumblr Pinterest Reddit VKontakte Messenger Messenger WhatsApp Telegram Share via Email Print",
+      "takeaways": [
+        "The front-end engineering and design (FEED) contract covers modifications to the platform’s processing facilities to handle production from the Linnorm and Mistral Sør subsea developments at Haltenbanken.",
+        "The deal includes an option for Aker Solutions to take on the subsequent engineering, procurement, construction, installation and commissioning assistance package.",
+        "Engineering and project management will be handled from Trondheim, with fabrication work earmarked for the contractor’s Egersund yard."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
     },
     {
       "id": "SN-E905EDB953",
@@ -1637,104 +1996,6 @@
       "body": "DNV used an LNG-powered VLCC to assess the potential costs and benefits of solid oxide fuel cells (SOFC) on behalf of a client.",
       "takeaways": [
         "DNV used an LNG-powered VLCC to assess the potential costs and benefits of solid oxide fuel cells (SOFC) on behalf of a client.",
-        "Operational Area: Global Maritime.",
-        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-712772EE70",
-      "title": "DP World extends Chile’s San Antonio Port Concession to 2041",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/ports-logistics/dp-world-extends-chile-s-san-antonio-port-concession-to-2041",
-      "publishedAt": "2026-12-23T02:55:23Z",
-      "category": "Ports & Terminals",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "port"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt1560f8503fe51573/6b2b3907176e4f4fc15dc7d4/DP_WORLD_CHILE-_SIGNATURE.png?width=720&quality=80&disable=upscale",
-      "summary": "The contract extension paves the way for approximately $250 million in investments to expand capacity at the port in Chile",
-      "body": "The contract extension paves the way for approximately $250 million in investments to expand capacity at the port in Chile",
-      "takeaways": [
-        "The contract extension paves the way for approximately $250 million in investments to expand capacity at the port in Chile",
-        "Operational Area: Global Maritime.",
-        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-60735AE578",
-      "title": "UP-NS rail merger could squeeze transpac box backhauls, senator warns",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/containers/up-ns-rail-merger-could-squeeze-transpac-box-backhauls-senator-warns",
-      "publishedAt": "2026-12-23T02:41:56Z",
-      "category": "Ports & Terminals",
-      "region": "US West Coast & Pacific",
-      "regions": [
-        "US West Coast & Pacific"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        33.73,
-        -118.26
-      ],
-      "navarea": "XII",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt05abf61fc6e8068a/6b2b3678d3399ac5eef2adca/114D_Photo_4_NS_204_Cramerton_NC_RT.jpg?width=720&quality=80&disable=upscale",
-      "summary": "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
-      "body": "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
-      "takeaways": [
-        "Cantwell says $85 billion rail deal risks diverting transpacific imports and starving exporters of empty containers",
-        "Operational Area: US West Coast & Pacific.",
-        "Monitor port controlling depths, berth UKC allowances, and canal transit slot advisories in SetChart."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
-    },
-    {
-      "id": "SN-939564DDE5",
-      "title": "Record ship attacks, net zero stalled - Maritime in Minutes December in Review",
-      "source": "Seatrade Maritime",
-      "sourceIcon": "🚢",
-      "sourceRegion": "UK / Global",
-      "url": "https://www.seatrade-maritime.com/security/record-ship-attacks-net-zero-stalled-maritime-in-minutes-december-in-review",
-      "publishedAt": "2026-12-23T01:58:59Z",
-      "category": "Shipping & Tankers",
-      "region": "Global Maritime",
-      "regions": [
-        "Global Maritime"
-      ],
-      "tags": [
-        "shipping",
-        "global"
-      ],
-      "coords": [
-        25.0,
-        -40.0
-      ],
-      "navarea": "GLOBAL",
-      "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/bltef31229a18ff1ed6/6b2b2d3e797a1237f1f09f00/Maritime-in-Minutes-2026-Dec-article.jpeg?width=720&quality=80&disable=upscale",
-      "summary": "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
-      "body": "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
-      "takeaways": [
-        "A round-up of the top maritime and shipping stories in November on the Seatrade Maritime News Podcast",
         "Operational Area: Global Maritime.",
         "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
