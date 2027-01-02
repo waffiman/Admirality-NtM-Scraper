@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T02:35:48Z",
-  "generatedAt": "2027-01-02T02:35:48Z",
+  "updatedAt": "2027-01-02T09:57:33Z",
+  "generatedAt": "2027-01-02T09:57:33Z",
   "updateSchedule": "Every 6 Hours (Live Global Maritime Wire)",
   "sources": [
     "gCaptain",
@@ -13,6 +13,72 @@
   ],
   "totalArticles": 59,
   "articles": [
+    {
+      "id": "SN-6F6E80E692",
+      "title": "WEC Lines expands fleet with WEC de Kooning",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/wec-lines-expands-fleet-with-wec-de-kooning/",
+      "publishedAt": "2027-01-02T07:00:24Z",
+      "category": "Ports & Terminals",
+      "region": "Singapore & Malacca Strait",
+      "regions": [
+        "Singapore & Malacca Strait"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        1.26,
+        103.82
+      ],
+      "navarea": "XI",
+      "image": "https://container-news.com/wp-content/uploads/2026/12/IMG_3618-2-1280x960-1-300x225.jpg",
+      "summary": "WEC Lines has announced the addition of the 1,084 TEU containership WEC de Kooning to its fleet. Formerly known as Nordic Italia, the vessel has been renamed after Dutch-American artist Willem de Kooning, continuing the carrier’s tradition of naming its vessels after renowned artists. WEC de Kooning will be deployed...",
+      "body": "WEC Lines has announced the addition of the 1,084 TEU containership WEC de Kooning to its fleet. Formerly known as Nordic Italia, the vessel has been renamed after Dutch-American artist Willem de Kooning, continuing the carrier’s tradition of naming its vessels after renowned artists. WEC de Kooning will be deployed on the North West Continent–Canary Islands (NWC CAI) service, connecting Northern Europe with Portugal, Spain and the Canary Islands. According to WEC Lines, the addition reflects the company’s ongoing commitment to strengthening its fleet and providing customers with reliable, efficient and flexible short-sea transport solutions.",
+      "takeaways": [
+        "WEC Lines has announced the addition of the 1,084 TEU containership WEC de Kooning to its fleet.",
+        "Formerly known as Nordic Italia, the vessel has been renamed after Dutch-American artist Willem de Kooning, continuing the carrier’s tradition of naming its vessels after renowned artists.",
+        "WEC de Kooning will be deployed on the North West Continent–Canary Islands (NWC CAI) service, connecting Northern Europe with Portugal, Spain and the Canary Islands."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
+    {
+      "id": "SN-530876B2CA",
+      "title": "Maersk revises storage and D&D policy at Puerto Quetzal",
+      "source": "Container News",
+      "sourceIcon": "📦",
+      "sourceRegion": "Europe / Liner & Ports",
+      "url": "https://container-news.com/maersk-revises-storage-and-dd-policy-at-puerto-quetzal/",
+      "publishedAt": "2027-01-02T03:30:22Z",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Brazil & South Atlantic",
+      "regions": [
+        "Brazil & South Atlantic"
+      ],
+      "tags": [
+        "container",
+        "port"
+      ],
+      "coords": [
+        -23.96,
+        -46.33
+      ],
+      "navarea": "V",
+      "image": "https://container-news.com/wp-content/uploads/2025/10/Maersk-Vilnius-300x169.png",
+      "summary": "Maersk has announced revisions to its import and export storage policies at Puerto Quetzal, Guatemala, effective for shipments under new deals with an origin Price Calculation Date (PCD) on or after 1 February 2027. The Danish carrier attributed the adjustment to increasing terminal charges, including storage and...",
+      "body": "Maersk has announced revisions to its import and export storage policies at Puerto Quetzal, Guatemala, effective for shipments under new deals with an origin Price Calculation Date (PCD) on or after 1 February 2027. The Danish carrier attributed the adjustment to increasing terminal charges, including storage and power supply costs, which it said it can no longer absorb. According to Maersk, terminals at Puerto Quetzal have introduced higher tariffs due to rising operational expenses, increased energy prices and congestion-related inefficiencies. The carrier stated that these costs are passed on to customers transparently and in compliance with international conventions and local laws governing shipping and carrier responsibilities. Dry container storage charges The revised policy provides five calendar days of free storage for both import and export dry containers. Import storage 20ft Dry 40ft Dry Free time 5 days 5 days Days 6–8 $80 $80 Days 9–15 $110 $110 Day 16 onwards $160 $160 Export storage 20ft Dry 40ft Dry Free time 5 days 5 days Days 6–14 $30 $30 Day 15 onwards $40 $40 Reefer container storage charges Refrigerated containers will receive two calendar days of free storage for both imports and exports. Import storage 20ft Reefer 40ft Reefer Free time 2 days 2 days Days 3–5 $200 $200 Days 6–8 $280 $280 Days 9–15 $300 $300 Day 16 onwards $360 $360 Export storage 20ft Reefer 40ft Reefer Free time 2 days 2 days Day 3 onwards $165 $165 Flat rack, open-top and non-operating reefer (NOR) containers will follow the storage rules applicable to dry containers. Maersk clarified that free time is calculated in calendar days. Following the expiration of the free storage period, charges will apply per container, per calendar day, in local currency.",
+      "takeaways": [
+        "Maersk has announced revisions to its import and export storage policies at Puerto Quetzal, Guatemala, effective for shipments under new deals with an origin Price Calculation Date (PCD) on or after 1 February 2027.",
+        "The Danish carrier attributed the adjustment to increasing terminal charges, including storage and power supply costs, which it said it can no longer absorb.",
+        "According to Maersk, terminals at Puerto Quetzal have introduced higher tariffs due to rising operational expenses, increased energy prices and congestion-related inefficiencies."
+      ],
+      "readingMinutes": 2,
+      "readMinutes": 2
+    },
     {
       "id": "SN-CB57A42C53",
       "title": "Port Freeport handles heavy-lift shipment for Texas power project",
@@ -96,6 +162,7 @@
         "Singapore & Malacca Strait"
       ],
       "tags": [
+        "container",
         "port"
       ],
       "coords": [
@@ -105,11 +172,11 @@
       "navarea": "IV",
       "image": "https://container-news.com/wp-content/uploads/2026/12/images-61-300x180.jpg",
       "summary": "Tropical Shipping has confirmed that it continues to closely monitor developments in Cuba, with no changes to its sailing schedule to and from the Port of Palm Beach. In a customer advisory issued on 28 December 2026, the carrier stated that its sailing schedule remains unchanged at this time. Tropical Shipping also...",
-      "body": "Tropical Shipping has confirmed that it continues to closely monitor developments in Cuba, with no changes to its sailing schedule to and from the Port of Palm Beach. In a customer advisory issued on 28 December 2026, the carrier stated that its sailing schedule remains unchanged at this time. Tropical Shipping also reaffirmed its commitment to maintaining close relationships with customers across the Bahamas and the Caribbean, highlighting its more than 60-year operating history. Customers requiring further information have been advised to contact their local sales representatives or the company’s customer service team.",
+      "body": "Services Sticky News Tropical Shipping maintains sailing schedule amid Cuba developments January 1, 2027 Facebook X WhatsApp Linkedin Email Tropical Shipping has confirmed that it continues to closely monitor developments in Cuba, with no changes to its sailing schedule to and from the Port of Palm Beach. In a customer advisory issued on 28 December 2026, the carrier stated that its sailing schedule remains unchanged at this time. Tropical Shipping also reaffirmed its commitment to maintaining close relationships with customers across the Bahamas and the Caribbean, highlighting its more than 60-year operating history. Customers requiring further information have been advised to contact their local sales representatives or the company’s customer service team. TAGS Tropical Shipping Facebook X WhatsApp Linkedin Email Previous article Samudera orders two new containerships from Naikai Zosen Next article Maersk announces blank sailing on Asia–Oceania Qilin service Giannis Nikolakis https://container-news.com/ Managing Director Linkedin Mail",
       "takeaways": [
-        "Tropical Shipping has confirmed that it continues to closely monitor developments in Cuba, with no changes to its sailing schedule to and from the Port of Palm Beach.",
         "In a customer advisory issued on 28 December 2026, the carrier stated that its sailing schedule remains unchanged at this time.",
-        "Tropical Shipping also reaffirmed its commitment to maintaining close relationships with customers across the Bahamas and the Caribbean, highlighting its more than 60-year operating history."
+        "Tropical Shipping also reaffirmed its commitment to maintaining close relationships with customers across the Bahamas and the Caribbean, highlighting its more than 60-year operating history.",
+        "Customers requiring further information have been advised to contact their local sales representatives or the company’s customer service team."
       ],
       "readingMinutes": 2,
       "readMinutes": 2
@@ -398,41 +465,6 @@
       "readMinutes": 2
     },
     {
-      "id": "SN-5839E68315",
-      "title": "Maersk and Hapag-Lloyd: The hidden cost of Rhine container transport",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/maersk-and-hapag-lloyd-the-hidden-cost-of-rhine-container-transport/",
-      "publishedAt": "2026-12-31T14:00:45Z",
-      "category": "Geopolitics & Chokepoints",
-      "region": "Red Sea & Bab el-Mandeb",
-      "regions": [
-        "Red Sea & Bab el-Mandeb",
-        "Rotterdam & North Sea",
-        "Singapore & Malacca Strait"
-      ],
-      "tags": [
-        "container",
-        "port"
-      ],
-      "coords": [
-        13.5,
-        42.8
-      ],
-      "navarea": "IX",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/Φορτηγίδα-στον-Ρήνο-των-ρηχών-νερών-cleaned-300x169.png",
-      "summary": "Container shipping costs are not determined solely at sea. For cargo moving through European inland waterways, a relatively small change in river levels can significantly alter transportation costs and operational reliability. Maersk’s latest revision of Rhine low water surcharges highlights an additional layer of...",
-      "body": "Container shipping costs are not determined solely at sea. For cargo moving through European inland waterways, a relatively small change in river levels can significantly alter transportation costs and operational reliability. Maersk’s latest revision of Rhine low water surcharges highlights an additional layer of financial exposure for shippers using Europe’s inland transport network. A comparison with Hapag-Lloyd’s surcharge structure reveals how differently carriers can price the same operational risk. The financial impact of falling water levels The Rhine remains a major European freight corridor. According to the Central Commission for the Navigation of the Rhine , freight transport along the entire river reached 281.9 million tonnes in 2025, while container transport declined by just 0.3% compared with 2024. However, falling water levels can restrict barge loading capacity, reducing transport efficiency and increasing costs. A comparison between Maersk’s December surcharge schedule and Hapag-Lloyd’s revised tariffs effective from November illustrates the potential financial impact. At a hypothetical water level of 140 cm at Kaub, the surcharge for a laden 40-foot container would be €60 under Maersk’s schedule and €50 under Hapag-Lloyd’s. At 90 cm, the respective charges would reach €180 and €200. A further decline of just 10 cm, to 80 cm, would increase Maersk’s surcharge to €455 and Hapag-Lloyd’s to €380. The comparison also shows that neither carrier consistently offers a lower surcharge across all three scenarios. The comparison applies to shipments covered by the respective Kaub surcharge schedules and does not reflect differences in individual transport contracts or total door-to-door costs. These figures represent hypothetical surcharge scenarios rather than actual charges incurred by customers. Comparison of published Maersk and Hapag-Lloyd low water surcharges per laden 40-foot container at three hypothetical water levels at Kaub. Source: Official carrier surcharge schedules. Graphic: Container News. When pricing becomes an operational issue At 80 cm, the challenge extends beyond additional costs. Maersk no longer guarantees cargo loading below 81 cm at Kaub, while Hapag-Lloyd warns that transportation cannot be guaranteed at 80 cm or below. This distinction is important. Even when a surcharge is published, the availability of barge transportation is not necessarily guaranteed. The official German water-level monitoring system recorded a provisional water level of 158 cm at Kaub on 28 December, above the initial surcharge thresholds of both carriers. The more severe scenarios, therefore, illustrate potential exposure rather than the conditions recorded on that date. The additional cost of alternative routing Developments in recent months demonstrate how low water can generate further costs beyond standard river surcharges. In November 2026, Maersk reinstated contingency charges for Bonn and Andernach of €175 and €625 per container, respectively, following renewed disruption to barge operations. These charges were separate from the Rhine low water surcharge and reflected additional transportation and handling requirements. Alternative inland routes can help maintain cargo flows, but they also introduce additional costs and capacity considerations. The Port of Hamburg highlighted its rail connections with Cologne and Duisburg in August 2026 as an alternative for container shipments affected by Rhine restrictions. Beyond ocean freight rates For shippers, the implications extend beyond selecting a carrier based on ocean freight rates. Inland connectivity, alternative transport capacity and exposure to conditional surcharges can materially influence the final cost of delivering a container. Maersk and Hapag-Lloyd’s published tariffs demonstrate how the same physical disruption can produce different commercial outcomes. The Rhine is a reminder that competitiveness in container shipping depends not only on what happens at sea, but also on the resilience of the network connecting ports with their hinterlands.",
-      "takeaways": [
-        "Container shipping costs are not determined solely at sea.",
-        "For cargo moving through European inland waterways, a relatively small change in river levels can significantly alter transportation costs and operational reliability.",
-        "Maersk’s latest revision of Rhine low water surcharges highlights an additional layer of financial exposure for shippers using Europe’s inland transport network."
-      ],
-      "readingMinutes": 3,
-      "readMinutes": 3
-    },
-    {
       "id": "SN-9DDAA75177",
       "title": "Redeploy or Retire? Inside the Ageing Floating Production Fleet",
       "source": "MarineLink",
@@ -513,32 +545,29 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/aet-innovator-a-new-economic-model-osvs-545435",
       "publishedAt": "2026-12-31T13:17:48Z",
-      "category": "Weather & Cyclones",
-      "region": "US Gulf & Port of Houston",
+      "category": "Shipping & Tankers",
+      "region": "Global Maritime",
       "regions": [
-        "US Gulf & Port of Houston",
-        "Singapore & Malacca Strait"
+        "Global Maritime"
       ],
       "tags": [
-        "port",
-        "safety",
-        "shipyard"
+        "shipping",
+        "global"
       ],
       "coords": [
-        29.35,
-        -94.78
+        25.0,
+        -40.0
       ],
-      "navarea": "IV",
+      "navarea": "GLOBAL",
       "image": "https://images.marinelink.com/images/maritime/w150/image-courtesy-fleetzero-175922.jpg",
       "summary": "With an estimated 500-nautical-mile all-electric range, a novel approach to propulsion system integration and the potential to nearly halve operating expenses, the AET Innovator offers a glimpse into the commercial prospects for large-scale…",
-      "body": "Will AET Innovator be a New Economic Model for OSVs? Maritime Activity Reports, Inc. December 31, 2026 Image courtesy FleetZero Mike Carter, co-founder and COO. Image courtesy FleetZero Image courtesy FleetZero Image courtesy FleetZero With an estimated 500-nautical-mile all-electric range, a novel approach to propulsion system integration and the potential to nearly halve operating expenses, the AET Innovator offers a glimpse into the commercial prospects for large-scale maritime electrification. While much of the investment in maritime electrification has traditionally centered on ferries, harbor craft and other vessels operating on relatively short, predictable routes, Fleetzero and AET are looking to expand the application of battery technology considerably further offshore. The companies unveiled the AET Innovator on December 1, 2026, on the Mississippi River in New Orleans, billing it as the world's longest-range plug-in hybrid-electric offshore support vessel. The retrofitted vessel has an estimated all-electric range of 500 nautical miles and a hybrid range of 13,500 nautical miles. Perhaps as significant as the vessel's range is the manner in which the conversion was engineered and executed, with an eye toward making the technology commercially viable across a broader spectrum of existing commercial tonnage. “This is about fundamentally changing the economics of shipping,” said S teven Henderson, co-founder and CEO of Fleetzero . “Electric propulsion means less maintenance, lower operating costs, and more reliable vessels.” Steven Henderson, co-founder and CEO. Image courtesy FleetZero Engineering the Retrofit Central to the conversion was Fleetzero's ability to accommodate a substantial amount of battery capacity within the confines of an existing vessel, while minimizing changes to its weight and the time required for installation. Two former diesel fuel tanks were converted into battery rooms housing 11.5 MWh of Fleetzero's Leviathan lithium iron phosphate (LFP) energy storage system, with the vessel's weight remaining approximately the same as when fully fueled in its previous configuration. “The biggest challenge was the space constraints,” said a FleetZero spokesperson. “Thankfully, we've designed one of the most energy dense marine battery systems in the world which is self-racking to further save space.” Laser scanning was employed to create a three-dimensional model of the available space, allowing engineers to refine equipment placement and address potential installation issues before the vessel entered the shipyard. The propulsion system was factory-built and pre-commissioned, enabling installation within the vessel's normal dry-docking window, which typically runs approximately 30 days. The extended operational range is achieved through a combination of energy storage density and a cycle charging strategy designed to optimize generator utilization. “The battery is designed to operate from 98% state of charge down to 2%, at which point the generators kick on to recharge the batteries,” said a FleetZero spokesperson. “This reduces generator run hours, reduces maintenance, and allows the system to operate at high efficiency.” Making the Business Case While the environmental benefits of electrification are an important consideration, the economics of operating and maintaining the vessel will ultimately help determine the technology's commercial prospects. AET's preliminary analysis projects operating expense reductions of up to 49% compared with conventional diesel operations. The conversion is also expected to reduce tank-to-wake greenhouse gas emissions by 82%, equivalent to approximately 1,220 metric tons annually. Mechanical simplicity is central to the maintenance equation. According to Fleetzero, an electric motor has fewer than 20 moving parts, compared with approximately 1,000 in a marine diesel engine. The AET Innovator will operate out of Galveston, Texas, where shoreside charging infrastructure is available. Beyond propulsion, the vessel has been equipped with Fleetzero's OctoDrive Autonomy Stack, providing the technical foundation for potential future remote operation and monitoring. The vessel will remain crewed, with the technology providing personnel with additional operational visibility and safety capabilities. “Designing a propulsion system that enables long-range autonomy with significantly less maintenance is the real engineering challenge which we are most proud of,” said a FleetZero spokesperson. From One Vessel to a Fleet For AET, which operates a fleet of approximately 80 vessels, the conversion represents an opportunity to evaluate the commercial and operational merits of electrification within an established business. While neither company has confirmed additional conversion projects, discussions regarding future opportunities are ongoing. Fleetzero sees the development of shoreside charging infrastructure and the deployment of plug-in hybrid vessels as complementary investments, with increased vessel demand helping to justify infrastructure expenditure. “As more plug-in hybrid vessels are on the water, the business case for additional infrastructure grows stronger,” said a FleetZero spokesperson. The ability to package, assemble and commission propulsion machinery outside the shipyard, coupled with the potential to significantly reduce operating expenses, makes the AET Innovator a particularly interesting project to follow. Its performance in commercial service will provide a valuable benchmark for shipowners evaluating the economics of electrifying existing fleets without incurring the capital expenditure associated with new construction.",
+      "body": "With an estimated 500-nautical-mile all-electric range, a novel approach to propulsion system integration and the potential to nearly halve operating expenses, the AET Innovator offers a glimpse into the commercial prospects for large-scale…",
       "takeaways": [
-        "December 31, 2026 Image courtesy FleetZero Mike Carter, co-founder and COO.",
-        "The companies unveiled the AET Innovator on December 1, 2026, on the Mississippi River in New Orleans, billing it as the world's longest-range plug-in hybrid-electric offshore support vessel.",
-        "The retrofitted vessel has an estimated all-electric range of 500 nautical miles and a hybrid range of 13,500 nautical miles."
+        "Operational Area: Global Maritime.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
-      "readingMinutes": 4,
-      "readMinutes": 4
+      "readingMinutes": 2,
+      "readMinutes": 2
     },
     {
       "id": "SN-07F6B19AA9",
@@ -585,31 +614,30 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/windassisted-ships-prove-savings-voyage-545434",
       "publishedAt": "2026-12-31T13:04:34Z",
-      "category": "Weather & Cyclones",
-      "region": "Singapore & Malacca Strait",
+      "category": "Shipping & Tankers",
+      "region": "Global Maritime",
       "regions": [
-        "Singapore & Malacca Strait"
+        "Global Maritime"
       ],
       "tags": [
-        "container",
-        "port",
-        "imo"
+        "shipping",
+        "global"
       ],
       "coords": [
-        1.26,
-        103.82
+        25.0,
+        -40.0
       ],
-      "navarea": "XI",
+      "navarea": "GLOBAL",
       "image": "https://images.marinelink.com/images/maritime/w150/about-the-author-mikko-vartiainen-175918.jpg",
       "summary": "With more than 100 large ships now under sail power, the open question is how much each voyage saved, and who benefits.Not long ago, most industry conversations about wind assisted propulsion systems (WAPS) opened with the same question: does it actually work? That question has largely been settled.",
-      "body": "Wind-assisted Ships Have to Prove Savings, Voyage by Voyage Maritime Activity Reports, Inc. By Mikko Vartiainen, Wind Assisted Vessel Optimization Lead, NAPA December 31, 2026 Image courtesy NAPA About the Author: Mikko Vartiainen is the Wind Assisted Vessel Optimization Lead at NAPA. With more than 100 large ships now under sail power, the open question is how much each voyage saved, and who benefits. Not long ago, most industry conversations about wind assisted propulsion systems (WAPS) opened with the same question: does it actually work? That question has largely been settled. The International Windship Association reported that more than 100 large commercial ships now sail with wind propulsion installed, carrying over 200 systems between them, and it expects the fleet to roughly double within 12 months. Fleet orders are becoming more common, and even container shipping, long seen as the hardest fit, has Maersk backing a rotor sail installation on one of its ships. The question owners and charterers are asking now is more practical and, sometimes, harder to answer: how much did the sails save on that voyage, in varying speeds and conditions, and who reaps the rewards? That shift is a sign of a technology maturing. Wind propulsion is starting to be judged like any other commercial asset, on returns that can be measured and shared. Retrofits are typically reported to cut fuel use by 5–20%. That’s a wide range, and much of it comes down to the suitability of WAPS for a vessel, and where and how a ship trades. Of those, the route is the one that changes with every voyage. For a conventional ship, wind has mostly been something to route around, a source of resistance, difficult seas and added fuel. With modern sails, it becomes a potential source of thrust. A ship with wing sails or rotor sails may take a longer track to catch a favorable combination of wind speed and angle, or slow down to get more out of the system. How different the optimal route looks depends on the optimization objective, whether that’s minimizing fuel consumption or hitting a target arrival time or lowering overall cost. It also depends on conditions at sea, the characteristics of the vessel and its sails. A system that produces useful thrust also produces side force, heel and leeway, and correcting that leeway consumes part of the thrust just gained. Also changes in propeller efficiency and engine load have to be modelled instead of assumed. Most weather routing tools were not designed for this; they assume a fixed vessel performance profile and add wind assistance as a thrust bonus, when in practice it interacts with wind angle, wave conditions, rudder angle and engine load all at once. Planning a voyage for a wind-assisted ship therefore starts with mapping wind conditions at every point along the route before departure. Wind angle and speed need to be evaluated alongside swell, combined wave height and current, and re-evaluated as conditions develop. Savings should be projected in dollar terms as well as percentages, so operators can see the financial value of a routing decision. That requires performance modeling grounded in ship design expertise and operational data, built on the vessel’s 3D hull form and hydrodynamics and updated against its operational record. With that kind of model in place, it becomes possible to work out how much fuel the same ship would have burned on the same passage, in the same weather, with no help from its sails. Set against actual consumption, that figure is the reference point every saving can be measured from. It earns its keep at each stage of a project, first in simulating the business case before installation and later in confirming results once the system is in service. Charter structures make that reference point especially valuable. On a time charter, the shipowner usually pays to fit the sails while the charterer enjoys the lower fuel bill, and this mismatch is often cited as the biggest commercial obstacle to wider uptake. BIMCO moved to address it in October with its Energy Saving Device Retrofit Addendum 2026, a standard framework for dividing costs and benefits between the two parties. A clear voyage record helps both sides because it shows how much of a saving came from the sails and how much came from good weather or a well-chosen route. Regulation introduces another reason to keep that voyage record. Under FuelEU Maritime, wind-assisted ships benefit from a reward factor that reduces their reported GHG intensity, with the size of the reduction linked to how much wind power is available relative to propulsion power. At the IMO, the draft Net-Zero Framework pairs a global fuel-intensity standard with a price on ships that fall short of it. If adopted when the IMO reconvenes in December 2026, it would apply worldwide from 2028 at the earliest, working much like FuelEU Maritime does today. Knowing precisely what the sails contribute gives owners a clearer view of where each vessel stands under each set of rules. This step change in approach, that sees voyage optimization as integral to WAPS, does not necessarily remove uncertainty but rather allows us to minimize its impact. What voyage optimization enables is that risk exposure to be examined earlier and more transparently among stakeholders; it also allows ship-to-shore teams to work together with greater clarity, charterparty agreements to be negotiated with confidence, and ship owners and operators to be assured their vessels are complying with relevant regulations. The sails will do their part. How much of that is captured, and proven, is decided by digital tools, one voyage at a time. Owners who can show that record will have the stronger hand at the charter table. That is the real payoff in investing in both technologies together.",
+      "body": "With more than 100 large ships now under sail power, the open question is how much each voyage saved, and who benefits.Not long ago, most industry conversations about wind assisted propulsion systems (WAPS) opened with the same question: does it actually work? That question has largely been settled.",
       "takeaways": [
-        "Wind-assisted Ships Have to Prove Savings, Voyage by Voyage Maritime Activity Reports, Inc.",
-        "By Mikko Vartiainen, Wind Assisted Vessel Optimization Lead, NAPA December 31, 2026 Image courtesy NAPA About the Author: Mikko Vartiainen is the Wind Assisted Vessel Optimization Lead at NAPA.",
-        "With more than 100 large ships now under sail power, the open question is how much each voyage saved, and who benefits."
+        "That question has largely been settled.",
+        "Operational Area: Global Maritime.",
+        "Relevant for gas carrier (LPG/LNG) and tanker fleet chartering, bunkering, and terminal turnaround planning."
       ],
-      "readingMinutes": 5,
-      "readMinutes": 5
+      "readingMinutes": 2,
+      "readMinutes": 2
     },
     {
       "id": "SN-95A91BA4F7",
@@ -657,34 +685,29 @@
       "sourceRegion": "USA / Maritime Tech",
       "url": "https://www.marinelink.com/news/fmd-race-rebuild-sustain-us-navy-545431",
       "publishedAt": "2026-12-31T12:52:30Z",
-      "category": "Weather & Cyclones",
-      "region": "Strait of Hormuz & Persian Gulf",
+      "category": "Geopolitics & Chokepoints",
+      "region": "Global Maritime",
       "regions": [
-        "Strait of Hormuz & Persian Gulf",
-        "Red Sea & Bab el-Mandeb",
-        "Singapore & Malacca Strait"
+        "Global Maritime"
       ],
       "tags": [
-        "port",
-        "safety",
-        "autonomous",
-        "shipyard"
+        "port"
       ],
       "coords": [
-        26.56,
-        56.25
+        25.0,
+        -40.0
       ],
-      "navarea": "IX",
+      "navarea": "GLOBAL",
       "image": "https://images.marinelink.com/images/maritime/w150/nimitzclass-aircraft-carrier-uss-theodore-175915.jpg",
       "summary": "As the U.S. Navy works to expand its fleet while maintaining ships already in service, Fairbanks Morse Defense CEO George Whittier sees an opportunity to fundamentally change how the maritime industrial base operates. From accelerated engine…",
-      "body": "FMD & the Race to Rebuild and Sustain the U.S. Navy Maritime Activity Reports, Inc. Greg Trauthwein , Editor Gregory R. Trauthwein has covered the global maritime market for more than 25... December 31, 2026 Nimitz-class aircraft carrier USS Theodore Roosevelt (CVN 71) sails alongside Royal Australian Navy Supply-class replenishment oiler HMAS Stalwart (A304), Nov. 4, 2026. U.S. Navy photo As the U.S. Navy works to expand its fleet while maintaining ships already in service, Fairbanks Morse Defense CEO George Whittier sees an opportunity to fundamentally change how the maritime industrial base operates. From accelerated engine overhauls and robotic repairs to distributed manufacturing and international expansion, his message is that building more ships is only part of the equation. The United States is embarking on an ambitious effort to rebuild its maritime industrial base, expand naval shipbuilding capacity and prepare its fleet for an increasingly demanding global security environment. But while new warships, autonomous vessels and advanced weapons attract much of the attention, Fairbanks Morse Defense (FMD) CEO George Whittier believes the Navy faces another challenge that cannot wait: maintaining the ships it already has. Speaking recently on Maritime Matters: The MarineLink Podcast, Whittier discussed the growing maintenance backlog, the industrial changes needed to accelerate ship construction and the role FMD intends to play in both. His concern is particularly acute following the conflict involving Iran, which has placed additional demands on naval resources. \"There's been a real significant amount of deferred maintenance this year, which hopefully will pick up in the next year,\" Whittier said. He explained that funding otherwise available for maintenance has been redirected toward replenishing missiles and munitions. While acknowledging the necessity of those decisions, he cautioned that postponing maintenance does not eliminate the requirement. \"That doesn't mean that that maintenance bill isn't coming due. And there's only so many dry docks, there's only so much maintenance that can happen in a year. And we already had a backlog.\" Whittier expects maintenance spending to recover in 2027, but the slowdown has been noticeable. FMD had gone four or five months without significant new maintenance bid packages, he said, compared with a more typical monthly flow. For a company that has increasingly positioned itself as a provider of both original equipment and lifecycle support, the situation reinforces the importance of changing traditional maintenance practices. \"The most expensive part of any project is always time. It's not material, it's not labor, it's not profit, it's time.\" - George Whittier, CEO, FMD Taking the Wait Out of Maintenance One of FMD's most significant initiatives is its Pit Stop maintenance program, developed jointly with the Navy to compress engine overhaul schedules. The concept borrows from motorsports: prepare everything in advance, assemble the necessary personnel and components, and complete the work without unnecessary interruptions. \"We've now done 10 pit stops. So we're 10 for 10,\" Whittier said. \"The average number of days is, as you said, 26, it's a little less than 30.\" The key is not necessarily performing individual mechanical tasks faster. Instead, FMD and the Navy have worked to eliminate the waiting periods that traditionally separate those tasks. \"The whole concept behind it is that you have all of the material, everything that you need ahead of time. You have a dedicated workforce, you clear the area so you eliminate all distractions.\" Problems are inevitable when working on complex machinery, but the program requires decisions to be made within 24 hours. Whittier contrasted that with conventional overhaul practices, where engineering or administrative decisions can take 30 to 45 days. \"It still takes the same amount of time to change out the piston. It still takes the same amount of time to change out the head,\" he explained. \"All we've said is we're going to do it with the right amount of labor and get it all done at the same time and eliminate all of that lag time that existed before.\" He believes the same philosophy can extend beyond diesel engines. For equipment such as gas turbines and davits, Whittier advocates greater use of rotating equipment pools. A component requiring overhaul would be removed and replaced immediately with a serviceable unit, allowing refurbishment to take place ashore while the vessel returns to operation. \"The most expensive part of any project is always time. It's not material, it's not labor, it's not profit, it's time.\" Whittier would like the Navy to measure maintenance performance through turnaround times and the speed at which technical decisions are resolved, rather than concentrating solely on traditional project metrics. Robotics and the Submarine Fleet FMD is also working with the Navy to apply robotic welding technology to submarine maintenance, particularly the emergency diesel generators installed aboard Los Angeles and Ohio class submarines. Many of those engines have been in service for decades, creating repair challenges in machinery spaces where access is severely restricted. \"Those engines in some cases are 40 or 50 years old,\" Whittier said. \"They've been run, they've been worn, things have warped a bit.\" Performing conventional welding repairs in those confined spaces is difficult and presents safety concerns. The robotic technology was developed to improve access, reduce the physical demands on technicians and accelerate repairs. \"We developed this technology really to be able to, A, it's a lot safer and B, we're a lot more productive and we can be a lot quicker in getting those submarine emergency diesel gen sets back up and running.\" The approach fits Whittier's broader philosophy: improve maintenance productivity by rethinking how work is organized and executed, rather than simply adding labor. Rethinking How America Builds Ships Whittier also sees an opportunity to restructure the shipbuilding industrial base itself. He supports the concept of distributed shipbuilding, in which more manufacturing and assembly take place away from the major shipyards, allowing those facilities to concentrate on integrating completed modules and equipment. His comparison is the automotive industry, where assembly plants receive finished components from an extensive supplier network. \"That's not how we build ships today,\" Whittier said. \"At a shipyard, they're building a lot of that same stuff, and then they go and put it all together.\" He argues that the United States should make greater use of industrial capacity throughout the country, including regions far removed from traditional coastal shipbuilding centers. \"It's a shame that we don't have a shipyard in St. Louis, for example, that's making modules that then you can put on a barge and sail them down to Ingalls or sail them down to Austal.\" FMD is already discussing alternative assembly approaches with Newport News Shipbuilding, including opportunities to manufacture elevator and door assemblies offsite for installation as completed units. The objective is to reduce the amount of labor required inside shipyards already facing workforce constraints. Whittier also believes the Navy should prioritize building more ships of established designs rather than repeatedly introducing new classes and additional complexity. \"Let's build more. Let's invest in what we're already doing. Let's increase the industrial base to be able to build that.\" Equally important, he argues, is designing ships with their lifetime maintenance requirements in mind. Over a 40-year service life, Whittier estimates that initial construction may account for only 10% to 20% of total ownership costs, yet acquisition decisions often emphasize the lowest construction price. \"We spend very little time focused on what that 80 or 90% of cost is going to be,\" he said. FMD's Auto Hook technology, developed through its Vestdavit business, is designed to automate the connection between a boat and its lifting equipment. Image courtesy FMD Autonomy is More Than Autonomous Vessels Another FMD growth opportunity lies in the equipment needed to support autonomous maritime operations. Whittier points to launch and recovery as a particularly difficult technical problem. Even when an unmanned vessel can navigate independently, recovering it from a moving ship in rough seas may still require sailors to perform hazardous manual operations. FMD's Auto Hook technology, developed through its Vestdavit business, is designed to automate the connection between a boat and its lifting equipment. The system uses magnets, controls and fans to position the connection mechanism over a target, allowing the boat to be recovered without personnel manually attaching the hook. Whittier sees an immediate application aboard conventional manned vessels, not just future autonomous platforms. \"One of the best parts about Auto Hook is that's just really ... a system you can attach to any davit. It doesn't even have to be a Fairbanks Morse Defense davit.\" Reducing the need for personnel to handle lifting connections could improve safety during small boat operations, particularly when vessels are moving independently in a seaway. Testing is progressing, Whittier said, and FMD expects the technology to become commercially ready in the coming months. Building a Global Defense Supplier FMD's ambitions extend beyond the United States. Whittier said the company has grown approximately four and a half times over the past five years, expanding from roughly 400 employees to 2,000, from six facilities to approximately 20, and into five countries. Acquisitions have broadened its portfolio to approximately 20 product lines, including engines, propulsion equipment, valves, motors, elevators and launch and recovery systems. Europe represents a major focus as NATO countries increase defense spending. FMD's acquisition strategy includes Vestdavit and its planned acquisition of TrueFlow Valve, a supplier to the United Kingdom's submarine program. Whittier recognizes that expanding internationally requires more than exporting American equipment. Product specifications, electrical standards, manufacturing practices and customer relationships must be adapted to local markets. \"We know we have to do that by being local,\" he said. The company intends to establish additional manufacturing and service capabilities in Europe while pursuing opportunities with allied navies in Japan, South Korea, Australia and India. Looking five years ahead, Whittier believes FMD could double in size again. That growth, however, remains tied to a fundamental proposition: naval capability depends as much on the ability to maintain and support ships as it does on building them. For Whittier, the measure of progress is ultimately straightforward. \"The most expensive part of any project is time,\" he said. In an era when the Navy needs more ships available for more missions, reducing that time may prove as valuable as adding capacity to build new ones. Watch the full Maritime Matters: The MarineLink Podcast with Fairbanks Morse Defense CEO Georg Whitter on the link below:",
+      "body": "As the U.S. Navy works to expand its fleet while maintaining ships already in service, Fairbanks Morse Defense CEO George Whittier sees an opportunity to fundamentally change how the maritime industrial base operates. From accelerated engine…",
       "takeaways": [
-        "Navy Maritime Activity Reports, Inc.",
-        "Greg Trauthwein , Editor Gregory R.",
-        "Trauthwein has covered the global maritime market for more than 25..."
+        "Navy works to expand its fleet while maintaining ships already in service, Fairbanks Morse Defense CEO George Whittier sees an opportunity to fundamentally change how the maritime industrial base operates.",
+        "Operational Area: Global Maritime.",
+        "Assess strait transit security posture, war-risk advisories, and routing alternatives."
       ],
-      "readingMinutes": 9,
-      "readMinutes": 9
+      "readingMinutes": 2,
+      "readMinutes": 2
     },
     {
       "id": "SN-195408A5AB",
@@ -758,41 +781,6 @@
       ],
       "readingMinutes": 4,
       "readMinutes": 4
-    },
-    {
-      "id": "SN-8EBD0B481C",
-      "title": "Suez Canal Authority raises transit surcharges from March 2027",
-      "source": "Container News",
-      "sourceIcon": "📦",
-      "sourceRegion": "Europe / Liner & Ports",
-      "url": "https://container-news.com/suez-canal-authority-raises-transit-surcharges-from-march-2027/",
-      "publishedAt": "2026-12-31T11:00:42Z",
-      "category": "Ports & Terminals",
-      "region": "Suez Canal & Eastern Med",
-      "regions": [
-        "Suez Canal & Eastern Med"
-      ],
-      "tags": [
-        "tanker",
-        "lng",
-        "container",
-        "suez"
-      ],
-      "coords": [
-        30.58,
-        32.34
-      ],
-      "navarea": "III",
-      "image": "https://container-news.com/wp-content/uploads/2026/12/Νηοπομπή-στη-Διώρυγα-του-Σουέζ-cleaned-300x169.png",
-      "summary": "The Suez Canal Authority (SCA) has announced an increase in temporary transit surcharges for 12 vessel categories, effective 15 March 2027. According to Egypt’s State Information Service (SIS), the revised charges range from five to ten percentage points above existing surcharge levels, depending on vessel type. For...",
-      "body": "The Suez Canal Authority (SCA) has announced an increase in temporary transit surcharges for 12 vessel categories, effective 15 March 2027. According to Egypt’s State Information Service (SIS), the revised charges range from five to ten percentage points above existing surcharge levels, depending on vessel type. For containerships transiting the canal in either direction, the surcharge will increase from 12% to 17%. The revised charges will also affect other shipping segments, including: Vessel category Current surcharge New surcharge Containerships 12% 17% Dry bulk vessels 22% 27% LNG carriers 19% 29% Chemical and other liquid bulk tankers 32% 42% RoRo vessels 26% 31% General cargo vessels 26% 31% The surcharges are applied in addition to the standard transit dues and remain temporary, subject to further adjustment or cancellation depending on maritime market conditions. The revised pricing comes as the Suez Canal continues to experience a recovery in vessel traffic, with major container shipping lines gradually restoring services through the waterway. Earlier in December, the SCA projected annual revenues of US$6.4 billion for 2026.",
-      "takeaways": [
-        "The Suez Canal Authority (SCA) has announced an increase in temporary transit surcharges for 12 vessel categories, effective 15 March 2027.",
-        "According to Egypt’s State Information Service (SIS), the revised charges range from five to ten percentage points above existing surcharge levels, depending on vessel type.",
-        "For containerships transiting the canal in either direction, the surcharge will increase from 12% to 17%."
-      ],
-      "readingMinutes": 2,
-      "readMinutes": 2
     },
     {
       "id": "SN-0ECD0D11ED",

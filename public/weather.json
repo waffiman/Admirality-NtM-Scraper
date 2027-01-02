@@ -1,8 +1,71 @@
 {
-  "synopticCycle": "0200 UTC",
-  "lastSyncUtc": "2027-01-02T02:35:47.463936+00:00",
+  "synopticCycle": "0900 UTC",
+  "lastSyncUtc": "2027-01-02T09:57:31.390842+00:00",
   "provider": "NOAA NHC + JTWC + ATCF B-Decks + JMA RSMC + Open-Meteo ECMWF IFS",
-  "storms": [],
+  "storms": [
+    {
+      "id": "SH992027",
+      "name": "Invest 99S",
+      "shortName": "99S",
+      "category": "Tropical Disturbance (Active Invest)",
+      "center": [
+        -11.5,
+        152.7
+      ],
+      "centralPressure": 1004,
+      "maxWinds": 25,
+      "gusts": 32,
+      "movement": "SSE at 23 kts",
+      "dangerRadiusNm": 65,
+      "forecastTrack": [
+        {
+          "tau": 12,
+          "coords": [
+            -15.7,
+            154.5
+          ],
+          "winds": 30,
+          "radiusNm": 45
+        },
+        {
+          "tau": 24,
+          "coords": [
+            -16.2,
+            155.5
+          ],
+          "winds": 35,
+          "radiusNm": 60
+        },
+        {
+          "tau": 36,
+          "coords": [
+            -16.8,
+            156.3
+          ],
+          "winds": 40,
+          "radiusNm": 75
+        },
+        {
+          "tau": 48,
+          "coords": [
+            -17.4,
+            157.3
+          ],
+          "winds": 45,
+          "radiusNm": 90
+        },
+        {
+          "tau": 60,
+          "coords": [
+            -17.8,
+            158.2
+          ],
+          "winds": 50,
+          "radiusNm": 105
+        }
+      ]
+    }
+  ],
   "waves": [
     {
       "id": "W1",
@@ -12,9 +75,9 @@
         -25.0
       ],
       "radiusNm": 240,
-      "waveHeight": 3.0,
-      "swellPeriod": 9,
-      "swellDir": "NW"
+      "waveHeight": 2.9,
+      "swellPeriod": 10,
+      "swellDir": "NNW"
     },
     {
       "id": "W2",
@@ -24,12 +87,21 @@
         35.0
       ],
       "radiusNm": 300,
-      "waveHeight": 4.2,
-      "swellPeriod": 10,
-      "swellDir": "WSW"
+      "waveHeight": 4.1,
+      "swellPeriod": 9,
+      "swellDir": "W"
     }
   ],
   "pressureCenters": [
+    {
+      "type": "L",
+      "value": 1004,
+      "name": "Invest 99S Core Low",
+      "coords": [
+        -11.5,
+        152.7
+      ]
+    },
     {
       "type": "H",
       "value": 1026,
@@ -58,5 +130,15 @@
       ]
     }
   ],
-  "windVectors": []
+  "windVectors": [
+    {
+      "coords": [
+        -11.2,
+        153.0
+      ],
+      "dir": 200,
+      "speed": 25,
+      "label": "25 kts (99S)"
+    }
+  ]
 }
